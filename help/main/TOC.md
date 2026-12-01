@@ -3,10 +3,10 @@ user-guide-title: Guida di Adobe Target per professionisti aziendali
 breadcrumb-title: Guida di Target
 user-guide-description: Scopri come personalizzare le esperienze dei clienti su siti web, app e canali social per incrementare le entrate.
 feature-set: Target
-source-git-commit: 2f3d902f07135a6cbb9692b234b230ad6ddaafe9
+source-git-commit: 1379069678c1705b3268c68de6c1999878eebd78
 workflow-type: tm+mt
-source-wordcount: '1314'
-ht-degree: 72%
+source-wordcount: '1334'
+ht-degree: 71%
 ---
 
 # Guida di Adobe Target per professionisti aziendali {#using}
@@ -249,7 +249,10 @@ ht-degree: 72%
     + [Reindirizzamento a un URL](c-experiences/c-visual-experience-composer/redirect-offer.md)
     + [Creazione di caroselli di immagini adatti al Compositore esperienza visivo](c-experiences/c-visual-experience-composer/vec-carousels.md)
   + [Compositore esperienza basato su moduli](c-experiences/form-experience-composer.md)
-  + [Compositore esperienza visivo per app a pagina singola (SPA)](c-experiences/spa-visual-experience-composer.md)
+  + Compositore esperienza visivo per app a pagina singola (SPA) {#spa-vec-group}
+    + [Introduzione al Compositore esperienza visivo per applicazioni a pagina singola](c-experiences/spa-visual-experience-composer.md)
+    + [Implementare le visualizzazioni per il Compositore esperienza visivo per applicazioni a pagina singola](c-experiences/spa-implement-views.md)
+    + [Argomenti avanzati per Compositore esperienza visivo per applicazioni a pagina singola](c-experiences/spa-advanced-topics.md)
   + Offerte {#offers}
     + [Introduzione alle offerte](c-experiences/c-manage-content/manage-content.md)
     + [Creare una cartella di offerta](c-experiences/c-manage-content/create-content-folder.md)
@@ -331,4 +334,4 @@ ht-degree: 72%
   + [Limiti](r-troubleshooting-target/target-limits.md)
 + API di Target {#apis}
   + [Introduzione agli SDK e alle API di Adobe Target](/help/main/api/api-overview.md)
-+ [Risorse e informazioni di contatto &#x200B;](cmp-resources-and-contact-information.md)
++ [Risorse e informazioni di contatto ](cmp-resources-and-contact-information.md)

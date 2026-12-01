@@ -33,7 +33,7 @@ topic_v2:
     internal-label: Privacy
   - id: fd2e3797-f2ea-4b36-a9af-52acf5e90513
     internal-label: Customer profiles
-source-git-commit: 2f3d902f07135a6cbb9692b234b230ad6ddaafe9
+source-git-commit: 9c7c554226cd4d49bf99af12f26cc89abde7d3aa
 workflow-type: tm+mt
 source-wordcount: '1141'
 ht-degree: 40%
@@ -54,7 +54,7 @@ Per ulteriori informazioni su RTCDP, vedere [Panoramica di Real-Time Customer Da
 
 >[!NOTE]
 >
->Questa pagina si concentra sull&#39;integrazione di [!DNL Target]/RTCDP. A partire da agosto 2026, la destinazione **[!UICONTROL Adobe Target]** sottostante nel catalogo delle destinazioni di Experience Platform è disponibile anche per le organizzazioni con [!DNL Adobe Journey Optimizer] che non dispongono di Real-Time CDP. Per informazioni dettagliate sulle funzionalità disponibili per ogni tipo di diritto, vedere [Diritto](https://experienceleague.adobe.com/docs/experience-platform/destinations/catalog/personalization/adobe-target-connection.html?lang=it#entitlement){target=_blank}.
+>Questa pagina si concentra sull&#39;integrazione di [!DNL Target]/RTCDP. A partire da agosto 2026, la destinazione **[!UICONTROL Adobe Target]** sottostante nel catalogo delle destinazioni di Experience Platform è disponibile anche per le organizzazioni con [!DNL Adobe Journey Optimizer] che non dispongono di Real-Time CDP. Per informazioni dettagliate sulle funzionalità disponibili per ogni tipo di diritto, vedere [Diritto](https://experienceleague.adobe.com/docs/experience-platform/destinations/catalog/personalization/adobe-target-connection.html#entitlement){target=_blank}.
 
 Le funzioni chiave includono:
 
@@ -141,40 +141,52 @@ Per maggiori informazioni, vedi i seguenti argomenti:
 
 I video e il post di blog seguenti forniscono ulteriori informazioni sulla personalizzazione avanzata con [!DNL Target] e RTCDP.
 
-### Video: Personalizzazione hit successivo con Real-Time CDP e [!DNL Adobe Target] {#RTCDP}
++++ Video: Personalizzazione hit successivo con Real-Time CDP e [!DNL Adobe Target]
 
 Questo video mostra come personalizzare l&#39;hit successivo con [!DNL Real-Time Customer Data Platform] e [!DNL Adobe Target]. La destinazione [!DNL Adobe Target] in [!DNL Real-Time CDP] consente di utilizzare [!DNL Experience Platform] segmenti in [!DNL Adobe Target] per la personalizzazione della stessa pagina e della pagina successiva con supporto per la governance e la privacy.
 
 Per ulteriori informazioni, consulta [Personalizzazione dell&#39;hit successivo con Real-Time CDP e Adobe Target](https://experienceleague.adobe.com/docs/platform-learn/tutorials/experience-cloud/next-hit-personalization.html?lang=it){target=_blank}.
 
->[!VIDEO](https://video.tv.adobe.com/v/342978?captions=ita&quality=12&learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/340091?quality=12&learn=on)
 
-### Video: configurare la destinazione [!DNL Adobe Target] in [!DNL Real-Time Customer Data Platform]
++++
+
++++ Video: configurare la destinazione [!DNL Adobe Target] in [!DNL Real-Time Customer Data Platform]
 
 Questo video mostra come configurare la destinazione [!DNL Adobe Target] in [!DNL Real-Time Customer Data Platform] per iniziare a inviare segmenti e attributi di profilo da [!DNL Real-Time CDP] a [!DNL Target].
 
->[!VIDEO](https://video.tv.adobe.com/v/3449801/?captions=ita&learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3418799/?learn=on)
 
-### Video: attivare segmenti e attributi di profilo
++++
+
++++ Video: attivare segmenti e attributi di profilo
 
 In questo video viene illustrato come attivare segmenti e attributi di profilo da [!DNL Adobe Real-Time Customer Data Platform] a [!DNL Adobe Target] per visualizzare contenuti personalizzati in tempo reale in siti Web, app mobili e altre proprietà digitali.
 
->[!VIDEO](https://video.tv.adobe.com/v/3447363/?captions=ita&learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3419036/?learn=on)
 
-### Video: utilizzare segmenti [!DNL Real-Time CDP] in [!DNL Target]
++++
+
++++ Video: utilizzare segmenti [!DNL Real-Time CDP] in [!DNL Target]
 
 Questo video mostra come utilizzare i segmenti [!DNL Real-Time Customer Data Platform] in [!DNL Adobe Target] per fornire esperienze personalizzate su siti web e app mobili.
 
->[!VIDEO](https://video.tv.adobe.com/v/3446835/?captions=ita&learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3419149/?learn=on)
 
-### Video: utilizzare attributi di profilo [!DNL Real-Time CDP] in [!DNL Adobe Target]
++++
+
++++ Video: utilizzare attributi di profilo [!DNL Real-Time CDP] in [!DNL Adobe Target]
 
 Questo video mostra come utilizzare gli attributi del profilo [!DNL Adobe Real-Time Customer Data Platform] in [!DNL Adobe Target] per distribuire esperienze personalizzate su siti Web e app mobili.
 
->[!VIDEO](https://video.tv.adobe.com/v/3451901/?captions=ita&learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3419318/?learn=on)
 
-### Blog e video di [!DNL Adobe Target]: Personalizzazione stessa pagina avanzata
++++
+
++++ Blog e video di [!DNL Adobe Target]: Personalizzazione stessa pagina avanzata
 
 [[!DNL Adobe] annuncia Personalization avanzato a stessa pagina con [!DNL Adobe Target] e [!DNL Real-time Customer Data Platform]](https://blog.adobe.com/en/publish/2021/10/05/adobe-announces-same-page-enhanced-personalization-with-adobe-target-real-time-customer-data-platform){target=_blank}
+
++++
 
 {{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-integrating-with-rtcdp.md}}
