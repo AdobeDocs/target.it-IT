@@ -131,7 +131,7 @@ Le impostazioni di **[!UICONTROL Consegna pagine]** configurano le regole che de
 
 ![Finestra di dialogo delle opzioni di Consegna pagine](/help/main/c-experiences/assets/page-delivery.png)
 
-Con le impostazioni di **[!UICONTROL Consegna pagine]** mostrate sopra, un&#39;attività [!DNL Target] si qualifica come idonea e viene eseguita quando un visitatore arriva direttamente a `https://www.adobe.com` *o* su qualsiasi URL che contiene `https://www.adobe.com/products`. Questa configurazione funziona per qualsiasi applicazione multipagina in cui ogni interazione con la pagina richiama un ricaricamento della stessa, perché at.js recupera quindi le attività che si qualificano come idonee per l’URL a cui passa l’utente.
+Con le impostazioni di **[!UICONTROL Consegna pagine]** mostrate sopra, un&#39;attività [!DNL Target] si qualifica come idonea e viene eseguita quando un visitatore arriva direttamente a `https://www.adobe.com/it` *o* su qualsiasi URL che contiene `https://www.adobe.com/it/products`. Questa configurazione funziona per qualsiasi applicazione multipagina in cui ogni interazione con la pagina richiama un ricaricamento della stessa, perché at.js recupera quindi le attività che si qualificano come idonee per l’URL a cui passa l’utente.
 
 Poiché le applicazioni a pagina singola funzionano diversamente, le impostazioni di **[!UICONTROL Consegna pagine]** devono essere configurate in modo da consentire che tutte le azioni vengano applicate alle visualizzazioni definite nell&#39;attività del Compositore esperienza visivo per applicazioni a pagina singola.
 

@@ -134,7 +134,7 @@ Il Compositore esperienza visivo per applicazioni a pagina singola non supporta 
 | --- | --- |
 | [Analytics for Target (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md) | Sì |
 | [Experience Cloud Audiences](/help/main/c-integrating-target-with-mac/mmp.md) | Sì |
-| [Attributi del cliente](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/customer-attributes.html){target=_blank} | Sì |
+| [Attributi del cliente](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/customer-attributes.html?lang=it){target=_blank} | Sì |
 | [Frammenti esperienza AEM](/help/main/c-integrating-target-with-mac/aem/aem-experience-and-content-fragments.md) | Sì |
 
 ## Funzioni supportate {#supported-features}
