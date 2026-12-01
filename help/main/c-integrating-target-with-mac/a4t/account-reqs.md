@@ -3,6 +3,8 @@ keywords: Analytics come origine per la generazione di rapporti;a4t;A4T;requirem
 description: Scopri come configurare i requisiti dell’account utente necessari per creare un’attività basata su Adobe Analytics in Adobe [!DNL Target] utilizzando Analytics for [!DNL Target] (A4T).
 title: Quali requisiti di autorizzazione utente sono necessari per A4T?
 feature: Analytics for Target (A4T)
+role: Admin
+level: Intermediate
 solution: Target,Analytics
 exl-id: f56fc525-92da-4814-86c1-18b3a2765f37
 TQID: 'https://experienceleague.adobe.com/SGNIoARqe3yN4WvKF4JPIp0t0JCMiSgj--zrjt-ZXJQ'
@@ -25,7 +27,7 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 0a5bc47bcf8c00d3652a321e2b5d5f71cefb7a68
 workflow-type: tm+mt
 source-wordcount: '308'
 ht-degree: 31%
@@ -46,13 +48,13 @@ Completa le seguenti attività in [!DNL Adobe Experience Cloud] [Admin Console](
 
 Gli account utente [!DNL Analytics] e [!DNL Target] devono essere collegati al tuo Adobe ID.
 
-Per ulteriori informazioni, vedere [Organizzazioni e collegamento account](https://experienceleague.adobe.com/docs/core-services/interface/administration/organizations.html?lang=it).
+Per ulteriori informazioni, vedere [Organizzazioni e collegamento account](https://experienceleague.adobe.com/docs/core-services/interface/administration/organizations.html?lang=en).
 
 ### Configurare l’iscrizione al gruppo Experience Cloud
 
 Devi essere membro di uno o più gruppi di [!DNL Experience Cloud] che hanno accesso a [!DNL Analytics] e a [!DNL Target].
 
-Per ulteriori informazioni, consulta [Gestione di utenti e prodotti Experience Cloud](https://experienceleague.adobe.com/docs/core-services/interface/manage-users-and-products/admin-getting-started.html?lang=it).
+Per ulteriori informazioni, consulta [Gestione di utenti e prodotti Experience Cloud](https://experienceleague.adobe.com/docs/core-services/interface/manage-users-and-products/admin-getting-started.html).
 
 ## Adobe Analytics {#section_8F404FDE9A634534AB0AA4CB3075582B}
 
@@ -76,3 +78,5 @@ Per utilizzare A4T in una determinata suite di rapporti, è necessario avere acc
 ## Adobe [!DNL Target] {#section_26BA212D8D40443E9EE2AB327091425C}
 
 Non sono necessari privilegi aggiuntivi.
+
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-a4t-account-reqs.md}}

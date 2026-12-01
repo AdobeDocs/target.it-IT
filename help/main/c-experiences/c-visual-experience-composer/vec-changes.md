@@ -3,6 +3,8 @@ keywords: compositore esperienza visivo;vec;wysiwyg
 description: Comprendere le modifiche introdotte nel Compositore esperienza visivo nella versione Adobe Target 25.2.1 (17 febbraio 2025).
 title: Quali modifiche vengono introdotte nel nuovo Compositore esperienza visivo?
 feature: Visual Experience Composer (VEC)
+role: User
+level: Intermediate
 exl-id: 4c7a5657-93d9-4355-9d2b-c992b36bcb50
 TQID: 'https://experienceleague.adobe.com/PZaKHKs1-GPnR1U-E0d3YQVNWhinmt9ctjOSnIbNrE0'
 product_v2:
@@ -14,7 +16,7 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '938'
 ht-degree: 0%
@@ -31,7 +33,7 @@ La versione di [!DNL Adobe Target Standard/Premium] 25.2.1 (17 febbraio 2025) in
 
 >[!IMPORTANT]
 >
->Il [!UICONTROL Compositore esperienza visivo] aggiornato richiede l&#39;estensione [!DNL Adobe Experience Cloud] [**[!UICONTROL Helper per editing video &#x200B;]**](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/visual-editing-helper-extension.md) disponibile in [!DNL Chrome Web Store].
+>Il [!UICONTROL Compositore esperienza visivo] aggiornato richiede l&#39;estensione [!DNL Adobe Experience Cloud] [**[!UICONTROL Helper per editing video ]**](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/visual-editing-helper-extension.md) disponibile in [!DNL Chrome Web Store].
 
 Il Compositore esperienza visivo viene visualizzato quando viene creata un’attività o ne viene modificata una esistente.
 
@@ -140,3 +142,5 @@ La figura seguente mostra le modifiche di alto livello apportate all’interfacc
 * [[!UICONTROL Opzioni del Compositore esperienza visivo]](/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md): illustra l&#39;interfaccia utente del Compositore esperienza visivo aggiornata e le relative opzioni.
 
 * [[!DNL Target] Domande frequenti sull&#39;aggiornamento dell&#39;interfaccia utente](/help/main/c-intro/updated-ui-faq.md): risponde alle domande comuni sulla nuova interfaccia utente [!DNL Target] e sul Compositore esperienza visivo [!UICONTROL Compositore esperienza visivo], incluse le modifiche alla navigazione, le posizioni delle funzionalità e l&#39;attivazione/disattivazione della versione temporanea dell&#39;interfaccia utente.
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-visual-experience-composer-vec-changes.md}}

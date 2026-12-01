@@ -3,6 +3,8 @@ keywords: faq;domande frequenti;analytics for target;a4t;incremento;ad hoc;repor
 description: Risposte alle domande su incremento e affidabilità durante l'utilizzo di Analytics per [!DNL Target] (A4T). A4T consente di utilizzare il reporting di Analytics per le attività [!DNL Target].
 title: Dove posso trovare informazioni su incremento e affidabilità con A4T?
 feature: Analytics for Target (A4T)
+role: User
+level: Intermediate, Experienced
 exl-id: 42fd179b-944a-4a0a-b299-85ea4a7ea244
 TQID: 'https://experienceleague.adobe.com/QirHdzsM8SfNeGdQPEPM51KUqD5TDFUQmaB4th4-htY'
 product_v2:
@@ -18,7 +20,7 @@ topic_v2:
     internal-label: Customer experience
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 0a5bc47bcf8c00d3652a321e2b5d5f71cefb7a68
 workflow-type: tm+mt
 source-wordcount: '550'
 ht-degree: 21%
@@ -74,3 +76,5 @@ Esempi di metriche o casi d’uso non supportati includono:
 +++Risposta
 Incremento e affidabilità non funzionano in Ad Hoc e Report Builder e non puoi calcolarli per variabili continue. È possibile calcolarli manualmente per metriche binarie.
 +++
+
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-a4t-r-a4t-faq-a4t-faq-lift-and-confidence.md}}

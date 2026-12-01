@@ -3,6 +3,8 @@ keywords: chiave consigli;logica consigli;categoria corrente;attributo personali
 description: Scopri come utilizzare i consigli in base a chiavi che utilizzano il contesto del comportamento del visitatore per mostrare risultati rilevanti nelle attività [!UICONTROL Consigli].
 title: Come posso basare il [!UICONTROL consiglio] su una [!UICONTROL chiave consiglio]?
 feature: Recommendations
+role: User
+level: Intermediate
 mini-toc-levels: 2
 exl-id: 49764f18-88fb-41be-b2a0-e7ced9de742c
 TQID: 'https://experienceleague.adobe.com/1gI3rMMf9s5ogc4BvBz4fMUqxed1Nqad0XoaR8SlU58'
@@ -26,7 +28,7 @@ topic_v2:
     internal-label: Behavioral data
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: e8a9b6be04169ea3024673babb62085667fe8990
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '3740'
 ht-degree: 11%
@@ -49,7 +51,7 @@ Algoritmi diversi si adattano a diversi tipi di pagine. Le sezioni seguenti desc
 
 ## Basato su carrello {#cart-based}
 
-Il tipo di algoritmo **[!UICONTROL Basato sul carrello]** consiglia gli elementi in base al contenuto del carrello corrente del visitatore. Le chiavi di consigli sono fornite come valori separati da virgole nel parametro [mbox `cartIds`](https://experienceleague.adobe.com/docs/target-dev/developer/recommendations.html?lang=it){target=_blank}. Vengono considerati solo i primi 10 valori.
+Il tipo di algoritmo **[!UICONTROL Basato sul carrello]** consiglia gli elementi in base al contenuto del carrello corrente del visitatore. Le chiavi di consigli sono fornite come valori separati da virgole nel parametro [mbox `cartIds`](https://experienceleague.adobe.com/docs/target-dev/developer/recommendations.html){target=_blank}. Vengono considerati solo i primi 10 valori.
 
 La logica dei consigli basati sul carrello è simile all&#39;algoritmo basato sull&#39;utente &quot;**[!UICONTROL Consigliato per te]**&quot; e agli algoritmi basati sull&#39;elemento &quot;**[!UICONTROL Persone che hanno visualizzato questo, hanno acquistato quello]**&quot; e &quot;**[!UICONTROL Persone che hanno acquistato questo hanno acquistato quello]**&quot;.
 
@@ -121,7 +123,7 @@ Ad esempio, visualizzando la categoria A e la categoria B in una sessione si ott
 >title="Attributo di profilo"
 >abstract="Puoi creare un attributo del profilo utilizzando gli script di profilo. Una volta creato e attivato uno script di profilo, è possibile utilizzare il relativo attributo di profilo corrispondente con questo algoritmo."
 
-**[!UICONTROL I più visualizzati per attributo profilo]** e **[!UICONTROL i più venduti per attributo profilo]** dipendono da uno script di profilo per compilare l&#39;attributo. Il nome dello script deve iniziare con il prefisso `recsAttribute` in modo che [!DNL Target] lo archivi come `user.recsAttribute<Name>`. È possibile scrivere uno script per qualsiasi caratteristica del visitatore pertinente al caso d’uso. Per ulteriori informazioni sull&#39;impostazione degli attributi di profilo con gli script di profilo, vedere [Parametri di profilo](https://experienceleague.adobe.com/it/docs/target/using/audiences/visitor-profiles/profile-parameters).
+**[!UICONTROL I più visualizzati per attributo profilo]** e **[!UICONTROL i più venduti per attributo profilo]** dipendono da uno script di profilo per compilare l&#39;attributo. Il nome dello script deve iniziare con il prefisso `recsAttribute` in modo che [!DNL Target] lo archivi come `user.recsAttribute<Name>`. È possibile scrivere uno script per qualsiasi caratteristica del visitatore pertinente al caso d’uso. Per ulteriori informazioni sull&#39;impostazione degli attributi di profilo con gli script di profilo, vedere [Parametri di profilo](https://experienceleague.adobe.com/en/docs/target/using/audiences/visitor-profiles/profile-parameters).
 
 Ad esempio, il seguente script, denominato `recsAttributeRegion`, basa i consigli sulla regione del visitatore:
 
@@ -243,3 +245,5 @@ Un altro esempio è dato dal fatto che un retailer online può consigliare eleme
 Una debole affinità tra siti potrebbe fornire i risultati migliori per i clienti con diverse raccolte di prodotti e comportamenti diversi sui siti.
 
 Questa logica può essere utilizzata con le seguenti chiavi di consigli: **[!UICONTROL Articolo corrente]**, **[!UICONTROL Ultimo articolo acquistato]**, **[!UICONTROL Ultimo articolo visualizzato]**, **[!UICONTROL Articolo più visualizzato]**.
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-algorithms-base-the-recommendation-on-a-recommendation-key.md}}

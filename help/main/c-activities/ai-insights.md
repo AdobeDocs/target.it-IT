@@ -3,8 +3,10 @@ keywords: Informazioni sulla funzione IA;Experimentation Accelerator;opportunit�
 description: Scopri come utilizzare le informazioni generate dall’intelligenza artificiale e le opportunità di ottimizzazione da Experimentation Accelerator nella Panoramica delle attività di Adobe Target.
 title: Informazioni sull’intelligenza artificiale nella panoramica dell’attività
 feature: Activities
+role: User
+level: Intermediate
 badge: label="Beta" type="Informative"
-source-git-commit: ec6df29fa12dab229b89c061a9db3374e38c2152
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '788'
 ht-degree: 35%
@@ -142,3 +144,4 @@ Il pannello **[!UICONTROL Opportunità]** mostra i consigli generati dall&#39;in
 
    ![](assets/ai-insights-6.png)
 
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-ai-insights.md}}

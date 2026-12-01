@@ -2,8 +2,10 @@
 keywords: algoritmi consigli;formazione modello;server modelli;distribuzione contenuti;basato su elementi;basato su utenti;basato su popolarità;basato su carrello;criteri personalizzati;recommendations algorithms;model training;model serving;content delivery;item-based;user-based;popularity-based;cart-based;custom criteria
 description: Scopri gli algoritmi utilizzati in [!DNL Target Recommendations], inclusi l'apprendimento dei modelli e il model serving.
 title: La scienza alla base degli algoritmi della funzione Consigli di Target
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=it#premium newtab=true" tooltip="Scopri cosa è incluso in Target Premium."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Scopri cosa è incluso in Target Premium."
 feature: Recommendations
+role: User
+level: Experienced
 mini-toc-levels: 2
 exl-id: c156952b-8eda-491d-a68e-d3d09846f640
 TQID: 'https://experienceleague.adobe.com/goYsorjFUweT4Aw0XvzQSeiqON7orDcLntZaJliqGl4'
@@ -31,7 +33,7 @@ topic_v2:
     internal-label: Behavioral data
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: e8a9b6be04169ea3024673babb62085667fe8990
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '2755'
 ht-degree: 0%
@@ -92,7 +94,7 @@ Il diagramma schematico seguente mostra il flusso logico dell’implementazione 
 
 I passaggi sono i seguenti:
 
-* **Dati di input**: dati comportamentali sotto forma di visualizzazioni e acquisti del visitatore, raccolti quando [implementi Target](https://experienceleague.adobe.com/docs/target-dev/developer/recommendations.html?lang=it){target=_blank} o da [Adobe Analytics](/help/main/c-recommendations/c-algorithms/use-adobe-analytics-with-recommendations.md){target=_blank}.
+* **Dati di input**: dati comportamentali sotto forma di visualizzazioni e acquisti del visitatore, raccolti quando [implementi Target](https://experienceleague.adobe.com/docs/target-dev/developer/recommendations.html){target=_blank} o da [Adobe Analytics](/help/main/c-recommendations/c-algorithms/use-adobe-analytics-with-recommendations.md){target=_blank}.
 
 * **Apprendimento del modello**:
 
@@ -116,7 +118,7 @@ La distribuzione dei modelli e dei contenuti per gli algoritmi di somiglianza de
 
 I passaggi sono i seguenti:
 
-* **Dati di input**: questo algoritmo utilizza solo i dati del catalogo, acquisiti in [!DNL Target] tramite un [feed del catalogo, l&#39;API delle entità o aggiornamenti su pagina](https://experienceleague.adobe.com/docs/target-dev/developer/recommendations.html?lang=it){target=_blank}.
+* **Dati di input**: questo algoritmo utilizza solo i dati del catalogo, acquisiti in [!DNL Target] tramite un [feed del catalogo, l&#39;API delle entità o aggiornamenti su pagina](https://experienceleague.adobe.com/docs/target-dev/developer/recommendations.html){target=_blank}.
 
 * **Apprendimento del modello**:
 
@@ -154,7 +156,7 @@ Il diagramma seguente mostra la logica dei passaggi di apprendimento del modello
 
 I passaggi sono i seguenti:
 
-* **Dati di input**: identico ai metodi di filtro collaborativo elemento-elemento. Sia **[!UICONTROL Consigliato per te]** che gli algoritmi basati su carrello utilizzano dati comportamentali sotto forma di visualizzazioni utente e acquisti, raccolti quando [implementi Target](https://experienceleague.adobe.com/docs/target-dev/developer/recommendations.html?lang=it){target=_blank} o da [Adobe Analytics](/help/main/c-recommendations/c-algorithms/use-adobe-analytics-with-recommendations.md){target=_blank}.
+* **Dati di input**: identico ai metodi di filtro collaborativo elemento-elemento. Sia **[!UICONTROL Consigliato per te]** che gli algoritmi basati su carrello utilizzano dati comportamentali sotto forma di visualizzazioni utente e acquisti, raccolti quando [implementi Target](https://experienceleague.adobe.com/docs/target-dev/developer/recommendations.html){target=_blank} o da [Adobe Analytics](/help/main/c-recommendations/c-algorithms/use-adobe-analytics-with-recommendations.md){target=_blank}.
 
 * **Apprendimento del modello**:
 
@@ -209,3 +211,5 @@ L’algoritmo &quot;visualizzato di recente&quot; fornisce la personalizzazione 
 ## Criteri personalizzati
 
 I criteri personalizzati consentono ai clienti di [caricare i propri consigli in Target](/help/main/c-recommendations/c-algorithms/recommendations-csv.md), il che offre flessibilità e consente di &quot;introdurre il proprio modello&quot; di funzionalità. I criteri personalizzati sostituiscono la parte di formazione offline di **[!UICONTROL consigli basati su elementi]**. Durante la distribuzione dei contenuti online, si comportano come gli algoritmi basati sugli elementi: viene utilizzata un’unica chiave per recuperare i consigli e quindi vengono applicate le regole e i filtri di business.
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-algorithms-recommendations-algorithms.md}}

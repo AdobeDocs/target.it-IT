@@ -3,6 +3,8 @@ keywords: MVT;test multivariato;creare test multivariato;creazione test multivar
 description: Scopri come utilizzare il [!UICONTROL Compositore esperienza visivo] (VEC) in [!DNL Adobe Target] per creare un [!UICONTROL test multivariato] (MVT).
 title: Come si crea un [!UICONTROL test multivariato]?
 feature: Multivariate Tests
+role: User
+level: Intermediate
 exl-id: 7712b747-543a-4e19-b689-bea36c44805c
 TQID: 'https://experienceleague.adobe.com/gxrnY43A7OWsiW48Rlq1Orp7ZxBswdAPZEAbRQrCDZA'
 product_v2:
@@ -16,7 +18,7 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 7eede3484d524e87127de9147aa786484fc87c7d
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '926'
 ht-degree: 16%
@@ -152,4 +154,6 @@ Questo video illustra come pianificare e creare un test multivariato utilizzando
 * Definizione e progettazione di un test multivariato
 * Creazione di un test multivariato
 
->[!VIDEO](https://video.tv.adobe.com/v/36329?captions=ita)
+>[!VIDEO](https://video.tv.adobe.com/v/17395)
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-c-multivariate-testing-t-create-multivariate-test-create-multivariate-test.md}}

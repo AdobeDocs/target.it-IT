@@ -3,6 +3,8 @@ keywords: A4T;Adobe Analytics;attività basata su Analytics;suite di rapporti di
 description: Segui i passaggi necessari per implementare Analytics per [!DNL Target] (A4T) nelle tue soluzioni Adobe [!DNL Target] e Adobe Analytics.
 title: Come si implementa Analytics per [!DNL Target] (A4T)?
 feature: Analytics for Target (A4T)
+role: Admin, Developer
+level: Intermediate, Experienced
 exl-id: b5269b9e-01ef-449a-bb03-3dcc2cd68af7
 TQID: 'https://experienceleague.adobe.com/1e51ngQ1R8qogTPpEQ-mNo601s7zq2DGgKi62VhnfYA'
 product_v2:
@@ -27,7 +29,7 @@ topic_v2:
     internal-label: Measurement
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 0a5bc47bcf8c00d3652a321e2b5d5f71cefb7a68
 workflow-type: tm+mt
 source-wordcount: '1195'
 ht-degree: 17%
@@ -54,7 +56,7 @@ Creare una configurazione di Edge utilizzando [!DNL Adobe Experience Platform] u
 
 ### Passaggio 4: installare e configurare Platform Web SDK
 
-Per iniziare a distribuire [!DNL Target] esperienze e applicare [!DNL Analytics] a scopo di monitoraggio e analisi, [Installa](https://experienceleague.adobe.com/docs/experience-platform/edge/fundamentals/installing-the-sdk.html?lang=it) e [configura](https://experienceleague.adobe.com/docs/experience-platform/edge/fundamentals/configuring-the-sdk.html?lang=it) Platform Web SDK nelle pagine del sito.
+Per iniziare a distribuire [!DNL Target] esperienze e applicare [!DNL Analytics] a scopo di monitoraggio e analisi, [Installa](https://experienceleague.adobe.com/docs/experience-platform/edge/fundamentals/installing-the-sdk.html) e [configura](https://experienceleague.adobe.com/docs/experience-platform/edge/fundamentals/configuring-the-sdk.html) Platform Web SDK nelle pagine del sito.
 
 ### Passaggio 5: abilitare le opzioni per l’utilizzo di A4T
 
@@ -79,15 +81,15 @@ I requisiti dell&#39;account utente devono essere soddisfatti prima di creare un
 
 Il servizio ID visitatore consente di identificare gli utenti nelle soluzioni [!DNL Adobe Experience Cloud]. Implementa o esegui la migrazione alla versione richiesta del servizio ID visitatore di Experience Cloud. Per ulteriori informazioni, consulta “Requisiti di implementazione” in [Prima dell’implementazione](/help/main/c-integrating-target-with-mac/a4t/before-implement.md).
 
-Consulta [Implementazione del servizio Experience Cloud ID per Target](https://experienceleague.adobe.com/docs/id-service/using/implementation/setup-target.html?lang=it) nella documentazione del *servizio ID visitatore di Experience Cloud*.
+Consulta [Implementazione del servizio Experience Cloud ID per Target](https://experienceleague.adobe.com/docs/id-service/using/implementation/setup-target.html) nella documentazione del *servizio ID visitatore di Experience Cloud*.
 
 ### Passaggio 4: Aggiornare AppMeasurement per JavaScript o s_code
 
 Implementa o esegui la migrazione alla versione richiesta di appMeasurement.js. Per ulteriori informazioni, consulta “Requisiti di implementazione” in [Prima dell’implementazione](/help/main/c-integrating-target-with-mac/a4t/before-implement.md).
 
-Per le nuove implementazioni, consulta [Panoramica sull&#39;implementazione di JavaScript](https://experienceleague.adobe.com/docs/analytics/implementation/js/overview.html?lang=it) nella *Guida all&#39;implementazione di Analytics*.
+Per le nuove implementazioni, consulta [Panoramica sull&#39;implementazione di JavaScript](https://experienceleague.adobe.com/docs/analytics/implementation/js/overview.html) nella *Guida all&#39;implementazione di Analytics*.
 
-Per una migrazione, vedere [Migrazione ad AppMeasurement per JavaScript](https://experienceleague.adobe.com/docs/analytics/implementation/js/migrate-from-hcode.html?lang=it) nella *Guida all&#39;implementazione di Analytics*.
+Per una migrazione, vedere [Migrazione ad AppMeasurement per JavaScript](https://experienceleague.adobe.com/docs/analytics/implementation/js/migrate-from-hcode.html) nella *Guida all&#39;implementazione di Analytics*.
 
 ### Passaggio 5: Scaricare e aggiornare at.js
 
@@ -137,7 +139,7 @@ Questa configurazione ha un effetto globale, il che significa che ogni chiamata 
 }
 ```
 
-Il payload può quindi essere inoltrato ad Analytics tramite l&#39;[API di inserimento dati](https://helpx.adobe.com/it/analytics/kb/data-insertion-api-post-method-adobe-analytics.html). Per le attività Allocazione automatica e Targeting automatico, devi anche inoltrare il sessionId. Per ulteriori informazioni, consulta [Generazione rapporti di Analytics for Target (A4T)](https://experienceleague.adobe.com/docs/target-dev/developer/server-side/integration/a4t-reporting.html?lang=it){target=_blank} nella guida *SDK per Adobe Target*.
+Il payload può quindi essere inoltrato ad Analytics tramite l&#39;[API di inserimento dati](https://helpx.adobe.com/analytics/kb/data-insertion-api-post-method-adobe-analytics.html). Per le attività Allocazione automatica e Targeting automatico, devi anche inoltrare il sessionId. Per ulteriori informazioni, consulta [Generazione rapporti di Analytics for Target (A4T)](https://experienceleague.adobe.com/docs/target-dev/developer/server-side/integration/a4t-reporting.html){target=_blank} nella guida *SDK per Adobe Target*.
 
 Se non desideri usare un&#39;impostazione globale e preferisci un approccio di tipo on-demand, usa la funzione at.js [getOffers()](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/functions-overview/adobe-target-getoffers-atjs-2.html){target=_blank} passando **analyticsLogging: &quot;client_side&quot;**. Il payload di Analytics viene restituito solo per questa chiamata e il backend [!DNL Target] non inoltra il payload a [!DNL Analytics]. Seguendo questo approccio, ogni richiesta di at.js [!DNL Target] restituisce il payload per impostazione predefinita, ma solo quando desiderato e specificato.
 
@@ -195,7 +197,7 @@ La risposta si presenta come segue:
 }
 ```
 
-Il payload può quindi essere inoltrato a [!DNL Analytics] tramite l&#39;[API di inserimento dati](https://helpx.adobe.com/it/analytics/kb/data-insertion-api-post-method-adobe-analytics.html).
+Il payload può quindi essere inoltrato a [!DNL Analytics] tramite l&#39;[API di inserimento dati](https://helpx.adobe.com/analytics/kb/data-insertion-api-post-method-adobe-analytics.html).
 
 ### Passaggio 8: Convalidare l’implementazione {#step8}
 
@@ -219,3 +221,4 @@ In [!DNL Target], fai clic su **[!UICONTROL Amministrazione > Generazione rappor
 * **[!UICONTROL Adobe Analytics]** imposta [!DNL Analytics] come origine per la generazione di rapporti per tutte le attività create.
 
 
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-a4t-a4timplementation.md}}

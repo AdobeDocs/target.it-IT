@@ -3,6 +3,8 @@ keywords: reattivo;riquadri di visualizzazione mobili;riquadro di visualizzazion
 description: I riquadri di visualizzazione mobili consentono di visualizzare l'aspetto delle attività di Adobe [!DNL Target] in Screens di varie dimensioni. Puoi trovare un elenco delle dimensioni e risoluzioni dei riquadri di visualizzazione dei dispositivi più diffusi.
 title: Come posso utilizzare i riquadri di visualizzazione mobili per esperienze reattive?
 feature: Visual Experience Composer (VEC)
+role: User, Admin
+level: Intermediate
 exl-id: 1062e7a1-10b4-4746-bce9-67017978578d
 TQID: 'https://experienceleague.adobe.com/uBJtaoaCh28mRGwc-SlK-XhU6sOIK3RaT58-ZXxSsHw'
 product_v2:
@@ -16,7 +18,7 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '1126'
 ht-degree: 19%
@@ -157,10 +159,12 @@ Il video dimostrativo seguente include informazioni sull’utilizzo del Composit
 * Creare un’esperienza e visualizzarne l’anteprima per i siti web reattivi
 * Evidenziare tipi di elementi con le sovrapposizioni
 
->[!VIDEO](https://video.tv.adobe.com/v/36327?captions=ita)
+>[!VIDEO](https://video.tv.adobe.com/v/17401)
 
 ### Preferenze account in Adobe Target ![Icona panoramica](/help/main/assets/overview.png)
 
 Questo video include informazioni sulla configurazione dei riquadri di visualizzazione per dispositivi mobili, a partire dal minuto 4:40.
 
->[!VIDEO](https://video.tv.adobe.com/v/3507631?captions=ita)
+>[!VIDEO](https://video.tv.adobe.com/v/17379)
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-visual-experience-composer-mobile-viewports.md}}

@@ -1,8 +1,10 @@
 ---
 keywords: parametri personalizzati;parametri personalizzati di target;targetpageparams;parametri mbox di targeting
-description: Scopri come trasmettere parametri personalizzati a  [!DNL Adobe Target]  per l'utilizzo in tipi di pubblico.
+description: Scopri come passare parametri personalizzati a [!DNL Adobe Target] per l'utilizzo in tipi di pubblico.
 title: Posso indirizzare i visitatori in base a parametri personalizzati?
 feature: Audiences
+role: User, Developer
+level: Intermediate
 exl-id: f0669888-6b9e-4738-9ed4-0418ea56fffa
 TQID: https://experienceleague.adobe.com/IiMsTLXIYWfd8vXInIfyQtFZ4RDNTe28bPfvqFgi77U
 product_v2:
@@ -14,13 +16,11 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 51d3993ca3daaae824b9c598529ff4038fdcdb77
+source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
 workflow-type: tm+mt
-source-wordcount: 507
-ht-degree: 39%
-
+source-wordcount: '508'
+ht-degree: 38%
 ---
-
 # Parametri personalizzati
 
 I parametri personalizzati sono parametri mbox in [!DNL Adobe Target]. Se trasmetti parametri mbox alle mbox o utilizzi la funzione `targetPageParams`, tali parametri vengono visualizzati qui per essere utilizzati nei tipi di pubblico.
@@ -88,4 +88,6 @@ Questo video contiene informazioni sull&#39;utilizzo delle categorie di pubblico
 * Creazione di un pubblico
 * Definizione delle categorie di pubblico
 
->[!VIDEO](https://video.tv.adobe.com/v/3507776?captions=ita)
+>[!VIDEO](https://video.tv.adobe.com/v/17392)
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-c-target-rules-custom-parameters.md}}

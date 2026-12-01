@@ -3,6 +3,8 @@ keywords: Targeting;audience
 description: Scopri come utilizzare i tipi di pubblico in [!DNL Adobe Target] per indirizzare contenuti ed esperienze diversi a tipi di pubblico specifici per ottimizzare le attività di marketing Web.
 title: Come posso usare [!UICONTROL Tipi di pubblico] per indirizzare contenuti diversi a segmenti specifici?
 feature: Audiences
+role: User
+level: Beginner
 exl-id: 5c52ddf1-11e1-4b99-9f74-1af03190136a
 TQID: https://experienceleague.adobe.com/SWnY6R7U3OXq9cVN5CHruKswSDX-z6fX51QSmBIfWDw
 product_v2:
@@ -16,7 +18,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: de439134b0ee5aa795ae255bba852b9b6f10da12
+source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
 workflow-type: tm+mt
 source-wordcount: '321'
 ht-degree: 38%
@@ -46,4 +48,6 @@ Questo video include informazioni su come impostare il targeting e i tipi di pub
 * Selezionare il metodo di allocazione del traffico
 * Allocare il traffico tra diverse esperienze
 
->[!VIDEO](https://video.tv.adobe.com/v/3507595?captions=ita)
+>[!VIDEO](https://video.tv.adobe.com/v/17385)
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-target.md}}

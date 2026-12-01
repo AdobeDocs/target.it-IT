@@ -3,6 +3,8 @@ keywords: rapporti;scaricare rapporti;CSV;metriche di successo;dettagli ordine
 description: Scopri come scaricare i dati dalle attività di Adobe [!DNL Target] in formato CVS per l’importazione rapida in Excel, Access o altri programmi di analisi dei dati.
 title: Come posso scaricare i dati del rapporto in un file CSV?
 feature: Reports
+role: User
+level: Intermediate
 exl-id: b4387184-8730-4367-8bc3-52d8fbe2583e
 TQID: 'https://experienceleague.adobe.com/-1FEosKnw-h8hRoK-VTO9VZsi5vIghnMnZp-fUUXo2U'
 product_v2:
@@ -20,7 +22,7 @@ topic_v2:
     internal-label: Customer experience
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 9e4196027195539cbd7ececa1ebc02f463636c4f
 workflow-type: tm+mt
 source-wordcount: '738'
 ht-degree: 35%
@@ -99,3 +101,5 @@ Le informazioni seguenti si applicano all&#39;opzione [!UICONTROL Scarica]:
 * Le esperienze a cui non sono associati dati non vengono registrate nel rapporto scaricato.
 * I tipi di pubblico applicati nell&#39;interfaccia utente di reporting di [!DNL Target] non vengono trasferiti al report di download.
 * I rapporti generati per il download come file .csv non sono coerenti se l’attività utilizza più di una metrica. Il rapporto scaricabile viene generato solo in base alle impostazioni del rapporto e considera lo stesso valore per tutte le altre metriche utilizzate. L’origine di riferimento è sempre il rapporto visualizzato nell’interfaccia utente [!DNL Target].
+
+{{$include /help/_includes/do-not-localize/c-reports/ai-augmented-c-report-settings-downloading-data-in-csv-file.md}}

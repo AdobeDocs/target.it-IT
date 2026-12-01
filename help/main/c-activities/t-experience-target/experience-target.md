@@ -3,6 +3,8 @@ keywords: Targeting;targeting esperienza;xt;pagina di destinazione;campagna pagi
 description: Scopri come utilizzare le attività [!UICONTROL Targeting esperienza] (XT) in [!DNL Adobe Target] per distribuire contenuti a un pubblico specifico in base a una serie di regole e criteri definiti dall'addetto al marketing.
 title: Che cos'è un'attività [!UICONTROL Targeting esperienza] (XT)?
 feature: Experience Targeting
+role: User
+level: Beginner
 exl-id: 416d8941-d4de-487f-8fd2-27806b73a63c
 TQID: 'https://experienceleague.adobe.com/PCTBCP2tGaNZSIAScWLR84B6an42E-2PJ1Ijm0tHrn4'
 product_v2:
@@ -25,7 +27,7 @@ topic_v2:
     internal-label: Customer experience
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 7eede3484d524e87127de9147aa786484fc87c7d
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '416'
 ht-degree: 2%
@@ -54,6 +56,8 @@ Un&#39;attività [!UICONTROL Targeting esperienza] ti consente di indirizzare qu
 * Distribuisci contenuti specifici per la posizione a tipi di pubblico in diverse aree geografiche, creando esperienze mirate per entrambi gli stati e una terza esperienza per gli appassionati di ciclismo.
 * Riordina le tre esperienze in modo che il contenuto giusto venga distribuito al pubblico giusto.
 
->[!VIDEO](https://video.tv.adobe.com/v/41140?captions=ita)
+>[!VIDEO](https://video.tv.adobe.com/v/22418/)
 
 Dopo aver guardato il video, continua con [Creare un&#39;attività Targeting esperienze](/help/main/c-activities/t-experience-target/t-xt-create/xt-create.md).
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-experience-target-experience-target.md}}

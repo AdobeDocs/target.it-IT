@@ -3,6 +3,8 @@ keywords: test multivariato;MVT;rapporto prestazioni esperienza
 description: Scopri come utilizzare il rapporto Prestazioni esperienza per le attività Targeting esperienza di Adobe [!DNL Target] che mostrano le prestazioni di ogni esperienza nell’attività.
 title: Come si utilizza il rapporto Prestazioni esperienza per i test multivariati?
 feature: Reports
+role: User
+level: Intermediate
 exl-id: 83ca691c-4392-42f5-9251-f374bf28cc4b
 TQID: 'https://experienceleague.adobe.com/H9FsCRlv9l2tdooTn2KWjTRP84XR6lthSJZd59KtBbg'
 product_v2:
@@ -18,7 +20,7 @@ topic_v2:
     internal-label: Customer experience
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 9e4196027195539cbd7ececa1ebc02f463636c4f
 workflow-type: tm+mt
 source-wordcount: '333'
 ht-degree: 74%
@@ -49,4 +51,6 @@ Sotto il grafico, una tabella mostra il numero di partecipanti che hanno visuali
 
 In questo video viene illustrato come creare un test multivariato utilizzando il flusso di lavoro guidato in tre passaggi di Target. Il rapporto Prestazioni esperienza è descritto a partire dal minuto 8:20.
 
->[!VIDEO](https://video.tv.adobe.com/v/36329?captions=ita)
+>[!VIDEO](https://video.tv.adobe.com/v/17395)
+
+{{$include /help/_includes/do-not-localize/c-reports/ai-augmented-multivariate-test-reports-experience-performance-report.md}}

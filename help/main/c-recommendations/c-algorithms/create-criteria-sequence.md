@@ -2,8 +2,10 @@
 keywords: sequenza criteri;criteri multipli;algoritmi;criteri;criteri consigli;sequenza;numero limite di elementi restituiti;controllo a livello di slot;slot;criteria sequence;multiple criteria;algorithms;criteria;recommendations criteria;sequence;limit number of items returned;slot level control;slot level control;slot
 description: Scopri come impostare sequenze fino a cinque criteri per esercitare un maggiore controllo sugli elementi da visualizzare nelle attività Consigli.
 title: Come si creano sequenze di criteri in Recommendations?
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=it#premium newtab=true" tooltip="Scopri cosa è incluso in Target Premium."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Scopri cosa è incluso in Target Premium."
 feature: Recommendations
+role: User
+level: Intermediate
 exl-id: 5366c86c-7685-478b-a621-9b3f24296ab7
 TQID: 'https://experienceleague.adobe.com/dxO5cKxesTxgzZyfcvydQUlSq4TAgFN0ztT5VIe1WKU'
 product_v2:
@@ -18,7 +20,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: e8a9b6be04169ea3024673babb62085667fe8990
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '862'
 ht-degree: 8%
@@ -103,3 +105,5 @@ La procedura seguente presuppone che sia possibile accedere alla schermata **[!U
 La sequenza di criteri viene visualizzata nell&#39;elenco **[!UICONTROL Criteri]**.
 
 Per ulteriori informazioni sulle opzioni di logica per i consigli, vedere [Introduzione ai criteri](/help/main/c-recommendations/c-algorithms/algorithms.md).
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-algorithms-create-criteria-sequence.md}}

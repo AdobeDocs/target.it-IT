@@ -3,6 +3,8 @@ keywords: pubblico;regole del pubblico;combinare il pubblico;esclusione;aggiunge
 description: Scopri come combinare al volo più tipi di pubblico (tra cui quelli di Adobe Experience Cloud e [!DNL Target]) per creare un pubblico ad hoc.
 title: È possibile combinare più tipi di pubblico per creare un nuovo pubblico?
 feature: Audiences
+role: User
+level: Intermediate
 exl-id: 1d9bff9c-f63b-4e15-9809-71b046158b71
 TQID: https://experienceleague.adobe.com/Y46Mlx-YgD1-N5U9tC4stYJeS0SfOpTJ87TAhTrSPQc
 product_v2:
@@ -16,7 +18,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 7eede3484d524e87127de9147aa786484fc87c7d
+source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
 workflow-type: tm+mt
 source-wordcount: '965'
 ht-degree: 55%
@@ -27,7 +29,7 @@ Combina al volo più tipi di pubblico (tra cui [!DNL Adobe Experience Cloud], [!
 
 >[!NOTE]
 >
->L&#39;origine [!DNL Adobe Experience Platform] è disponibile per tutti i clienti [!DNL Target] che utilizzano [Adobe Experience Platform Web SDK](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/aep-web-sdk.html?lang=it){target=_blank}. I tipi di pubblico disponibili da [!DNL Adobe Experience Platform] possono essere utilizzati così come sono o combinati con i tipi di pubblico esistenti, come spiegato in questo argomento.
+>L&#39;origine [!DNL Adobe Experience Platform] è disponibile per tutti i clienti [!DNL Target] che utilizzano [Adobe Experience Platform Web SDK](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/aep-web-sdk.html?lang=en){target=_blank}. I tipi di pubblico disponibili da [!DNL Adobe Experience Platform] possono essere utilizzati così come sono o combinati con i tipi di pubblico esistenti, come spiegato in questo argomento.
 >
 >Per ulteriori informazioni, vedere [Utilizzare i tipi di pubblico di Adobe Experience Platform](/help/main/c-target/c-audiences/audiences.md#aep).
 
@@ -134,3 +136,5 @@ Puoi creare un pubblico combinato specifico durante la modifica di un&#39;attivi
    ![Cambia pubblico](assets/combine_multiple_audiences8.png)
 
 1. Procedi con il [Passaggio 2](/help/main/c-target/combining-multiple-audiences.md#section_2F1CE9434CC04174B4BA2BFC89B85D77) in “Creare un pubblico combinato durante la creazione di un’attività” per creare il pubblico combinato.
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-combining-multiple-audiences.md}}

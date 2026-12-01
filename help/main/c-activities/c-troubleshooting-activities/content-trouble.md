@@ -3,6 +3,8 @@ keywords: debug mbox;risoluzione dei problemi di mbox;problemi di mbox;visualizz
 description: Trova suggerimenti per risolvere eventuali problemi se nella pagina non viene visualizzato il contenuto previsto. Scopri come eseguire il debug della distribuzione dei contenuti in Adobe Target.
 title: Come posso risolvere i problemi relativi alla distribuzione dei contenuti?
 feature: Activities
+role: Developer, User
+level: Intermediate, Experienced
 exl-id: 887b7956-1d61-439a-8339-c150deb9a378
 TQID: 'https://experienceleague.adobe.com/nkaoqcuoqMm67AnEjSg6dCnFDy-jvlwvD1a6YeXTkwk'
 product_v2:
@@ -29,7 +31,7 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 22dff18ca8369805557788d62c4eaf09f9764494
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '1677'
 ht-degree: 55%
@@ -258,12 +260,14 @@ I video seguenti contengono ulteriori informazioni sui concetti descritti in que
 
 ### Aggiungi estensione ![Icona esercitazione](/help/main/assets/tutorial.png)
 
->[!VIDEO](https://video.tv.adobe.com/v/326674?captions=ita)
+>[!VIDEO](https://video.tv.adobe.com/v/23114t2/)
 
 ### Debug di base per Adobe Target ![Icona tutorial](/help/main/assets/tutorial.png)
 
->[!VIDEO](https://video.tv.adobe.com/v/326675?captions=ita)
+>[!VIDEO](https://video.tv.adobe.com/v/23115t2/)
 
 ### Mbox Trace ![Icona Tutorial](/help/main/assets/tutorial.png)
 
->[!VIDEO](https://video.tv.adobe.com/v/326676?captions=ita)
+>[!VIDEO](https://video.tv.adobe.com/v/23113t2/)
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-c-troubleshooting-activities-content-trouble.md}}

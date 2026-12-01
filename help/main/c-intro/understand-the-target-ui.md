@@ -3,6 +3,8 @@ keywords: interfaccia utente target;interfaccia utente;ui;annunci;eventi;notific
 description: Acquisisci familiarità con l'interfaccia utente e trova collegamenti a informazioni più approfondite per ottenere il massimo da [!DNL Target].
 title: Come si utilizza l'interfaccia utente di [!DNL Target]?
 feature: Overview
+role: User
+level: Beginner
 exl-id: ce4c72b2-b635-406b-9830-650816445a64
 TQID: 'https://experienceleague.adobe.com/oO4N94r8-ZP3Et-P0b-31zl3apkEhqlJLJUUOQmFGAg'
 product_v2:
@@ -27,7 +29,7 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 9cae5f17730b26a3c4f080bb63bbd4a25e4624e0
 workflow-type: tm+mt
 source-wordcount: '1443'
 ht-degree: 23%
@@ -225,3 +227,5 @@ Per ulteriori informazioni dettagliate sull’interfaccia utente, consulta [Pano
 ## Compositore esperienza visivo
 
 Oltre all&#39;interfaccia utente di [!DNL Target], è necessario acquisire familiarità con l&#39;interfaccia utente del Compositore esperienza visivo. Per ulteriori informazioni, vedere [[!DNL Visual Experience Composer] options](/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md).
+
+{{$include /help/_includes/do-not-localize/c-intro/ai-augmented-understand-the-target-ui.md}}

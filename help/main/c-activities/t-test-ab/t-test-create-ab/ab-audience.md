@@ -3,6 +3,8 @@ keywords: pubblico;selezionare il pubblico;scegliere il pubblico;audience;selett
 description: Definire i visitatori del sito che partecipano all'attività di Adobe [!DNL Target] in base ai criteri di pubblico.
 title: Come si seleziona un pubblico in un'attività A/B di [!DNL Target]?
 feature: A/B Tests
+role: User
+level: Intermediate
 exl-id: 281ae227-c593-4b71-ad12-865430b332be
 TQID: 'https://experienceleague.adobe.com/7W8BrRxk4mKlYlgGb-GSOuc0kRMRWBvSochz9STYrTs'
 product_v2:
@@ -19,7 +21,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 4876228feee28031373f7e0abe62a66b05b15274
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '497'
 ht-degree: 2%
@@ -88,3 +90,5 @@ Il pubblico controlla chi vede la tua attività. Solo i visitatori che corrispon
 >[!NOTE]
 >
 >I tipi di pubblico vengono importati automaticamente in background quando si apre l&#39;elenco **[!UICONTROL Tipi di pubblico]** e i tipi di pubblico importati hanno più di 10 minuti.
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-test-ab-t-test-create-ab-ab-audience.md}}

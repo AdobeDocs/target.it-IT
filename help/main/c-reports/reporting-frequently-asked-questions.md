@@ -3,6 +3,8 @@ keywords: risoluzione dei problemi;discrepanze metriche;FAQ;rapporti;nuovo visit
 description: Esplora un elenco delle domande e risposte più frequenti sul reporting di Adobe [!DNL Target].
 title: Dove posso trovare le risposte alle domande sul reporting di [!DNL Target]?
 feature: Reports
+role: User
+level: Intermediate
 exl-id: 1a345a67-5050-4bd3-858d-99731d2c1dd3
 TQID: 'https://experienceleague.adobe.com/Gy7-jh5QTTwq8xAkwkQKSkZ0rCnEef92NfnjeAQxnDM'
 product_v2:
@@ -29,7 +31,7 @@ topic_v2:
     internal-label: Troubleshooting
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 44c6bdd4ab818226e76477782d7e4238b49d5cdc
+source-git-commit: 9e4196027195539cbd7ececa1ebc02f463636c4f
 workflow-type: tm+mt
 source-wordcount: '1392'
 ht-degree: 23%
@@ -151,3 +153,5 @@ Ad esempio, ho impostato la suddivisione del traffico su 50/50 o 25/25/25/25 ma 
   * Stai utilizzando la libreria at.js più recente? Per ulteriori informazioni sulla versione corrente e sulle relative note sulla versione, consulta [Dettagli sulla versione di at.js](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/target-atjs-versions.html?lang=it){target=_blank}.
 
   * È un test di reindirizzamento? L&#39;attivazione errata dei tag sulla pagina può causare divisioni del traffico irregolari, soprattutto quando si utilizza [!DNL Analytics] come origine dati per un&#39;attività [!DNL Target]. Per informazioni su come risolvere il problema della distribuzione irregolare del traffico in un&#39;attività di reindirizzamento con Analytics for Target (A4T), consulta [Offerte di reindirizzamento - Domande frequenti su A4T](/help/main/c-integrating-target-with-mac/a4t/r-a4t-faq/a4t-faq-redirect-offers.md).
+
+{{$include /help/_includes/do-not-localize/c-reports/ai-augmented-reporting-frequently-asked-questions.md}}

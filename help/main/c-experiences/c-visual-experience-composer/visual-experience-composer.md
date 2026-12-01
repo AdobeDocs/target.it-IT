@@ -3,6 +3,8 @@ keywords: compositore esperienza visivo;vec;wysiwyg
 description: Scopri le nozioni di base sull’utilizzo del Compositore esperienza visivo in Adobe Target. Il Compositore esperienza visivo è un editor di WYSIWYG che consente di creare facilmente esperienze personalizzate.
 title: Come si utilizza il Compositore esperienza visivo?
 feature: Visual Experience Composer (VEC)
+role: User
+level: Beginner
 exl-id: 51650f2a-1f24-40c7-8692-77f55656b4f6
 TQID: 'https://experienceleague.adobe.com/X4nfYuOtD3TVusnVIIEZhXwUdCZ-dMvbZeJlrkmI9Hs'
 product_v2:
@@ -18,7 +20,7 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '944'
 ht-degree: 0%
@@ -114,3 +116,5 @@ Dopo l’annullamento del caricamento della pagina, è possibile passare da un�
 Per interrompere il caricamento della pagina, fare clic su **[!UICONTROL Annulla caricamento]** durante il caricamento della pagina. La pagina rimane scaricata per questa attività durante la sessione di modifica corrente, a meno che non venga ricaricata.
 
 Fai clic su **[!UICONTROL Ricarica]** per riprendere a gestire le esperienze nell&#39;attività corrente o aggiungere nuove modifiche.
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-visual-experience-composer-visual-experience-composer.md}}

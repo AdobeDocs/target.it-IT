@@ -3,6 +3,8 @@ keywords: Targeting;origini di traffico;origini di traffico target;traffico da m
 description: Scopri come creare tipi di pubblico in Adobe [!DNL Target] per indirizzare i visitatori in base al motore di ricerca o alla pagina di destinazione che li rimanda al tuo sito.
 title: Posso indirizzare i visitatori in base al motore di ricerca o al sito di riferimento?
 feature: Audiences
+role: User
+level: Beginner, Intermediate
 exl-id: 61902d29-36ea-4d9a-8650-f6f6690a545b
 TQID: https://experienceleague.adobe.com/rRGb2gG1f43Y3lapuZlQMdVYx7cc-fe1IMCjLS2km5I
 product_v2:
@@ -14,13 +16,11 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 51d3993ca3daaae824b9c598529ff4038fdcdb77
+source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
 workflow-type: tm+mt
-source-wordcount: 267
+source-wordcount: '268'
 ht-degree: 51%
-
 ---
-
 # Origini del traffico
 
 Crea tipi di pubblico in [!DNL Adobe Target] per indirizzare i visitatori in base al motore di ricerca o alla pagina di destinazione che li rimanda al sito.
@@ -30,7 +30,7 @@ Ad esempio, puoi rivolgerti a visitatori specifici in base al browser utilizzato
 Puoi combinare più origini di traffico per creare una regola di targeting complessa.
 
 1. Nell&#39;interfaccia [!DNL Target], fare clic su **[!UICONTROL Tipi di pubblico]** > **[!UICONTROL Crea pubblico]**.
-1. &#x200B;
+1. 
    1. Assegna un nome al pubblico e aggiungi una descrizione facoltativa.
 1. Trascina e rilascia **[!UICONTROL Origini traffico]** nel riquadro generatore di pubblico.
 
@@ -60,4 +60,6 @@ Questo video contiene informazioni sull&#39;utilizzo delle categorie di pubblico
 * Creazione di un pubblico
 * Definizione delle categorie di pubblico
 
->[!VIDEO](https://video.tv.adobe.com/v/3507776?captions=ita)
+>[!VIDEO](https://video.tv.adobe.com/v/17392)
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-c-target-rules-traffic-sources.md}}

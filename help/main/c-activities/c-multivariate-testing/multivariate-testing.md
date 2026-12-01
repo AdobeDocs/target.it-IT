@@ -3,6 +3,8 @@ keywords: test multivariato;mvt;fattoriale completo;mvt o a/b;multivariato a/b;c
 description: Scopri come utilizzare un [!UICONTROL test multivariato] (MVT) in [!DNL Adobe Target] per confrontare combinazioni di offerte negli elementi di una pagina per determinare quale combinazione funziona meglio.
 title: Cos'è un [!UICONTROL test multivariato]?
 feature: Multivariate Tests
+role: User
+level: Intermediate
 exl-id: c8b60011-cb3a-4e28-b84f-06910687b14b
 TQID: 'https://experienceleague.adobe.com/JKmjIHJuRxAXlhvUOrrmLMVLnJFhA3T4xkahgH-ozHE'
 product_v2:
@@ -18,7 +20,7 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 7eede3484d524e87127de9147aa786484fc87c7d
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '1382'
 ht-degree: 25%
@@ -97,7 +99,7 @@ Questo video di panoramica spiega i tipi di attività disponibili in [!DNL Targe
 * Seleziona il tipo di attività appropriato per raggiungere gli obiettivi.
 * Descrivi il flusso di lavoro guidato in tre passaggi applicabile a tutti i tipi di attività.
 
->[!VIDEO](https://video.tv.adobe.com/v/36365?captions=ita)
+>[!VIDEO](https://video.tv.adobe.com/v/17386)
 
 ### Creazione di test multivariati (9:25) ![Icona esercitazione](/help/main/assets/tutorial.png)
 
@@ -106,4 +108,6 @@ Questo video spiega come comprendere, pianificare e creare un test multivariato 
 * Definire e progettare un test multivariato.
 * Creare un test multivariato.
 
->[!VIDEO](https://video.tv.adobe.com/v/36329?captions=ita)
+>[!VIDEO](https://video.tv.adobe.com/v/17395)
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-c-multivariate-testing-multivariate-testing.md}}

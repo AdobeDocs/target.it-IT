@@ -3,10 +3,12 @@ keywords: Adobe Target;Collaboratore;IA;abilità;sperimentazione;Consigli
 title: Competenze dei collaboratori per Adobe Target
 description: Scopri le competenze di Collaboratore disponibili per Adobe Target, tra cui l’individuazione delle attività, la creazione di test, l’analisi, la composizione del pubblico e la risoluzione dei problemi relativi ai Consigli.
 feature: Overview
+role: User
+level: Beginner, Intermediate
 product_v2:
   - id: e43347a8-f2c5-4aa4-8623-6f13875d7e3a
     internal-label: Target
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 9cae5f17730b26a3c4f080bb63bbd4a25e4624e0
 workflow-type: tm+mt
 source-wordcount: '799'
 ht-degree: 2%
@@ -25,11 +27,11 @@ Le competenze dei collaboratori consentono ai professionisti di Adobe Target di 
 Gli strumenti MCP di [!DNL Adobe Target] e il collaboratore sono documentati separatamente e forniscono diverse funzionalità:
 
 * [MCP](../c-integrating-target-with-mac/mcp/target-mcp-tools-reference.md) di destinazione documenta i singoli strumenti esposti dal server MCP diretto, inclusi i tipi di attività, i parametri, le autorizzazioni e l&#39;ambito di lettura o scrittura supportati.
-* [Collaboratore](https://experienceleague.adobe.com/it/docs/cx-enterprise-ai/experience-cloud-ai/coworker/chat/use-cases/overview#target-activities-and-audiences) fornisce un livello di orchestrazione del linguaggio naturale separato che può combinare le funzionalità e applicare flussi di lavoro aggiuntivi.
+* [Collaboratore](https://experienceleague.adobe.com/en/docs/cx-enterprise-ai/experience-cloud-ai/coworker/chat/use-cases/overview#target-activities-and-audiences) fornisce un livello di orchestrazione del linguaggio naturale separato che può combinare le funzionalità e applicare flussi di lavoro aggiuntivi.
 
 La tabella seguente presenta un confronto ad alto livello delle funzionalità correlate.
 
-| Funzionalità | MCP di destinazione | Collaboratore |
+| Funzionalità | MCP di destinazione | Coworker |
 | --- | --- | --- |
 | Elencare esperimenti in esecuzione, pubblico, offerte o elementi modificati di recente | Sì | Sì |
 | Creare un’attività di Automated Personalization | No | No |
@@ -212,3 +214,5 @@ Le seguenti abilità sono disponibili nel plug-in **Target**:
 * &quot;I problemi di consegna o configurazione influiscono sui consigli?&quot;
 
 >[!ENDSHADEBOX]
+
+{{$include /help/_includes/do-not-localize/c-intro/ai-augmented-coworker-skills.md}}

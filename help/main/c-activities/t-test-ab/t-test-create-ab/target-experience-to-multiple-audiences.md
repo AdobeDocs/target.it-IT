@@ -3,6 +3,8 @@ keywords: più tipi di pubblico;versioni esperienza;versioni esperienza target
 description: Scopri come eseguire il targeting di diversi segmenti di pubblico con versioni della stessa esperienza nelle attività A/B.
 title: Posso utilizzare più versioni di esperienza in un'attività A/B?
 feature: A/B Tests
+role: User
+level: Intermediate, Experienced
 exl-id: 7afe36f0-ec46-4d63-bfff-45d2c8923a04
 TQID: 'https://experienceleague.adobe.com/FleyH-u5cWI5vku9E4-RMWeIc95WgPy-VQ-eytxka18'
 product_v2:
@@ -19,7 +21,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 4876228feee28031373f7e0abe62a66b05b15274
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '488'
 ht-degree: 8%
@@ -69,3 +71,5 @@ Per impostare le versioni specifiche per le aree geografiche:
 * Scegli tipi di pubblico reciprocamente esclusivi. Se un visitatore è idoneo per più di un pubblico, viene restituito il contenuto di tutti questi tipi di pubblico e nella pagina viene visualizzato l’ultimo contenuto del pubblico elencato. Questo vale per le attività create nel Compositore esperienza visivo.
 * I tipi di pubblico per l’immissione di attività definiti nel diagramma vengono combinati con i tipi di pubblico dell’esperienza utilizzando una condizione AND. Per accedere all’attività, un visitatore deve qualificarsi per il pubblico dell’attività e per uno dei tipi di pubblico dell’esperienza.
 * Aggiungi gli stessi tipi di pubblico come segmenti per i rapporti. Questo consente di esaminare i risultati del test al livello elevato dell’esperienza A rispetto a B e al livello inferiore dell’esperienza A rispetto a B solo per &quot;browser lang ja_JP&quot;. Funziona solo per i report basati su [!DNL Target], non per i report basati su [!DNL Analytics].
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-test-ab-t-test-create-ab-target-experience-to-multiple-audiences.md}}

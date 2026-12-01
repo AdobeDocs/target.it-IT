@@ -3,7 +3,9 @@ keywords: ajo;adobe percorsi optimizer;adobe percorsi optimizer integrazione tar
 description: Integrare [!DNL Adobe Target Recommendations] con [!DNL Adobe Journey Optimizer].
 title: Come si utilizza [!DNL Target Recommendations] nei percorsi di clienti che utilizzano [!DNL Adobe Journey Optimizer]?
 feature: Integrations
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=it#premium newtab=true" tooltip="Scopri cosa è incluso in Target Premium."
+role: User
+level: Intermediate
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Scopri cosa è incluso in Target Premium."
 badgeBeta: label="Beta" type="Informative" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=it#beta newtab=true" tooltip="Quali sono le funzionalità di Beta in [!DNL Adobe Target]."
 hide: true
 hidefromtoc: true
@@ -20,7 +22,7 @@ topic_v2:
     internal-label: Customer experience
   - id: d00e9f03-e50b-4162-b143-0c0817c937c2
     internal-label: Customer journeys
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 0a5bc47bcf8c00d3652a321e2b5d5f71cefb7a68
 workflow-type: tm+mt
 source-wordcount: '647'
 ht-degree: 3%
@@ -35,11 +37,11 @@ Questa integrazione ti aiuta a stimolare più conversioni e a vedere l’impatto
 
 Per utilizzare l&#39;integrazione di [!DNL Target Recommendations] e [!DNL Adobe Journey Optimizer], è necessario quanto segue:
 
-* [[!DNL Adobe Target Premium]](/help/main/c-intro/intro.md#premium) implementato utilizzando [Adobe Experience Platform Web SDK](https://experienceleague.adobe.com/it/docs/target-dev/developer/client-side/aep/aep-web-sdk-overview){target=_blank}.
+* [[!DNL Adobe Target Premium]](/help/main/c-intro/intro.md#premium) implementato utilizzando [Adobe Experience Platform Web SDK](https://experienceleague.adobe.com/en/docs/target-dev/developer/client-side/aep/aep-web-sdk-overview){target=_blank}.
 
   Questa funzione non è disponibile con una licenza [!DNL Target Standard] o quando si implementa [!DNL Target] con at.js o altri SDK [!DNL Target].
 
-* [[!DNL Adobe Journey Optimizer]](https://experienceleague.adobe.com/it/docs/journey-optimizer/using/ajo-home){target=_blank}.
+* [[!DNL Adobe Journey Optimizer]](https://experienceleague.adobe.com/en/docs/journey-optimizer/using/ajo-home){target=_blank}.
 
 ## Casi d’uso di esempio
 
@@ -62,3 +64,5 @@ Questi casi d&#39;uso sono solo alcuni possibili casi d&#39;uso per l&#39;integr
 * **[!DNL Adobe Journey Optimizer]invia un&#39;e-mail in blocco a visitatori qualificati dopo la visita del sito per suggerire elementi popolari**: questo caso d&#39;uso si basa sulla visita di un visitatore a un sito Web, ma non sulla visualizzazione di elementi particolari. L’e-mail viene inviata in blocco a tutti i visitatori idonei per un determinato pubblico, ad esempio:
 
   Supponiamo che il visitatore non visualizzi alcun orologio particolare. Forse il visitatore ha semplicemente fatto clic intorno al sito e ha visualizzato pagine di categorie o post di blog. Di conseguenza, il profilo [!DNL Target] non contiene informazioni specifiche sugli elementi visualizzati di recente. In questa situazione, [!DNL Target Recommendations] utilizza un [consiglio di backup](/help/main/c-recommendations/c-algorithms/backup-recs.md) in modo che [!DNL Journey Optimizer] possa inviare un&#39;e-mail con immagini e collegamenti agli elementi più popolari sul sito Web per richiedere al visitatore di tornare e di effettuare eventualmente un acquisto.
+
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-ajo-recs-ajo-integration.md}}

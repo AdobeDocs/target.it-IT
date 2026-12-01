@@ -3,6 +3,8 @@ keywords: MVT;test multivariato;rapporto contributo posizione
 description: Scopri come utilizzare il rapporto Contributo posizione per le attività di Adobe [!DNL Target] [!UICONTROL Targeting esperienza] che mostrano le prestazioni di ogni elemento e di ogni offerta.
 title: Come si utilizza il report [!UICONTROL Contributo posizione] per [!UICONTROL attività Test multivariato]?
 feature: Reports
+role: User
+level: Intermediate
 exl-id: 2fb7d2b3-d981-44fd-9bb2-021903605a09
 TQID: 'https://experienceleague.adobe.com/oS9GtjO8wG2bcAWQWj3IWtwAgtfGHnHMYwPd-8u0zjc'
 product_v2:
@@ -16,7 +18,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 9e4196027195539cbd7ececa1ebc02f463636c4f
 workflow-type: tm+mt
 source-wordcount: '285'
 ht-degree: 35%
@@ -47,4 +49,6 @@ La seconda tabella fornisce un rapporto a livello di offerta. Mostra tasso di co
 
 Questo video illustra come creare un test multivariato utilizzando il flusso di lavoro guidato in tre passaggi di [!DNL Target]. Il rapporto Contributo posizione è descritto a partire dal minuto 8:45.
 
->[!VIDEO](https://video.tv.adobe.com/v/36329?captions=ita)
+>[!VIDEO](https://video.tv.adobe.com/v/17395)
+
+{{$include /help/_includes/do-not-localize/c-reports/ai-augmented-multivariate-test-reports-location-contribution-report.md}}

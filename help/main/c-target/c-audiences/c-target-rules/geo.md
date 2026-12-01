@@ -3,6 +3,8 @@ keywords: targeting;a4t;geo;geotargeting;precisione geotargeting;paese;stato;cit
 description: Scopri come creare tipi di pubblico in [!DNL Adobe Target] per indirizzare gli utenti in base alla loro posizione geografica.
 title: Posso indirizzare i visitatori in base alla posizione?
 feature: Audiences
+role: User, Developer
+level: Intermediate
 solution: Target,Analytics
 exl-id: e4a71a4d-e8f3-4f94-a1a7-fd250f4d5095
 TQID: https://experienceleague.adobe.com/1ksd0-jtTMia-wqAfr6SxPqGVgd9t17dKSEyYrfYp1U
@@ -19,13 +21,11 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 51d3993ca3daaae824b9c598529ff4038fdcdb77
+source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
 workflow-type: tm+mt
-source-wordcount: 1078
+source-wordcount: '1079'
 ht-degree: 40%
-
 ---
-
 # Geo
 
 Utilizza i tipi di pubblico in [!DNL Adobe Target] per eseguire il targeting degli utenti in base alla loro posizione geografica.
@@ -196,4 +196,6 @@ Questo video contiene informazioni sull&#39;utilizzo delle categorie di pubblico
 * Creazione di un pubblico
 * Definizione delle categorie di pubblico
 
->[!VIDEO](https://video.tv.adobe.com/v/3507776?captions=ita)
+>[!VIDEO](https://video.tv.adobe.com/v/17392)
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-c-target-rules-geo.md}}

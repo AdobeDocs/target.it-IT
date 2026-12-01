@@ -3,6 +3,8 @@ keywords: multipagina;test di viaggio;attività multipagina
 description: Scopri come creare un'attività multipagina in Adobe [!DNL Target] per creare una storia su più pagine, con una progettazione specifica per ogni pagina.
 title: Come si crea un’attività multipagina?
 feature: Visual Experience Composer (VEC)
+role: User
+level: Intermediate
 exl-id: d000cc73-4729-4ce0-ab30-756dd3ca8545
 TQID: 'https://experienceleague.adobe.com/ZFqgbNp-sLF-ahG-uXKvWY0XPcxO0oZScGkpNX8hDHY'
 product_v2:
@@ -16,7 +18,7 @@ topic_v2:
     internal-label: Customer experience
   - id: c18d9e03-ac7d-4811-9c92-3e92ddc70ade
     internal-label: Mobile experience
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '374'
 ht-degree: 13%
@@ -58,3 +60,5 @@ Ogni pagina aggiunta all’attività può avere una propria progettazione dell�
    Fai clic su **[!UICONTROL Aggiungi pagina]** ( ![Aggiungi icona](/help/main/assets/icons/Add.svg) ) per aggiungere una pagina, specifica il nome e l&#39;URL della pagina, quindi fai clic su **[!UICONTROL Salva]**.
 
 1. Utilizza il [!UICONTROL Compositore esperienza visivo] per progettare l&#39;aspetto dell&#39;offerta in ogni pagina.
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-visual-experience-composer-multipage-activity.md}}

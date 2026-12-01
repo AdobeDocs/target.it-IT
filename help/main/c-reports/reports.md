@@ -3,6 +3,8 @@ keywords: report;bloccare indirizzo ip;bloccare visitatore da indirizzo ip;scari
 description: Ottimizza le tue attività acquisendo le funzionalità di reporting di [!DNL Adobe Target] per migliorare il processo decisionale e aumentare il ROI.
 title: Come posso visualizzare i rapporti?
 feature: Reports
+role: User, Admin
+level: Beginner
 exl-id: c5710eb3-0c72-47f8-870d-df50453ecf08
 TQID: 'https://experienceleague.adobe.com/aRp-t-Z-Hfu5O01RqfxnKyHHL2suM2ahkteDQJShGQI'
 product_v2:
@@ -22,7 +24,7 @@ topic_v2:
     internal-label: Personalization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: de439134b0ee5aa795ae255bba852b9b6f10da12
+source-git-commit: 9e4196027195539cbd7ececa1ebc02f463636c4f
 workflow-type: tm+mt
 source-wordcount: '951'
 ht-degree: 24%
@@ -90,10 +92,12 @@ Oltre alle informazioni di reporting generali presenti in questo argomento e nei
 | [[!UICONTROL Automated Personalization]](/help/main/c-activities/t-automated-personalization/automated-personalization.md) (AP) | Informazioni sui due rapporti [!UICONTROL Riepilogo Automated Personalization] per le attività di Personalizzazione automatizzata: [!UICONTROL Livello attività] e [!UICONTROL Livello offerta]. Per ulteriori informazioni, consulta [Rapporti di riepilogo di Automated Personalization](/help/main/c-reports/personalization-reports/reports-ap.md).<br>Informazioni sui due rapporti [!UICONTROL Personalization Insights] per le attività di AT e AP: [!UICONTROL Rapporto Segmenti automatizzati] e [!UICONTROL Rapporto Attributi importanti]. Per ulteriori informazioni, consulta [Rapporti Approfondimenti personalizzazione](/help/main/c-reports/c-personalization-insights-reports/personalization-insights-reports.md). |
 | [[!UICONTROL Test multivariato]](/help/main/c-activities/c-multivariate-testing/multivariate-testing.md) (MVT) | Informazioni sui due report per attività MVT: [!UICONTROL Prestazioni esperienza] e [!UICONTROL Contributo posizione]. Per ulteriori informazioni, vedere [Rapporto prestazioni esperienza](/help/main/c-reports/multivariate-test-reports/experience-performance-report.md) (MVT) e [Rapporto contributo posizione](/help/main/c-reports/multivariate-test-reports/location-contribution-report.md) (MVT). |
 | [[!DNL Adobe Analytics] come Source di reporting per Adobe Target](/help/main/c-integrating-target-with-mac/a4t/a4t.md) (A4T) | Informazioni sull&#39;utilizzo di [!DNL Adobe Analytics] come origine per la generazione di rapporti per [!DNL Target] (A4T). A4T consente di accedere ai rapporti di [!DNL Analytics] per le attività di [!DNL Target]. Per ulteriori informazioni, consulta [Creazione di rapporti di Analytics for Target (A4T)](/help/main/c-reports/analytics-for-target-a4t-reporting.md). |
-| [[!DNL Target] generazione rapporti in [!DNL Adobe Customer Journey Analytics]](/help/main/c-integrating-target-with-mac/cja/target-reporting-in-cja.md) | Informazioni sull&#39;integrazione tra [Adobe Customer Journey Analytics](https://experienceleague.adobe.com/it/docs/customer-journey-analytics){target=_blank} e [!DNL Target] che fornisce potenti strumenti di analisi per il programma di ottimizzazione che consentono di risparmiare tempo. |
+| [[!DNL Target] generazione rapporti in [!DNL Adobe Customer Journey Analytics]](/help/main/c-integrating-target-with-mac/cja/target-reporting-in-cja.md) | Informazioni sull&#39;integrazione tra [Adobe Customer Journey Analytics](https://experienceleague.adobe.com/en/docs/customer-journey-analytics){target=_blank} e [!DNL Target] che fornisce potenti strumenti di analisi per il programma di ottimizzazione che consentono di risparmiare tempo. |
 
 ## Blocca i dati di reporting dagli indirizzi IP specificati
 
 Puoi fare in modo che i rapporti non conteggino i visitatori da indirizzi IP specificati. Questa opzione è utile, ad esempio, per bloccare i dati di reporting provenienti dai visitatori interni.
 
 [Contattare l&#39;assistenza clienti](/help/main/cmp-resources-and-contact-information.md#reference_ACA3391A00EF467B87930A450050077C) per configurare i filtri IP. Questo filtro non è applicabile quando si utilizza [Analytics for Target](/help/main/c-integrating-target-with-mac/a4t/a4t.md#concept_7540C8C04259434AB6EE33B09F47A1DE) (A4T) come origine per la generazione di rapporti.
+
+{{$include /help/_includes/do-not-localize/c-reports/ai-augmented-reports.md}}

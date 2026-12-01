@@ -3,6 +3,8 @@ keywords: attività;attività;tipi di attività;modificare attività;modificare;
 description: Scopri i diversi modi in cui puoi modificare un’attività esistente.
 title: Come posso modificare un’attività?
 feature: Activities
+role: User
+level: Beginner
 exl-id: 5f2a930a-9950-430e-a898-50af1f917ec1
 TQID: 'https://experienceleague.adobe.com/joqYeCK6Zy6Xz27eRKodA4M1kfPMi-AJu84wNXsGgQA'
 product_v2:
@@ -16,7 +18,7 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 7eede3484d524e87127de9147aa786484fc87c7d
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '952'
 ht-degree: 14%
@@ -125,3 +127,5 @@ Nell&#39;elenco **[!UICONTROL Attività]** sono visualizzate le attività create
 * **[!UICONTROL Elimina]**
 
 Impossibile modificare direttamente un&#39;attività [!DNL Recommendations]. Per modificarla, creare una copia dell&#39;attività utilizzando [!DNL Target Premium] e salvare la nuova attività, che può quindi essere modificata in base alle esigenze.
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-edit-activity.md}}

@@ -3,6 +3,8 @@ keywords: Targeting;rete;rete di target;isp;nome di dominio;velocità di conness
 description: Scopri come creare tipi di pubblico in [!DNL Adobe Target] in base ai dettagli della rete.
 title: Posso indirizzare i visitatori in base alle opzioni di rete?
 feature: Audiences
+role: User
+level: Beginner, Intermediate
 exl-id: 0a479d6d-ca17-43b8-9a42-8e68f31d4d54
 TQID: https://experienceleague.adobe.com/x6w2aeBu4enUJGJOFRIMidl2RaXRf-ZEwUErbB95yrY
 product_v2:
@@ -14,13 +16,11 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 51d3993ca3daaae824b9c598529ff4038fdcdb77
+source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
 workflow-type: tm+mt
-source-wordcount: 507
+source-wordcount: '508'
 ht-degree: 69%
-
 ---
-
 # Rete
 
 È possibile creare tipi di pubblico in [!DNL Adobe Target] in base a dettagli di rete quali ISP, nome di dominio e velocità di connessione.
@@ -75,4 +75,6 @@ Questo video contiene informazioni sull&#39;utilizzo delle categorie di pubblico
 * Creazione di un pubblico
 * Definizione delle categorie di pubblico
 
->[!VIDEO](https://video.tv.adobe.com/v/3507776?captions=ita)
+>[!VIDEO](https://video.tv.adobe.com/v/17392)
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-c-target-rules-network.md}}

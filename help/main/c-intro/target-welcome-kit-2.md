@@ -3,6 +3,8 @@ keywords: kit di benvenuto;kit di benvenuto target;intro;introduzione;guida intr
 description: Dai uno sguardo ad alto livello ad Adobe Target. Scopri le attività, i canali, l’implementazione, le integrazioni disponibili e altro ancora.
 title: Dove posso trovare un’introduzione ad alto livello per Target?
 feature: Overview
+role: User
+level: Beginner
 exl-id: 19238d4c-b7e1-418d-96e5-c46a3769f7bf
 TQID: 'https://experienceleague.adobe.com/nPXW07lMjkfeUeuElqoTVYd7-JG7N7uVVZ-m9cOKE8w'
 product_v2:
@@ -49,7 +51,7 @@ topic_v2:
     internal-label: Insights
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 9cae5f17730b26a3c4f080bb63bbd4a25e4624e0
 workflow-type: tm+mt
 source-wordcount: '2620'
 ht-degree: 72%
@@ -95,7 +97,7 @@ Molti di voi potrebbero voler utilizzare [!DNL Target] per testare e personalizz
 
 | Tipo di implementazione | Dettagli |
 | --- | --- |
-| Lato client | In un’implementazione lato client di [!DNL Target], [!DNL Target] distribuisce le esperienze associate a un’attività direttamente al browser client. Il browser determina quale esperienza visualizzare e la visualizza. Con un&#39;esperienza lato client, puoi utilizzare un editor di WYSIWYG, il **[!UICONTROL Compositore esperienza visivo]**, o un&#39;interfaccia non visiva, il **[!UICONTROL Compositore esperienza basato su moduli]**, per creare esperienze di test e personalizzazione. [Per saperne di più](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/at-js/how-atjs-works.html?lang=it){target=_blank}. |
+| Lato client | In un’implementazione lato client di [!DNL Target], [!DNL Target] distribuisce le esperienze associate a un’attività direttamente al browser client. Il browser determina quale esperienza visualizzare e la visualizza. Con un&#39;esperienza lato client, puoi utilizzare un editor di WYSIWYG, il **[!UICONTROL Compositore esperienza visivo]**, o un&#39;interfaccia non visiva, il **[!UICONTROL Compositore esperienza basato su moduli]**, per creare esperienze di test e personalizzazione. [Per saperne di più](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/at-js/how-atjs-works.html){target=_blank}. |
 | Lato server | In questo tipo di implementazione di [!DNL Target], un dispositivo client richiede un’esperienza tramite il server, il server invia la richiesta a [!DNL Target], [!DNL Target] invia nuovamente la risposta al server e il server decide quale esperienza distribuire al dispositivo client affinché esegua il rendering. L’esperienza non deve necessariamente essere visualizzata in un browser; può essere visualizzata in un’e-mail o un chiosco, tramite un assistente vocale oppure tramite altre esperienze non visive o su un dispositivo non basato su browser. Poiché il server risiede tra il client e [!DNL Target], questo tipo di implementazione è ideale anche se hai bisogno di maggiore controllo e sicurezza oppure in presenza di processi di backend complessi che devono essere eseguiti sul server. [Per saperne di più](https://experienceleague.adobe.com/docs/target-dev/developer/server-side/server-side-overview.html?lang=it){target=_blank}. |
 | Implementazione ibrida | In questa implementazione, scegli l’approccio di implementazione più adatto per un dato caso d’uso. Ad esempio, puoi utilizzare un’implementazione lato client per eseguire test A/B su un’offerta in un hero banner hero sulla pagina home, ma anche un’implementazione lato server per determinare i risultati della ricerca interna da visualizzare su un browser client, un’esperienza da visualizzare su una dashboard smart car o una risposta vocale da consegnare tramite assistente vocale. |
 
@@ -165,3 +167,5 @@ Considera le seguenti idee prima di passare al prossimo capitolo: “Sviluppa i 
 * Supponendo di sapere perché qualcosa funziona o no. Supponendo che non sia necessario testare qualcosa. Ad esempio, elenchiamo sempre le camere di hotel in ordine dal prezzo più alto a quello più basso come impostazione predefinita.
 * Ti stai basando su supposizioni? Non abbiamo bisogno di testarlo, abbiamo controllato l&#39;analisi. (Sì, ma ci può essere dell’altro oltre a quello che ci rivelano le analisi.)
 * O hai una mentalità orientata all’ottimizzazione? Noi testiamo tutto.
+
+{{$include /help/_includes/do-not-localize/c-intro/ai-augmented-target-welcome-kit-2.md}}

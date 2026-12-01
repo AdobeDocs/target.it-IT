@@ -4,6 +4,7 @@ description: Utilizza [!DNL Target], [!DNL Adobe Analytics] o [!DNL Adobe Custom
 title: Come si configura il reporting in [!DNL Target]?
 feature: Administration & Configuration
 role: Admin
+level: Intermediate
 exl-id: fd83e60e-64a6-4d0e-909f-480d13bac32b
 TQID: 'https://experienceleague.adobe.com/Vdi1o6bvCbgrhWUrJfCOyxqN3JkhEe3Rd9J-3NmLVyY'
 product_v2:
@@ -24,7 +25,7 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 3c19f1871b617d86c6ba2ce7842db3aa6e03edab
 workflow-type: tm+mt
 source-wordcount: '825'
 ht-degree: 21%
@@ -110,3 +111,5 @@ Consente di specificare voci numeriche per priorità da 0 a 999.
 L’interfaccia utente e le opzioni per Priorità variano a seconda delle impostazioni. È possibile utilizzare le impostazioni legacy Bassa, Media o Alta, oppure abilitare la priorità granulare da 0 a 999.
 
 La priorità è utilizzata se più attività vengono assegnate alla stessa posizione con lo stesso pubblico. Se due o più attività vengono assegnate alla posizione, viene visualizzata l’attività con priorità maggiore.
+
+{{$include /help/_includes/do-not-localize/administrating-target/ai-augmented-reporting.md}}

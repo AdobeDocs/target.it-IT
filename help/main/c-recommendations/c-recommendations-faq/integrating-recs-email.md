@@ -2,8 +2,10 @@
 keywords: e-mail;ESP;provider di servizi di posta elettronica;rawbox;API di consegna;modello di solo download;modello di posta elettronica;elaborazione batch;e-mail build-time
 description: Scopri come integrare le e-mail con Adobe [!DNL Target Recommendations], incluso l’utilizzo dell’API di consegna [!DNL Target], dei modelli rawbox e dei modelli di solo download.
 title: Come posso integrare Consigli con l’e-mail?
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=it#premium newtab=true" tooltip="Scopri cosa è incluso in Target Premium."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Scopri cosa è incluso in Target Premium."
 feature: Recommendations
+role: Developer
+level: Experienced
 exl-id: 08fcb507-2c91-444a-b8ac-26165e359f6f
 TQID: 'https://experienceleague.adobe.com/ZyeOl6ysM03a0mMiNgHuicOLPfgpXnrdqXJE1gHRRvE'
 product_v2:
@@ -22,7 +24,7 @@ topic_v2:
     internal-label: Security
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '1741'
 ht-degree: 26%
@@ -188,3 +190,5 @@ Configura un consiglio come al solito, ma scegli **solo download** nella sezione
 Con questa opzione, il server Recommendations non può tenere traccia direttamente delle prestazioni di un consiglio o suddividere il traffico tra più combinazioni di algoritmi e modelli. Inoltre, i consigli non sono legati al profilo di un visitatore.
 
 Per ulteriori informazioni sull&#39;API di download, vedi [API Legacy > Download](/help/main/assets/adobe-recommendations-classic.pdf).
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-recommendations-faq-integrating-recs-email.md}}

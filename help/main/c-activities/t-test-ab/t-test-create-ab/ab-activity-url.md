@@ -3,6 +3,8 @@ keywords: url attività;url;url diverso
 description: Scopri come impostare l’[!UICONTROL URL attività] in un’attività A/B, Targeting esperienza o Test multivariato per definire le pagine di test e garantire una progettazione accurata dei test.
 title: Qual è l’URL attività in un’attività A/B, Targeting esperienza o Test multivariato?
 feature: A/B Tests
+role: User
+level: Beginner, Intermediate
 exl-id: 7f1b8364-790d-4767-bff3-4217ced1a77b
 reason: republish
 TQID: 'https://experienceleague.adobe.com/arQWsSfBKYtrayq9AI8ejU1T-Uor-oL5j2Sp2JKKXZE'
@@ -18,7 +20,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: aad553690f1f399177214c94a2276d038f46d9cb
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '403'
 ht-degree: 25%
@@ -39,9 +41,9 @@ Quando viene richiesto durante la creazione dell’attività, specifica l’URL 
 
 >[!NOTE]
 >
->[!DNL Target] non distingue tra protocolli URL ([!DNL https] e [!DNL http]). Di conseguenza, [!DNL `http://www.adobe.com/it`] e [!DNL `https://www.adobe.com/it`] corrispondono entrambi.
+>[!DNL Target] non distingue tra protocolli URL ([!DNL https] e [!DNL http]). Di conseguenza, [!DNL `http://www.adobe.com`] e [!DNL `https://www.adobe.com`] corrispondono entrambi.
 
-Se si specifica un URL per un sito che non include la libreria JavaScript di [!DNL Target] [at.js o  [!DNL Adobe Experience Platform Web SDK]](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/overview.html?lang=it){target=_blank}, non è possibile selezionare elementi di pagina.
+Se si specifica un URL per un sito che non include la libreria JavaScript di [!DNL Target] [at.js o  [!DNL Adobe Experience Platform Web SDK]](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/overview.html){target=_blank}, non è possibile selezionare elementi di pagina.
 
 ## Visualizza una pagina diversa {#different-page}
 
@@ -76,3 +78,5 @@ Le regole aggiuntive possono essere basate su uno dei seguenti elementi:
 * Personalizzato
 
 È possibile unire ulteriori regole all’URL attività con AND o OR. Tutte le regole aggiunte vengono valutate tra loro con E.
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-test-ab-t-test-create-ab-ab-activity-url.md}}

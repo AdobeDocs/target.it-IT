@@ -3,6 +3,8 @@ keywords: server di tracciamento di analytics;A4T;debugger di Adobe Experience C
 description: Scopri come specificare un server di tracciamento di Analytics per le attività che utilizzano Analytics per [!DNL Target] (A4T) se utilizzi una versione precedente di at.js.
 title: Come si utilizza un server di tracciamento di Analytics?
 feature: Analytics for Target (A4T)
+role: User, Developer
+level: Intermediate
 exl-id: 8066d6a6-661e-428b-9d5c-18537a80fb43
 TQID: 'https://experienceleague.adobe.com/mJM5kZPQfnWodzwQ3qDKxu1e1Oq2Y53fA2LpSB4SVSc'
 product_v2:
@@ -23,7 +25,7 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 0a5bc47bcf8c00d3652a321e2b5d5f71cefb7a68
 workflow-type: tm+mt
 source-wordcount: '710'
 ht-degree: 17%
@@ -46,7 +48,7 @@ Il debugger deve essere visualizzato in una pagina in cui l’attività viene co
 
 1. Dalla pagina in cui si sta creando l&#39;attività, aprire [!DNL Adobe Experience Platform Debugger].
 
-   Se non hai installato il debugger, consulta [Panoramica di Adobe Experience Platform Debugger](https://experienceleague.adobe.com/docs/platform-learn/data-collection/debugger/overview.html?lang=it).
+   Se non hai installato il debugger, consulta [Panoramica di Adobe Experience Platform Debugger](https://experienceleague.adobe.com/docs/platform-learn/data-collection/debugger/overview.html).
 
 1. Fai clic su **[!UICONTROL Analytics]** nel menu di navigazione a sinistra.
 
@@ -93,3 +95,5 @@ Per essere certi di selezionare il server di tracciamento corretto, gli Strument
    >[!NOTE]
    >
    >Seleziona [!UICONTROL Analytics come Source per la generazione di rapporti] per l&#39;attività affinché il campo [!UICONTROL Server di tracciamento] sia disponibile.
+
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-a4t-analytics-tracking-server.md}}

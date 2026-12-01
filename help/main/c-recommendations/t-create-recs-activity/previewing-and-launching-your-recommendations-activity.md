@@ -3,6 +3,8 @@ keywords: Consigli;offerta;anteprima;lancio;stato;criteri;algoritmo
 description: Scopri come visualizzare in anteprima l’attività Consigli di Adobe [!DNL Target] per garantire che i risultati siano disponibili prima di avviare l’attività.
 title: Come posso visualizzare in anteprima e avviare un’attività Consigli?
 feature: Recommendations
+role: User
+level: Intermediate
 exl-id: 60391778-4d48-4c41-a7c5-fedcfabf2530
 TQID: 'https://experienceleague.adobe.com/21swhpZie0QN09m0LB7VwVO-9U6GWxQ0kbthPlnns18'
 product_v2:
@@ -21,7 +23,7 @@ topic_v2:
     internal-label: Customer experience
   - id: c4147b6e-073b-4d3c-9ab1-d60f2f4434ef
     internal-label: Behavioral data
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '1365'
 ht-degree: 0%
@@ -157,3 +159,5 @@ Quando i risultati storici delle segnalazioni devono essere mantenuti nella stes
 1. Sospendi l’attività modificata (attività 2) e cambia le impostazioni e i criteri con l’attività originale (attività 1).
 1. Visualizza l’anteprima dell’attività originale (attività 1) e conferma che i risultati siano quelli desiderati.
 1. Riattiva l’attività originale (attività 1).
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-t-create-recs-activity-previewing-and-launching-your-recommendations-activity.md}}

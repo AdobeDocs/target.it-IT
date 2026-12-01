@@ -3,6 +3,8 @@ keywords: pubblico;propensione;attributo di profilo;confrontare;confronto;creare
 description: Scopri come definire un pubblico per confrontare due attributi di profilo.
 title: È possibile confrontare due attributi di profilo da utilizzare nei tipi di pubblico?
 feature: Audiences
+role: User
+level: Intermediate
 exl-id: 033e90f1-5a05-4fce-a520-68826860a908
 TQID: https://experienceleague.adobe.com/ri17ME4xHa-HoBjcwOg4fnG7QwIoy2r9Pa3-tB-ECJ8
 product_v2:
@@ -18,13 +20,11 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 51d3993ca3daaae824b9c598529ff4038fdcdb77
+source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
 workflow-type: tm+mt
-source-wordcount: 444
+source-wordcount: '444'
 ht-degree: 55%
-
 ---
-
 # Creare un pubblico per il confronto degli attributi di profilo
 
 Definisci un pubblico in [!DNL Adobe Target] per confrontare due attributi di profilo per la [Libreria tipi di pubblico](/help/main/c-target/c-audiences/audiences.md) o in un [pubblico per sola attività](/help/main/c-target/creating-activity-only-audience.md). L’uso degli operatori, quali maggiore di, minore o uguale a, definisce un pubblico per confrontare in modo dinamico i valori di due attributi di profilo diversi.
@@ -79,4 +79,6 @@ Per ulteriori informazioni, consulta [Metodi per ottenere dati in Target](https:
 
 Per ulteriori informazioni e uno scenario in cui potresti utilizzare questa funzione, guarda il seguente video:
 
->[!VIDEO](https://video.tv.adobe.com/v/329907?captions=ita)
+>[!VIDEO](https://video.tv.adobe.com/v/23218/)
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-creating-a-profile-attribute-comparison-audience.md}}

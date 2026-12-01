@@ -2,8 +2,10 @@
 keywords: consigli;domande frequenti;FAQ
 description: Domande frequenti e relative risposte sulle progettazioni di [!DNL Target Recommendations]
 title: Domande frequenti sulle progettazioni
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=it#premium newtab=true" tooltip="Scopri cosa è incluso in Target Premium."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Scopri cosa è incluso in Target Premium."
 feature: Recommendations
+role: Developer, User
+level: Intermediate, Experienced
 exl-id: e970f734-9bc7-43b8-af1b-75e527d6353c
 TQID: 'https://experienceleague.adobe.com/xRu0XEnc8wX8PZngba7CO67mFdja7HALL-1OSnhAmuY'
 product_v2:
@@ -18,7 +20,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: d5030abcda38bbc6d33b88ce3bb5d64f69e4e492
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '457'
 ht-degree: 19%
@@ -82,3 +84,5 @@ A tale scopo, viene visualizzato l’invio di uno spazio unificatore JavaScript.
 Sì. Per utilizzare uno script di profilo in una progettazione [!DNL Recommendations], racchiudi il nome in `\${...}`. Ad esempio, se lo script di profilo è denominato `user.basket`, nella progettazione fare riferimento a esso come `\${user.basket}`. La barra rovesciata implica che lo script di profilo non viene renderizzato da Velocity, pertanto non è possibile eseguire operazioni sullo script di profilo in un modello Velocity. Il valore viene stampato direttamente sulla pagina.
 
 +++
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-design-overview-template-faq.md}}

@@ -3,6 +3,8 @@ keywords: Targeting;successo;metrica conversione;metrica punteggio pagina;metric
 description: Scopri le metriche di successo che ti aiutano a determinare il successo di un’attività. Le metriche di successo includono Conversione, Entrate, Visualizzazioni pagina, Punteggio personalizzato e Tempo sul sito.
 title: Cosa Sono Le Metriche Di Successo?
 feature: Success Metrics
+role: User
+level: Beginner, Intermediate
 exl-id: 38d5314d-4950-4106-a058-0d221faf5a24
 TQID: 'https://experienceleague.adobe.com/utsuikYtBrKHv0bbdIu1KmlFyjXMgoC-2yaOP3-QJr8'
 product_v2:
@@ -31,7 +33,7 @@ topic_v2:
     internal-label: Personalization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: b30d6606502e330e939782253e2170ea285e3883
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '1507'
 ht-degree: 16%
@@ -162,3 +164,5 @@ Scegli il comportamento desiderato:
 * Una volta per partecipante
 * A ogni impression (esclusi aggiornamenti pagina)
 * A ogni impression
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-r-success-metrics-success-metrics.md}}

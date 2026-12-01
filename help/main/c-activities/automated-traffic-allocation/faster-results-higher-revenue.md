@@ -3,6 +3,8 @@ keywords: allocazione automatica del traffico;targeting;allocazione automatica;a
 description: Scopri in che modo un'attività di [!UICONTROL Allocazione automatica] in [!DNL Adobe Target] identifica un vincitore tra due o più esperienze e ridistribuisce automaticamente più traffico per il vincitore.
 title: Le attività di [!UICONTROL Allocazione automatica] possono ottenere risultati più rapidi e ricavi più elevati?
 feature: Auto-Allocate
+role: User
+level: Beginner
 exl-id: 104ad88f-044b-4c2f-bdaf-f023fd1787a5
 TQID: 'https://experienceleague.adobe.com/aSxZ0Zp3cm0x-fVBXHWW4OiXd3Riz-tuhBiw0f8m4lk'
 product_v2:
@@ -17,7 +19,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 878df20c7fb08c893239135c20f358b5606d0c6f
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '580'
 ht-degree: 0%
@@ -63,3 +65,5 @@ Un test A/B manuale è l’opzione più applicabile quando è necessario ordinar
 ## Introduzione {#get-started}
 
 Sei pronto ad avviare la tua prima attività di **[!UICONTROL Allocazione automatica]**? Consulta [Creare un&#39;attività di allocazione automatica](/help/main/c-activities/automated-traffic-allocation/create-auto-allocate-activity.md) e la [panoramica di allocazione automatica](/help/main/c-activities/automated-traffic-allocation/automated-traffic-allocation.md).
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-automated-traffic-allocation-faster-results-higher-revenue.md}}

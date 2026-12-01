@@ -3,6 +3,8 @@ keywords: qa;lato server;anteprima;collegamenti di anteprima
 description: Scopri come utilizzare gli URL di controllo qualità di Adobe [!DNL Target] con distribuzione lato server per eseguire in modo semplice il controllo qualità delle attività end-to-end con collegamenti di anteprima che restano invariati, targeting facoltativo del pubblico e rapporti di controllo qualità mantenuti segmentati dai dati delle attività live.
 title: Utilizzare Posso eseguire il controllo qualità delle attività con la distribuzione lato server?
 feature: Activities
+role: Developer
+level: Experienced
 exl-id: eb6965be-92a6-452d-ac01-7ae1533239cc
 TQID: 'https://experienceleague.adobe.com/zZJmFqpXtAigTiEWMZhRqXBJqvG3ANLussSPE3-NoDA'
 product_v2:
@@ -22,7 +24,7 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 0a683f6e68bb7481b9e45c91a275a46b84a1ffd8
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '429'
 ht-degree: 18%
@@ -85,3 +87,5 @@ La tabella seguente descrive i parametri di una richiesta lato server:
 | evaluateAsFalseAudienceIds | Elenco di ID | Elenco vuoto | Elenco di ID di pubblico che vengono sempre valutati come falsi nell&#39;ambito della richiesta [!DNL Target]. |
 | activityIndex | Intero | Null. Non può essere vuoto. | Indice di attività nel token crittografato. Se `activityIndex` è null o esce dai limiti delle attività nel token, viene ignorato. L&#39;indice inizia con 1.<br>Regole di convalida: è necessario almeno un indice di attività e deve fare riferimento a un&#39;attività specificata nel token. |
 | experienceIndex | Intero | Null | Quando specificato, seleziona un&#39;esperienza a seconda dell’indice nella definizione dell&#39;attività. Se non è specificato o è al di fuori dei limiti, viene applicata la strategia del selettore di esperienza dell’attività. L&#39;indice inizia con 1.<br>Regole di convalida: il valore può essere null o deve fare riferimento a un&#39;esperienza nell&#39;attività. |
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-c-activity-qa-use-qa-mode-with-server-side-delivery.md}}

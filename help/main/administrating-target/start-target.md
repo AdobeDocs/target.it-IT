@@ -4,6 +4,7 @@ description: Esegui le prime attività che gli amministratori di Adobe Target de
 title: Dove Si Inizia Ad Amministrare [!DNL Target]?
 feature: Administration & Configuration
 role: Admin
+level: Beginner
 exl-id: b60236da-20ae-4bab-b261-6a33d2f70e23
 TQID: 'https://experienceleague.adobe.com/GfadY-knTwzXCB-n1AZ9u3PtoAyJokn1OXu3elRhgXk'
 product_v2:
@@ -22,7 +23,7 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 553aa8fb523a62f72f0e2be7d7fd1b4eb663da6b
+source-git-commit: 3c19f1871b617d86c6ba2ce7842db3aa6e03edab
 workflow-type: tm+mt
 source-wordcount: '556'
 ht-degree: 9%
@@ -42,7 +43,7 @@ Completa questi passaggi dopo aver ricevuto un invito a partecipare a [!DNL Adob
 
 Un amministratore di sistema in [!DNL Adobe Admin Console] deve aggiungerti come utente in [!DNL Target] invitandoti a partecipare. L’amministratore deve inoltre aggiungerti a uno o più profili di prodotto (gruppi di utenti) specifici per il tuo ruolo. Entrambe le attività vengono eseguite in [Adobe Admin Console](https://adminconsole.adobe.com).
 
-Per istruzioni dettagliate, consulta [Scopri come gestire utenti e profili di prodotto](https://helpx.adobe.com/it/enterprise/using/users.html) nella documentazione di Adobe Enterprise.
+Per istruzioni dettagliate, consulta [Scopri come gestire utenti e profili di prodotto](https://helpx.adobe.com/enterprise/using/users.html) nella documentazione di Adobe Enterprise.
 
 Dopo che l’amministratore avrà completato questi passaggi, riceverai un’e-mail di invito.
 
@@ -93,3 +94,5 @@ Scegli la guida che corrisponde alla tua licenza:
 **A partire dal 22 aprile 2025**: solo gli amministratori di [!UICONTROL Prodotto] e [!UICONTROL Soluzioni] possono aggiornare le impostazioni nelle sezioni [[!UICONTROL Amministrazione]](/help/main/administrating-target/administrating-target.md), indipendentemente dai ruoli che ricoprono nelle [!DNL Target] aree di lavoro. Gli utenti senza questa autorizzazione dispongono dell&#39;accesso in sola lettura alle sezioni [!UICONTROL Amministrazione].
 
 Questa modifica migliora il controllo dell&#39;organizzazione sulla configurazione dell&#39;istanza [!DNL Target] e consente di evitare aggiornamenti accidentali che potrebbero influire sulla distribuzione delle attività tra i team di test e personalizzazione.
+
+{{$include /help/_includes/do-not-localize/administrating-target/ai-augmented-start-target.md}}

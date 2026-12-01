@@ -3,6 +3,8 @@ keywords: qa;modalità qa; qa attività;qa url;qa url;anteprima url;anteprima ur
 description: Scopri come utilizzare gli URL di controllo qualità di Adobe [!DNL Target] per eseguire facilmente il controllo qualità delle attività end-to-end con collegamenti di anteprima che restano invariati, targeting facoltativo del pubblico e rapporti di controllo qualità mantenuti segmentati dai dati delle attività live.
 title: Come posso eseguire il controllo qualità delle attività?
 feature: Activities
+role: User, Developer
+level: Intermediate
 exl-id: 5c606d61-6d13-4a9b-9a23-4840f1754d3c
 TQID: 'https://experienceleague.adobe.com/glE1Kx2xhqagq9v-SgSkdwr6lYwpioe4DlSkLRFQ0jI'
 product_v2:
@@ -29,7 +31,7 @@ topic_v2:
     internal-label: Measurement
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: ec6df29fa12dab229b89c061a9db3374e38c2152
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '1868'
 ht-degree: 12%
@@ -154,7 +156,7 @@ Se hai specificato un URL durante la creazione dell&#39;attività nei [perfezion
 
 +++ Browser che bloccano i cookie di terze parti (at.js 1.*x*)
 
-Se hai at.js 1.*x*, la modalità **[!UICONTROL Controllo qualità attività]** non persiste su più pagine se utilizzi Safari o un altro browser che blocca i cookie di terze parti. In questi casi, devi aggiungere i parametri di anteprima a ogni URL a cui vai. Lo stesso vale se hai implementato [CNAME](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/implement-cname-support-in-target.html?lang=it){target=_blank}.
+Se hai at.js 1.*x*, la modalità **[!UICONTROL Controllo qualità attività]** non persiste su più pagine se utilizzi Safari o un altro browser che blocca i cookie di terze parti. In questi casi, devi aggiungere i parametri di anteprima a ogni URL a cui vai. Lo stesso vale se hai implementato [CNAME](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/implement-cname-support-in-target.html){target=_blank}.
 
 +++
 
@@ -204,8 +206,8 @@ Nella tabella seguente sono elencati i parametri che possono essere inseriti nel
 
 [!DNL Target] supporta le seguenti librerie JavaScript:
 
-* [at.js 1.x](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/at-js/how-atjs-works.html?lang=it)
-* [at.js 2.x](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/at-js/how-atjs-works.html?lang=it)
+* [at.js 1.x](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/at-js/how-atjs-works.html)
+* [at.js 2.x](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/at-js/how-atjs-works.html)
 * [Adobe Experience Platform Web SDK](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/aep-web-sdk.html?lang=it)
 
 Nella tabella seguente sono elencati i vari tipi di attività e viene indicato se la modalità di controllo qualità **[!UICONTROL Attività]** è supportata per ogni libreria:
@@ -219,3 +221,5 @@ Nella tabella seguente sono elencati i vari tipi di attività e viene indicato s
 | [!UICONTROL Targeting dell’esperienza] (XT) | Sì | Sì | Sì |
 | [!UICONTROL Test multivariato] (MVT) | Sì | Sì | Sì |
 | [!UICONTROL Funzione Consigli] | Sì | Sì | Sì |
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-c-activity-qa-activity-qa.md}}

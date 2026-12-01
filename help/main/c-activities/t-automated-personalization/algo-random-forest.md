@@ -2,8 +2,10 @@
 keywords: foresta casuale;albero decisionale;ap;Automated Personalization
 description: Scopri come [!DNL Adobe Target] utilizza l'algoritmo Foresta casuale nelle attività [!UICONTROL Automated Personalization] (AP) e [!UICONTROL Targeting automatico].
 title: In che modo [!DNL Target] utilizza l'algoritmo Foresta casuale?
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=it#premium newtab=true" tooltip="Scopri cosa è incluso in Target Premium."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Scopri cosa è incluso in Target Premium."
 feature: Automated Personalization
+role: User
+level: Experienced
 exl-id: 07a89525-4071-4434-ac96-c59a4f4422ad
 TQID: 'https://experienceleague.adobe.com/Ui8E8CkiiJSdqim9fzIgPDdsKG1MMtuu3EUuAqgmm0M'
 product_v2:
@@ -20,7 +22,7 @@ topic_v2:
     internal-label: Customer experience
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 7eede3484d524e87127de9147aa786484fc87c7d
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '1312'
 ht-degree: 6%
@@ -98,3 +100,5 @@ Prima che i dati passino attraverso l’algoritmo di personalizzazione, subisce 
 Dopo che [!DNL Target] ha creato i modelli di personalizzazione, devi affrontare un compromesso per i futuri visitatori della tua attività. Puoi personalizzare tutto il traffico in base al modello corrente oppure continuare a imparare dai nuovi visitatori distribuendo loro offerte casuali. L’algoritmo di personalizzazione deve sempre scoprire le nuove tendenze nei visitatori, mentre personalizza la maggior parte del traffico. [!DNL Target] risponde a questo obiettivo in modo da garantire che il modello &quot;spenda&quot; sempre una piccola frazione di traffico per continuare a imparare per tutta la durata dell&#39;attività e per evitare un eccessivo sfruttamento delle tendenze apprese in precedenza.
 
 Nel mondo della scienza dei dati, il problema della slot machine è un classico esempio di esplorazione contro il dilemma dello sfruttamento, in cui viene data una raccolta di slot machine, ognuna con probabilità di vincita sconosciuta. L&#39;idea chiave è quella di sviluppare una strategia che porti al gioco con la più alta probabilità di successo, in modo che la ricompensa totale ottenuta sia massimizzata. La slot machine viene utilizzata nel sistema per il punteggio online dopo la generazione dei modelli online. Questo processo facilita l’apprendimento online durante l’esplorazione. L’attuale algoritmo multi-armato è un algoritmo epsilon () greedy. In questo algoritmo, con una probabilità di 1 - μ, viene scelto il braccio migliore. Con probabilità, viene scelto in modo casuale qualsiasi altro braccio.
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-automated-personalization-algo-random-forest.md}}

@@ -3,6 +3,8 @@ keywords: qa;anteprima;bookmarklet;collegamenti di anteprima
 description: Scopri come utilizzare il bookmarklet di controllo qualità di Adobe [!DNL Target] per forzare il rilascio di [!DNL Target] dalla modalità di controllo qualità.
 title: Come si utilizza il Bookmarklet di controllo qualità delle attività?
 feature: Activities
+role: User, Developer
+level: Intermediate
 exl-id: dbfe59eb-6853-4909-abf1-e5630e979a98
 TQID: 'https://experienceleague.adobe.com/kOQcdF2WgiAGkOS3rrLWfDSFTvRJX8jb-IeaahWnM0c'
 product_v2:
@@ -14,7 +16,7 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 0a683f6e68bb7481b9e45c91a275a46b84a1ffd8
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '356'
 ht-degree: 6%
@@ -87,3 +89,5 @@ Dopo aver aggiunto al browser il bookmarklet che corrisponde alla versione at.js
 1. Apri qualsiasi pagina del sito mentre sei in modalità di controllo qualità.
 1. Fare clic sul bookmarklet nella barra degli strumenti Segnalibri del browser.
 1. Carica una pagina del sito. [!DNL Target] rilascia la sessione dalla modalità di controllo qualità e il sito viene visualizzato come per un normale visitatore.
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-c-activity-qa-activity-qa-bookmark.md}}

@@ -3,6 +3,8 @@ keywords: Targeting delle esperienze;test pagina di destinazione
 description: Un selettore di elementi è un’espressione CSS che può identificare uno o più elementi. Scopri come utilizzare i selettori di elementi nel Compositore esperienza visivo di Adobe [!DNL Target].
 title: Posso utilizzare i selettori di elementi nel Compositore esperienza visivo?
 feature: Visual Experience Composer (VEC)
+role: Admin, Developer
+level: Experienced
 exl-id: f4ddb30a-f599-4fe5-861c-2deeeb9a70dd
 TQID: 'https://experienceleague.adobe.com/sqvUyLFddt7HPHH62jwpOZmwTIMSg-hyLIUr8w-x7vg'
 product_v2:
@@ -18,7 +20,7 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '478'
 ht-degree: 4%
@@ -113,3 +115,5 @@ In questo processo:
 * È possibile utilizzare qualsiasi selettore CSS, purché identifichi in modo univoco un elemento nel DOM.
 * L&#39;approccio sopra riportato è quello utilizzato da [!DNL Target]. [!DNL Target] non rende obbligatorio questo approccio. È possibile aggiungere qualsiasi selettore, purché identifichi l’elemento in modo univoco.
 * Qualsiasi attributo può essere utilizzato nel selettore. Questo articolo utilizza solo un nome di classe come esempio.
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-visual-experience-composer-vec-selectors.md}}

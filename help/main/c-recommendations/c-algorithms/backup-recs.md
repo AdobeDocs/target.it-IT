@@ -2,8 +2,10 @@
 keywords: consigli;backup;back up
 description: Scopri come utilizzare i consigli di backup in Adobe [!DNL Target Recommendations].
 title: Utilizzare un consiglio di backup
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=it#premium newtab=true" tooltip="Scopri cosa è incluso in Target Premium."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Scopri cosa è incluso in Target Premium."
 feature: Recommendations
+role: User
+level: Intermediate
 exl-id: 070aa8ef-5691-4106-b5cf-45eb9f6f334c
 TQID: 'https://experienceleague.adobe.com/TziWJoAuEdCqa7uMTpX0O0InnlnjtbPXP-0wzQ-FCM0'
 product_v2:
@@ -22,7 +24,7 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: e8a9b6be04169ea3024673babb62085667fe8990
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '497'
 ht-degree: 18%
@@ -62,3 +64,5 @@ I consigli di backup sono abilitati per impostazione predefinita e riempiono gli
 L’utilizzo dei consigli di backup solitamente fa parte della discussione con il team di implementazione durante la configurazione iniziale. Per modificare l’impostazione dei consigli di backup dopo l’implementazione, contatta l’account manager.
 
 Quando **[!UICONTROL Rendering design parziale]** (vedi [Contenuto backup](/help/main/c-recommendations/c-algorithms/create-new-algorithm.md#content)) non è abilitato e la progettazione non può essere riempita, vengono visualizzati i consigli di backup (se abilitati) o il contenuto predefinito.
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-algorithms-backup-recs.md}}

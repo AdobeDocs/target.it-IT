@@ -3,6 +3,8 @@ keywords: kit di benvenuto;kit di benvenuto target;intro;introduzione;guida intr
 description: Iniziamo con la tua prima attività in Adobe [!DNL Target] per ottenere un ROI sul tuo investimento.
 title: Devo creare la mia prima attività in Target. Dove inizio?
 feature: Overview
+role: User
+level: Beginner
 exl-id: 4d07b088-a577-4c82-b35f-18d0be8428d8
 TQID: 'https://experienceleague.adobe.com/q9wWzcT6SV-CjcPBnxGmf4Nqwh8hIFBclxBo5O8nQ-M'
 product_v2:
@@ -25,7 +27,7 @@ topic_v2:
     internal-label: Insights
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 9cae5f17730b26a3c4f080bb63bbd4a25e4624e0
 workflow-type: tm+mt
 source-wordcount: '1754'
 ht-degree: 69%
@@ -127,3 +129,5 @@ I risultati dell’attività forniscono spesso informazioni approfondite sulle a
 ## Aprire [!DNL Target] quindi creare e avviare l’attività
 
 Hai compilato la Activity Planner. Ora è il momento di entrare nella soluzione e creare la tua attività. [!DNL Target] semplifica notevolmente la modifica della pagina Web nel [!UICONTROL Compositore esperienza visivo].
+
+{{$include /help/_includes/do-not-localize/c-intro/ai-augmented-target-welcome-kit-7.md}}

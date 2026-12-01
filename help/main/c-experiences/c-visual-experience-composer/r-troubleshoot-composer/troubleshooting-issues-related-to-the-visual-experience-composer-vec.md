@@ -3,6 +3,8 @@ keywords: Targeting;compositore esperienza visivo;vec;risoluzione dei problemi c
 description: Scopri come risolvere i problemi nel [!UICONTROL Compositore esperienza visivo].
 title: Come posso risolvere i problemi relativi al [!UICONTROL Compositore esperienza visivo]?
 feature: Visual Experience Composer (VEC)
+role: User, Developer
+level: Intermediate, Experienced
 exl-id: ca251025-25e8-4e56-9b59-81310fc763c1
 TQID: 'https://experienceleague.adobe.com/VNkydzzU-WRRAL0pqQPOs-sKrY8a6DS5Go764UGh0Hs'
 product_v2:
@@ -27,7 +29,7 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '1150'
 ht-degree: 4%
@@ -64,7 +66,7 @@ Nella console può essere visualizzato il seguente messaggio di errore:
 
 ![Messaggio di errore della console del browser che indica che la visualizzazione della pagina è stata rifiutata in un frame perché X-Frame-Options è impostato su SAMEORIGIN](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/assets/console_error_message.jpg)
 
-Quando nessuno dei compositori funziona, un&#39;estensione del browser che sovrascrive l&#39;intestazione X-Frame-Options del sito, ad esempio [!DNL Requestly] ([!DNL Chrome] o [!DNL Firefox]) o Modifica intestazioni di risposta ([!DNL Firefox]), consente al sito di caricarsi in iFrame e quindi abilita il Compositore esperienza visivo. Se non è possibile utilizzare le estensioni del browser, utilizzare [Compositore esperienza basato su moduli](/help/main/c-experiences/form-experience-composer.md). È inoltre possibile utilizzare l&#39;estensione [[!DNL Adobe Target] **[!UICONTROL Helper per editing video &#x200B;]**](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/visual-editing-helper-extension.md) per [!DNL Google Chrome], oltre alle procedure seguenti.
+Quando nessuno dei compositori funziona, un&#39;estensione del browser che sovrascrive l&#39;intestazione X-Frame-Options del sito, ad esempio [!DNL Requestly] ([!DNL Chrome] o [!DNL Firefox]) o Modifica intestazioni di risposta ([!DNL Firefox]), consente al sito di caricarsi in iFrame e quindi abilita il Compositore esperienza visivo. Se non è possibile utilizzare le estensioni del browser, utilizzare [Compositore esperienza basato su moduli](/help/main/c-experiences/form-experience-composer.md). È inoltre possibile utilizzare l&#39;estensione [[!DNL Adobe Target] **[!UICONTROL Helper per editing video ]**](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/visual-editing-helper-extension.md) per [!DNL Google Chrome], oltre alle procedure seguenti.
 
 >[!NOTE]
 >
@@ -130,7 +132,7 @@ La pagina dovrebbe ora essere caricata rapidamente nel **[!UICONTROL Compositore
 
 Controllare le cause seguenti:
 
-* **Versione estensione:** la versione più recente dell&#39;estensione [[!DNL Adobe Experience Cloud] **[!UICONTROL Helper per editing video &#x200B;]**](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/visual-editing-helper-extension.md) offre la migliore compatibilità con il Compositore esperienza visivo. Per verificare la versione installata, vai a&#x200B;**[!UICONTROL &#x200B; Estensioni &#x200B;]**>**[!UICONTROL &#x200B; Gestione estensioni &#x200B;]**, quindi fai clic su&#x200B;**[!UICONTROL &#x200B; Dettagli &#x200B;]**.
+* **Versione estensione:** la versione più recente dell&#39;estensione [[!DNL Adobe Experience Cloud] **[!UICONTROL Helper per editing video ]**](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/visual-editing-helper-extension.md) offre la migliore compatibilità con il Compositore esperienza visivo. Per verificare la versione installata, vai a**[!UICONTROL  Estensioni ]**>**[!UICONTROL  Gestione estensioni ]**, quindi fai clic su**[!UICONTROL  Dettagli ]**.
 * **Creazione di librerie:** il Compositore esperienza visivo deve creare librerie per modificare la pagina web. Sono incorporate nella libreria at.js, che l&#39;estensione scarica dai server [!DNL Adobe] ogni volta che viene utilizzato il Compositore esperienza visivo, indipendentemente dal fatto che at.js o [!DNL Adobe Experience Platform Web SDK] sia già presente nella pagina. Verifica che le intestazioni at.js configurate in **[!UICONTROL Amministrazione]** > **[!UICONTROL Implementazione]** non contengano modifiche non valide.
 * **Richieste bloccate:** la pagina non deve bloccare le richieste obbligatorie per il caricamento quando è incorporata in un iFrame. Tale blocco include `frame-ancestors` direttive CSP, codice JavaScript personalizzato nel sito Web, tag meta HTML e intestazione `x-frame-options`.
 * **Nomi di file riservati:** il JavaScript della pagina non deve interferire con le librerie di authoring. Non utilizzare o includere file con i seguenti nomi riservati:
@@ -165,3 +167,5 @@ Utilizza la nuova estensione [Helper per editing video](/help/main/c-experiences
 Controlla se eventuali file CSS influiscono sulla visibilità durante il caricamento della pagina nell’editor. Ad esempio, la proprietà `overflow: hidden` nel corpo della pagina può causare problemi di scorrimento o attivare eventi di clic che interferiscono con il menu di creazione.
 
 +++
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-visual-experience-composer-r-troubleshoot-composer-troubleshooting-issues-related-to-the-visual-experience-composer-vec.md}}

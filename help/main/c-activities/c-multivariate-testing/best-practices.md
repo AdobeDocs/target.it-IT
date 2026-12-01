@@ -3,6 +3,8 @@ keywords: mvt;test multivariato;best practice per test multivariato;procedure co
 description: Scopri come migliorare le prestazioni, evitare problemi e correggere problemi noti che potrebbero verificarsi durante la creazione ed esecuzione di [!UICONTROL attività Test multivariato] in [!DNL Adobe Target].
 title: Quali sono le best practice per un'attività [!UICONTROL Test multivariato]?
 feature: Multivariate Tests
+role: User
+level: Intermediate
 exl-id: bcd15517-1b5f-4425-9404-1d7dd0689e28
 TQID: 'https://experienceleague.adobe.com/nQEf5GZ8-zVZakygPtMAYWk-xoJPdcycFbzCNKTqJ-k'
 product_v2:
@@ -14,7 +16,7 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 0ae6991a6a86854bd64a632070a1fcbe544cc606
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '868'
 ht-degree: 30%
@@ -104,3 +106,5 @@ I suggerimenti seguenti consentono di migliorare le prestazioni, evitare problem
 * **Se la suite di rapporti non viene caricata quando si modifica un&#39;attività che utilizza metriche basate su [!DNL Analytics] (viene visualizzato un elemento spinner),** passa alle metriche [!DNL Target], quindi torna alle metriche basate su [!DNL Analytics]. In questo modo sarà possibile caricare la suite di rapporti.
 
 * **Segui un test MVT con uno o più test A/B** per determinare il contenuto migliore possibile per i risultati desiderati. Una volta determinate le posizioni e il contenuto più utili per raggiungere gli obiettivi, puoi eseguire un test A/B per perfezionare ulteriormente i risultati. Ad esempio, quando sai quali posizioni sono più importanti, testa due immagini specifiche tra loro o confronta il testo o i colori di un call to action.
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-c-multivariate-testing-best-practices.md}}

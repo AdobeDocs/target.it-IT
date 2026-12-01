@@ -3,6 +3,8 @@ keywords: Targeting;filtro pubblico;tipi di pubblico;filtro
 description: Scopri come utilizzare i filtri del pubblico in [!DNL Adobe Target] per visualizzare i dati dei visitatori che condividono le stesse caratteristiche.
 title: Posso usare i filtri pubblico per i rapporti?
 feature: Audiences
+role: User
+level: Intermediate
 exl-id: af8dae97-4b10-4edb-a0e6-0d8daf2f0d22
 TQID: https://experienceleague.adobe.com/7h16ay64Y1IVu2CbkEJny-rnGms80q8X7G6gOM1P900
 product_v2:
@@ -29,7 +31,7 @@ topic_v2:
     internal-label: Customer experience
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 745fabd3cd19cc2b076314c1ee1e97d1914a0007
+source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
 workflow-type: tm+mt
 source-wordcount: '479'
 ht-degree: 57%
@@ -60,3 +62,5 @@ Nelle sezioni seguenti vengono fornite ulteriori informazioni sull&#39;impostazi
 | Se necessario, combina più tipi di pubblico. | [Combinare più tipi di pubblico](/help/main/c-target/combining-multiple-audiences.md) |
 | Applica i tipi di pubblico alla pagina Obiettivi e impostazioni dell&#39;attività. | Test A/B: [Obiettivi e impostazioni](/help/main/c-activities/t-test-ab/t-test-create-ab/ab-goals-and-settings.md)<br>Automated Personalization: [Automated Personalization](/help/main/c-activities/t-automated-personalization/automated-personalization.md)<br>Targeting esperienza: [Obiettivi e impostazioni](/help/main/c-activities/t-test-ab/t-test-create-ab/ab-goals-and-settings.md)<br>Test multivariato: [Obiettivi e impostazioni](/help/main/c-activities/t-test-ab/t-test-create-ab/ab-goals-and-settings.md#ab-goals-and-settings)<br>Consigli: [Impostazioni attività Consigli](/help/main/c-recommendations/t-create-recs-activity/recs-activity-settings.md)<br>Impostazioni attività: [Impostazioni attività](/help/main/c-activities/t-test-ab/t-test-create-ab/ab-goals-and-settings.md#section_DCBDC354261F420EBD4B43EA34947BAC) |
 | Visualizza i rapporti con informazioni sui filtri dei tipi di pubblico. | [Impostazioni dei rapporti](/help/main/c-reports/c-report-settings/report-settings.md) |
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-managing-audience-filters.md}}

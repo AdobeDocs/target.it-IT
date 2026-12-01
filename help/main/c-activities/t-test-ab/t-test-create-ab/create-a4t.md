@@ -3,6 +3,8 @@ keywords: Targeting;analytics;server di tracciamento;analytics for target;a4t
 description: Scopri come configurare un'attività in [!DNL Adobe Target] per utilizzare [!DNL Adobe Analytics] come origine per la generazione di rapporti (A4T).
 title: Come posso usare i dati di [!DNL Analytics] in [!DNL Target]?
 feature: Analytics for Target (A4T)
+role: User
+level: Intermediate
 exl-id: 85605ff9-c09a-4a1a-9784-bdacda377e1d
 TQID: 'https://experienceleague.adobe.com/x38YsYI4a6-92oOr6Fs3RfKrJHbSaLNj0cki5CInPPg'
 product_v2:
@@ -18,7 +20,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 4876228feee28031373f7e0abe62a66b05b15274
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '448'
 ht-degree: 0%
@@ -60,3 +62,5 @@ Ogni attività richiede una metrica di successo come obiettivo. L’obiettivo è
 L’impostazione di un obiettivo non impedisce l’utilizzo di altre metriche per valutare i risultati del test. L’obiettivo, tuttavia, identifica l’unica cosa che desideri migliorare con il test.
 
 Quando un visitatore completa l&#39;obiettivo, non viene più incluso nell&#39;attività. Se il visitatore accede nuovamente all’attività dopo averla completata, viene conteggiato come un nuovo visitatore.
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-test-ab-t-test-create-ab-create-a4t.md}}

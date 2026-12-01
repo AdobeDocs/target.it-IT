@@ -3,6 +3,8 @@ keywords: targeting;collisioni;conflitti
 description: Impedisci conflitti nella consegna dei contenuti sulla stessa pagina configurando correttamente le attività in Adobe Target.
 title: Come posso evitare le collisioni tra attività?
 feature: Visual Experience Composer (VEC)
+role: User
+level: Intermediate
 exl-id: 1af90dd1-69c9-41ec-8785-095dcc557b32
 TQID: 'https://experienceleague.adobe.com/R6cwp4KnoYPO9Wxr47HswtBX6jKPJ0i-UGdtA1ZHawU'
 product_v2:
@@ -16,7 +18,7 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '354'
 ht-degree: 18%
@@ -53,3 +55,5 @@ L’elenco mostra anche lo stato e la priorità di ogni potenziale conflitto, in
 * Se un’attività non è attualmente attiva, non può verificarsi un conflitto. Una collisione è possibile solo se l’attività inattiva diventa attiva.
 * Se il potenziale conflitto è tra due attività live con la stessa priorità e lo stesso pubblico, si verifica un conflitto. È possibile modificare la priorità o lo stato per evitare la collisione.
 * Se i tipi di pubblico sono diversi, esiste ancora un potenziale conflitto, perché un visitatore particolare potrebbe appartenere a più tipi di pubblico.
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-visual-experience-composer-activity-collisions.md}}

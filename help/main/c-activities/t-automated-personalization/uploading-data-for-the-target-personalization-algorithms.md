@@ -3,7 +3,9 @@ keywords: Automated Personalization;ap;caricare dati;dati offline;algoritmo di p
 description: Scopri come caricare dati offline durante la creazione di modelli di personalizzazione nelle attività [!DNL Adobe Target] [!UICONTROL Automated Personalization] (AP) e [!UICONTROL Targeting automatico].
 title: Come posso caricare dati per gli algoritmi Personalization?
 feature: Automated Personalization, Auto-Target
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=it#premium newtab=true" tooltip="Scopri cosa è incluso in Target Premium."
+role: Developer, User
+level: Intermediate, Experienced
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Scopri cosa è incluso in Target Premium."
 exl-id: c750e0e5-8ebd-49a2-9705-05f593aaf0b9
 TQID: 'https://experienceleague.adobe.com/B1vwWrii4DfQzXftwcmgzbhBkDAZFo5mDRn3a7dULj0'
 product_v2:
@@ -36,7 +38,7 @@ topic_v2:
     internal-label: Personalization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: ddd4fa83540294ee229b87f041bc2245ba9a3464
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '365'
 ht-degree: 7%
@@ -65,3 +67,5 @@ Segui queste best practice durante il caricamento dei dati per gli algoritmi di 
 * Esaminare i dati che [!DNL Target] raccoglie automaticamente ([Raccolta dati per gli algoritmi di Personalization di Target](/help/main/c-activities/t-automated-personalization/ap-data.md)) in modo da non inviare informazioni duplicate. Ad esempio, [!DNL Target] utilizza indirizzi IP per determinare i codici postali dei visitatori. Non è necessario trasmettere queste informazioni come variabili separate.
 * Non trasmettere più valori nello stesso attributo o variabile. Se vengono concatenate più variabili, gli algoritmi di personalizzazione [!DNL Target] considerano ogni stringa come un valore univoco, che riduce il valore delle informazioni per la personalizzazione.
 * Utilizza una convenzione per i nomi facile da ricordare e significativa per rendere i tuoi [rapporti Personalization Insights](/help/main/c-reports/c-personalization-insights-reports/personalization-insights-reports.md) più comprensibili.
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-automated-personalization-uploading-data-for-the-target-personalization-algorithms.md}}

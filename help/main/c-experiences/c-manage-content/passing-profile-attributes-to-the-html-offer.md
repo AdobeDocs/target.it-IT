@@ -3,6 +3,8 @@ keywords: dati dinamici;risorse;dati;offerte;offerte personalizzate;offerte pers
 description: Scopri come passare dati dinamici nelle offerte in [!DNL Adobe Target].
 title: Come posso trasmettere i dati dinamici nelle offerte?
 feature: Experiences and Offers
+role: User, Developer
+level: Intermediate
 exl-id: b8f9c6eb-1000-41a2-aa3f-bc42c1ef5669
 TQID: 'https://experienceleague.adobe.com/SzzxgYAYlWviRCrG-LhAixFJbgHEN73shrt7jZOmp4Y'
 product_v2:
@@ -21,7 +23,7 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '548'
 ht-degree: 55%
@@ -97,3 +99,5 @@ Puoi inoltre usare le funzioni escape e unescape per visualizzare i valori. Se i
 Per i parametri dell’offerta (offer.name, offer.id) utilizzati nel contenuto di un’offerta:
 
 Se tale offerta è una delle diverse offerte impostate su un’esperienza, il valore dell’ultima offerta aggiunta compila il valore del parametro. Ciò significa che questi parametri vengono valutati a livello di esperienza.
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-manage-content-passing-profile-attributes-to-the-html-offer.md}}

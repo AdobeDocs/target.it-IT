@@ -3,6 +3,8 @@ keywords: aem;experience manager;adobe experience manager;integrare;integrazione
 description: Scopri come utilizzare i frammenti di esperienza e di contenuto [!DNL Adobe Experience Manager] nelle attività di [!DNL Adobe Target].
 title: Come si utilizzano [!DNL Adobe Experience Manager] (AEM) [!UICONTROL Frammenti esperienza] e [!UICONTROL Frammenti contenuto]?
 feature: Integrations
+role: User
+level: Beginner, Intermediate
 exl-id: 6f1a02da-8f59-4a8b-8e97-c20444ef53c8
 TQID: https://experienceleague.adobe.com/OlgveSjoE0rh1orFsbEZVCSbjd3TKEk8fdBbbXtLxhA
 product_v2:
@@ -24,7 +26,7 @@ topic_v2:
     internal-label: Content and assets
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: de439134b0ee5aa795ae255bba852b9b6f10da12
+source-git-commit: 0a5bc47bcf8c00d3652a321e2b5d5f71cefb7a68
 workflow-type: tm+mt
 source-wordcount: '412'
 ht-degree: 35%
@@ -66,3 +68,5 @@ Durante l&#39;utilizzo di AEM [!UICONTROL Frammenti esperienza] e [!UICONTROL Fr
 [!DNL Adobe Experience Manager] [!UICONTROL Frammenti di esperienza] e [!UICONTROL Frammenti di contenuto] possono sembrare simili in superficie, ma ogni tipo di frammento svolge ruoli chiave in casi d&#39;uso diversi.
 
 Per ulteriori informazioni su come [!UICONTROL Frammenti di esperienza] e [!UICONTROL Frammenti di contenuto] sono simili, diversi, e quando e come utilizzarli, consulta [Comprendere [!UICONTROL Frammenti di contenuto] e [!UICONTROL Frammenti di esperienza]](https://experienceleague.adobe.com/docs/experience-manager-learn/sites/content-fragments/understand-content-fragments-and-experience-fragments.html?lang=it){target=_blank} nella [Guida ai video e alle esercitazioni di AEM Sites](https://experienceleague.adobe.com/docs/experience-manager-learn/sites/overview.html?lang=it){target=_blank}.
+
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-aem-aem-experience-and-content-fragments.md}}

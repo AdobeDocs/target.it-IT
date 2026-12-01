@@ -2,8 +2,10 @@
 keywords: promozioni;promozioni anteriori;promozioni posteriori;tipo di promozioni;elenco di articoli;promuovere per attributo;promuovere una raccolta
 description: Scopri come aggiungere elementi promossi e controllarne il posizionamento nelle progettazioni dei consigli di Adobe [!DNL Target]. Puoi aggiungere promozioni statiche e dinamiche.
 title: Come si aggiungono promozioni alle progettazioni di Consigli?
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=it#premium newtab=true" tooltip="Scopri cosa è incluso in Target Premium."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Scopri cosa è incluso in Target Premium."
 feature: Recommendations
+role: User
+level: Intermediate
 exl-id: bd5e5e12-a712-4c4c-9cf8-6b0f4834067b
 TQID: 'https://experienceleague.adobe.com/tAfKOzwjnUJgypDh-4LdVukNlTVwMS4UkvcNmCaCV0E'
 product_v2:
@@ -18,7 +20,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '695'
 ht-degree: 3%
@@ -87,3 +89,5 @@ L’ordinamento degli elementi promossi dipende dal tipo di promozione, come ill
 * **[!UICONTROL Promuovi per attributo]** e **[!UICONTROL Promuovi una raccolta]**: l&#39;ordine predefinito è basato sull&#39;attributo `entity.value`, in ordine numerico decrescente. La randomizzazione dell’ordine non è applicabile.
 
 Se le entità non dispongono di un attributo `entity.value` (ad esempio, l&#39;azienda non vende prodotti), è possibile passare un valore numerico come la data di pubblicazione nell&#39;attributo `entity.value`. Gli elementi promossi vengono quindi ordinati in ordine decrescente in base alla data di pubblicazione più recente. L&#39;attributo `entity.value` è di tipo double e non accetta stringhe.
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-t-create-recs-activity-adding-promotions.md}}
