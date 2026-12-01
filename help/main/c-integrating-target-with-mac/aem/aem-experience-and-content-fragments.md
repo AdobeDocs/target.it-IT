@@ -67,9 +67,9 @@ La disponibilità di [!UICONTROL Frammenti esperienza] e [!UICONTROL Frammenti c
 | [**[!UICONTROL Test A/B]**](/help/main/c-activities/t-test-ab/test-ab.md) | Sì |
 | [**[!UICONTROL Allocazione automatica]**](/help/main/c-activities/automated-traffic-allocation/automated-traffic-allocation.md) | Sì |
 | [**[!UICONTROL Targeting automatico]**](/help/main/c-activities/auto-target/auto-target-to-optimize.md) | Sì |
-| [**[!UICONTROL Automated Personalization ]**(AP)](/help/main/c-activities/t-automated-personalization/automated-personalization.md) | Sì |
-| [**[!UICONTROL Targeting esperienza ]**(XT)](/help/main/c-activities/t-experience-target/experience-target.md) | Sì |
-| [**[!UICONTROL Test multivariato ]**(MVT)](/help/main/c-activities/c-multivariate-testing/multivariate-testing.md) | No |
+| [**[!UICONTROL Automated Personalization &#x200B;]**(AP)](/help/main/c-activities/t-automated-personalization/automated-personalization.md) | Sì |
+| [**[!UICONTROL Targeting esperienza &#x200B;]**(XT)](/help/main/c-activities/t-experience-target/experience-target.md) | Sì |
+| [**[!UICONTROL Test multivariato &#x200B;]**(MVT)](/help/main/c-activities/c-multivariate-testing/multivariate-testing.md) | No |
 | [**[!UICONTROL Consigli]**](/help/main/c-recommendations/recommendations.md) | No |
 
 ## Differenza tra frammenti di esperienza e frammenti di contenuto {#difference}
