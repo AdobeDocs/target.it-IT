@@ -1,7 +1,7 @@
 ---
 keywords: a4t;A4T;Analytics come origine per la generazione di rapporti per Target;Analytics for target
 description: Scopri come creare [!UICONTROL attività Allocazione automatica] e [!UICONTROL Targeting automatico] in [!DNL Target] che utilizzano [!DNL Analytics] come origine per la generazione di rapporti (A4T).
-title: A4T supporta [!UICONTROL attività di allocazione automatica] e [!UICONTROL targeting automatico]?
+title: Supporto A4T per [!UICONTROL attività Allocazione automatica] e [!UICONTROL Targeting automatico]
 feature: Analytics for Target (A4T)
 role: User
 level: Intermediate, Experienced
@@ -37,64 +37,58 @@ topic_v2:
     internal-label: Machine learning
   - id: fd2e3797-f2ea-4b36-a9af-52acf5e90513
     internal-label: Customer profiles
-source-git-commit: 0a5bc47bcf8c00d3652a321e2b5d5f71cefb7a68
+source-git-commit: b87dcc30a1877e967df00cd358f7964be0956429
 workflow-type: tm+mt
-source-wordcount: '1511'
-ht-degree: 6%
+source-wordcount: '1391'
+ht-degree: 4%
 ---
-# Supporto A4T per [!UICONTROL attività Allocazione automatica] e [!UICONTROL Targeting automatico]
+# Supporto A4T per [!UICONTROL attività Allocazione automatica] e [!UICONTROL Targeting automatico] {#a4t-auto-allocate-auto-target}
 
-L&#39;integrazione da [!DNL Adobe Target] a [!DNL Adobe Analytics], nota come [Analytics for Target](/help/main/c-integrating-target-with-mac/a4t/a4t.md) (A4T), supporta [!UICONTROL le attività Allocazione automatica] e [!UICONTROL Targeting automatico].
+>[!BEGINSHADEBOX]
 
-L’integrazione di A4T consente di:
+**In questa pagina:** Scopri come impostare le attività [!UICONTROL Allocazione automatica] e [!UICONTROL Targeting automatico] che utilizzano [!DNL Analytics] come origine per la generazione di rapporti (A4T), quali metriche obiettivo sono supportate e quali limitazioni applicare.
 
-* Utilizza la funzionalità multi-armed bandit di [Allocazione automatica](/help/main/c-activities/automated-traffic-allocation/automated-traffic-allocation.md) per indirizzare il traffico verso esperienze vincenti.
-* Utilizza l&#39;algoritmo di machine learning [Targeting automatico](/help/main/c-activities/auto-target/auto-target-to-optimize.md) per scegliere l&#39;esperienza migliore per ogni visitatore. [!UICONTROL Targeting automatico] sceglie l&#39;esperienza migliore in base al profilo, al comportamento e al contesto di ogni utente, il tutto utilizzando una metrica di obiettivo [!DNL Adobe Analytics] e le funzionalità avanzate di reporting e analisi di [!DNL Adobe Analytics].
+>[!ENDSHADEBOX]
 
-Assicurati di avere [implementato A4T per l&#39;utilizzo con attività di test A/B ed Experience Targeting](/help/main/c-integrating-target-with-mac/a4t/a4timplementation.md). Se si utilizza `analyticsLogging = client_side`, è necessario passare anche il valore `sessionId` a [!DNL Analytics]. Per ulteriori informazioni, consulta [Generazione rapporti di Analytics for Target (A4T)](https://experienceleague.adobe.com/docs/target-dev/developer/server-side/integration/a4t-reporting.html?lang=it){target=_blank} nella *Guida per gli sviluppatori di Adobe Target*.
+L&#39;integrazione da [!DNL Adobe Target] a [!DNL Adobe Analytics], nota come [Analytics for Target](/help/main/c-integrating-target-with-mac/a4t/a4t.md) (A4T), supporta [!UICONTROL le attività Allocazione automatica] e [!UICONTROL Targeting automatico]. L’integrazione di A4T consente di:
 
-Per iniziare:
+* La funzionalità multi-armed bandit di [Allocazione automatica](/help/main/c-activities/automated-traffic-allocation/automated-traffic-allocation.md) indirizza il traffico verso esperienze vincenti.
+* L&#39;algoritmo di machine learning [Targeting automatico](/help/main/c-activities/auto-target/auto-target-to-optimize.md) sceglie l&#39;esperienza migliore per ogni visitatore. [!UICONTROL Targeting automatico] sceglie l&#39;esperienza migliore in base al profilo, al comportamento e al contesto di ogni utente, utilizzando una metrica di obiettivo [!DNL Adobe Analytics] e le funzionalità di reporting e analisi di [!DNL Adobe Analytics].
 
-1. Durante la [creazione di un&#39;attività [!UICONTROL Test A/B]](/help/main/c-activities/t-test-ab/t-test-create-ab/test-create-ab.md), nella pagina **[!UICONTROL Targeting]** fare clic sul controllo **[!UICONTROL Allocazione traffico]**, quindi scegliere il metodo di allocazione del traffico desiderato nel riquadro di destra.
+## Prima di iniziare {#before-you-begin}
+
+A4T deve essere [implementato per l&#39;utilizzo con attività di Test A/B ed Experience Targeting](/help/main/c-integrating-target-with-mac/a4t/a4timplementation.md). Quando si utilizza `analyticsLogging = client_side`, anche il valore `sessionId` deve essere passato a [!DNL Analytics]. Per ulteriori informazioni, consulta [Generazione rapporti di Analytics for Target (A4T)](https://experienceleague.adobe.com/docs/target-dev/developer/server-side/integration/a4t-reporting.html?lang=it){target=_blank} nella *Guida per gli sviluppatori di Adobe Target*.
+
+## Configurare l’attività {#set-up-activity}
+
+Nei passaggi seguenti viene creata un&#39;attività [!UICONTROL Allocazione automatica] o [!UICONTROL Targeting automatico] che utilizza [!DNL Analytics] come origine per la generazione di rapporti.
+
+1. Durante la [creazione di un&#39;attività **[!UICONTROL Test A/B]**](/help/main/c-activities/t-test-ab/t-test-create-ab/test-create-ab.md), fai clic sul controllo **[!UICONTROL Allocazione traffico]** nella pagina **[!UICONTROL Targeting]**, quindi scegli **[!UICONTROL Allocazione automatica all&#39;esperienza migliore]** o **[!UICONTROL Targeting automatico per esperienze personalizzate]** nel riquadro a destra.
 
    ![Impostazioni del metodo di allocazione traffico](/help/main/c-activities/assets/auto-target.png)
 
-   Sono disponibili i seguenti metodi di allocazione del traffico:
+   Per ulteriori informazioni sui metodi, vedere la [[!UICONTROL panoramica dell&#39;allocazione automatica]](/help/main/c-activities/automated-traffic-allocation/automated-traffic-allocation.md#auto-allocate-overview) e la [panoramica del targeting automatico](/help/main/c-activities/auto-target/auto-target-to-optimize.md). Per istruzioni dettagliate, consulta [Creare un&#39;attività di allocazione automatica](/help/main/c-activities/automated-traffic-allocation/create-auto-allocate-activity.md) e [Creare un&#39;attività di targeting automatico](/help/main/c-activities/auto-target/create-auto-target.md).
 
-   * **[!UICONTROL Manuale (impostazione predefinita)]**: specifica la percentuale di partecipanti che dovranno visualizzare ogni esperienza. Puoi suddividere le percentuali in modo uniforme tra tutte le esperienze, oppure specificare percentuali maggiori o minori per ogni esperienza. Il totale per tutte le esperienze deve essere uguale al 100%.
-
-   * **[!UICONTROL Allocazione automatica all&#39;esperienza migliore]**: la maggior parte dei partecipanti all&#39;attività viene automaticamente indirizzata alle esperienze con prestazioni migliori. Alcuni visitatori sono assegnati a tutte le esperienze, per mantenere l’esplorazione delle esperienze e riconoscere eventuali cambiamenti nelle tendenze prestazionali. Per ulteriori informazioni, vedere [[!UICONTROL Cenni preliminari sull&#39;allocazione automatica]](/help/main/c-activities/automated-traffic-allocation/automated-traffic-allocation.md#auto-allocate-overview).
-
-   * **[!UICONTROL Targeting automatico per esperienze personalizzate]**: [!DNL Target] utilizza l&#39;apprendimento automatico avanzato per personalizzare i contenuti e favorire le conversioni identificando più esperienze ad alte prestazioni definite dall&#39;addetto al marketing e fornendo l&#39;esperienza più personalizzata ai visitatori in base ai loro profili cliente individuali e ai comportamenti passati di visitatori simili. Per ulteriori informazioni, consulta [Panoramica sul Targeting automatico](/help/main/c-activities/auto-target/auto-target-to-optimize.md).
-
-   Per ulteriori informazioni e istruzioni dettagliate, consulta [Creare un&#39;attività di allocazione automatica](/help/main/c-activities/automated-traffic-allocation/create-auto-allocate-activity.md) e [Creare un&#39;attività di targeting automatico](/help/main/c-activities/auto-target/create-auto-target.md).
-
-1. Seleziona **[!UICONTROL Adobe Analytics]** per il tuo **[!UICONTROL Source di reporting]** nella pagina **[!UICONTROL Obiettivi e impostazioni]**, seleziona la società e la suite di rapporti corrispondenti all&#39;obiettivo di ottimizzazione desiderato.
+1. Nella pagina **[!UICONTROL Obiettivi e impostazioni]**, seleziona **[!UICONTROL Adobe Analytics]** per **[!UICONTROL Reporting Source]**, quindi seleziona la società e la suite di rapporti che corrispondono all&#39;obiettivo di ottimizzazione.
 
    ![Sezione di reporting su Source nella pagina Obiettivi e impostazioni](/help/main/c-integrating-target-with-mac/a4t/assets/a4t-select.png)
 
 1. Specifica il server di tracciamento e la sandbox.
 
-1. Scegli una metrica dell&#39;[!UICONTROL obiettivo principale].
+1. Scegli una metrica dell&#39;**[!UICONTROL obiettivo principale]**. Per i tipi di metrica, vedere [Metriche obiettivo supportate](#supported).
 
    * Per utilizzare [!DNL Adobe Target] per specificare l&#39;obiettivo di ottimizzazione, scegliere **[!UICONTROL Conversione]**.
-   * Scegliere **[!UICONTROL Utilizza una metrica di Analytics]**, quindi selezionare una metrica da [!DNL Analytics] da utilizzare come obiettivo di ottimizzazione. È possibile utilizzare una metrica di conversione [!DNL Analytics] predefinita o un evento personalizzato [!DNL Analytics].
-
-   Per ulteriori informazioni, vedi [Metriche obiettivo supportate](#supported) di seguito.
+   * Per utilizzare una metrica [!DNL Analytics] come obiettivo di ottimizzazione, scegli **[!UICONTROL Usa una metrica di Analytics]**, quindi seleziona una metrica da [!DNL Analytics]. È possibile utilizzare una metrica di conversione [!DNL Analytics] predefinita o un evento personalizzato [!DNL Analytics].
 
 1. Salva e attiva l’attività.
 
-   [!UICONTROL L&#39;allocazione automatica] utilizza la metrica selezionata per ottimizzare l&#39;attività, spingendo i visitatori all&#39;esperienza che massimizza la metrica obiettivo.
+   [!UICONTROL Allocazione automatica] utilizza la metrica selezionata per ottimizzare l&#39;attività, spingendo i visitatori all&#39;esperienza che massimizza la metrica dell&#39;obiettivo. [!UICONTROL Targeting automatico] utilizza la metrica selezionata per ottimizzare l&#39;attività, portando i visitatori a una migliore esperienza personalizzata.
 
-   Oppure
-
-   [!UICONTROL Targeting automatico] utilizza la metrica selezionata per ottimizzare l&#39;attività, portando i visitatori a una migliore esperienza personalizzata.
-
-1. Utilizza la scheda **[!UICONTROL Rapporti]** per visualizzare i rapporti dell&#39;attività scegliendo [!DNL Adobe Analytics] metriche. Fai clic su **[!UICONTROL Visualizza in Analytics]** per approfondire e segmentare ulteriormente i dati di reporting.
+1. Utilizza la scheda **[!UICONTROL Rapporti]** per visualizzare i rapporti dell&#39;attività in base alle metriche [!DNL Adobe Analytics] scelte. Fai clic su **[!UICONTROL Visualizza in Analytics]** per analizzare ulteriormente i dati e segmentare i dati di reporting.
 
 ## Metriche obiettivo supportate {#supported}
 
-[!UICONTROL A4T] per [!UICONTROL Allocazione automatica] e [!UICONTROL Targeting automatico] ti consente di scegliere uno dei seguenti tipi di metrica come metrica di obiettivo principale per l&#39;ottimizzazione:
+[!UICONTROL A4T] per [!UICONTROL Allocazione automatica] e [!UICONTROL Targeting automatico] consente uno qualsiasi dei tipi di metrica seguenti come metrica di obiettivo principale per l&#39;ottimizzazione:
 
 * [!DNL Adobe Target] metriche di conversione
 * [!DNL Adobe Analytics] metriche di conversione
@@ -102,19 +96,22 @@ Per iniziare:
 
 >[!NOTE]
 >
->Dopo aver selezionato [!UICONTROL Utilizza una metrica di Analytics], seleziona [!UICONTROL Massimizza tasso di conversione visitatore univoco] per visualizzare le metriche di conversione [!DNL Adobe Analytics] disponibili e [!UICONTROL Massimizza valore metrica per visitatore] per esplorare [!DNL Adobe Analytics] eventi personalizzati.
+>Dopo aver selezionato **[!UICONTROL Usa una metrica di Analytics]**, seleziona **[!UICONTROL Massimizza tasso di conversione visitatore univoco]** per visualizzare le metriche di conversione [!DNL Adobe Analytics] disponibili e **[!UICONTROL Massimizza valore metrica per visitatore]** per esplorare [!DNL Adobe Analytics] eventi personalizzati.
 
-[!DNL Target] consente di scegliere metriche basate su eventi binomiali o metriche basate su eventi continui quando si utilizzano [!UICONTROL A4T] per attività [!UICONTROL Allocazione automatica] e [!UICONTROL Targeting automatico].
+[!DNL Target] consente metriche basate su eventi binomiali o su eventi continui quando [!UICONTROL A4T] viene utilizzato per [!UICONTROL attività Allocazione automatica] e [!UICONTROL Targeting automatico].
 
-* **Metriche basate su eventi binomiali**: un evento binomiale si verifica o meno. Gli eventi binomiali includono un clic, una conversione, un ordine e così via. Questi tipi di eventi sono talvolta indicati anche come eventi di Bernoulli, binari o discreti.
+| Tipo di metrica | Descrizione | Esempi |
+|---|---|---|
+| Metriche basate su eventi binomiali | Un evento binomiale si verifica o meno. Questi eventi sono anche chiamati eventi di Bernoulli, binari o discreti. | Un clic, una conversione, un ordine |
+| Metriche basate su eventi continui | Queste metriche sono anche denominate metriche non binomiali o non di Bernoulli. | Ricavi, numero di prodotti ordinati, durata della sessione, numero di visualizzazioni di pagina nella sessione |
 
-* **Metriche basate su eventi continui**. Le metriche continue includono ricavi, numero di prodotti ordinati, durata della sessione, numero di visualizzazioni di pagina nella sessione e così via. Questi tipi di eventi sono a volte indicati anche come metriche non binomiali o non di Bernoulli.
+### Metriche non supportate {#unsupported-metrics}
 
 >[!IMPORTANT]
 >
->A partire dalla versione 22.15.1 di [!DNL Adobe Target Standard/Premium] (8 e 9 marzo 2023), [!DNL Target] continua a supportare le attività esistenti con le metriche non supportate (elencate nelle tabelle seguenti). Tuttavia, dopo il 9 settembre 2023 queste metriche non saranno più supportate nelle attività esistenti e tutte le attività che utilizzano metriche non supportate verranno interrotte per forzare la migrazione delle attività esistenti al nuovo comportamento.
+>A partire dalla versione 22.15.1 di [!DNL Adobe Target Standard/Premium] (8 e 9 marzo 2023), [!DNL Target] continua a supportare le attività esistenti con le metriche non supportate (elencate nelle tabelle seguenti). Dopo il 9 settembre 2023, queste metriche non sono più supportate nelle attività esistenti e tutte le attività che utilizzano metriche non supportate vengono interrotte, per forzare la migrazione delle attività esistenti al nuovo comportamento.
 
-### Impatto sulle [!UICONTROL attività Allocazione automatica]
++++ Impatto sulle [!UICONTROL attività Allocazione automatica]
 
 | Nome metrica | Non più supportato in: |
 | --- | --- |
@@ -129,7 +126,9 @@ Per iniziare:
 | [!UICONTROL visitatori] | Tasso di conversione, massimizzare il valore della metrica |
 | [!UICONTROL visite] | Massimizzare il valore della metrica |
 
-### Impatto sulle [!UICONTROL attività Targeting automatico]
++++
+
++++ Impatto sulle [!UICONTROL attività Targeting automatico]
 
 | Nome metrica | Non più supportato in: |
 | --- | --- |
@@ -138,48 +137,69 @@ Per iniziare:
 | [!UICONTROL visitatori] | Tasso di conversione, massimizzare il valore della metrica |
 | [!UICONTROL visite] | Massimizzare il valore della metrica |
 
-## Limitazioni e note
++++
+
+## Limitazioni e note {#limitations}
 
 Alcune limitazioni e note si applicano sia alle attività [!UICONTROL Allocazione automatica] che alle attività [!UICONTROL Targeting automatico]. Altre limitazioni e note si applicano a un tipo di attività o all’altro.
 
 ### Allocazione automatica e targeting automatico {#both}
 
-* Quando si utilizza [!DNL Adobe Analytics] come origine per la generazione di rapporti per [!UICONTROL Allocazione automatica] o [!UICONTROL Targeting automatico], è sempre necessario visualizzare i rapporti in [!DNL Analytics].
-* Impossibile cambiare l&#39;origine per la generazione di rapporti da [!DNL Analytics] a [!DNL Target] o viceversa dopo l&#39;attivazione di un&#39;attività.
-* Anche se le metriche calcolate non sono supportate come metriche obiettivo primarie, spesso è possibile ottenere il risultato desiderato selezionando invece un evento personalizzato come metrica obiettivo principale. Ad esempio, se desideri ottimizzare per una metrica come &quot;completamenti modulo per visitatore&quot;, seleziona un evento personalizzato corrispondente a &quot;completamenti modulo&quot; come metrica di obiettivo principale. [!DNL Target] normalizza automaticamente le metriche di conversione in base alla visita per tenere conto della distribuzione irregolare del traffico, pertanto non è necessario utilizzare una metrica calcolata per eseguire la normalizzazione.
+* Quando [!DNL Adobe Analytics] è l&#39;origine per la generazione di rapporti per [!UICONTROL Allocazione automatica] o [!UICONTROL Targeting automatico], i rapporti devono essere sempre visualizzati in [!DNL Analytics].
+* Impossibile modificare l&#39;origine per la generazione di rapporti da [!DNL Analytics] a [!DNL Target] o viceversa dopo l&#39;attivazione di un&#39;attività.
+* Le metriche calcolate non sono supportate come metriche obiettivo primarie, ma spesso è possibile ottenere il risultato desiderato selezionando un evento personalizzato come metrica obiettivo principale. Ad esempio, per ottimizzare per una metrica come &quot;completamenti modulo per visitatore&quot;, seleziona un evento personalizzato che corrisponda a &quot;completamenti modulo&quot; come metrica di obiettivo principale. [!DNL Target] normalizza automaticamente le metriche di conversione in base alla visita per tenere conto della distribuzione irregolare del traffico, pertanto una metrica calcolata non è necessaria per eseguire la normalizzazione.
 
 ### Allocazione automatica {#aa}
 
-* **Frequenza di formazione**: [!UICONTROL I modelli di allocazione automatica] continuano ad addestrarsi ogni ora, come di consueto.
-* **Modelli di attribuzione**: [!DNL Target] utilizza il modello di attribuzione predefinito [!DNL Adobe Analytics] per [!UICONTROL &#x200B; attività di allocazione automatica] che utilizzano A4T.
-* **Affidabilità**: la formula di affidabilità utilizzata dalle attività [!UICONTROL Allocazione automatica] è diversa dalla formula visualizzata per impostazione predefinita nel pannello [!DNL Adobe Analytics] [!UICONTROL A4T]. [Come descritto](/help/main/c-activities/automated-traffic-allocation/automated-traffic-allocation.md), [!UICONTROL L&#39;allocazione automatica] utilizza intervalli di attendibilità più prudenti rispetto alle normali attività di [!UICONTROL Test A/B]. Questi livelli di affidabilità conservativi compensano le valutazioni ripetute (peeks) ai dati. Di conseguenza, il report predefinito in [!DNL Adobe Analytics] mostra intervalli di attendibilità più ridotti rispetto a quelli utilizzati dall&#39;algoritmo [!UICONTROL Allocazione automatica]. Tuttavia, puoi determinare quale esperienza è preferita dagli algoritmi in base all’esperienza con più visitatori univoci inviati.
-* **Stato vincitore**: al momento i badge [&quot;Ancora nessun vincitore&quot; e &quot;Vincitore&quot;](/help/main/c-activities/automated-traffic-allocation/determine-winner.md) non sono disponibili nel pannello [!UICONTROL A4T] in [!DNL Analysis Workspace]. Questi badge non sono disponibili neanche se lo stesso report viene visualizzato in [!DNL Target]. Un badge vincitore &quot;star&quot; visualizzato in un report [!DNL Target] per un&#39;attività [!UICONTROL Allocazione automatica] tramite A4T deve essere ignorato. Questo badge riflette i normali calcoli di affidabilità e non i calcoli utilizzati da [!UICONTROL Allocazione automatica].
++++ Frequenza del corso di formazione
+
+I modelli di [!UICONTROL Allocazione automatica] continuano ad addestrarsi ogni ora, come al solito.
+
++++
+
++++ Modelli di attribuzione
+
+[!DNL Target] utilizza il modello di attribuzione predefinito [!DNL Adobe Analytics] per le attività [!UICONTROL Allocazione automatica] che utilizzano A4T.
+
++++
+
++++ Affidabilità
+
+La formula di affidabilità utilizzata dalle attività [!UICONTROL Allocazione automatica] è diversa dalla formula visualizzata per impostazione predefinita nel pannello [!DNL Adobe Analytics] [!UICONTROL A4T]. [Come descritto](/help/main/c-activities/automated-traffic-allocation/automated-traffic-allocation.md), [!UICONTROL L&#39;allocazione automatica] utilizza intervalli di attendibilità più prudenti rispetto alle normali attività di [!UICONTROL Test A/B]. Questi livelli di affidabilità conservativi compensano le valutazioni ripetute (peeks) dei dati. Di conseguenza, il report predefinito in [!DNL Adobe Analytics] mostra intervalli di attendibilità più brevi rispetto agli intervalli utilizzati dall&#39;algoritmo [!UICONTROL Allocazione automatica]. L’esperienza preferita dagli algoritmi può ancora essere determinata dall’esperienza che riceve più visitatori univoci.
+
++++
+
++++ Stato vincitore
+
+Attualmente, i badge [&#x200B; &quot;Ancora nessun vincitore&quot; e &quot;Vincitore&quot;](/help/main/c-activities/automated-traffic-allocation/determine-winner.md) non sono disponibili nel pannello [!UICONTROL A4T] in [!DNL Analysis Workspace]. Questi badge non sono inoltre disponibili quando lo stesso report viene visualizzato in [!DNL Target]. Un badge vincitore &quot;star&quot; visualizzato in un report [!DNL Target] per un&#39;attività [!UICONTROL Allocazione automatica] che utilizza A4T deve essere ignorato. Questo badge riflette i normali calcoli di affidabilità, non i calcoli utilizzati da [!UICONTROL Allocazione automatica].
+
++++
 
 ### Targeting automatico {#at}
 
-* I modelli di [!UICONTROL Targeting automatico] continuano ad addestrarsi ogni 24 ore, come al solito. Tuttavia, i dati dell&#39;evento di conversione provenienti da [!DNL Analytics] subiscono un ritardo di 6-24 ore. Questo ritardo indica che la distribuzione del traffico da parte di [!DNL Target] tiene traccia degli ultimi eventi registrati in [!DNL Analytics]. Questo ritardo ha l’effetto maggiore nelle prime 48 ore dopo l’attivazione iniziale di un’attività. Le prestazioni dell&#39;attività rispecchiano in modo più preciso il comportamento di conversione di [!DNL Analytics] dopo cinque giorni.
++++ Frequenza di addestramento e ritardo dei dati
 
-  Valuta di utilizzare [!UICONTROL Allocazione automatica] invece di [!UICONTROL Targeting automatico] per attività di breve durata in cui la maggior parte del traffico si verifica entro i primi cinque giorni di vita dell&#39;attività.
+I modelli di [!UICONTROL Targeting automatico] continuano ad addestrarsi ogni 24 ore, come al solito. Tuttavia, i dati dell&#39;evento di conversione provenienti da [!DNL Analytics] subiscono un ritardo di 6-24 ore. Di conseguenza, la distribuzione del traffico per [!DNL Target] tiene traccia degli ultimi eventi registrati in [!DNL Analytics]. Questo ritardo ha l’effetto maggiore nelle prime 48 ore dopo l’attivazione iniziale di un’attività. Trascorsi cinque giorni, le prestazioni dell&#39;attività rispecchiano più fedelmente il comportamento di conversione [!DNL Analytics].
 
-* Quando si utilizza [!DNL Analytics] come origine dati per un&#39;attività di [!UICONTROL Targeting automatico], le sessioni terminano dopo sei ore. Le conversioni che si verificano dopo sei ore non vengono conteggiate.
+Valuta di utilizzare [!UICONTROL Allocazione automatica] invece di [!UICONTROL Targeting automatico] per attività di breve durata in cui la maggior parte del traffico si verifica entro i primi cinque giorni dell&#39;attività.
+
++++
+
++++ Durata sessione
+
+Quando [!DNL Analytics] è l&#39;origine dati per un&#39;attività di [!UICONTROL Targeting automatico], le sessioni terminano dopo sei ore. Le conversioni che si verificano dopo sei ore non vengono conteggiate.
 
 Per ulteriori informazioni, consulta [Modelli di attribuzione e intervalli di lookback](https://experienceleague.adobe.com/docs/analytics/analyze/analysis-workspace/attribution/models.html?lang=it) nella *Guida agli strumenti di Analytics*.
 
-## Esercitazioni
++++
 
-Sebbene le funzionalità di analisi avanzate siano disponibili in [!DNL Adobe Analytics] [!UICONTROL Analysis Workspace], sono necessarie alcune modifiche al pannello predefinito [!UICONTROL Analytics for Target] per interpretare correttamente le attività [!UICONTROL Allocazione automatica] e [!UICONTROL Targeting automatico]. Queste modifiche sono necessarie a causa delle differenze tra le attività di sperimentazione (A/B manuale e [!UICONTROL Allocazione automatica]) e le attività di personalizzazione ([!UICONTROL Targeting automatico]).
+## Esercitazioni {#tutorials}
 
-### Configurazione dei rapporti A4T in [!DNL Analysis Workspace] per le attività [!UICONTROL Allocazione automatica]
+[!DNL Adobe Analytics] [!UICONTROL Analysis Workspace] fornisce funzionalità di analisi estese, ma sono necessarie alcune modifiche al pannello predefinito [!UICONTROL Analytics for Target] per interpretare correttamente le attività [!UICONTROL Allocazione automatica] e [!UICONTROL Targeting automatico]. Le modifiche sono necessarie a causa delle differenze tra le attività di sperimentazione (A/B manuale e [!UICONTROL Allocazione automatica]) e le attività di personalizzazione ([!UICONTROL Targeting automatico]). Ciascuna delle seguenti esercitazioni illustra le modifiche consigliate per l&#39;analisi delle attività in [!DNL Analysis Workspace].
 
-Questo tutorial illustra le modifiche consigliate per l&#39;analisi delle attività di [!UICONTROL Allocazione automatica] in [!DNL Analysis Workspace].
-
-Per ulteriori informazioni, consulta [Come impostare rapporti A4T in Analysis Workspace per attività di allocazione automatica](https://experienceleague.adobe.com/docs/target-learn/tutorials/integrations/set-up-a4t-reports-in-analysis-workspace-for-auto-allocate-activities.html?lang=it){target=_blank} nelle *esercitazioni di Adobe Target*.
-
-### Configurazione dei rapporti A4T in [!DNL Analysis Workspace] per le attività [!UICONTROL Targeting automatico]
-
-Questo tutorial illustra le modifiche consigliate per l&#39;analisi delle attività di [!UICONTROL Targeting automatico] in [!DNL Analysis Workspace].
-
-Per ulteriori informazioni, consulta [Come impostare rapporti A4T in Analysis Workspace per attività di Targeting automatico](https://experienceleague.adobe.com/docs/target-learn/tutorials/integrations/set-up-a4t-reports-in-analysis-workspace-for-auto-target-activities.html?lang=it){target=_blank} nelle *esercitazioni di Adobe Target*.
-
+| Tipo di attività | Tutorial |
+|---|---|
+| [!UICONTROL Allocazione automatica] | [Come impostare rapporti A4T in Analysis Workspace per attività di allocazione automatica](https://experienceleague.adobe.com/docs/target-learn/tutorials/integrations/set-up-a4t-reports-in-analysis-workspace-for-auto-allocate-activities.html?lang=it){target=_blank} nelle *esercitazioni di Adobe Target* |
+| [!UICONTROL Targeting automatico] | [Come impostare rapporti A4T in Analysis Workspace per attività di Targeting automatico](https://experienceleague.adobe.com/docs/target-learn/tutorials/integrations/set-up-a4t-reports-in-analysis-workspace-for-auto-target-activities.html?lang=it){target=_blank} nelle *esercitazioni di Adobe Target* |
 
 {{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-a4t-a4t-at-aa.md}}

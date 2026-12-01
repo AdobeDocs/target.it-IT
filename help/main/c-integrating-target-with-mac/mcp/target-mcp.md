@@ -2,7 +2,7 @@
 solution: Target
 product: target
 title: Panoramica del server Adobe Target MCP
-description: Scopri cos’è il server Adobe Target MCP, le sue funzionalità chiave e come si connette al tuo assistente AI.
+description: Scopri cos’è il server MCP di Adobe Target, cosa può fare e come connette Target a un assistente AI.
 feature: Integrations
 topic: Experimentation, Personalization, Artificial Intelligence
 role: User, Developer
@@ -23,26 +23,30 @@ level_v2:
     internal-label: Beginner
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 0a5bc47bcf8c00d3652a321e2b5d5f71cefb7a68
+source-git-commit: c5ad6ba3da0333592c2fe703780c543ba01aaf84
 workflow-type: tm+mt
-source-wordcount: '1029'
+source-wordcount: '1057'
 ht-degree: 0%
 ---
 # Server MCP [!DNL Adobe Target] {#target-mcp}
 
-L&#39;integrazione MCP [!DNL Adobe Target] ti consente di ispezionare, analizzare e gestire test A/B e attività di personalizzazione direttamente dall&#39;assistente AI. Trasforma i dati di sperimentazione e personalizzazione di [!DNL Target] in flussi di lavoro in linguaggio semplice: controlla il tuo portfolio di esperimenti, rivedi i rapporti sulle prestazioni, esplora tipi di pubblico e offerte, crea attività e aggiorna senza navigare nell&#39;interfaccia utente o scrivere chiamate API.
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri cosa è il server MCP [!DNL Adobe Target], cosa può fare e come connette [!DNL Target] a un assistente AI.
+
+>[!ENDSHADEBOX]
+
+L&#39;integrazione MCP [!DNL Adobe Target] consente a un assistente di IA di accedere direttamente ai test A/B e alle attività di personalizzazione, per esaminarli, analizzarli e gestirli. I dati di sperimentazione e personalizzazione di [!DNL Target] diventano disponibili tramite flussi di lavoro in linguaggio semplice: controllo del portfolio di esperimenti, revisione dei rapporti sulle prestazioni, esplorazione di tipi di pubblico e offerte, creazione di attività ed esecuzione di aggiornamenti, senza navigare nell&#39;interfaccia utente o scrivere chiamate API.
 
 >[!AVAILABILITY]
 >
 >Il server MCP [!DNL Adobe Target] è attualmente supportato in **Claude Web**, **Claude Desktop**, **Claude Code**, **Cursor** e **ChatGPT**. Il supporto per ulteriori applicazioni compatibili con MCP verrà aggiunto nelle prossime versioni.
 
-
 ## Che cos&#39;è Model Context Protocol? {#mcp-overview}
 
-I team di marketing e ottimizzazione si affidano sempre più alle applicazioni basate su chat e agli strumenti per sviluppatori, come Anthropic Claude, OpenAI ChatGPT, Cursor e Microsoft Copilot Studio, per semplificare il loro lavoro quotidiano. Queste applicazioni supportano **Model Context Protocol (MCP)**, uno standard aperto che consente alle applicazioni di esporre gli strumenti back-end a modelli LLM (Large Language Model) in modo uniforme.
+I team di marketing e ottimizzazione si affidano sempre più alle applicazioni basate su chat e agli strumenti per sviluppatori, come Anthropic Claude, OpenAI ChatGPT, Cursor e Microsoft Copilot Studio, per il loro lavoro quotidiano. Queste applicazioni supportano **Model Context Protocol (MCP)**, uno standard aperto che consente alle applicazioni di esporre gli strumenti back-end a modelli LLM (Large Language Model) in modo uniforme.
 
-[!DNL Adobe Target] fornisce ora un server MCP che affianca le operazioni di sperimentazione e personalizzazione direttamente all&#39;interno di qualsiasi applicazione compatibile con MCP. [!DNL Adobe Target] funge da livello di decisione ed esecuzione mentre l&#39;assistente AI gestisce il ragionamento e la spiegazione, consentendo ai team di accedere più rapidamente alle informazioni sull&#39;ottimizzazione senza navigare in più schermate di prodotto o scrivere query sull&#39;API REST [!DNL Adobe Target].
-
+[!DNL Adobe Target] fornisce un server MCP che rende disponibili le operazioni di sperimentazione e personalizzazione all&#39;interno di qualsiasi applicazione compatibile con MCP. [!DNL Adobe Target] funge da livello di decisione ed esecuzione e l&#39;assistente AI gestisce il ragionamento e la spiegazione. I team raggiungono quindi le informazioni sull&#39;ottimizzazione senza passare da diverse schermate di prodotto o scrivere query sull&#39;API REST [!DNL Adobe Target].
 
 >[!IMPORTANT]
 >
@@ -54,21 +58,21 @@ I team di marketing e ottimizzazione si affidano sempre più alle applicazioni b
 
 ## Funzionalità principali {#mcp-capabilities}
 
-Il server MCP [!DNL Adobe Target] fornisce accesso in lettura e scrittura ad attività, tipi di pubblico, offerte e configurazione dell&#39;implementazione. Con l’integrazione di, puoi:
+Il server MCP [!DNL Adobe Target] fornisce accesso in lettura e scrittura ad attività, tipi di pubblico, offerte e configurazione dell&#39;implementazione. L’integrazione supporta le seguenti attività:
 
-* **Esperimenti di ispezione e controllo** - Ottieni i collegamenti di stato, prestazioni, cronologia modifiche e anteprima Controllo di qualità per qualsiasi attività senza navigare nell&#39;interfaccia utente.
-* **Analizza risultati** - Recupera i rapporti su prestazioni, ricavi e A4T per le attività A/B, XT, AP e Targeting automatico.
-* **Esplora le attività** - Elenca, esamina e analizza le attività A/B e XT.
-* **Crea e aggiorna attività** - Crea nuove attività A/B e Targeting esperienza, aggiorna le configurazioni, gestisci le suddivisioni del traffico, aggiungi o rimuovi varianti e controlla lo stato dell&#39;attività (attiva, sospendi, disattiva).
+* **Esperimenti di ispezione e controllo**: ottieni lo stato, le prestazioni, la cronologia delle modifiche e i collegamenti di anteprima Controllo di qualità di qualsiasi attività senza esplorare l&#39;interfaccia utente.
+* **Analizza risultati**: recupera rapporti su prestazioni, ricavi e A4T per attività A/B, XT, AP e Targeting automatico.
+* **Esplora le attività**: elenca, esamina e analizza le attività A/B e XT.
+* **Crea e aggiorna attività**: crea attività A/B e Targeting esperienza, aggiorna le configurazioni, gestisci le suddivisioni del traffico, aggiungi o rimuovi varianti e controlla lo stato dell&#39;attività (attiva, sospendi, disattiva).
 * **Esplora e gestisci tipi di pubblico e offerte**: elenca, esamina, crea e aggiorna tipi di pubblico, offerte HTML e offerte JSON.
-* **Gestisci consigli**: elenca, esamina, crea e aggiorna criteri, raccolte, progettazioni, promozioni ed esclusioni ed effettua ricerche nel catalogo prodotti. Richiede un diritto Target Premium.
-* **Implementazione dell&#39;audit** - Rivedi le impostazioni at.js, i token di risposta e la cronologia delle revisioni per entità.
+* **Gestisci consigli**: elenca, esamina, crea e aggiorna criteri, raccolte, progettazioni, promozioni ed esclusioni ed effettua ricerche nel catalogo prodotti. È necessario un diritto [!DNL Target Premium].
+* **Controlla l&#39;implementazione**: controlla le impostazioni at.js, i token di risposta e la cronologia delle revisioni di ogni entità.
 
 Il server MCP [!DNL Adobe Target] espone 62 strumenti in 11 categorie, dalla creazione di attività e reporting alla gestione dell&#39;audience, alle anteprime di controllo qualità e alla configurazione di Recommendations. Per il riferimento completo ai parametri, vedere [Riferimento agli strumenti server MCP](target-mcp-tools-reference.md).
 
-Per informazioni sulle operazioni che è possibile eseguire con il server MCP [!DNL Adobe Target], incluse le procedure dettagliate dettagliate dettagliate, vedere [Casi d&#39;uso e procedure dettagliate](target-mcp-use-cases.md).
+Per esempi di attività con il server MCP [!DNL Adobe Target], incluse le procedure dettagliate dettagliate dettagliate, vedere [Casi d&#39;uso e procedure dettagliate](target-mcp-use-cases.md).
 
-Per connettere il server MCP [!DNL Adobe Target] all&#39;assistente AI, inclusi i prerequisiti, la configurazione specifica del client e la risoluzione dei problemi, vedere [Introduzione](target-mcp-get-started.md).
+Per la connessione del server MCP [!DNL Adobe Target] a un assistente AI, inclusi i prerequisiti, la configurazione specifica del client e la risoluzione dei problemi, vedere [Introduzione](target-mcp-get-started.md).
 
 ## Domande frequenti {#mcp-faq}
 
@@ -77,39 +81,39 @@ Per connettere il server MCP [!DNL Adobe Target] all&#39;assistente AI, inclusi 
 Il server MCP [!DNL Adobe Target] è attualmente disponibile per **Claude Web**, **Claude Desktop**, **Claude Code**, **Cursor** e **ChatGPT**. Il supporto per ulteriori applicazioni compatibili con MCP potrà essere aggiunto nelle prossime versioni.
 +++
 
-+++A quali [!DNL Adobe Target] oggetti posso accedere tramite MCP?
++++Quali oggetti [!DNL Adobe Target] sono disponibili tramite MCP?
 
-Puoi accedere e gestire attività (A/B, XT, AP), tipi di pubblico, offerte, proprietà, mbox, token di risposta, configurazione at.js, rapporti A4T, cronologia delle revisioni delle entità e configurazione dei consigli (criteri, raccolte, progettazioni, promozioni, esclusioni e ricerca nel catalogo). Il server MCP espone 62 strumenti che coprono sia le operazioni di lettura che quelle di scrittura. Gli strumenti di Recommendations richiedono un diritto Target Premium e non sono disponibili su account non Premium.
+Il server MCP consente di accedere ad attività (A/B, XT, AP), tipi di pubblico, offerte, proprietà, mbox, token di risposta, configurazione at.js, rapporti A4T, cronologia delle revisioni di entità e configurazione di Recommendations (criteri, raccolte, progettazioni, promozioni, esclusioni e ricerca nel catalogo). I suoi 62 strumenti coprono le operazioni di lettura e scrittura. Gli strumenti Consigli richiedono un diritto di [!DNL Target Premium] e non sono disponibili su altri account.
 +++
 
 +++Il server MCP può creare o modificare le attività?
 
-Sì. Il server MCP supporta le operazioni di scrittura, inclusa la creazione di attività A/B e Targeting esperienza, l’aggiornamento delle configurazioni delle attività, la gestione delle suddivisioni del traffico, l’aggiunta o la rimozione di varianti, l’attivazione, la sospensione e la disattivazione di attività. Per le operazioni di scrittura è richiesto il ruolo editor o superiore; per l&#39;attivazione e la disattivazione è richiesto il ruolo Approvatore.
+Sì. Il server MCP supporta le operazioni di scrittura, inclusa la creazione di attività A/B e Targeting esperienza, l’aggiornamento delle configurazioni delle attività, la gestione delle suddivisioni del traffico, l’aggiunta o la rimozione di varianti e l’attivazione, la sospensione e la disattivazione di attività. Le operazioni di scrittura richiedono il ruolo Editor o superiore e l&#39;attivazione e la disattivazione richiedono il ruolo Approvatore.
 +++
 
-+++È necessario l&#39;accesso per sviluppatori per utilizzare il server MCP?
++++Per utilizzare il server MCP è necessario l&#39;accesso per sviluppatori?
 
-No. Il server MCP è progettato sia per utenti tecnici che di marketing. Gli addetti al marketing possono interagire con esso utilizzando prompt in linguaggio naturale in qualsiasi client MCP supportato, mentre gli sviluppatori possono utilizzarlo in strumenti come Claude Code o Cursor.
+No. Il server MCP è progettato per utenti tecnici e di marketing. Gli addetti al marketing interagiscono con esso attraverso prompt in linguaggio naturale in qualsiasi client MCP supportato e gli sviluppatori possono utilizzarlo in strumenti come Claude Code o Cursor.
 +++
 
-+++I dati di [!DNL Adobe Target] vengono inviati al provider client MCP?
++++I dati [!DNL Adobe Target] vengono inviati al provider client MCP?
 
-Quando si invia una richiesta, il client MCP può inviare il contesto rilevante (inclusi i dati [!DNL Adobe Target] restituiti dal server MCP) al proprio modello per l&#39;elaborazione. Rivedi le politiche sulla privacy e la gestione dei dati del provider client MCP prima di connetterti ai dati di produzione. La gestione dei dati di Adobe è disciplinata dalle [Informativa sulla privacy di Adobe](https://www.adobe.com/it/privacy.html) e dalle [Condizioni sulla protezione dei dati](https://www.adobe.com/go/dpt-ww).
+Quando viene inviato un prompt, il client MCP può inviare il contesto rilevante, inclusi i dati [!DNL Adobe Target] restituiti dal server MCP, al proprio modello per l&#39;elaborazione. Rivedi le politiche sulla privacy e la gestione dei dati del provider client MCP prima di connetterti ai dati di produzione. La gestione dei dati di Adobe è disciplinata dalle [Informativa sulla privacy di Adobe](https://www.adobe.com/it/privacy.html) e dalle [Condizioni sulla protezione dei dati](https://www.adobe.com/go/dpt-ww).
 +++
 
 +++Le operazioni di scrittura possono causare modifiche non desiderate alle attività live?
 
-Gli strumenti di scrittura includono annotazioni di sicurezza e gate di conferma in modo che non venga eseguita alcuna azione di modifica dello stato senza esplicita conferma da parte dell’utente. Adobe consiglia di testare le integrazioni in un ambiente sandbox prima di utilizzare gli strumenti di scrittura in produzione e di rivedere attentamente tutte le azioni avviate da MCP prima di confermarle.
+Gli strumenti di scrittura includono annotazioni di sicurezza e gate di conferma, pertanto non viene eseguita alcuna azione di modifica dello stato senza una conferma esplicita da parte dell’utente. Adobe consiglia di testare le integrazioni in un ambiente sandbox prima di utilizzare gli strumenti di scrittura in produzione e di rivedere attentamente tutte le azioni avviate da MCP prima di confermarle.
 +++
 
-+++Di quali autorizzazioni ho bisogno in [!DNL Adobe Target]?
++++Quali autorizzazioni sono necessarie in [!DNL Adobe Target]?
 
-Il ruolo **Osservatore** o superiore consente l&#39;accesso a tutti gli strumenti di sola lettura. Per gli strumenti di scrittura (creazione, aggiornamento) è richiesto il ruolo **Editor** o versione successiva. Il ruolo **Approvatore** è obbligatorio per gli strumenti di modifica dello stato (attivazione, disattivazione). Contattare l&#39;amministratore [!DNL Adobe Target] in caso di dubbi sul livello di accesso corrente.
+Il ruolo **Osservatore** o superiore consente l&#39;accesso a tutti gli strumenti di sola lettura. Per gli strumenti di scrittura (creazione, aggiornamento) è necessario il ruolo **Editor** o versione successiva. Il ruolo **Approvatore** è obbligatorio per gli strumenti di modifica dello stato (attivazione, disattivazione). In caso di dubbi sul livello di accesso corrente, contattare l&#39;amministratore [!DNL Adobe Target].
 +++
 
-+++Posso utilizzare il server MCP per più organizzazioni o proprietà di Target?
++++Il server MCP può funzionare su più organizzazioni o proprietà di Target?
 
-Il server MCP esegue le operazioni nell’organizzazione associata alle credenziali Adobe IMS autenticate. Se hai accesso a più proprietà all&#39;interno di tale organizzazione, puoi eseguire query per proprietà utilizzando lo strumento `list_target_properties` e filtrare di conseguenza le richieste successive.
+Il server MCP limita le operazioni all’organizzazione associata alle credenziali Adobe IMS autenticate. Con l&#39;accesso a diverse proprietà all&#39;interno di tale organizzazione, lo strumento `list_target_properties` le elenca e le seguenti richieste possono essere filtrate per proprietà.
 +++
 
 ## Risorse correlate {#mcp-related}

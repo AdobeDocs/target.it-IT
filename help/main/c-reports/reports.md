@@ -24,7 +24,7 @@ topic_v2:
     internal-label: Personalization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 9e4196027195539cbd7ececa1ebc02f463636c4f
+source-git-commit: b87dcc30a1877e967df00cd358f7964be0956429
 workflow-type: tm+mt
 source-wordcount: '951'
 ht-degree: 24%
@@ -98,6 +98,6 @@ Oltre alle informazioni di reporting generali presenti in questo argomento e nei
 
 Puoi fare in modo che i rapporti non conteggino i visitatori da indirizzi IP specificati. Questa opzione è utile, ad esempio, per bloccare i dati di reporting provenienti dai visitatori interni.
 
-[Contattare l&#39;assistenza clienti](/help/main/cmp-resources-and-contact-information.md#reference_ACA3391A00EF467B87930A450050077C) per configurare i filtri IP. Questo filtro non è applicabile quando si utilizza [Analytics for Target](/help/main/c-integrating-target-with-mac/a4t/a4t.md#concept_7540C8C04259434AB6EE33B09F47A1DE) (A4T) come origine per la generazione di rapporti.
+[Contattare l&#39;assistenza clienti](/help/main/cmp-resources-and-contact-information.md#reference_ACA3391A00EF467B87930A450050077C) per configurare i filtri IP. Questo filtro non è applicabile quando si utilizza [Analytics for Target](/help/main/c-integrating-target-with-mac/a4t/a4t.md#get-started-a4t) (A4T) come origine per la generazione di rapporti.
 
 {{$include /help/_includes/do-not-localize/c-reports/ai-augmented-reports.md}}

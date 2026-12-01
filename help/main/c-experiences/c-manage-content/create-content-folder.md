@@ -19,7 +19,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
+source-git-commit: c5ad6ba3da0333592c2fe703780c543ba01aaf84
 workflow-type: tm+mt
 source-wordcount: '321'
 ht-degree: 4%
@@ -43,7 +43,7 @@ Le cartelle delle offerte codice organizzano le offerte codice della scheda [!UI
 1. Fai clic su **[!UICONTROL Offerte]** > **[!UICONTROL Offerte codice]**.
 1. Fare clic su **[!UICONTROL Crea cartella]**.
 
-![Pagina Offerte](assets/offers-1.png)
+   ![Pagina Offerte](assets/offers-1.png)
 
 1. Immettere un nome che descriva la cartella.
 1. (Condizionale) Quando l&#39;account è [Target Premium](/help/main/c-intro/intro.md#premium) e utilizza [aree di lavoro](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md#section_B82EB409B67C4D9D9D20CE30E48DB1DC), selezionare l&#39;area di lavoro della cartella.

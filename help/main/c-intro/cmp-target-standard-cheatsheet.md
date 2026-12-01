@@ -47,7 +47,7 @@ topic_v2:
     internal-label: Insights
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 9cae5f17730b26a3c4f080bb63bbd4a25e4624e0
+source-git-commit: b87dcc30a1877e967df00cd358f7964be0956429
 workflow-type: tm+mt
 source-wordcount: '2918'
 ht-degree: 47%
@@ -217,7 +217,7 @@ Utilizza la nostra [potente funzione di modalità di controllo qualità](/help/m
 **Come posso utilizzare il potere decisionale di [!DNL Target] per ricevere un&#39;esperienza/offerta che può essere utilizzata nelle applicazioni a pagina singola (SPA) o nelle integrazioni lato server?**
 
 +++Vedi i dettagli
-Sfrutta l’efficacia delle [attività basate su moduli](/help/main/c-experiences/form-experience-composer.md#form-experience-composer) con [offerte JSON](/help/main/c-experiences/c-manage-content/create-json-offer.md#concept_63C7BEE1F0DB4A7596D997219B7C136D) per raggiungere l’obiettivo.
+Sfrutta l’efficacia delle [attività basate su moduli](/help/main/c-experiences/form-experience-composer.md#form-experience-composer) con [offerte JSON](/help/main/c-experiences/c-manage-content/create-json-offer.md#create-json-offers) per raggiungere l’obiettivo.
 
 +++
 
@@ -275,7 +275,7 @@ Utilizza i controlli di allocazione della percentuale disponibili nel [passaggio
 +++ Vedi i dettagli
 Dai un&#39;occhiata alle seguenti funzioni del prodotto:
 
-* [Analytics for Target (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md#concept_7540C8C04259434AB6EE33B09F47A1DE)
+* [Analytics for Target (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md#get-started-a4t)
 * [Attributi del cliente](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/customer-attributes.html?lang=it)
 * [Tipi di pubblico](/help/main/c-integrating-target-with-mac/mmp.md)
 
@@ -390,7 +390,7 @@ Utilizza il nostro [debugger](/help/main/c-activities/c-troubleshooting-activiti
 
 
 +++Vedi i dettagli
-È disponibile [la funzione URL di reindirizzamento](/help/main/c-experiences/c-manage-content/offer-redirect.md#task_33C80CD722564303B687948261484F94) che consente di reindirizzare gli utenti alla pagina scelta (con o senza i parametri di query correnti).
+È disponibile [la funzione URL di reindirizzamento](/help/main/c-experiences/c-manage-content/offer-redirect.md#create-redirect-offers) che consente di reindirizzare gli utenti alla pagina scelta (con o senza i parametri di query correnti).
 
 +++
 
@@ -411,7 +411,7 @@ Utilizza il nostro [debugger](/help/main/c-activities/c-troubleshooting-activiti
 **Posso utilizzare il potere decisionale di [!UICONTROL Target] per ricevere un&#39;esperienza/offerta che può essere utilizzata nelle applicazioni a pagina singola (SPA) o nelle integrazioni lato server?**
 
 +++Vedi i dettagli
-Sfrutta l’efficacia delle [attività basate su moduli](/help/main/c-experiences/form-experience-composer.md#form-experience-composer) con [offerte JSON](/help/main/c-experiences/c-manage-content/create-json-offer.md#concept_63C7BEE1F0DB4A7596D997219B7C136D) per raggiungere l’obiettivo.
+Sfrutta l’efficacia delle [attività basate su moduli](/help/main/c-experiences/form-experience-composer.md#form-experience-composer) con [offerte JSON](/help/main/c-experiences/c-manage-content/create-json-offer.md#create-json-offers) per raggiungere l’obiettivo.
 
 +++
 
@@ -422,7 +422,7 @@ Sfrutta l’efficacia delle [attività basate su moduli](/help/main/c-experience
 +++Vedi i dettagli
 Dai un&#39;occhiata alle seguenti funzioni del prodotto:
 
-* [Analytics for Target (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md#concept_7540C8C04259434AB6EE33B09F47A1DE)
+* [Analytics for Target (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md#get-started-a4t)
 * [Attributi del cliente](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/customer-attributes.html?lang=it)
 * [Tipi di pubblico](/help/main/c-integrating-target-with-mac/mmp.md)
 
@@ -442,7 +442,7 @@ Tieni presente che [!DNL Target] raccoglie i dati in questo ambito dal momento i
 **Non posso definire i tipi di pubblico prima di eseguire l’attività. Trovo restrittivo questo aspetto di reporting per i tipi di pubblico nelle attività di [!DNL Target]. Cosa posso fare per semplificare questo processo?**
 
 +++Vedi i dettagli
-[Analytics for Target (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md#concept_7540C8C04259434AB6EE33B09F47A1DE) è molto comodo a tale scopo. Se hai [!DNL Adobe Analytics], scegli semplicemente l&#39;origine come [!DNL Analytics], eliminando questa restrizione. Ora puoi eseguire analisi su qualsiasi pubblico in qualsiasi momento e non è necessario definire i tipi di pubblico di reporting iniziali.
+[Analytics for Target (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md#get-started-a4t) è molto comodo a tale scopo. Se hai [!DNL Adobe Analytics], scegli semplicemente l&#39;origine come [!DNL Analytics], eliminando questa restrizione. Ora puoi eseguire analisi su qualsiasi pubblico in qualsiasi momento e non è necessario definire i tipi di pubblico di reporting iniziali.
 
 +++
 
@@ -463,7 +463,7 @@ Apporta queste modifiche utilizzando l&#39;ingranaggio delle [impostazioni nella
 **Come devo interpretare i rapporti?**
 
 +++Vedi i dettagli
-Il team [!DNL Target] ha tentato di rendere i rapporti il più intuitivi possibile con funzionalità quali [barre di intervallo di affidabilità, limiti di incremento, significatività/affidabilità e selezioni di più metriche, visualizzazioni di tabelle e grafici, medie correnti e altro ancora](/help/main/c-reports/c-report-settings/report-settings.md#concept_4BB6A7FDAB6F4806A632F9CD989B8BFA) per consentire un&#39;analisi dei rapporti potente, ma facile. Puoi esaminare [!DNL Analytics] se utilizzi [le attività di Analytics for Target (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md#concept_7540C8C04259434AB6EE33B09F47A1DE) per ulteriori analisi sui tipi di pubblico.
+Il team [!DNL Target] ha tentato di rendere i rapporti il più intuitivi possibile con funzionalità quali [barre di intervallo di affidabilità, limiti di incremento, significatività/affidabilità e selezioni di più metriche, visualizzazioni di tabelle e grafici, medie correnti e altro ancora](/help/main/c-reports/c-report-settings/report-settings.md#concept_4BB6A7FDAB6F4806A632F9CD989B8BFA) per consentire un&#39;analisi dei rapporti potente, ma facile. Puoi esaminare [!DNL Analytics] se utilizzi [le attività di Analytics for Target (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md#get-started-a4t) per ulteriori analisi sui tipi di pubblico.
 
 +++
 

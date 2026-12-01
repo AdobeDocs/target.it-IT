@@ -1,7 +1,7 @@
 ---
 solution: Target
 product: target
-title: 'Server MCP Adobe Target: casi d’uso e procedure dettagliate'
+title: Casi d’uso e procedure dettagliate per il server MCP di Adobe Target
 description: Esplora i casi d’uso comuni e le procedure dettagliate per la richiesta di informazioni dettagliate per il server MCP di Adobe Target.
 feature: Integrations
 topic: Experimentation, Personalization, Artificial Intelligence
@@ -23,18 +23,24 @@ level_v2:
     internal-label: Beginner
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: e40476928a33591d0812ff466314bc714cfe131b
+source-git-commit: c5ad6ba3da0333592c2fe703780c543ba01aaf84
 workflow-type: tm+mt
-source-wordcount: '895'
-ht-degree: 0%
+source-wordcount: '925'
+ht-degree: 1%
 ---
-# Server MCP [!DNL Adobe Target]: casi d&#39;uso e procedure dettagliate {#target-mcp-use-cases}
+# Casi d&#39;uso e procedure dettagliate per il server MCP [!DNL Adobe Target] {#target-mcp-use-cases}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri le attività eseguite dal server MCP [!DNL Adobe Target] dai prompt in linguaggio naturale, con i prompt di esempio e gli strumenti utilizzati dall&#39;assistente AI.
+
+>[!ENDSHADEBOX]
 
 >[!AVAILABILITY]
 >
 >Il server MCP [!DNL Adobe Target] è disponibile per tutti i clienti in **Beta pubblico**. Attualmente è supportato in **Claude Web**, **Claude Desktop**, **Claude Code**, **Cursor** e **ChatGPT**.
 
-In questa pagina sono illustrate le operazioni che è possibile eseguire con il server MCP [!DNL Adobe Target] utilizzando prompt in linguaggio naturale, dalle ricerche rapide alle attività di analisi e reporting in più passaggi.
+Il server MCP [!DNL Adobe Target] gestisce le attività espresse come prompt in linguaggio naturale, dalle ricerche rapide all&#39;analisi e al reporting in più passaggi.
 
 >[!IMPORTANT]
 >
@@ -46,7 +52,7 @@ In questa pagina sono illustrate le operazioni che è possibile eseguire con il 
 
 ## Casi d’uso {#mcp-use-cases}
 
-Gli esempi seguenti mostrano come interagire con il server MCP [!DNL Adobe Target] utilizzando il linguaggio naturale:
+I seguenti prompt di esempio descrivono le attività principali del server MCP [!DNL Adobe Target]:
 
 | Obiettivo | Esempio di prompt |
 |---|---|
@@ -57,77 +63,78 @@ Gli esempi seguenti mostrano come interagire con il server MCP [!DNL Adobe Targe
 | **Informazioni sull&#39;attività** | &quot;Ottieni informazioni sul test &#39;Banner per la vendita estiva&#39;: come sono le prestazioni e ci sono anomalie?&quot; |
 | **Gestione dell&#39;audience** | &quot;Elenca tutti i tipi di pubblico destinati agli utenti di dispositivi mobili e mostra a quali attività sono associati.&quot; |
 | **Controllo qualità e anteprima** | &quot;Genera URL di anteprima Controllo di qualità per le 12345 di attività in modo da poter esaminare tutte le varianti prima dell’attivazione.&quot; |
-<!-- | **Recommendations review** | "List all Recommendations criteria configured in this account and summarize the algorithm types in use." | -->
 | **Audit dell&#39;implementazione** | &quot;Quale versione di at.js è configurata e quali token di risposta sono attualmente attivi?&quot; |
-| **Modifica controllo** | &quot;Mostra tutte le modifiche apportate alle 98765 di attività negli ultimi 30 giorni e chi le ha apportate.&quot; |
+| **Modifica controllo** | &quot;Mostra tutte le modifiche apportate alle 98765 attività negli ultimi 30 giorni e chi le ha apportate&quot;. |
 | **Creare un test A/B** | &quot;Crea un test A/B denominato &quot;Test immagine principale homepage&quot; con due esperienze: &quot;Controllo&quot; e &quot;Variante&quot; con targeting per la mbox principale homepage.&quot; |
 | **Crea un&#39;offerta** | &quot;Crea un&#39;offerta HTML denominata &#39;Banner sulla vendita estiva&#39; con un banner promozionale &#39;20% di sconto su tutti gli articoli estivi&#39;.&quot; |
 | **Crea un pubblico** | &quot;Crea un pubblico denominato &quot;Visitatori mobili dalla California&quot; destinato agli utenti di dispositivi mobili in CA.&quot; |
-| **Crea un&#39;attività Targeting esperienza** | &quot;Crea un’attività Targeting esperienze denominata &quot;Geo Personalization&quot; che mostra diversi banner principali ai visitatori provenienti da aree geografiche diverse.&quot; |
-| **Pianifica un&#39;attività** | &quot;Aggiornare il calendario delle 12345 di attività che inizieranno il 1° giugno e termineranno il 30 giugno.&quot; |
-| **Attiva o sospendi** | &quot;Attiva 12345 attività&quot; o &quot;Sospendi il test principale della homepage&quot;. |
-| **Aggiorna la suddivisione del traffico** | &quot;Modificare la suddivisione del traffico per l&#39;attività 12345 al 70% Controllo e al 30% Variante A.&quot; |
-| **Aggiungi una variante** | &quot;Aggiungi una nuova variante denominata &quot;Tema vacanza&quot; all’attività A/B 12345’utilizzo del 67890 di offerta.&quot; |
+| **Creare un&#39;attività XT** | &quot;Crea un’attività Targeting esperienze denominata &quot;Geo Personalization&quot; che mostra diversi banner principali ai visitatori provenienti da aree geografiche diverse.&quot; |
+| **Pianifica un&#39;attività** | &quot;Aggiornare la pianificazione dell&#39;attività 12345 iniziare il 1° giugno e terminare il 30 giugno.&quot; |
+| **Attiva o sospendi** | &quot;Attiva 12345 attività&quot; o &quot;Sospendi il test principale della pagina iniziale&quot;. |
+| **Aggiorna la suddivisione del traffico** | &quot;Modificare la suddivisione del traffico per il 12345 attività impostandola su Controllo 70% e Variante A 30%.&quot; |
+| **Aggiungi una variante** | &quot;Aggiungi una nuova variante denominata &quot;Tema festività&quot; all’attività A/B 12345’utilizzo del 67890 di offerta.&quot; |
+
+<!-- | **Recommendations review** | "List all Recommendations criteria configured in this account and summarize the algorithm types in use." | -->
 
 ## Procedure dettagliate sui casi d’uso {#mcp-use-case-walkthroughs}
 
-Nelle procedure dettagliate seguenti viene illustrato come completare le attività comuni utilizzando prompt in linguaggio naturale con il server MCP [!DNL Adobe Target].
+Ogni procedura dettagliata fornisce un prompt per un’attività comune e lo strumento utilizzato dall’assistente AI per completarla.
 
-+++Creazione di un test A/B
++++Creare un test A/B
 
 **Richiesta:**
 &quot;Crea un test A/B denominato &quot;Homepage Hero Image Test&quot; con due esperienze: &quot;Control&quot; che mostra l’eroe corrente e &quot;Variant&quot; che mostra una nuova immagine protagonista a tema estivo. Eseguire il targeting della mbox della pagina home.&quot;
 
-L&#39;assistente AI utilizza lo strumento `create_ab_activity` per creare l&#39;attività con la configurazione descritta. Lo strumento restituisce il nuovo ID attività e una conferma delle esperienze create.
+L&#39;assistente AI utilizza lo strumento `create_ab_activity` per creare l&#39;attività con la configurazione descritta. Lo strumento restituisce l’ID della nuova attività e una conferma delle esperienze create.
 
 +++
 
-+++Verifica delle prestazioni dell’attività
++++Controllare le prestazioni di un’attività
 
 **Richiesta:**
 &quot;Mostra le metriche delle prestazioni per l&#39;attività &#39;Ottimizzazione del flusso di cassa&#39; negli ultimi 30 giorni.&quot;
 
-L&#39;assistente AI utilizza `get_ab_performance_report` o `get_xt_performance_report` (a seconda del tipo di attività) per recuperare i tassi di conversione, i conteggi dei visitatori e altre metriche per l&#39;intervallo di tempo specificato.
+L&#39;assistente AI utilizza `get_ab_performance_report` o `get_xt_performance_report`, a seconda del tipo di attività, per recuperare i tassi di conversione, i conteggi dei visitatori e altre metriche per l&#39;intervallo di tempo specificato.
 
 +++
 
-+++Gestione delle offerte
++++Gestire le offerte
 
 **Richiesta:**
 &quot;Crea un&#39;offerta HTML denominata &#39;Banner sulla vendita estiva&#39; con un banner promozionale che riporta &#39;Sconto del 20% su tutti gli articoli estivi&#39;.&quot;
 
-L&#39;assistente AI utilizza lo strumento `create_target_offer` per creare l&#39;offerta con il contenuto HTML specificato e restituisce una conferma con il nuovo ID offerta.
+L&#39;assistente AI utilizza lo strumento `create_target_offer` per creare l&#39;offerta con il contenuto HTML specificato e restituisce una conferma con l&#39;ID della nuova offerta.
 
 +++
 
-+++Creazione di un pubblico
++++Creare un pubblico
 
 **Richiesta:**
 &quot;Crea un pubblico denominato &quot;Mobile Visitors from California&quot; (Visitatori mobili dalla California) che esegue il targeting degli utenti su dispositivi mobili situati in California.&quot;
 
-L&#39;assistente AI utilizza lo strumento `create_target_audience` con le regole di targeting appropriate derivate dalla descrizione.
+L&#39;assistente AI utilizza lo strumento `create_target_audience` con regole di targeting derivate dalla descrizione.
 
 +++
 
-+++Generazione di collegamenti di anteprima Controllo di qualità
++++Genera collegamenti di anteprima Controllo di qualità
 
 **Richiesta:**
 &quot;Genera URL di anteprima per 12345 attività in modo da poter testare ogni esperienza.&quot;
 
-L&#39;assistente AI utilizza lo strumento `preview_activity` per generare URL cliccabili che ignorano il targeting del pubblico, consentendo di visualizzare ogni esperienza direttamente nel browser.
+L&#39;assistente AI utilizza lo strumento `preview_activity` per generare URL cliccabili che ignorano il targeting del pubblico, in modo che ogni esperienza possa essere visualizzata direttamente nel browser.
 
 +++
 
-+++Creazione di un’attività Targeting esperienze
++++Creare un’attività Targeting esperienze
 
 **Richiesta:**
 &quot;Crea un’attività Targeting esperienze denominata &quot;Geo Personalization&quot; che mostra diversi banner principali ai visitatori provenienti da aree geografiche diverse.&quot;
 
-L&#39;assistente AI utilizza `create_xt_activity` per creare l&#39;attività con la mappatura dell&#39;esperienza basata sul pubblico in base alle aree che descrivi.
+L&#39;assistente AI utilizza `create_xt_activity` per generare l&#39;attività, con una mappatura dell&#39;esperienza basata sul pubblico che segue le aree descritte.
 
 +++
 
-+++Pianificazione di un’attività
++++Pianificare un’attività
 
 **Richiesta:**
 &quot;Aggiornare la pianificazione delle 12345 di attività che inizieranno il 1° maggio e termineranno il 31 maggio.&quot;

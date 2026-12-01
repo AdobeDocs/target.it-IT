@@ -23,18 +23,24 @@ level_v2:
     internal-label: Intermediate
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: e40476928a33591d0812ff466314bc714cfe131b
+source-git-commit: c5ad6ba3da0333592c2fe703780c543ba01aaf84
 workflow-type: tm+mt
-source-wordcount: '3804'
+source-wordcount: '3829'
 ht-degree: 14%
 ---
 # Riferimento per gli strumenti del server MCP [!DNL Adobe Target] {#target-mcp-tools-reference}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri gli strumenti esposti dal server MCP [!DNL Adobe Target], con i parametri, il valore restituito e un prompt di esempio per ogni strumento.
+
+>[!ENDSHADEBOX]
 
 >[!AVAILABILITY]
 >
 >Il server MCP [!DNL Adobe Target] è disponibile per tutti i clienti in **Beta pubblico**. Attualmente è supportato in **Claude Web**, **Claude Desktop**, **Claude Code**, **Cursor** e **ChatGPT**.
 
-Questa pagina è un riferimento completo per tutti gli strumenti esposti dal server MCP [!DNL Adobe Target]. Per ogni strumento troverai una descrizione, i dettagli dei parametri, il valore restituito e un esempio di prompt in linguaggio naturale. Per le istruzioni di installazione e i casi di utilizzo, vedere [Introduzione](target-mcp-get-started.md) e [Casi di utilizzo e procedure dettagliate](target-mcp-use-cases.md).
+Questo riferimento descrive tutti gli strumenti esposti dal server MCP [!DNL Adobe Target]. Ogni strumento ha una descrizione, i relativi parametri, il valore restituito e un esempio di prompt in linguaggio naturale. Per le istruzioni di installazione e i casi di utilizzo, vedere [Introduzione](target-mcp-get-started.md) e [Casi di utilizzo e procedure dettagliate](target-mcp-use-cases.md).
 
 >[!IMPORTANT]
 >
@@ -46,10 +52,10 @@ Questa pagina è un riferimento completo per tutti gli strumenti esposti dal ser
 
 ## Prerequisiti {#tools-prerequisites}
 
-Il tuo ruolo [!DNL Adobe Target] determina quali strumenti sono disponibili:
+Il ruolo [!DNL Adobe Target] dell&#39;utente determina gli strumenti disponibili:
 
 * **Ruolo osservatore** o superiore: accesso a tutti gli strumenti di sola lettura
-* Ruolo **Editor** o superiore: accesso a strumenti di lettura e strumenti di scrittura (creazione, aggiornamento)
+* Ruolo **Editor** o superiore: accesso agli strumenti di lettura e scrittura (creazione, aggiornamento)
 * Ruolo **Approvatore**: accesso a tutti gli strumenti, inclusi attivazione e disattivazione
 
 Per istruzioni complete sull&#39;installazione, vedere [Introduzione](target-mcp-get-started.md).
@@ -183,7 +189,7 @@ Crea un’attività Targeting esperienza che fornisce esperienze diverse a tipi 
 
 Aggiorna un test A/B, un targeting delle esperienze o un’attività Automated Personalization esistente.
 
-Utilizza un pattern di lettura-modifica-scrittura: recupera lo stato corrente, unisce le modifiche, convalida e invia l’aggiornamento. Supporta le attività Test A/B, Targeting esperienza e Automated Personalization; le attività Allocazione automatica, Test multivariato e Consigli sono di sola lettura. I parametri strutturati `goal`, `audience_ids` e `additional_metrics` sono supportati solo per test A/B e Targeting esperienza; le attività di Automated Personalization accettano semplici aggiornamenti di unione campi.
+Utilizza un pattern di lettura-modifica-scrittura: recupera lo stato corrente, unisce le modifiche richieste, convalida e invia l’aggiornamento. Supporta le attività Test A/B, Targeting esperienza e Automated Personalization; le attività Allocazione automatica, Test multivariato e Consigli sono di sola lettura. I parametri strutturati `goal`, `audience_ids` e `additional_metrics` sono supportati solo per test A/B e Targeting esperienza; le attività di Automated Personalization accettano semplici aggiornamenti di unione campi.
 
 | Parametro | Tipo | Obbligatorio | Descrizione |
 |---|---|---|---|
@@ -365,7 +371,7 @@ Rimuove l’esperienza, ripulisce le opzioni orfane e riequilibra il traffico in
 
 **Strumento:** `list_target_offers`
 
-Elencare tutte le offerte nel tenant [!DNL Target].
+Elenca tutte le offerte nel tenant [!DNL Target].
 
 Recupera un elenco impaginato di offerte di contenuti con filtro opzionale.
 
@@ -514,7 +520,7 @@ Crea un nuovo pubblico con regole di targeting.
 
 **Strumento:** `list_target_mboxes`
 
-Elencare tutte le mbox nel tenant [!DNL Target].
+Elenca tutte le mbox nel tenant [!DNL Target].
 
 | Parametro | Tipo | Obbligatorio | Descrizione |
 |---|---|---|---|
@@ -590,7 +596,7 @@ Recupera i tassi di conversione, l’incremento e i livelli di affidabilità. Su
 | Parametro | Tipo | Obbligatorio | Descrizione |
 |---|---|---|---|
 | `activity_id` | numero intero | Sì | Identificatore univoco dell’attività |
-| `report_interval` | stringa | No | Periodo di tempo per il report (ad esempio `last7days`, `last30days` o un intervallo di date personalizzato) |
+| `report_interval` | stringa | No | Periodo di tempo per il report (ad esempio, `last7days`, `last30days` o un intervallo di date personalizzato) |
 
 **Restituisce:** metriche a livello di esperienza (visitatori, conversioni, tasso di conversione), calcoli di incremento, livelli di affidabilità statistica e metriche dei ricavi (se configurate).
 
@@ -623,7 +629,7 @@ Supporta le attività Test A/B, Targeting esperienza, Automated Personalization,
 
 Cerca un’attività per nome e ottieni il relativo rapporto sulle prestazioni.
 
-Utile quando conosci il nome dell’attività ma non il relativo ID.
+Utile quando il nome dell’attività è noto ma non il relativo ID.
 
 | Parametro | Tipo | Obbligatorio | Descrizione |
 |---|---|---|---|
@@ -647,7 +653,7 @@ Convalida la configurazione A4T per l&#39;attività, quindi esegue query GraphQL
 | Parametro | Tipo | Obbligatorio | Descrizione |
 |---|---|---|---|
 | `activity_id` | numero intero | Sì | Identificatore univoco dell&#39;attività [!DNL Target] |
-| `report_interval` | stringa | No | Periodo di tempo per il report (ad esempio `last7days`, `last30days` o un intervallo di date personalizzato) |
+| `report_interval` | stringa | No | Periodo di tempo per il report (ad esempio, `last7days`, `last30days` o un intervallo di date personalizzato) |
 
 **Restituisce:** metriche lato Analytics per l&#39;attività, inclusi conteggi di visitatori, conversioni, ricavi e incremento in base all&#39;esperienza, originati direttamente da [!DNL Adobe Analytics].
 
@@ -789,10 +795,10 @@ I criteri sono regole che determinano gli elementi da consigliare, in base a un 
 | `name` | stringa | Sì (crea) | Nome univoco del criterio |
 | `criteriaTitle` | stringa | No | Visualizza titolo utilizzato nella progettazione tramite `$criteria.title` |
 | `description` | stringa | No | Descrizione dei criteri |
-| `key` | stringa | Sì (crea/aggiorna, la maggior parte dei tipi) | Chiave consiglio (ad esempio `CURRENT`, `LAST_VIEWED`, `LAST_PURCHASED`, `MOST_VIEWED`, `PROFILE_ATTRIBUTE`) |
-| `type` | stringa | Sì (crea/aggiorna, la maggior parte dei tipi) | Logica consigli (esempio: `VIEWED_BOUGHT`, `BOUGHT_CF`, `VIEWED_CF`, `SITE_AFFINITY`, `SIMILARITY`) |
+| `key` | stringa | Sì (crea/aggiorna, la maggior parte dei tipi) | Chiave consiglio (ad esempio, `CURRENT`, `LAST_VIEWED`, `LAST_PURCHASED`, `MOST_VIEWED`, `PROFILE_ATTRIBUTE`) |
+| `type` | stringa | Sì (crea/aggiorna, la maggior parte dei tipi) | Logica consigli (ad esempio, `VIEWED_BOUGHT`, `BOUGHT_CF`, `VIEWED_CF`, `SITE_AFFINITY`, `SIMILARITY`) |
 | `configuration` | oggetto | Sì (crea/aggiorna) | Regole di inclusione, ponderazione degli attributi, filtro prezzi e altre impostazioni specifiche per la famiglia |
-| `daysCount` | stringa | Varia | Intervallo di tempo storico considerato (ad esempio da `ONE_DAY` a `TWO_MONTHS`) |
+| `daysCount` | stringa | Varia | Intervallo di tempo storico considerato (ad esempio, da `ONE_DAY` a `TWO_MONTHS`) |
 
 `list_target_criteria` e `get_target_criteria` restituiscono metadati minimi di criteri per più famiglie (`id`, `name`, `criteriaTitle`, `criteriaGroup`). Utilizza `list_target_criteria_by_type` / `get_target_criteria_by_type` (o `create_target_criteria` / `update_target_criteria`) con un `criteria_type` per lavorare con la configurazione completa specifica per il tipo. I requisiti dei campi sono diversi a seconda della famiglia. Per informazioni sullo schema completo per tipo, vedere [!DNL Adobe] [Riferimento API per i consigli](https://developer.adobe.com/target/administer/recommendations-api/){target="_blank"}.
 
@@ -895,7 +901,7 @@ Strumenti di sola lettura per l’ispezione del catalogo di prodotti/contenuti C
 
 | Parametro | Tipo | Obbligatorio | Descrizione |
 |---|---|---|---|
-| `catalog_entity_id` | stringa | Sì (get) | ID dell’entità catalogo (ad esempio SKU) |
+| `catalog_entity_id` | stringa | Sì (get) | ID dell’entità catalogo (ad esempio, SKU) |
 | `environment_id` | stringa | No | Ambiente in cui cercare l’entità |
 | `query` | oggetto | Sì (ricerca) | Un blocco `meta` (richiede `environmentId`, facoltativo `displayFields`) più un blocco `query` (`simple` o `compound`); le query semplici utilizzano `queryFields`, un `operator` (`eq`, `lt`, `gt`, `le`, `ge`, `contains`) e un `matchValue` |
 
@@ -925,7 +931,7 @@ Strumenti di sola lettura per l’ispezione del catalogo di prodotti/contenuti C
 
 ## Risorse correlate {#tools-related}
 
-* [Utilizzo dei client MCP](target-mcp.md)
+* [Panoramica](target-mcp.md)
 * [Riferimento API amministratore [!DNL Adobe Target]](https://developers.adobe.com/target/administer/admin-api/){target="_blank"}
 
 {{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-mcp-target-mcp-tools-reference.md}}

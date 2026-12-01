@@ -19,9 +19,9 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
+source-git-commit: c5ad6ba3da0333592c2fe703780c543ba01aaf84
 workflow-type: tm+mt
-source-wordcount: '257'
+source-wordcount: '266'
 ht-degree: 0%
 ---
 # Caricare o eliminare le offerte di immagini {#upload-image-offers}
@@ -43,7 +43,7 @@ Il caricamento di un’immagine la aggiunge alla libreria come offerta di immagi
 1. Individua l&#39;immagine da aggiungere, selezionala e fai clic su **[!UICONTROL Apri]**.
 1. Se necessario, modificare il nome del file dell&#39;immagine, quindi fare clic su **[!UICONTROL Carica]**.
 
-## Eliminare offerte o cartelle di immagini
+## Eliminare offerte o cartelle di immagini {#delete-image-offers}
 
 L’eliminazione rimuove un’offerta di immagine o una cartella dalla libreria. Per eliminare un’offerta di immagine o una cartella:
 
@@ -54,5 +54,7 @@ L’eliminazione rimuove un’offerta di immagine o una cartella dalla libreria.
    * Nella [!UICONTROL Visualizzazione elenco], fare clic sulla miniatura sul lato sinistro dell&#39;elenco.
 
 1. Fai clic sull&#39;icona **[!UICONTROL Elimina]** ( ![Elimina icona](/help/main/assets/icons/DeleteOutline.svg) ).
+
+Prima di eliminare una cartella, vedere [Considerazioni durante l&#39;eliminazione degli elementi](/help/main/c-experiences/c-manage-content/assets-working.md#delete).
 
 {{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-manage-content-assets-upload.md}}
