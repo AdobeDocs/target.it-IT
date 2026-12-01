@@ -3,6 +3,8 @@ keywords: esperienza;compositore esperienza visivo;compositore esperienza avanza
 description: 'Ulteriori informazioni su Compositori esperienza Adobe: Compositore esperienza visivo, Compositore esperienza basato su moduli e Compositore esperienza visivo a pagina singola.'
 title: Quali Compositori Esperienza Offre [!DNL Target]?
 feature: Experiences and Offers
+role: User
+level: Beginner
 exl-id: 83daca9f-c154-487e-83cd-e458d50cece2
 TQID: 'https://experienceleague.adobe.com/M6qSdXMgnhZjKOwvH6dMI35uetwpnt7oa9GmlrMkMjw'
 product_v2:
@@ -23,7 +25,7 @@ topic_v2:
     internal-label: Troubleshooting
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 5eb9c52c66c309a3db66cf01e01f6a3f09dc2ac5
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '396'
 ht-degree: 28%
@@ -49,3 +51,5 @@ Un’attività contiene in genere più di un’esperienza. Ad esempio, potresti 
 | [Compositore esperienza visivo (VEC)](/help/main/c-experiences/c-visual-experience-composer/visual-experience-composer.md) | Il Compositore esperienza visivo è una delle funzionalità principali di [!DNL Adobe Target]. Si tratta di un editor che consente agli addetti al marketing e ai designer di creare e modificare i contenuti mediante un’interfaccia visiva. Molte scelte di progettazione possono essere effettuate senza la modifica diretta del codice. È inoltre possibile modificare HTML e JavaScript utilizzando le opzioni di modifica disponibili nel compositore. |
 | [Compositore esperienza basato su moduli](/help/main/c-experiences/form-experience-composer.md) | Il compositore esperienza basato su moduli permette di creare esperienze in modo non visivo. Consente di consegnare [!DNL Target Standard] test A/B, Targeting esperienza, Automated Personalization e [!DNL Recommendations] attività tramite e-mail, chioschi e altre risorse che non funzionano con il Compositore esperienza visivo. |
 | [Compositore esperienza visivo per applicazione a pagina singola](/help/main/c-experiences/spa-visual-experience-composer.md) | Il Compositore esperienza visivo per le applicazioni a pagina singola consente agli addetti al marketing di creare test e di personalizzare contenuti nelle applicazioni a pagina singola in modo indipendente, senza dover dipendere sempre dagli sviluppatori. Può essere utilizzato per creare attività di Test A/B e Targeting delle esperienze (XT) sui framework più diffusi, come React e Angular. |
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-experiences.md}}

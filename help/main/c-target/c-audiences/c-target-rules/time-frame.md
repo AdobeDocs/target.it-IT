@@ -3,6 +3,8 @@ keywords: arco temporale;data di inizio;data di fine;date di inizio/fine;pianifi
 description: Scopri come utilizzare le date e le ore di inizio e fine per eseguire il targeting degli utenti che visitano il sito durante un intervallo di tempo specifico.
 title: Posso indirizzare l’attività a visitatori che visitano il mio sito in momenti specifici?
 feature: Audiences
+role: User
+level: Beginner, Intermediate
 exl-id: 814d545d-baee-4f8b-a2ed-ed68fceaeb7f
 TQID: https://experienceleague.adobe.com/EilEXJtLuzmytW8OmhGbhOTfsVxx4WuTKfT6zgmFYdc
 product_v2:
@@ -14,13 +16,11 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 51d3993ca3daaae824b9c598529ff4038fdcdb77
+source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
 workflow-type: tm+mt
-source-wordcount: 454
-ht-degree: 24%
-
+source-wordcount: '456'
+ht-degree: 26%
 ---
-
 # [!UICONTROL Arco temporale]
 
 Puoi aggiungere date e ore di inizio e fine in [!DNL Adobe Target] per eseguire il targeting degli utenti che visitano il tuo sito durante un intervallo di tempo specifico. Puoi anche impostare le opzioni Ripartizione settimanale e giornaliera per creare pattern ricorrenti per il targeting del pubblico.
@@ -57,7 +57,7 @@ Ad esempio, utilizzando la [funzione tipi di pubblico combinati ad hoc](/help/ma
 
    >[!NOTE]
    >
-   >Il fuso orario per [!UICONTROL Ripartizione settimanale e giornaliera] viene visualizzato come GMT +/- NN:NN, dove NN:NN è lo scostamento da GMT e riflette il fuso orario a livello di account anziché quello del visitatore. Ad esempio, il fuso orario della California per l&#39;ora legale del Pacifico verrà visualizzato come GMT -07:00.
+   >Il fuso orario per [!UICONTROL Ripartizione settimanale e giornaliera] viene visualizzato come GMT +/- NN:NN, dove NN:NN è lo scostamento da GMT e riflette il fuso orario a livello di account anziché quello del visitatore. Ad esempio, il fuso orario della California per ora legale del Pacifico verrà visualizzato come GMT -07:00.
 
 1. (Facoltativo) Imposta regole aggiuntive per il pubblico.
 
@@ -73,3 +73,5 @@ Questo video contiene informazioni sull&#39;utilizzo delle categorie di pubblico
 * Definizione delle categorie di pubblico
 
 >[!VIDEO](https://video.tv.adobe.com/v/3507776?captions=ita)
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-c-target-rules-time-frame.md}}

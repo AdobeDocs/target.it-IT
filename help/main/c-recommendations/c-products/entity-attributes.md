@@ -4,6 +4,8 @@ description: Scopri come utilizzare gli attributi di entità per trasmettere inf
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=it#premium newtab=true" tooltip="Scopri cosa è incluso in Target Premium."
 title: Come si utilizzano gli attributi di entità?
 feature: Recommendations
+role: Developer
+level: Intermediate, Experienced
 exl-id: 4ed5fad3-b8b6-4675-a741-9f85cf73fcf1
 TQID: 'https://experienceleague.adobe.com/GXQOxQxTV0vTYsWy9Ky9wPNEqoRSAhIA5zlBd4Cr4Ec'
 product_v2:
@@ -26,7 +28,7 @@ topic_v2:
     internal-label: Customer experience
   - id: c4147b6e-073b-4d3c-9ab1-d60f2f4434ef
     internal-label: Behavioral data
-source-git-commit: 5ed511322cc9f04c349471f8ad84a17526d4925f
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '1173'
 ht-degree: 30%
@@ -182,3 +184,5 @@ Negli esempi seguenti, la prima chiamata mbox aggiorna i dati di catalogo e comp
 mboxCreate('myMbox', 'profile.geo.city = new york', 'profile.geo.state = new york', 'entity.id = 123', 'entity.inventory = 4' )
 mboxCreate('myMbox', 'profile.geo.city = new york', 'profile.geo.state = new york', 'entity.id = 123', 'entity.inventory = 4', 'entity.event.detailsOnly=true' )
 ```
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-products-entity-attributes.md}}

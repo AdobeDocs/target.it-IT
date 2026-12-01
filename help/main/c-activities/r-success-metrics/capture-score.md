@@ -3,6 +3,8 @@ keywords: punteggio di acquisizione;punteggio
 description: Scopri la metrica di coinvolgimento Punteggio di acquisizione in Adobe [!DNL Target] che calcola un punteggio aggregato in base al valore assegnato alle pagine visitate sul sito.
 title: Cos’è la metrica Punteggio di acquisizione?
 feature: Success Metrics
+role: User, Developer
+level: Intermediate, Experienced
 exl-id: 3446cdef-7ee0-40dd-bf17-27def56668d4
 TQID: 'https://experienceleague.adobe.com/iqCPEY9x7Lg9TlAhxn8e-B1XOnUfNgUWFdOf8Bw2F3w'
 product_v2:
@@ -17,7 +19,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 8c6f23b495228ab930e6649aa2f9e6dae506cae2
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '834'
 ht-degree: 13%
@@ -75,3 +77,5 @@ La best practice prevede l&#39;assegnazione di valori nella richiesta [!DNL Targ
 È possibile combinare i due metodi, ma questo potrebbe causare un punteggio più alto del previsto. Ad esempio, si assegna un valore di 10 a ciascuna delle tre richieste [!DNL Target] e nessun punteggio a una quarta richiesta, quindi si passa il parametro URL `?mboxPageValue=5`. Il punteggio di pagina è 50: 30 per le tre richieste con valori assegnati, più 20 per il parametro URL (5 per ciascuna delle quattro richieste sulla pagina).
 
 Inoltre puoi passare in valori negativi su alcune pagine che costano o non è opportuno che un visitatore le veda. Anche i valori negativi influiscono sul punteggio complessivo. Questa tecnica può essere utilizzata in una pagina che i visitatori raggiungono da un annuncio pubblicitario, in modo da sapere quanto è stato il CPC. Può essere utilizzato anche su una pagina di supporto o di contatto, in cui i visitatori possono chiamare o richiedere assistenza.
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-r-success-metrics-capture-score.md}}

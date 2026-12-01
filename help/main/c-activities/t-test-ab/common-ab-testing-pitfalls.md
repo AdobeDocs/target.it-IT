@@ -3,6 +3,8 @@ keywords: AB;A/B;AB...n;errori;insidie;errore;insidia;significatività;vincitore
 description: Scopri come evitare le insidie e gli errori più comuni commessi dalle aziende durante l'esecuzione di test A/B in [!DNL Adobe Target] e altre soluzioni di test.
 title: Come posso evitare gli errori comuni relativi ai test A/B?
 feature: A/B Tests
+role: User
+level: Intermediate, Experienced
 exl-id: db085819-1a85-4936-bdc9-7501cf9b26ce
 TQID: 'https://experienceleague.adobe.com/w5ICZthuuhm1Czd2-xKv6Ud4CZR9rhSKNPCBgchB-QQ'
 product_v2:
@@ -21,7 +23,7 @@ topic_v2:
     internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 7eede3484d524e87127de9147aa786484fc87c7d
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '4341'
 ht-degree: 75%
@@ -222,3 +224,5 @@ I passaggi riportati di seguito consentono di evitare queste insidie e concentra
 * Calcola la dimensione del campione (numero di visitatori) prima dell&#39;avvio del test.
 * Attendi il raggiungimento della dimensione del campione calcolato prima di interrompere il test.
 * Regola il livello di affidabilità quando effettui la segmentazione post-test o la valutazione di più alternative, ad esempio utilizzando la correzione Bonferroni.
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-test-ab-common-ab-testing-pitfalls.md}}

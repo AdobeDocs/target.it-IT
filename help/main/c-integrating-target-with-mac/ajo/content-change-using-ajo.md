@@ -2,8 +2,10 @@
 keywords: ottimizzazione;personalizzazione;adobe percorsi optimizer;ajo;casi d'uso;scenari;cambiamento di contenuto/test ab;attributo profilo;cambiare immagine;scambiare immagine
 description: Sblocca i segreti per le modifiche effettive al contenuto dei test A/B in Adobe Journey Optimizer
 title: Modifiche al contenuto tramite test A/B in [!DNL Adobe Journey Optimizer]
-badgeBeta: label="Beta" type="Informative" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=it#beta newtab=true" tooltip="Cosa sono le funzioni beta in [!DNL Adobe Target]."
+badgeBeta: label="Beta" type="Informative" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=it#beta newtab=true" tooltip="Quali sono le funzionalità di Beta in [!DNL Adobe Target]."
 feature: Integrations
+role: User
+level: Intermediate
 hide: true
 hidefromtoc: true
 exl-id: e5aed7cd-7701-4133-ac7c-98e528c8a763
@@ -27,13 +29,11 @@ topic_v2:
     internal-label: Personalization
   - id: fc314d1d-7cb9-4a38-8dbd-8f9b6478f40d
     internal-label: Content strategy
-source-git-commit: 16fb7a1902ea76cab56a93fa141a32a3c6bc4467
+source-git-commit: 0a5bc47bcf8c00d3652a321e2b5d5f71cefb7a68
 workflow-type: tm+mt
-source-wordcount: 954
+source-wordcount: '964'
 ht-degree: 1%
-
 ---
-
 # Modifiche al contenuto tramite test A/B in [!DNL Adobe Journey Optimizer]
 
 Questo caso d&#39;uso consente di sbloccare i segreti per testare le modifiche effettive al contenuto A/B in [!DNL Adobe Journey Optimizer].
@@ -146,4 +146,6 @@ Per ulteriori informazioni, vedere [Introduzione alla nuova interfaccia di repor
 >[!MORELIKETHIS]
 >
 >[Utilizzare la finestra di progettazione Web](https://experienceleague.adobe.com/it/docs/journey-optimizer/using/channels/web/author-web-pages/web-visual-editor){target=_blank} nella *documentazione di Journey Optimizer*
->[Creare una campagna](https://experienceleague.adobe.com/it/docs/journey-optimizer-learn/tutorials/create-campaigns/create-a-campaign){target=_blank} in *Tutorial su Journey Optimizer*
+>[Crea una campagna](https://experienceleague.adobe.com/it/docs/journey-optimizer-learn/tutorials/create-campaigns/create-a-campaign){target=_blank} in *Esercitazioni Journey Optimizer*
+
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-ajo-content-change-using-ajo.md}}

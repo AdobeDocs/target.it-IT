@@ -1,8 +1,10 @@
 ---
 keywords: Real-time Customer Data Platform;rtcdp;personalizzazione;tipi di pubblico aep;tipi di pubblico di adobe experience platform;attributi del profilo
-description: Scopri come utilizzare l’integrazione  [!DNL Target]/[!DNL Real-Time Customer Data Platform]  (RTCDP) per fornire dati più ricchi sui clienti e una personalizzazione di maggior impatto.
-title: Come posso integrare  [!DNL Target]  con  [!DNL Real-Time Customer Data Platform]?
+description: Scopri come utilizzare l'integrazione [!DNL Target]/[!DNL Real-Time Customer Data Platform] (RTCDP) per fornire dati più completi sui clienti e una personalizzazione di maggior impatto.
+title: Come posso integrare [!DNL Target] con [!DNL Real-Time Customer Data Platform]?
 feature: Integrations
+role: User, Admin, Developer
+level: Intermediate
 exl-id: 1c066b62-91a2-4b8c-807a-3cc56fca7778
 TQID: https://experienceleague.adobe.com/0Zw98ulFxHFH-PdV8tmocpOXYCKR2ciKtqFKwD44iiM
 product_v2:
@@ -31,13 +33,11 @@ topic_v2:
     internal-label: Privacy
   - id: fd2e3797-f2ea-4b36-a9af-52acf5e90513
     internal-label: Customer profiles
-source-git-commit: 6d72a6d0a1de27d8cd0286c799e61028d6419761
+source-git-commit: 0a5bc47bcf8c00d3652a321e2b5d5f71cefb7a68
 workflow-type: tm+mt
-source-wordcount: 1239
-ht-degree: 67%
-
+source-wordcount: '1240'
+ht-degree: 65%
 ---
-
 # Integrare con [!DNL Real-Time Customer Data Platform]
 
 Basato su [!DNL Adobe Experience Platform], [!DNL Real-Time Customer Data Platform] (RTCDP) consente alle aziende di riunire dati noti e anonimi provenienti da più origini aziendali. RTCDP consente di creare profili cliente da utilizzare per fornire ai clienti esperienze personalizzate in tempo reale su tutti i canali e i dispositivi.
@@ -182,3 +182,5 @@ Scopri come utilizzare attributi di profilo [!DNL Adobe Real-Time Customer Data 
 ### Blog e video di [!DNL Adobe Target]: Personalizzazione stessa pagina avanzata
 
 [[!DNL Adobe] annuncia Personalization avanzato a stessa pagina con [!DNL Adobe Target] e [!DNL Real-time Customer Data Platform]](https://blog.adobe.com/en/publish/2021/10/05/adobe-announces-same-page-enhanced-personalization-with-adobe-target-real-time-customer-data-platform){target=_blank}
+
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-integrating-with-rtcdp.md}}

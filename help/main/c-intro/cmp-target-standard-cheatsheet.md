@@ -3,6 +3,8 @@ keywords: Target Standard;faq;domande frequenti;guida di riferimento rapido;rife
 description: Esplora un elenco di domande frequenti sull'utilizzo delle funzionalità di [!DNL Target], oltre a informazioni e collegamenti per ulteriori informazioni.
 title: Dove posso trovare le risposte alle mie domande su ottimizzazione e personalizzazione?
 feature: Overview
+role: User
+level: Beginner, Intermediate
 exl-id: 75e29d2a-78e7-40aa-b134-36a7cc8b3ed8
 TQID: 'https://experienceleague.adobe.com/ZLjNWdMjyDhOM4i7SzNGKZ5izqeusWmDLLNWG1HBaFg'
 product_v2:
@@ -45,7 +47,7 @@ topic_v2:
     internal-label: Insights
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 9cae5f17730b26a3c4f080bb63bbd4a25e4624e0
 workflow-type: tm+mt
 source-wordcount: '2918'
 ht-degree: 47%
@@ -215,7 +217,7 @@ Utilizza la nostra [potente funzione di modalità di controllo qualità](/help/m
 **Come posso utilizzare il potere decisionale di [!DNL Target] per ricevere un&#39;esperienza/offerta che può essere utilizzata nelle applicazioni a pagina singola (SPA) o nelle integrazioni lato server?**
 
 +++Vedi i dettagli
-Sfrutta l’efficacia delle [attività basate su moduli](/help/main/c-experiences/form-experience-composer.md#task_FAC842A6535045B68B4C1AD3E657E56E) con [offerte JSON](/help/main/c-experiences/c-manage-content/create-json-offer.md#concept_63C7BEE1F0DB4A7596D997219B7C136D) per raggiungere l’obiettivo.
+Sfrutta l’efficacia delle [attività basate su moduli](/help/main/c-experiences/form-experience-composer.md#form-experience-composer) con [offerte JSON](/help/main/c-experiences/c-manage-content/create-json-offer.md#concept_63C7BEE1F0DB4A7596D997219B7C136D) per raggiungere l’obiettivo.
 
 +++
 
@@ -309,7 +311,7 @@ Prova a caricare la pagina con il [Compositore esperienza avanzato](/help/main/c
 +++Vedi i dettagli
 Prova le informazioni sulla [risoluzione dei problemi](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/troubleshoot-composer.md#troubleshoot-composer) descritte nella nostra pagina di aiuto. Contatta il [Supporto Adobe](/help/main/cmp-resources-and-contact-information.md#reference_ACA3391A00EF467B87930A450050077C) se non funziona nessuno di questi metodi.
 
-È anche disponibile un [approccio basato su modulo](/help/main/c-experiences/form-experience-composer.md#task_FAC842A6535045B68B4C1AD3E657E56E) che può essere d’aiuto.
+È anche disponibile un [approccio basato su modulo](/help/main/c-experiences/form-experience-composer.md#form-experience-composer) che può essere d’aiuto.
 
 Leggi inoltre le informazioni su quando e perché il [Compositore esperienza avanzato](/help/main/c-experiences/c-visual-experience-composer/experience-composer-best-practices.md#enable-eec) può essere utile. Potrebbe essere necessario contattare il reparto IT per [inserire nell&#39;elenco Consentiti anche i server proxy di Adobe](/help/main/c-experiences/c-visual-experience-composer/experience-composer-best-practices.md#vec-best-practices).
 
@@ -371,7 +373,7 @@ Utilizza le funzioni [!UICONTROL Componi] e [!UICONTROL Sfoglia] per passare all
 **Sono un ex utente [!DNL Target Classic]. Posso sfruttare le mie mbox per alcuni casi di utilizzo?**
 
 +++Vedi i dettagli
-Utilizza l’[approccio basato su moduli](/help/main/c-experiences/form-experience-composer.md#task_FAC842A6535045B68B4C1AD3E657E56E) per creare attività.
+Utilizza l’[approccio basato su moduli](/help/main/c-experiences/form-experience-composer.md#form-experience-composer) per creare attività.
 
 +++
 
@@ -409,7 +411,7 @@ Utilizza il nostro [debugger](/help/main/c-activities/c-troubleshooting-activiti
 **Posso utilizzare il potere decisionale di [!UICONTROL Target] per ricevere un&#39;esperienza/offerta che può essere utilizzata nelle applicazioni a pagina singola (SPA) o nelle integrazioni lato server?**
 
 +++Vedi i dettagli
-Sfrutta l’efficacia delle [attività basate su moduli](/help/main/c-experiences/form-experience-composer.md#task_FAC842A6535045B68B4C1AD3E657E56E) con [offerte JSON](/help/main/c-experiences/c-manage-content/create-json-offer.md#concept_63C7BEE1F0DB4A7596D997219B7C136D) per raggiungere l’obiettivo.
+Sfrutta l’efficacia delle [attività basate su moduli](/help/main/c-experiences/form-experience-composer.md#form-experience-composer) con [offerte JSON](/help/main/c-experiences/c-manage-content/create-json-offer.md#concept_63C7BEE1F0DB4A7596D997219B7C136D) per raggiungere l’obiettivo.
 
 +++
 
@@ -498,3 +500,5 @@ Siamo spiacenti di sapere che stai avendo dei problemi. Consulta [Risoluzione de
 È disponibile una documentazione completa sulle API. Consulta [Documentazione di API di distribuzione, SDK di NodeJS e API Consigli](https://experienceleague.adobe.com/docs/target-dev/developer/server-side/server-side-overview.html?lang=it){target=_blank}.
 
 +++
+
+{{$include /help/_includes/do-not-localize/c-intro/ai-augmented-cmp-target-standard-cheatsheet.md}}

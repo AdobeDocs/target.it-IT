@@ -3,6 +3,8 @@ keywords: attività;attività;dashboard approfondimenti
 description: Il [!UICONTROL dashboard di Adobe Target] offre una panoramica generale dell'utilizzo di [!DNL Target] da parte dell'organizzazione nel tempo, fornendo una panoramica immediata dell'adozione, del volume di attività e dell'utilizzo della sperimentazione.
 title: Dashboard di Adobe Target Insights
 feature: Activities
+role: User, Leader
+level: Beginner
 exl-id: 042befcd-025b-4592-a6b2-5dc0b952b031
 product_v2:
   - id: e43347a8-f2c5-4aa4-8623-6f13875d7e3a
@@ -10,7 +12,7 @@ product_v2:
 feature_v2:
   - id: 6efa6b7a-8062-5c41-aef4-b4853cc306ae
     internal-label: Activities
-source-git-commit: 7eede3484d524e87127de9147aa786484fc87c7d
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '858'
 ht-degree: 1%
@@ -122,3 +124,4 @@ Utilizza queste metriche per comprendere con quale frequenza viene utilizzato il
 
 Il grafico **[!UICONTROL Attività nel tempo]** traccia il numero di attività create, modificate e pubblicate nell&#39;intervallo di tempo selezionato, in modo da identificare tendenze, picchi o periodi tranquilli nel programma di sperimentazione.
 
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-insights-dashboard.md}}

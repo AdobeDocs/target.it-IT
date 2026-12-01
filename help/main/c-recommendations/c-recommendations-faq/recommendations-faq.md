@@ -4,6 +4,8 @@ description: Visualizza un elenco delle domande e risposte più frequenti sulle 
 title: Dove posso trovare domande e risposte su [!DNL Recommendations]?
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=it#premium newtab=true" tooltip="Scopri cosa è incluso in Target Premium."
 feature: Recommendations
+role: User, Developer
+level: Intermediate
 exl-id: aaa52923-1c2d-44ae-bd89-671329222077
 TQID: 'https://experienceleague.adobe.com/Hz37Dp21q-25Pj6mmbiaGqONY14eImVB9Ebz8VH9hMA'
 product_v2:
@@ -20,7 +22,7 @@ topic_v2:
     internal-label: Customer experience
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '3560'
 ht-degree: 10%
@@ -355,3 +357,5 @@ Di seguito sono riportati i problemi noti relativi alle attività [!UICONTROL Re
 * Le entità scadono correttamente una volta trascorsi 60 giorni senza ricevere aggiornamenti tramite un feed o l’API. Tuttavia, le entità scadute non vengono rimosse dall&#39;indice **[!UICONTROL Ricerca nel catalogo]** dopo la scadenza. Le entità eliminate tramite un feed o l&#39;API non vengono attualmente rimosse dall&#39;indice **[!UICONTROL Ricerca nel catalogo]**. (IRI-857)
 * Le offerte [!DNL Recommendations] nelle attività A/B e Targeting esperienza non presentano un&#39;anteprima visiva della barra delle applicazioni [!DNL Recommendations]. (TGT-33426)
 * Lo stato del feed dei criteri personalizzati visualizzato nell’elenco (scheda) dei criteri viene aggiornato ogni dieci minuti e in rare circostanze potrebbe non essere aggiornato oltre dieci minuti. Lo stato visualizzato nella vista di modifica dei criteri personalizzati viene recuperato in tempo reale ed è sempre aggiornato. (TGT-35896, TGT-36173)
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-recommendations-faq-recommendations-faq.md}}

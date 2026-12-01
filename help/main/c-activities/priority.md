@@ -3,6 +3,8 @@ keywords: impostazioni;priorità
 description: Scopri come [!DNL Adobe Target] determina in modo diverso l'attività (o le attività) da consegnare a una pagina, a seconda dell'interfaccia [!DNL Target] e della funzione di creazione attività in uso.
 title: In che modo [!DNL Target] assegna la priorità ad attività diverse?
 feature: Activities
+role: User
+level: Intermediate, Experienced
 exl-id: c32f1699-e564-40dd-8ff1-7c75a672c6ef
 TQID: 'https://experienceleague.adobe.com/KSkJ1CDkd4hgwnLQ1RKn8l8r2MDIO-6flcHcdN0c0oQ'
 product_v2:
@@ -18,7 +20,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 7eede3484d524e87127de9147aa786484fc87c7d
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '1043'
 ht-degree: 19%
@@ -127,3 +129,5 @@ Questo video include informazioni sulle impostazioni delle attività.
 * Inserire delle note per le attività
 
 >[!VIDEO](https://video.tv.adobe.com/v/3507949?captions=ita)
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-priority.md}}

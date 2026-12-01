@@ -4,6 +4,8 @@ description: Esplora un elenco di domande frequenti e risposte sulle attività d
 title: Come posso trovare le domande frequenti sulle [!UICONTROL attività Automated Personalization]?
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=it#premium newtab=true" tooltip="Scopri cosa è incluso in Target Premium."
 feature: Automated Personalization
+role: User
+level: Intermediate, Experienced
 exl-id: 2bf62cc1-1781-4021-a400-2884e0bae893
 TQID: 'https://experienceleague.adobe.com/cYdFwvkJDlfGYdcxql9iWGwNiTed4Lb2kC7JdN7xgdo'
 product_v2:
@@ -30,7 +32,7 @@ topic_v2:
     internal-label: Personalization
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: 44c6bdd4ab818226e76477782d7e4238b49d5cdc
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '2088'
 ht-degree: 6%
@@ -204,3 +206,5 @@ Questo consiglio si applica alle attività **[!UICONTROL Allocazione automatica]
 **[!UICONTROL Le attività Automated Personalization]** vengono valutate una volta per sessione. Se ci sono sessioni attive idonee per una particolare esperienza e da allora sono state aggiunte nuove offerte, i visitatori visualizzano il nuovo contenuto insieme alle offerte precedentemente mostrate. Questi visitatori in precedenza si qualificavano per tali esperienze, che potranno quindi vedere ancora durante la sessione. Per valutare l&#39;attività a ogni visita di pagina, passa al tipo di attività **[!UICONTROL Targeting esperienza]** (XT).
 
 +++
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-automated-personalization-automated-personalization-faq.md}}

@@ -3,6 +3,8 @@ keywords: report;bloccare indirizzo ip;bloccare visitatore da indirizzo ip;scari
 description: Ottimizza le tue attività acquisendo le funzionalità di reporting di [!DNL Adobe Target] per migliorare il processo decisionale e aumentare il ROI.
 title: Come posso visualizzare i rapporti?
 feature: Reports
+role: User, Admin
+level: Beginner
 exl-id: c5710eb3-0c72-47f8-870d-df50453ecf08
 TQID: 'https://experienceleague.adobe.com/aRp-t-Z-Hfu5O01RqfxnKyHHL2suM2ahkteDQJShGQI'
 product_v2:
@@ -22,7 +24,7 @@ topic_v2:
     internal-label: Personalization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: de439134b0ee5aa795ae255bba852b9b6f10da12
+source-git-commit: 9e4196027195539cbd7ececa1ebc02f463636c4f
 workflow-type: tm+mt
 source-wordcount: '951'
 ht-degree: 24%
@@ -97,3 +99,5 @@ Oltre alle informazioni di reporting generali presenti in questo argomento e nei
 Puoi fare in modo che i rapporti non conteggino i visitatori da indirizzi IP specificati. Questa opzione è utile, ad esempio, per bloccare i dati di reporting provenienti dai visitatori interni.
 
 [Contattare l&#39;assistenza clienti](/help/main/cmp-resources-and-contact-information.md#reference_ACA3391A00EF467B87930A450050077C) per configurare i filtri IP. Questo filtro non è applicabile quando si utilizza [Analytics for Target](/help/main/c-integrating-target-with-mac/a4t/a4t.md#concept_7540C8C04259434AB6EE33B09F47A1DE) (A4T) come origine per la generazione di rapporti.
+
+{{$include /help/_includes/do-not-localize/c-reports/ai-augmented-reports.md}}

@@ -3,6 +3,8 @@ keywords: reindirizza;reindirizza url;invia a pagina diversa
 description: Scopri come utilizzare l'opzione Reindirizza all'URL in Adobe [!DNL Target] quando desideri inviare il visitatore a una pagina diversa anziché mostrare il contenuto nella stessa pagina.
 title: Posso reindirizzare una pagina a un URL diverso?
 feature: Visual Experience Composer (VEC)
+role: User
+level: Intermediate
 exl-id: bd448482-0079-4689-aa24-65ecbb31b8ae
 TQID: 'https://experienceleague.adobe.com/8Bh5z7SRWw3QqKQMHZck01GKVBtMufwLbw9JxLsSACU'
 product_v2:
@@ -21,7 +23,7 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '433'
 ht-degree: 2%
@@ -72,3 +74,5 @@ Le offerte di reindirizzamento presentano le seguenti limitazioni:
 ## Problemi noti
 
 Le attività di reindirizzamento nelle implementazioni di at.js potrebbero generare la ripetizione ciclica dell’URL di anteprima, con l’offerta consegnata ripetutamente. Utilizza invece la modalità [Controllo qualità](/help/main/c-activities/c-activity-qa/activity-qa.md) per visualizzare in anteprima e testare l&#39;attività. Questo problema non influisce sulla consegna effettiva dell’offerta. (TGT-23019)
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-visual-experience-composer-redirect-offer.md}}

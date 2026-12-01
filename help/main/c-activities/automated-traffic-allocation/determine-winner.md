@@ -3,6 +3,8 @@ keywords: allocazione automatica del traffico;targeting;vincitore;garanzia stati
 description: Scopri come interpretare i risultati delle attività A/B di [!UICONTROL Allocazione automatica], concentrandoti su indicatori chiave come incremento e affidabilità.
 title: Come posso interpretare [!UICONTROL i report Allocazione automatica]?
 feature: Auto-Allocate
+role: User
+level: Intermediate, Experienced
 exl-id: 4ed00eee-8939-4958-9be6-b45a8c08afbc
 TQID: 'https://experienceleague.adobe.com/o4mFGMk-M5QUvJ57kYnfjMPvVZL8l6YegJQSJyHjAxc'
 product_v2:
@@ -19,7 +21,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 7eede3484d524e87127de9147aa786484fc87c7d
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '1357'
 ht-degree: 3%
@@ -72,7 +74,7 @@ I test A/B normali calcolano l’affidabilità in base ai valori p, che calcolan
 
 La scheda **[!UICONTROL Rapporti]** di un&#39;attività **[!UICONTROL Allocazione automatica]** mostra le cifre seguenti:
 
-| Figura | Descrizione |
+| Cifra | Descrizione |
 |---|---|
 | **Esperienza di controllo** | La prima esperienza (denominata Esperienza A per impostazione predefinita) è sempre definita come esperienza di &quot;controllo&quot; nella scheda **[!UICONTROL Rapporti]**. Questa esperienza non viene trattata come un vero e proprio controllo statistico nella modellazione utilizzata per determinare le prestazioni delle esperienze, ma viene trattata come un riferimento o una base per alcune figure nel rapporto. |
 | **Incremento** | Il valore di &quot;Incremento&quot; e i limiti del 95% di ogni esperienza vengono sempre calcolati in riferimento all’esperienza di &quot;Controllo&quot; definita. L&#39;esperienza &quot;Controllo&quot; non può avere un incremento relativo a se stessa, pertanto il rapporto mostra un valore &quot;—&quot; vuoto per questa esperienza.<br>A differenza dei test A/B, nei test **[!UICONTROL Allocazione automatica]**, se un&#39;esperienza ha prestazioni peggiori del controllo definito, non viene segnalato un valore di incremento negativo. Viene invece visualizzato &quot;—&quot;. |
@@ -107,3 +109,5 @@ I badge &quot;Ancora nessun vincitore&quot; e &quot;Vincitore&quot; vengono visu
 Per ulteriori informazioni su questa e altre limitazioni e note, consulta [Allocazione automatica](/help/main/c-integrating-target-with-mac/a4t/a4t-at-aa.md#aa) in *Supporto A4T per [!UICONTROL Attività di allocazione automatica] e [!UICONTROL Attività di targeting automatico]*.
 
 +++
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-automated-traffic-allocation-determine-winner.md}}

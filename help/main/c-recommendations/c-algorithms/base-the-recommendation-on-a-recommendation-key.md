@@ -3,6 +3,8 @@ keywords: chiave consigli;logica consigli;categoria corrente;attributo personali
 description: Scopri come utilizzare i consigli in base a chiavi che utilizzano il contesto del comportamento del visitatore per mostrare risultati rilevanti nelle attività [!UICONTROL Consigli].
 title: Come posso basare il [!UICONTROL consiglio] su una [!UICONTROL chiave consiglio]?
 feature: Recommendations
+role: User
+level: Intermediate
 mini-toc-levels: 2
 exl-id: 49764f18-88fb-41be-b2a0-e7ced9de742c
 TQID: 'https://experienceleague.adobe.com/1gI3rMMf9s5ogc4BvBz4fMUqxed1Nqad0XoaR8SlU58'
@@ -26,7 +28,7 @@ topic_v2:
     internal-label: Behavioral data
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: e8a9b6be04169ea3024673babb62085667fe8990
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '3740'
 ht-degree: 11%
@@ -243,3 +245,5 @@ Un altro esempio è dato dal fatto che un retailer online può consigliare eleme
 Una debole affinità tra siti potrebbe fornire i risultati migliori per i clienti con diverse raccolte di prodotti e comportamenti diversi sui siti.
 
 Questa logica può essere utilizzata con le seguenti chiavi di consigli: **[!UICONTROL Articolo corrente]**, **[!UICONTROL Ultimo articolo acquistato]**, **[!UICONTROL Ultimo articolo visualizzato]**, **[!UICONTROL Articolo più visualizzato]**.
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-algorithms-base-the-recommendation-on-a-recommendation-key.md}}

@@ -4,6 +4,7 @@ description: Scopri come il pre-hiding dei contenuti riduce lo sfarfallio nascon
 title: Pre-hiding dei contenuti per esperienze personalizzate
 feature: Administration & Configuration
 role: Admin
+level: Intermediate
 product_v2:
   - id: e43347a8-f2c5-4aa4-8623-6f13875d7e3a
     internal-label: Target
@@ -13,9 +14,9 @@ feature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: a12dea5df94b20aecd8bf30da62646d01b0b07fe
+source-git-commit: 97bd22453250c6025600854059d3d948781c4c63
 workflow-type: tm+mt
-source-wordcount: '591'
+source-wordcount: '594'
 ht-degree: 1%
 ---
 # Pre-hiding dei contenuti per esperienze personalizzate
@@ -32,7 +33,7 @@ Ecco come funziona il pre-hiding del contenuto, dall’impostazione predefinita 
 
 1. [!DNL Target] crea un set di regole dalle attività live di [!UICONTROL Compositore esperienza visivo] e [!UICONTROL Compositore esperienza avanzato]. Il set di regole elenca i selettori e le aree che la consegna può modificare.
 
-   [!UICONTROL Le attività del Compositore basato su moduli] non sono supportate.
+   [!UICONTROL Le attività del Compositore basato su moduli], il codice personalizzato e le esperienze di reindirizzamento non sono supportati.
 
 1. La libreria recupera tale set di regole dalla rete CDN di Adobe e nasconde preventivamente gli elementi corrispondenti solo durante il caricamento del contenuto personalizzato.
 
@@ -85,3 +86,5 @@ Quando crei o modifichi un’attività:
 Dopo il salvataggio e quando le attività vengono pubblicate o disattivate, il set di regole viene aggiornato in modo che il pre-hiding rimanga allineato con ciò che viene effettivamente consegnato, senza modifiche al codice della pagina per ogni lancio.
 
 Sul lato visitatore, la libreria recupera il set di regole dalla rete CDN di Adobe a ogni caricamento di pagina e nasconde preventivamente gli elementi corrispondenti solo quando necessario, fino a quando il contenuto personalizzato non è pronto.
+
+{{$include /help/_includes/do-not-localize/administrating-target/ai-augmented-content-pre-hiding.md}}

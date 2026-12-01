@@ -3,6 +3,8 @@ keywords: dati parziali;dati parziali;A4T;incongruenze;analytics for target;orfa
 description: Scopri come ridurre al minimo gli effetti dei conteggi gonfiati di visite e visitatori quando utilizzi Analytics per [!DNL Target] (A4T). Scopri cosa sono i “dati parziali” e come ridurli.
 title: Come posso ridurre al minimo i conteggi gonfiati di visite e visitatori in A4T?
 feature: Analytics for Target (A4T)
+role: Admin, Developer
+level: Intermediate, Experienced
 exl-id: 308711f7-e630-4f6b-8a6d-a1f36ed7902d
 product_v2:
   - id: e43347a8-f2c5-4aa4-8623-6f13875d7e3a
@@ -10,7 +12,7 @@ product_v2:
 feature_v2:
   - id: 891742a5-242d-5099-966a-ca76c17cd2d2
     internal-label: Analytics for Target (A4T)
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 0a5bc47bcf8c00d3652a321e2b5d5f71cefb7a68
 workflow-type: tm+mt
 source-wordcount: '1366'
 ht-degree: 90%
@@ -101,3 +103,5 @@ Per ridurre al minimo gli hit orfani, è possibile creare una [suite di rapporti
 ## Che cosa significa questo per i rapporti di [!DNL Target]? {#section_AAD354C722BE46D4875507F0FCBA5E36}
 
 Con questo cambiamento, potresti notare una diminuzione dei nuovi visitatori e delle visite ai test live perché [!DNL Adobe] non elabora i dati parziali in entrata. Le conversioni e gli hit di altre metriche [!DNL Analytics] non cambieranno.
+
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-a4t-c-a4t-troubleshooting-minimizing-inflated-visit-and-visitor-counts-a4t.md}}

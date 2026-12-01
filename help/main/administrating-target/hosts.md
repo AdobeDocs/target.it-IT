@@ -4,6 +4,7 @@ description: Scopri come organizzare i siti web e gli ambienti di preproduzione 
 title: Cosa sono gli host e come li utilizzo?
 feature: Administration & Configuration
 role: Admin
+level: Intermediate
 exl-id: 31c661c0-686d-440e-ad58-864fb853b1c4
 TQID: 'https://experienceleague.adobe.com/xgqNVseu3l-0JjsJuUp74zkyYDAs3klz1YllL64vHWo'
 product_v2:
@@ -35,7 +36,7 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 3c19f1871b617d86c6ba2ce7842db3aa6e03edab
 workflow-type: tm+mt
 source-wordcount: '1097'
 ht-degree: 22%
@@ -155,3 +156,5 @@ Un dominio viene visualizzato in questo elenco se viene effettuata una richiesta
 **La mia richiesta [!DNL Target] restituisce /&#42; nessuna visualizzazione - host mbox non autorizzato &#42;/.**
 
 Se viene effettuata una richiesta [!DNL Target] su un host non autorizzato, la richiesta risponde con /&#42; no display - unauthorized mbox host &#42;/.
+
+{{$include /help/_includes/do-not-localize/administrating-target/ai-augmented-hosts.md}}

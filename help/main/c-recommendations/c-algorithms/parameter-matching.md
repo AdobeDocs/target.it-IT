@@ -4,6 +4,8 @@ description: Scopri come filtrare dinamicamente in Adobe [!DNL Target] Recommend
 title: Corrispondenza dei parametri
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=it#premium newtab=true" tooltip="Scopri cosa è incluso in Target Premium."
 feature: Recommendations
+role: User
+level: Intermediate
 exl-id: 9ec161b9-1b37-4475-b508-af676126c817
 TQID: 'https://experienceleague.adobe.com/GTli-O1p4Gm2Fg9J-L0ukQ8dSw2t-da8OatFLP8Ks9g'
 product_v2:
@@ -18,7 +20,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: e8a9b6be04169ea3024673babb62085667fe8990
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '311'
 ht-degree: 8%
@@ -50,3 +52,5 @@ Considera la seguente chiamata di esempio [!DNL Target]:
 Nella pagina visualizzata da un visitatore vengono visualizzati i prodotti per dispositivi mobili.
 
 ![Prodotti per dispositivi mobili](/help/main/c-recommendations/c-algorithms/assets/phones.png)
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-algorithms-parameter-matching.md}}

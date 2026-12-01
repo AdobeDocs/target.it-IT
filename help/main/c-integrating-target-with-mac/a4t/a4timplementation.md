@@ -3,6 +3,8 @@ keywords: A4T;Adobe Analytics;attività basata su Analytics;suite di rapporti di
 description: Segui i passaggi necessari per implementare Analytics per [!DNL Target] (A4T) nelle tue soluzioni Adobe [!DNL Target] e Adobe Analytics.
 title: Come si implementa Analytics per [!DNL Target] (A4T)?
 feature: Analytics for Target (A4T)
+role: Admin, Developer
+level: Intermediate, Experienced
 exl-id: b5269b9e-01ef-449a-bb03-3dcc2cd68af7
 TQID: 'https://experienceleague.adobe.com/1e51ngQ1R8qogTPpEQ-mNo601s7zq2DGgKi62VhnfYA'
 product_v2:
@@ -27,7 +29,7 @@ topic_v2:
     internal-label: Measurement
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 0a5bc47bcf8c00d3652a321e2b5d5f71cefb7a68
 workflow-type: tm+mt
 source-wordcount: '1195'
 ht-degree: 17%
@@ -219,3 +221,4 @@ In [!DNL Target], fai clic su **[!UICONTROL Amministrazione > Generazione rappor
 * **[!UICONTROL Adobe Analytics]** imposta [!DNL Analytics] come origine per la generazione di rapporti per tutte le attività create.
 
 
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-a4t-a4timplementation.md}}

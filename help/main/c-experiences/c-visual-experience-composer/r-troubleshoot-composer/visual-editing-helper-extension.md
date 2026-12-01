@@ -3,6 +3,8 @@ keywords: vec;compositore esperienza visivo; vec;iframe;estensione;browser;faq
 description: Scopri perché alcuni siti web potrebbero non essere aperti in modo affidabile nel [!UICONTROL Compositore esperienza visivo]. L'estensione del browser [!UICONTROL Helper per editing video] consente di caricare i siti Web in modo affidabile nel Compositore esperienza visivo.
 title: Come si utilizza l'estensione [!UICONTROL Helper per editing video]?
 feature: Visual Experience Composer (VEC)
+role: User
+level: Intermediate
 exl-id: e5aeb8b9-fab5-4ad4-882e-2106d2c9daab
 TQID: 'https://experienceleague.adobe.com/wUWUT-FvVIAo52PDaBMfmT7vxv8VOR71hSGhxFvylus'
 product_v2:
@@ -29,7 +31,7 @@ topic_v2:
     internal-label: Web experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '829'
 ht-degree: 4%
@@ -107,3 +109,5 @@ L&#39;estensione viene attivata solo quando il sito Web viene caricato all&#39;i
 Quando un sito Web viene caricato all&#39;interno di un iFrame nei prodotti [!DNL Adobe] ([!DNL Target], [!DNL AJO]), l&#39;estensione inserisce nel sito Web il codice associato all&#39;estensione e scarica i file helper dalla rete CDN [!DNL Adobe] per abilitare l&#39;authoring visivo.
 
 +++
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-visual-experience-composer-r-troubleshoot-composer-visual-editing-helper-extension.md}}

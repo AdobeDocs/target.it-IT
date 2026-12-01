@@ -3,6 +3,8 @@ keywords: Targeting;compositore esperienza visivo;vec;risoluzione dei problemi c
 description: Scopri come risolvere i problemi nel [!UICONTROL Compositore esperienza visivo].
 title: Come posso risolvere i problemi relativi al [!UICONTROL Compositore esperienza visivo]?
 feature: Visual Experience Composer (VEC)
+role: User, Developer
+level: Intermediate, Experienced
 exl-id: ca251025-25e8-4e56-9b59-81310fc763c1
 TQID: 'https://experienceleague.adobe.com/VNkydzzU-WRRAL0pqQPOs-sKrY8a6DS5Go764UGh0Hs'
 product_v2:
@@ -27,7 +29,7 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '1150'
 ht-degree: 4%
@@ -165,3 +167,5 @@ Utilizza la nuova estensione [Helper per editing video](/help/main/c-experiences
 Controlla se eventuali file CSS influiscono sulla visibilità durante il caricamento della pagina nell’editor. Ad esempio, la proprietà `overflow: hidden` nel corpo della pagina può causare problemi di scorrimento o attivare eventi di clic che interferiscono con il menu di creazione.
 
 +++
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-visual-experience-composer-r-troubleshoot-composer-troubleshooting-issues-related-to-the-visual-experience-composer-vec.md}}

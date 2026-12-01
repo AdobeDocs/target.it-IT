@@ -5,6 +5,8 @@ landing-page-description: Personalizza l’esperienza dei clienti per massimizza
 short-description: Personalizza l’esperienza dei clienti per massimizzare le entrate tramite siti web, app mobili, social media e altri canali digitali.
 title: Cos’è Target?
 feature: Overview
+role: User, Leader
+level: Beginner
 exl-id: 0e729c71-618b-4ab8-93a3-d37e73ec2740
 TQID: 'https://experienceleague.adobe.com/Mr8fwY1FNfJShSezC50YX1QeBagmuovUySsQUO8jPqo'
 product_v2:
@@ -31,7 +33,7 @@ topic_v2:
     internal-label: Machine learning
   - id: fd2e3797-f2ea-4b36-a9af-52acf5e90513
     internal-label: Customer profiles
-source-git-commit: 4f38c80880eedd9b966cdb2f178f408bb529b60c
+source-git-commit: 9cae5f17730b26a3c4f080bb63bbd4a25e4624e0
 workflow-type: tm+mt
 source-wordcount: '1510'
 ht-degree: 68%
@@ -203,3 +205,4 @@ Il seguente video spiega i tipi di attività disponibili in [!DNL Target Standar
 >[!VIDEO](https://video.tv.adobe.com/v/36365?captions=ita)
 
 
+{{$include /help/_includes/do-not-localize/c-intro/ai-augmented-intro.md}}

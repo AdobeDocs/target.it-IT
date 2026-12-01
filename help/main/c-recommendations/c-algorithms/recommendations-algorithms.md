@@ -4,6 +4,8 @@ description: Scopri gli algoritmi utilizzati in [!DNL Target Recommendations], i
 title: La scienza alla base degli algoritmi della funzione Consigli di Target
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=it#premium newtab=true" tooltip="Scopri cosa è incluso in Target Premium."
 feature: Recommendations
+role: User
+level: Experienced
 mini-toc-levels: 2
 exl-id: c156952b-8eda-491d-a68e-d3d09846f640
 TQID: 'https://experienceleague.adobe.com/goYsorjFUweT4Aw0XvzQSeiqON7orDcLntZaJliqGl4'
@@ -31,7 +33,7 @@ topic_v2:
     internal-label: Behavioral data
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: e8a9b6be04169ea3024673babb62085667fe8990
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '2755'
 ht-degree: 0%
@@ -209,3 +211,5 @@ L’algoritmo &quot;visualizzato di recente&quot; fornisce la personalizzazione 
 ## Criteri personalizzati
 
 I criteri personalizzati consentono ai clienti di [caricare i propri consigli in Target](/help/main/c-recommendations/c-algorithms/recommendations-csv.md), il che offre flessibilità e consente di &quot;introdurre il proprio modello&quot; di funzionalità. I criteri personalizzati sostituiscono la parte di formazione offline di **[!UICONTROL consigli basati su elementi]**. Durante la distribuzione dei contenuti online, si comportano come gli algoritmi basati sugli elementi: viene utilizzata un’unica chiave per recuperare i consigli e quindi vengono applicate le regole e i filtri di business.
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-algorithms-recommendations-algorithms.md}}

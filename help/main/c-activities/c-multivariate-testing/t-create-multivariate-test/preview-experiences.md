@@ -3,6 +3,8 @@ keywords: multivariato;mvt;anteprima;esperienze
 description: Scopri come visualizzare in anteprima ogni esperienza in un'attività [!UICONTROL Test multivariato] (MVT) in [!DNL Adobe Target] utilizzando il [!UICONTROL Compositore esperienza visivo].
 title: Come posso visualizzare in anteprima le esperienze per un [!UICONTROL test multivariato] (MVT)?
 feature: Multivariate Tests
+role: User
+level: Intermediate
 exl-id: 33c3ef24-eb58-437b-bae5-fdca25317c25
 TQID: 'https://experienceleague.adobe.com/IswPThtgoGod4lcCbHWbsSp6-cTzhI6hi0CvTZ1al9A'
 product_v2:
@@ -16,7 +18,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 0ae6991a6a86854bd64a632070a1fcbe544cc606
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '280'
 ht-degree: 6%
@@ -48,3 +50,5 @@ Un **[!UICONTROL test multivariato]** (MVT) in [!DNL Adobe Target] confronta pi�
 >[!NOTE]
 >
 >Quando si creano test multivariati, è possibile escludere più del 10% di esperienze dal test, purché si riconosca l’avviso che è necessario utilizzare il reporting offline per l’analisi.
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-c-multivariate-testing-t-create-multivariate-test-preview-experiences.md}}

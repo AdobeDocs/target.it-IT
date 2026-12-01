@@ -3,6 +3,8 @@ keywords: allocazione automatica del traffico;targeting;Incrementa il conteggio 
 description: Scopri come utilizzare un'attività [!UICONTROL Allocazione automatica] in [!DNL Adobe Target] che identifica un vincitore tra due o più esperienze e ridistribuisce automaticamente più traffico per il vincitore.
 title: Cos'è un'attività [!UICONTROL Allocazione automatica]?
 feature: Auto-Allocate
+role: User
+level: Intermediate, Experienced
 exl-id: 2d1ddd71-2ca6-4f00-9d0c-eb25ede8fdb8
 TQID: 'https://experienceleague.adobe.com/V5ZS2vBGVilH0-4bacB4x7iQi8M6qroLe3R9LNMoVEc'
 product_v2:
@@ -27,7 +29,7 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: de439134b0ee5aa795ae255bba852b9b6f10da12
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '3662'
 ht-degree: 15%
@@ -307,3 +309,5 @@ In questo video viene illustrato come creare un test A/A utilizzando il flusso d
 * Allocare il traffico con suddivisione manuale o automatica del traffico
 
 >[!VIDEO](https://video.tv.adobe.com/v/36325?captions=ita)
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-automated-traffic-allocation-automated-traffic-allocation.md}}

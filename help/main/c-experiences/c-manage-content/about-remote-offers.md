@@ -3,6 +3,8 @@ keywords: offerta remota;contenuto memorizzato nella cache;contenuto dinamico;ti
 description: Scopri come sfruttare le offerte remote in [!DNL Target] per ospitare contenuti esterni da un CMS o da altri sistemi.
 title: Come si creano le offerte remote?
 feature: Experiences and Offers
+role: User, Developer
+level: Intermediate
 exl-id: 6a5283ee-c1fb-49f7-8e7f-c23ccde26ade
 TQID: 'https://experienceleague.adobe.com/maKcis5ROOKMcc3-axxGv1qJIQzC6o-Qc-Cjl8clQ1I'
 product_v2:
@@ -21,7 +23,7 @@ topic_v2:
     internal-label: Security
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '1148'
 ht-degree: 24%
@@ -178,3 +180,5 @@ La matrice di selezione dell&#39;offerta remota consente di decidere il tipo di 
 | Le offerte possono includere JavaScript | Sì | Sì |
 | URL di offerta | Assoluto o relativo | Relativo |
 | Richiesta computer | Server Adobe | Il computer del visitatore, che trasporta i suoi cookies |
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-manage-content-about-remote-offers.md}}

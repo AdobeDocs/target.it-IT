@@ -3,6 +3,8 @@ keywords: profilo visitatore;targeting profilo visitatore
 description: Scopri come creare tipi di pubblico in [!DNL Adobe Target] per eseguire il targeting dei visitatori che soddisfano parametri di profilo specifici, come visitatori nuovi o di ritorno, affinità tra categorie e altro ancora.
 title: Posso Eseguire Il Targeting Di Visitatori Che Soddisfano Parametri Di Profilo Specifici?
 feature: Audiences
+role: User
+level: Beginner, Intermediate
 exl-id: aca45b80-660d-4b8e-a0d7-84627b8fd77b
 TQID: https://experienceleague.adobe.com/lGNJLzHHa7aBUY3ZzJUU-9I8aPNsZgye1zmnN2mGHc4
 product_v2:
@@ -14,13 +16,11 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 51d3993ca3daaae824b9c598529ff4038fdcdb77
+source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
 workflow-type: tm+mt
-source-wordcount: 250
+source-wordcount: '251'
 ht-degree: 36%
-
 ---
-
 # Profilo visitatore
 
 Crea tipi di pubblico in [!DNL Adobe Target] per eseguire il targeting dei visitatori che soddisfano parametri di profilo specifici.
@@ -60,3 +60,5 @@ Questo video contiene informazioni sull&#39;utilizzo delle categorie di pubblico
 * Definizione delle categorie di pubblico
 
 >[!VIDEO](https://video.tv.adobe.com/v/3507776?captions=ita)
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-c-target-rules-visitor-profile.md}}

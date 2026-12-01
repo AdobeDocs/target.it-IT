@@ -3,6 +3,8 @@ keywords: faq;domande frequenti;analytics for target;a4T;reindirizzamento;offert
 description: Risposte alle domande sull'utilizzo delle offerte di reindirizzamento durante l'utilizzo di Analytics per [!DNL Target] (A4T). A4T consente di utilizzare il reporting di Analytics per le attività [!DNL Target].
 title: Dove posso trovare domande frequenti sulle offerte di reindirizzamento con A4T?
 feature: Analytics for Target (A4T)
+role: Developer, User
+level: Intermediate, Experienced
 exl-id: 4706057f-bd8b-4562-94e0-be22b2e19297
 TQID: 'https://experienceleague.adobe.com/hB-Umhf7zuD0T13ArxfxId2JA1SAi7siLBdPQklWLmA'
 product_v2:
@@ -27,7 +29,7 @@ topic_v2:
     internal-label: Measurement
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 0a5bc47bcf8c00d3652a321e2b5d5f71cefb7a68
 workflow-type: tm+mt
 source-wordcount: '1475'
 ht-degree: 46%
@@ -193,3 +195,5 @@ No, è necessario utilizzare un’offerta di reindirizzamento incorporata per at
 No, devi utilizzare un’offerta di reindirizzamento integrata per attività che utilizzano A4T. Dal punto di vista di [!DNL Target], le offerte HTML sono opache. [!DNL Target] non può sapere che un particolare pezzo di HTML contiene JavaScript che crea un&#39;istanza di un reindirizzamento.
 
 +++
+
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-a4t-r-a4t-faq-a4t-faq-redirect-offers.md}}

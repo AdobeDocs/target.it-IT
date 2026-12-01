@@ -3,6 +3,8 @@ keywords: esperienza;json;aem;adobe experience manager;esportare in adobe target
 description: Scopri come utilizzare [!DNL Adobe Experience Manager] [!UICONTROL Frammenti di contenuto] nelle attività [!DNL Adobe Target].
 title: Come Si Utilizzano [!DNL Adobe Experience Manager] (AEM) [!UICONTROL Frammenti Di Contenuto]?
 feature: Integrations
+role: User, Admin
+level: Intermediate
 exl-id: 2057d9fe-c0f9-41d5-82e1-529db9ef7ca5
 TQID: https://experienceleague.adobe.com/tb500kFSZoR3czs10Gs3EIOWEX2ybnd7tSWwDmWSMWQ
 product_v2:
@@ -22,7 +24,7 @@ topic_v2:
     internal-label: Personalization
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: 7eede3484d524e87127de9147aa786484fc87c7d
+source-git-commit: 0a5bc47bcf8c00d3652a321e2b5d5f71cefb7a68
 workflow-type: tm+mt
 source-wordcount: '777'
 ht-degree: 20%
@@ -91,7 +93,7 @@ Puoi utilizzare [!UICONTROL Frammenti di contenuto] in [!DNL Target] attività u
 
 **Per utilizzare [!UICONTROL Frammenti di contenuto] tramite il [!UICONTROL Compositore esperienza basato su moduli]:**
 
-1. In [!DNL Target], durante la creazione o la modifica di un&#39;esperienza nel [Compositore esperienza basato su moduli](/help/main/c-experiences/form-experience-composer.md#task_FAC842A6535045B68B4C1AD3E657E56E), selezionare il percorso nella pagina in cui si desidera inserire il contenuto [!DNL AEM], quindi selezionare **[!UICONTROL Cambia frammento di contenuto]** per visualizzare l&#39;elenco [!UICONTROL Scegli un frammento di contenuto].
+1. In [!DNL Target], durante la creazione o la modifica di un&#39;esperienza nel [Compositore esperienza basato su moduli](/help/main/c-experiences/form-experience-composer.md#form-experience-composer), selezionare il percorso nella pagina in cui si desidera inserire il contenuto [!DNL AEM], quindi selezionare **[!UICONTROL Cambia frammento di contenuto]** per visualizzare l&#39;elenco [!UICONTROL Scegli un frammento di contenuto].
 
    ![content_fragment_list image](/help/main/c-integrating-target-with-mac/aem/assets/choose-content-fragment.png)
 
@@ -106,3 +108,5 @@ Puoi utilizzare [!UICONTROL Frammenti di contenuto] in [!DNL Target] attività u
 * Il [!UICONTROL frammento di contenuto] è importato in [!DNL Target] come offerta JSON. La versione &quot;primaria&quot; del [!UICONTROL frammento di contenuto] rimane in [!DNL AEM]. Impossibile modificare il [!UICONTROL frammento di contenuto] in [!DNL Target].
 * Impossibile creare [!UICONTROL frammenti di contenuto] utilizzando [!DNL Adobe I/O]. Crea [!UICONTROL frammenti di contenuto] con AEM, come descritto in precedenza.
 * Se aggiorni il [!UICONTROL frammento di contenuto] in AEM, il [!UICONTROL frammento di contenuto] deve essere pubblicato ed esportato di nuovo in [!DNL Target] in modo che [!DNL Target] possa utilizzare le modifiche più recenti.
+
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-aem-content-fragments-aem.md}}

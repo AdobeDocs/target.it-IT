@@ -3,6 +3,8 @@ keywords: Targeting;eec;compositore esperienza visiva;risoluzione dei problemi c
 description: Scopri come risolvere i problemi che a volte si verificano nel [!DNL Adobe Target] [!UICONTROL Compositore esperienza avanzato] (EEC) in determinate condizioni.
 title: Come posso risolvere i problemi relativi a [!UICONTROL Compositore esperienza avanzato]?
 feature: Visual Experience Composer (VEC)
+role: Admin
+level: Intermediate
 exl-id: 7dea7707-5d9f-49c4-9ccd-618eeb7b3568
 TQID: 'https://experienceleague.adobe.com/Yan2cKWjs-u9JHQzT-PiRAFdxUJa1JSHS-fT68yxIjg'
 product_v2:
@@ -22,7 +24,7 @@ topic_v2:
     internal-label: Troubleshooting
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '581'
 ht-degree: 5%
@@ -194,3 +196,5 @@ Per controllare la versione TLS di un sito web in Firefox (altri browser hanno p
 Assicurati che gli indirizzi IP proxy non siano bloccati nell’ambiente. Gli indirizzi sono elencati in [Inserire nell&#39;elenco Consentiti gli indirizzi IP del proxy EEC](#eec-ip-addresses).
 
 +++
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-visual-experience-composer-r-troubleshoot-composer-troubleshooting-issues-related-to-the-enhanced-experience-composer-eec.md}}

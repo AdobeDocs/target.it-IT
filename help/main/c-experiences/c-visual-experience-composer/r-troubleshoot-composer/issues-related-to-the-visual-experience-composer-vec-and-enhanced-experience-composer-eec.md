@@ -3,6 +3,8 @@ keywords: Targeting;compositore esperienza visivo;whitelist;whitelist;compositor
 description: Scopri come risolvere i problemi che a volte si verificano nel [!DNL Target] [!UICONTROL Compositore esperienza visivo] (VEC) e nel [!UICONTROL Compositore esperienza avanzato] (EEC) in determinate condizioni.
 title: Come posso risolvere i problemi relativi al [!UICONTROL Compositore esperienza visivo] e al [!UICONTROL Compositore esperienza avanzato]?
 feature: Visual Experience Composer (VEC)
+role: User, Developer
+level: Intermediate, Experienced
 exl-id: d829cd63-950f-4bb4-aa58-0247f85de383
 TQID: 'https://experienceleague.adobe.com/4v7Qe-Yzjke-GceUSRDO2SMZGkxvrkdsSXQt8TR-bic'
 product_v2:
@@ -27,7 +29,7 @@ topic_v2:
     internal-label: Security
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '1218'
 ht-degree: 13%
@@ -160,3 +162,5 @@ Se si verifica questo problema:
    * Per il testo in corsivo, modifica gli elementi `<em>` in `<i>`.
 
 +++
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-visual-experience-composer-r-troubleshoot-composer-issues-related-to-the-visual-experience-composer-vec-and-enhanced-experience-composer-eec.md}}

@@ -3,6 +3,8 @@ keywords: FAQ;domande frequenti;analytics for target;a4t;rapporto;report;visuali
 description: Risposte alle domande più frequenti sulla visualizzazione dei rapporti durante l'utilizzo di Analytics per [!DNL Target] (A4T). A4T consente di utilizzare il reporting di Analytics per le attività [!DNL Target].
 title: Risposte alle domande sulla visualizzazione di rapporti con A4T?
 feature: Analytics for Target (A4T)
+role: User
+level: Intermediate, Experienced
 exl-id: a02eeb34-3975-424b-a046-e51f10ae1823
 TQID: 'https://experienceleague.adobe.com/H1hpX9csogL5grp85Zn1HZleM9GF85W5LU-y-k9MSyc'
 product_v2:
@@ -23,7 +25,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 0a5bc47bcf8c00d3652a321e2b5d5f71cefb7a68
 workflow-type: tm+mt
 source-wordcount: '2716'
 ht-degree: 26%
@@ -244,3 +246,5 @@ Per visualizzare le impression dell&#39;attività in [!DNL Analysis Workspace]:
 1. Seleziona **[!UICONTROL Stesso modello di contatto]** > **[!UICONTROL Applica]**.
 
 +++
+
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-a4t-r-a4t-faq-a4t-faq-viewing-reports.md}}

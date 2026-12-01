@@ -3,6 +3,8 @@ keywords: A/B;metriche di attività;metriche;configurare metriche;metriche obiet
 description: Scopri come impostare le metriche in un’attività A/B, Targeting esperienza o Test multivariato per determinare il successo della visita, tra cui [!UICONTROL Conversione], [!UICONTROL Ricavi] e [!UICONTROL Coinvolgimento].
 title: Come si impostano le metriche dell’obiettivo in un’attività A/B?
 feature: A/B Tests
+role: User
+level: Intermediate
 exl-id: 9e9e8787-c0cd-4aab-bd2d-0e9591e0a07d
 TQID: 'https://experienceleague.adobe.com/WE27AidwrwYLn-ZlnpxKNfOG2jT07iPYztdrovRl0Qk'
 product_v2:
@@ -21,7 +23,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: c87804d95464cc31658be23bc7de051c6e1bc12e
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '421'
 ht-degree: 24%
@@ -89,3 +91,5 @@ Quando denomini o rinomini una metrica, i seguenti caratteri non sono consentiti
 | `+` | Più |
 | `-` | Meno |
 | `@` | Chiocciola |
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-test-ab-t-test-create-ab-ab-set-metrics.md}}

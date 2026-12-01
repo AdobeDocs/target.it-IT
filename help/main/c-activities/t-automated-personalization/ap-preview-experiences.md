@@ -4,6 +4,8 @@ description: Scopri come visualizzare in anteprima ogni esperienza in un'attivit
 title: Come posso visualizzare in anteprima [!UICONTROL le esperienze Automated Personalization] nel Compositore esperienza visivo?
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=it#premium newtab=true" tooltip="Scopri cosa è incluso in Target Premium."
 feature: Automated Personalization
+role: User
+level: Intermediate
 exl-id: b346e9cb-f4db-4777-8671-cf714bed465a
 TQID: 'https://experienceleague.adobe.com/wkD1Z3b72D9Wm31yKFvSKJDNUeyHjKL0tzkeah7teQQ'
 product_v2:
@@ -20,7 +22,7 @@ topic_v2:
     internal-label: Customer experience
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: ddd4fa83540294ee229b87f041bc2245ba9a3464
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '275'
 ht-degree: 7%
@@ -54,3 +56,5 @@ ht-degree: 7%
    * Per escludere un&#39;esperienza, fai clic sull&#39;icona **[!UICONTROL Altre azioni]** (![Altre azioni](/help/main/assets/icons/MoreSmallList.svg)) accanto all&#39;esperienza, quindi su **[!UICONTROL Escludi]**.
    * Per escludere più esperienze, seleziona le relative caselle di controllo e fai clic su **[!UICONTROL Escludi]**.
    * Per includere più esperienze escluse, seleziona le caselle di controllo relative alle esperienze e fai clic su **[!UICONTROL Includi]**.
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-automated-personalization-ap-preview-experiences.md}}

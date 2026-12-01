@@ -4,6 +4,8 @@ description: Scopri come creare criteri che controllano il contenuto delle attiv
 title: Come si creano [!UICONTROL criteri] in [!DNL Recommendations]?
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=it#premium newtab=true" tooltip="Scopri cosa è incluso in Target Premium."
 feature: Recommendations
+role: User
+level: Intermediate
 exl-id: 3f4f59b2-6637-4c33-bf17-bff11bef7173
 TQID: 'https://experienceleague.adobe.com/r9FWgHWw6NX1CmhqI-7MLoamNFDepeCq1bpiJ8eyISM'
 product_v2:
@@ -26,7 +28,7 @@ topic_v2:
     internal-label: Customer experience
   - id: c4147b6e-073b-4d3c-9ab1-d60f2f4434ef
     internal-label: Behavioral data
-source-git-commit: e8a9b6be04169ea3024673babb62085667fe8990
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '2840'
 ht-degree: 17%
@@ -283,3 +285,5 @@ Ad esempio, è possibile applicare una ponderazione più elevata agli articoli i
 Al termine, fare clic su **[!UICONTROL Crea]**.
 
 Quando viene creata una nuova attività di **[!UICONTROL Consigli]** o ne viene modificata una esistente, la casella di controllo **[!UICONTROL Salva criteri per dopo]** è selezionata per impostazione predefinita. Per impedire l’utilizzo dei criteri in altre attività, deseleziona la casella di controllo prima di salvare.
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-algorithms-create-new-algorithm.md}}

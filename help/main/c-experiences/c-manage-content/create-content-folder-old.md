@@ -3,6 +3,8 @@ keywords: contenuto;crea cartella;risorse;sposta cartella;copia cartella;elimina
 description: Come si creano cartelle nella libreria Offerte?
 title: Scopri come creare cartelle nella libreria delle offerte di Adobe [!DNL Target] per contenere offerte di codice e immagini, nonché altre cartelle.
 feature: Experiences and Offers
+role: User
+level: Beginner
 exl-id: 64d1a24a-5ce1-4f64-9ff2-1c2f13a112bb
 product_v2:
   - id: e43347a8-f2c5-4aa4-8623-6f13875d7e3a
@@ -13,7 +15,7 @@ feature_v2:
 subfeature_v2:
   - id: ef98a6e0-f26c-4870-9bd4-e6b72e9cc699
     internal-label: Experiences and offers
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '278'
 ht-degree: 16%

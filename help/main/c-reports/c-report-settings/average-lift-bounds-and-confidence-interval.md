@@ -3,6 +3,8 @@ keywords: Target;rapporti;impostazioni dei rapporti;ambiente;incremento;limiti d
 description: Scopri come interpretare i rapporti di Adobe [!DNL Target], che includono punti di dati e rappresentazioni di visualizzazione per comprendere i limiti di incremento e il livello di affidabilità delle attività.
 title: Come posso visualizzare l’incremento medio, i limiti di incremento e l’intervallo di affidabilità?
 feature: Reports
+role: User
+level: Intermediate, Experienced
 exl-id: 0453aec1-cca5-462c-8eed-0d40bb4cf323
 product_v2:
   - id: e43347a8-f2c5-4aa4-8623-6f13875d7e3a
@@ -10,7 +12,7 @@ product_v2:
 feature_v2:
   - id: e8a43148-398f-56c7-9433-6564f96999c2
     internal-label: Reports
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 9e4196027195539cbd7ececa1ebc02f463636c4f
 workflow-type: tm+mt
 source-wordcount: '914'
 ht-degree: 59%
@@ -121,3 +123,5 @@ In alcuni casi, [!DNL Target] non visualizza i limiti di incremento:
 
 * Per qualsiasi attività, quando il numero totale di visite o visitatori è inferiore a 30.
 * Per le attività [!UICONTROL Allocazione automatica], non vengono visualizzati limiti di incremento fino a quando un&#39;esperienza non raggiunge il 60% di affidabilità.
+
+{{$include /help/_includes/do-not-localize/c-reports/ai-augmented-c-report-settings-average-lift-bounds-and-confidence-interval.md}}

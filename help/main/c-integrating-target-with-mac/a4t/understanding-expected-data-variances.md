@@ -3,6 +3,8 @@ keywords: varianze di dati;analytics;differenze;varianza;a4t;analytics for targe
 description: Scopri le varianze di dati previste tra Adobe [!DNL Target] e Analytics quando non si utilizza Analytics per [!DNL Target] (A4T), eliminando completamente la varianza di dati.
 title: Qual è la varianza dei dati prevista tra Analytics e A4T?
 feature: Analytics for Target (A4T)
+role: User
+level: Intermediate
 exl-id: 9e63f309-8ec1-4ed5-a1f9-6c3098a7b8f6
 TQID: 'https://experienceleague.adobe.com/ElzOVANCbFvKaQX5D9-gyhWTjAA1rRU1BZZj-tkpdQg'
 product_v2:
@@ -20,7 +22,7 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 0a5bc47bcf8c00d3652a321e2b5d5f71cefb7a68
 workflow-type: tm+mt
 source-wordcount: '732'
 ht-degree: 45%
@@ -73,3 +75,5 @@ I seguenti elementi possono causare varianze di dati in base a differenze di bus
 * Le priorità delle attività possono includere alcuni visitatori ed escluderne altri in una pagina
 * I visitatori che si sono convertiti una volta possono essere conteggiati nuovamente quando rientrano nell’attività
 * [!DNL Analytics] conta tutte le conversioni per tutte le visite e i visitatori, mentre [!DNL Target] conta solo le conversioni per le visite e i visitatori inclusi nell’attività
+
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-a4t-understanding-expected-data-variances.md}}

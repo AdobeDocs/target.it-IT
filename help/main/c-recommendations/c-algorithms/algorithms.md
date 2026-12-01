@@ -4,6 +4,8 @@ description: Scopri come utilizzare i criteri in Adobe [!DNL Target] [!DNL Recom
 title: Come si utilizzano i criteri nei consigli di [!DNL Target]?
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=it#premium newtab=true" tooltip="Scopri cosa è incluso in Target Premium."
 feature: Recommendations
+role: User
+level: Beginner, Intermediate
 exl-id: a6e4c857-f991-4293-9d33-8d7c2ca5dade
 TQID: 'https://experienceleague.adobe.com/Wo7I3piBQ7zwYF7kqRphDeWjcBCpyvIvTkwKK0t0f9U'
 product_v2:
@@ -24,7 +26,7 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e8a9b6be04169ea3024673babb62085667fe8990
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '743'
 ht-degree: 5%
@@ -108,3 +110,5 @@ I dettagli dei criteri mostrano come è configurato un criterio e quali attivit�
    >La funzionalità **[!UICONTROL Utilizzo algoritmo]** è attualmente supportata solo per [!DNL Recommendations] attività. Questa funzionalità non è attualmente supportata per **[!UICONTROL Test A/B]**, **[!UICONTROL Allocazione automatica]**, **[!UICONTROL Targeting automatico]** e **[!UICONTROL Attività di Targeting esperienza]** (XT) che includono [consigli come offerta](/help/main/c-recommendations/recommendations-as-an-offer.md).
 
    ![Dettagli dei criteri con le sezioni Attributi e dettagli ed evidenziata la sezione Utilizzo](../assets/criteria_3.png)
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-algorithms-algorithms.md}}

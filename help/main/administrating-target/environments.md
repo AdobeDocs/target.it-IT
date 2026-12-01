@@ -4,6 +4,7 @@ description: Scopri come utilizzare gli ambienti in Adobe [!DNL Target] per orga
 title: Cosa sono gli ambienti e come li utilizzo?
 feature: Administration & Configuration
 role: Admin
+level: Intermediate
 exl-id: 820a116a-15f9-4ba0-94f3-8e35aa0f90da
 TQID: 'https://experienceleague.adobe.com/ve3zhtylLWwRv890FaptsA9shmINkioM6-Yrq-nmmm0'
 product_v2:
@@ -29,7 +30,7 @@ topic_v2:
     internal-label: Troubleshooting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 3c19f1871b617d86c6ba2ce7842db3aa6e03edab
 workflow-type: tm+mt
 source-wordcount: '711'
 ht-degree: 43%
@@ -116,3 +117,5 @@ Il filtro [!UICONTROL Ambiente] è disponibile nelle seguenti posizioni nell&#39
 * Finestra di dialogo Aggiorna raccolta ([!UICONTROL Recommendations > Raccolte > Modifica])
 * Finestra di dialogo Crea esclusione ([!UICONTROL Recommendations > Esclusioni > Crea nuova])
 * Finestra di dialogo Aggiorna esclusione ([!UICONTROL Recommendations > Esclusioni > Modifica])
+
+{{$include /help/_includes/do-not-localize/administrating-target/ai-augmented-environments.md}}

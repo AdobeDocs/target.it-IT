@@ -3,6 +3,8 @@ keywords: risoluzione dei problemi;domande frequenti;FAQ;targeting;tipi di pubbl
 description: Visualizza le domande frequenti sul targeting dell'esperienza e sui tipi di pubblico utilizzati nelle attività di Adobe [!DNL Target].
 title: Dove posso trovare domande e risposte su Target e tipi di pubblico?
 feature: Audiences
+role: User, Developer
+level: Intermediate
 exl-id: f829bd4a-852a-4eb1-85d1-89e74c14b37e
 TQID: https://experienceleague.adobe.com/WI8A9wqYpjiCCUABg5cBxJ92WwFLYN7qM-0DeYkrxOk
 product_v2:
@@ -18,7 +20,7 @@ topic_v2:
     internal-label: Troubleshooting
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
 workflow-type: tm+mt
 source-wordcount: '1007'
 ht-degree: 49%
@@ -137,3 +139,5 @@ I numeri scritti con la notazione scientifica vengono sempre confrontati come st
 Ad esempio,
 
 “4e-2” è uguale solo a “4e-2”. *Non* sarà uguale a “0,04”.
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-troubleshooting-targets-and-audiences-troubleshooting-targets-and-audiences.md}}

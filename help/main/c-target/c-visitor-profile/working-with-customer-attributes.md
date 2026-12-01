@@ -3,6 +3,8 @@ keywords: customer relationship management;customer record service;crs;crm;mbox3
 description: Scopri come utilizzare i dati dei clienti aziendali da un database di gestione delle relazioni con i clienti (CRM) per il targeting dei contenuti in [!DNL Adobe Target].
 title: Cosa sono gli attributi del cliente e come li utilizzo?
 feature: Audiences
+role: User, Admin, Developer
+level: Intermediate, Experienced
 exl-id: 4a36230a-ae86-42a2-b6fe-60e7ab45e1a8
 TQID: https://experienceleague.adobe.com/Ahg5FSw4ugzcnpccVs6s5r5JMe37Oet4lEbC8CS21u4
 product_v2:
@@ -26,13 +28,11 @@ topic_v2:
     internal-label: Insights
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 51d3993ca3daaae824b9c598529ff4038fdcdb77
+source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
 workflow-type: tm+mt
-source-wordcount: 1617
+source-wordcount: '1617'
 ht-degree: 29%
-
 ---
-
 # Attributi del cliente
 
 Informazioni sull&#39;utilizzo dei dati dei clienti aziendali dai database CRM (Customer Relationship Management) per il targeting del contenuto in [!DNL Adobe Target] tramite l&#39;utilizzo degli attributi del cliente nel servizio [!DNL Adobe Experience Cloud People].
@@ -52,8 +52,8 @@ Considera le seguenti informazioni mentre lavori con gli attributi del cliente e
 * Per poter utilizzare la funzionalità [!UICONTROL Attributi del cliente] nel servizio [!DNL People], è necessario soddisfare alcuni requisiti preliminari. Per ulteriori informazioni, consulta &quot;Prerequisiti per il caricamento di attributi del cliente&quot; in [Attributi del cliente](https://experienceleague.adobe.com/docs/core-services/interface/customer-attributes/attributes.html?lang=it#section_BD38693AFBF34926BA28E964963B4EA0) nella guida *Amministrazione e interfaccia di Experience Cloud*.
 * Tieni presente le limitazioni relative al caricamento di file, come documentato in [File di dati e origini degli attributi del cliente](https://experienceleague.adobe.com/docs/core-services/interface/services/customer-attributes/crs-data-file.html?lang=it) nella guida *Amministrazione e interfaccia di Experience Cloud*. Best practice:
 
-   * Carica singoli file di grandi dimensioni (entro i [limiti specificati](https://experienceleague.adobe.com/docs/core-services/interface/services/customer-attributes/crs-data-file.html?lang=it)). I singoli file di grandi dimensioni sono preferiti rispetto a più file di piccole dimensioni.
-   * Se devi suddividere il caricamento in più file, assicurati che i file siano completamente elaborati prima di inviare nuovi file. Verificare che ogni file di un batch sia stato elaborato completamente prima di inviare il file successivo del batch.
+  * Carica singoli file di grandi dimensioni (entro i [limiti specificati](https://experienceleague.adobe.com/docs/core-services/interface/services/customer-attributes/crs-data-file.html?lang=it)). I singoli file di grandi dimensioni sono preferiti rispetto a più file di piccole dimensioni.
+  * Se devi suddividere il caricamento in più file, assicurati che i file siano completamente elaborati prima di inviare nuovi file. Verificare che ogni file di un batch sia stato elaborato completamente prima di inviare il file successivo del batch.
 
 * [!DNL Adobe] non garantisce che il 100% dei dati dell&#39;attributo del cliente (profilo visitatore) provenienti dai database di gestione delle relazioni con i clienti sia integrato in [!DNL Experience Cloud] e sia quindi disponibile per l&#39;utilizzo per il targeting in [!DNL Target]. Nella progettazione corrente, esiste la possibilità che una piccola percentuale di dati (fino allo 0,1% dei batch di produzione di grandi dimensioni) potrebbe non essere integrata.
 * La durata dei dati Attributi del cliente importati da [!DNL Experience Cloud] in [!DNL Target] dipende dalla durata del profilo del visitatore, che è di 14 giorni per impostazione predefinita. Per ulteriori informazioni, consulta [Durata del profilo del visitatore](/help/main/c-target/c-visitor-profile/visitor-profile-lifetime.md#concept_D9F21B416F1F49159F03036BA2DD54FD).
@@ -209,3 +209,5 @@ Se non riesci a trovare i dati Attributi del cliente in Target, accertati che l&
 In questo video viene illustrato come importare dati CRM offline, da help desk, punti vendita e altri dati di marketing nel servizio [!DNL Experience Cloud People] e associarli ai visitatori utilizzando i loro ID noti.
 
 >[!VIDEO](https://video.tv.adobe.com/v/17802t1/)
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-visitor-profile-working-with-customer-attributes.md}}

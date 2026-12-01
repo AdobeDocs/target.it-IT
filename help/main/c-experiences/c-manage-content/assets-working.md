@@ -3,6 +3,8 @@ keywords: libreria di contenuti;risorsa;annota;copia;elimina risorsa;scarica ris
 description: Organizzazione e ottimizzazione delle offerte di codice e immagini nella libreria [!UICONTROL Offerte].
 title: Esplora la gestione dei contenuti nella libreria [!UICONTROL Offerte]
 feature: Experiences and Offers
+role: User
+level: Intermediate
 exl-id: 2668ba68-29c8-4c3f-bebc-ba62760a8a61
 TQID: 'https://experienceleague.adobe.com/xETbt9jN1zca-gyeKLFVxPvcYEQVBJn-N1zoimiDJko'
 product_v2:
@@ -19,7 +21,7 @@ topic_v2:
     internal-label: Metadata
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '794'
 ht-degree: 11%
@@ -78,3 +80,5 @@ Quando si visualizza la pagina [!UICONTROL Offerte immagine], è possibile esegu
 * Puoi eliminare un’intera cartella contenente un numero qualsiasi di risorse e sottocartelle. Questa funzione è disponibile anche nell&#39;interfaccia utente di [!DNL Target] e nell&#39;interfaccia utente di [!DNL Adobe Experience Cloud Assets].
 * Se elimini una cartella con un numero elevato di immagini, il processo in esecuzione in background può richiedere diversi minuti prima che l’interfaccia si aggiorni per mostrare lo stato finale. Il tempo necessario dipende dal numero di immagini e non dalla dimensione delle immagini. Una stima valida è dieci minuti per 2.000 immagini. Puoi procedere con altri lavori e controllare lo stato finale in un secondo momento per verificare l’eliminazione.
 * Le cartelle non vuote nella [!UICONTROL Libreria offerte immagini] possono essere eliminate. Se le immagini contenute nella cartella non sono indicate in nessuna attività, l’intera cartella e il relativo contenuto vengono eliminati. Se in un’attività si fa riferimento ad alcune immagini all’interno della cartella, tutte le immagini senza riferimenti vengono eliminate. Le immagini di riferimento e le cartelle contenenti tali immagini vengono mantenute.
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-manage-content-assets-working.md}}

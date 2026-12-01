@@ -4,6 +4,8 @@ description: Scopri in che modo un’attività di [!UICONTROL Targeting automati
 title: Cos'è un'attività di [!UICONTROL Targeting automatico]?
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=it#premium newtab=true" tooltip="Scopri cosa è incluso in Target Premium."
 feature: Auto-Target
+role: User
+level: Intermediate
 exl-id: 59ca30dc-45a0-4129-b832-84e1132d3b69
 TQID: 'https://experienceleague.adobe.com/uKmfIlOcT-tZgOjuvERXuif-Y5-2Jw3prtPbuBjv1is'
 product_v2:
@@ -36,7 +38,7 @@ topic_v2:
     internal-label: Machine learning
   - id: fd2e3797-f2ea-4b36-a9af-52acf5e90513
     internal-label: Customer profiles
-source-git-commit: de439134b0ee5aa795ae255bba852b9b6f10da12
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '2072'
 ht-degree: 12%
@@ -168,3 +170,5 @@ Le seguenti regole generali aiutano a comprendere i requisiti del traffico:
 **[!UICONTROL Targeting automatico]** fornisce anche un ampio framework di test online. La slot machine fa parte di un framework di test online più ampio che consente a [!DNL Adobe] data scientist e ricercatori di comprendere i vantaggi dei loro continui miglioramenti nelle condizioni reali. In futuro, questo banco di prova consentirà a [!DNL Adobe] di aprire la propria piattaforma di machine learning ai client esperti in materia di dati, in modo che possano inserire i propri modelli per migliorare i modelli [!DNL Target].
 
 Per ulteriori informazioni sul reporting, vedere [Reporting and Auto-Target](/help/main/c-activities/auto-target/reporting-and-auto-target.md).
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-auto-target-auto-target-to-optimize.md}}

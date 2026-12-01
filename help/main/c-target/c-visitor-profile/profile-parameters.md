@@ -3,6 +3,8 @@ keywords: script di profilo;attributi degli script di profilo;best practice per 
 description: Scopri gli attributi specifici del visitatore memorizzati nel suo profilo in modo da fornire informazioni che puoi usare nelle attività di Adobe [!DNL Target].
 title: Cosa sono gli attributi del profilo?
 feature: Audiences
+role: User, Developer
+level: Intermediate, Experienced
 exl-id: 6c689629-bbd3-461e-9a68-5b16d4eb4250
 TQID: https://experienceleague.adobe.com/jW4BCxf12N2GRN4ZsxNR1xBd0upkEc-FjuTEQ4KvKis
 product_v2:
@@ -22,7 +24,7 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
 workflow-type: tm+mt
 source-wordcount: '2523'
 ht-degree: 86%
@@ -91,7 +93,7 @@ Considera le seguenti informazioni:
 
   Questi valori persistono come uno script di profilo, ma puoi accedervi solo all’interno dello script in cui sono stati impostati.
 
-* I parametri e i valori fanno distinzione tra maiuscole e minuscole. Usa le stesse maiuscole e minuscole dei parametri e dei valori che ricevi durante l’attività o il test.
+* I parametri e i valori sono soggetti a distinzione maiuscole/minuscole. Usa le stesse maiuscole e minuscole dei parametri e dei valori che ricevi durante l’attività o il test.
 * Per ulteriore sintassi JavaScript, consulta la sezione “Riferimento JavaScript per i parametri del profilo di script” qui di seguito.
 * Il parametro rimane nel profilo dopo aver disabilitato lo script. Gli utenti i cui profili contengono già un parametro utilizzato nel pubblico di un’attività si qualificano in tale attività.
 * Non è possibile eliminare gli script di profilo mentre sono utilizzati in un’attività.
@@ -302,3 +304,5 @@ Questo video include informazioni sull’utilizzo e sulla creazione degli script
 * Abilitare e disabilitare gli script di profilo
 
 >[!VIDEO](https://video.tv.adobe.com/v/3507913?captions=ita)
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-visitor-profile-profile-parameters.md}}

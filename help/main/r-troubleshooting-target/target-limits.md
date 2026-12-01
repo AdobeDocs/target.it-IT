@@ -3,6 +3,8 @@ keywords: limite di caratteri;parametri mbox;api di distribuzione in batch;param
 description: Visualizzare un elenco dei limiti dei caratteri e di altri limiti che influiscono sulle attività e su altri elementi in [!DNL Adobe Target].
 title: Quali sono i vari caratteri, dimensioni e altri limiti in [!DNL Adobe Target]?
 feature: Troubleshooting
+role: Admin, Developer
+level: Intermediate
 mini-toc-levels: 3
 exl-id: b318ab16-1382-4f3a-8764-064adf384d6b
 TQID: 'https://experienceleague.adobe.com/C9NXf7sgqNPwX-vH5VmU-GhJApj-tHzQcf7t7w-P8i4'
@@ -34,7 +36,7 @@ topic_v2:
     internal-label: Troubleshooting
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 78675558699fbebbce7e203beabc4e97da6e2d0b
 workflow-type: tm+mt
 source-wordcount: '1772'
 ht-degree: 73%
@@ -365,3 +367,5 @@ L’ID sessione può essere una stringa stampabile qualsiasi, ad eccezione di un
 * **Limite consigliato**: 2.500 caratteri per valore della regola di targeting.
 * **Limite consigliato**: 50.000 valori univoci per pubblico in tutte le regole di targeting.
 * **Limite consigliato**: 100.000 valori di regole di targeting univoci per attività.
+
+{{$include /help/_includes/do-not-localize/r-troubleshooting-target/ai-augmented-target-limits.md}}

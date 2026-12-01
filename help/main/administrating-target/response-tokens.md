@@ -1,9 +1,10 @@
 ---
 keywords: token di risposta;token;plugins;plug-in;at.js;response;platform web sdk;google analytics
-description: Scopri come utilizzare i token di risposta in [!DNL Adobe Target] per generare informazioni specifiche per il debug e l'integrazione con strumenti di terze parti.
+description: Scopri come utilizzare i token di risposta in [!DNL Adobe Target] per ottenere informazioni specifiche per il debug e l'integrazione con strumenti di terze parti.
 title: Cosa sono i token di risposta e come si utilizzano?
 feature: Administration & Configuration
 role: Admin
+level: Intermediate, Experienced
 exl-id: d0c1e914-3172-466d-9721-fe0690abd30b
 TQID: https://experienceleague.adobe.com/Fm2VW0HmAPjf0ZCDawI-s1nPl3c-wjU-evhq-tSAKqA
 product_v2:
@@ -43,13 +44,11 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 51d3993ca3daaae824b9c598529ff4038fdcdb77
+source-git-commit: 3c19f1871b617d86c6ba2ce7842db3aa6e03edab
 workflow-type: tm+mt
-source-wordcount: 1767
+source-wordcount: '1768'
 ht-degree: 22%
-
 ---
-
 # Token di risposta
 
 I token di risposta consentono di inviare automaticamente informazioni specifiche di [!DNL Adobe Target] alla pagina Web del tuo marchio. Queste informazioni possono includere dettagli sull’attività, l’offerta, l’esperienza, il profilo utente, le informazioni geografiche e altro ancora. Questi dettagli forniscono dati di risposta aggiuntivi da condividere con strumenti interni o di terze parti o da utilizzare per il debug.
@@ -465,3 +464,5 @@ Nel video seguente viene illustrato come utilizzare i token di risposta e gli ev
 >Nel video vengono menzionati `option.name` e `option.id`, che sono stati sostituiti rispettivamente con `offer.name` e `offer.id`.
 
 >[!VIDEO](https://video.tv.adobe.com/v/326685?captions=ita)
+
+{{$include /help/_includes/do-not-localize/administrating-target/ai-augmented-response-tokens.md}}

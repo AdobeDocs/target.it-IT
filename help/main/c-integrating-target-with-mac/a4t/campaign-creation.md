@@ -3,6 +3,8 @@ keywords: a4T;A4T;Analytics come fonte di origine per i rapporti per Target
 description: Scopri come configurare un'attività in Adobe [!DNL Target] che utilizza Adobe Analytics come origine per la generazione di rapporti (A4T).
 title: Come si crea un’attività che utilizza A4T?
 feature: Analytics for Target (A4T)
+role: User
+level: Intermediate
 exl-id: 6a09764a-8bf1-4f69-b871-fb23136f933e
 TQID: 'https://experienceleague.adobe.com/7fdf22c0HzpPYQbKgGjHEy23oJQsjQTJpfqy93mG1kI'
 product_v2:
@@ -18,7 +20,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 0a5bc47bcf8c00d3652a321e2b5d5f71cefb7a68
 workflow-type: tm+mt
 source-wordcount: '666'
 ht-degree: 26%
@@ -88,3 +90,5 @@ La creazione di un&#39;attività [!DNL Target] che utilizza [!DNL Analytics] com
 ## Attività A4T e di allocazione automatica e targeting automatico
 
 Per ulteriori informazioni, consulta [Supporto A4T per attività di allocazione automatica e targeting automatico](/help/main/c-integrating-target-with-mac/a4t/a4t-at-aa.md).
+
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-a4t-campaign-creation.md}}

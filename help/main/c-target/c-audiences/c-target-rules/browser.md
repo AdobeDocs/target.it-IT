@@ -1,8 +1,10 @@
 ---
 keywords: opzioni browser;tipo;tipo di browser;lingua del browser;lingua;versione;versione del browser
-description: Scopri come creare tipi di pubblico in [!DNL Adobe Target] per eseguire il targeting degli utenti che utilizzano un browser specifico o opzioni di browser specifiche quando visitano la tua pagina.
+description: Scopri come creare tipi di pubblico in [!DNL Adobe Target] per indirizzare l'attività agli utenti che visitano la pagina utilizzando un browser specifico o opzioni specifiche del browser.
 title: Posso indirizzare i visitatori in base al tipo di browser?
 feature: Audiences
+role: User, Developer
+level: Intermediate
 exl-id: 8420bbe3-b58a-4ddb-89bb-0265dab6b5fc
 TQID: https://experienceleague.adobe.com/D7cLw1OVT61u8SgkjpzEvWylcX1uz14Ia4rf8jAJyXs
 product_v2:
@@ -14,13 +16,11 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 51d3993ca3daaae824b9c598529ff4038fdcdb77
+source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
 workflow-type: tm+mt
-source-wordcount: 1116
+source-wordcount: '1117'
 ht-degree: 34%
-
 ---
-
 # [!UICONTROL Browser]
 
 Puoi indirizzare l’attività agli utenti che visitano la pagina utilizzando un browser specifico o opzioni specifiche del browser.
@@ -48,28 +48,28 @@ Esistono due modi per indirizzare i browser:
 
 * **Pubblico predefinito:** il pubblico predefinito è utile se desideri indirizzare un’attività solo ai visitatori che utilizzano un browser specifico per visitare il tuo sito. Ad esempio, se offri un&#39;estensione [!DNL Chrome], esegui il targeting solo per [!DNL Chrome] utenti.
 
-   1. Durante la configurazione dell’attività, seleziona il browser dall’elenco a discesa.
+  1. Durante la configurazione dell’attività, seleziona il browser dall’elenco a discesa.
 
-      Questa opzione indirizza l’attività solo ai visitatori che utilizzano il browser specificato.
+     Questa opzione indirizza l’attività solo ai visitatori che utilizzano il browser specificato.
 
-      ![Utenti Chrome di destinazione](/help/main/c-target/c-audiences/c-target-rules/assets/target-chrome.png)
+     ![Utenti Chrome di destinazione](/help/main/c-target/c-audiences/c-target-rules/assets/target-chrome.png)
 
 * **Regola di pubblico personalizzato per browser:** un pubblico personalizzato consente di rivolgerti a più browser o di impostare regole o esclusioni per specifici browser, versioni o lingue del browser. Questa funzionalità offre una flessibilità significativa quando esegui il targeting di un’attività in base agli attributi del browser.
 
-   1. Nell&#39;interfaccia [!DNL Target], fare clic su **[!UICONTROL Tipi di pubblico]** > **[!UICONTROL Crea pubblico]**.
-   1. Assegna un nome al pubblico e aggiungi una descrizione facoltativa.
-   1. Trascina e rilascia **[!UICONTROL Browser]** nel generatore di pubblico.
+  1. Nell&#39;interfaccia [!DNL Target], fare clic su **[!UICONTROL Tipi di pubblico]** > **[!UICONTROL Crea pubblico]**.
+  1. Assegna un nome al pubblico e aggiungi una descrizione facoltativa.
+  1. Trascina e rilascia **[!UICONTROL Browser]** nel generatore di pubblico.
 
-      ![Regole > Browser](assets/target_browser.png)
+     ![Regole > Browser](assets/target_browser.png)
 
-   1. Fai clic su **[!UICONTROL Seleziona]**, quindi scegli una delle seguenti opzioni:
+  1. Fai clic su **[!UICONTROL Seleziona]**, quindi scegli una delle seguenti opzioni:
 
-      * **Tipo**: Includi o escludi gli utenti che usano un determinato browser. Consulta [Tipo](/help/main/c-target/c-audiences/c-target-rules/browser.md#section_6ADC758F23F145B3A310151546D83D56).
-      * **Lingua:** Includi o escludi alcuni browser impostati per l&#39;utilizzo di lingue specifiche. Consulta [Lingua](/help/main/c-target/c-audiences/c-target-rules/browser.md#section_7520D1AA464A45A6843EABE2D2B431A1).
-      * **Versione:** includi o escludi una determinata versione del browser. Consulta [Versione](/help/main/c-target/c-audiences/c-target-rules/browser.md#section_37CC8CE45DA04E8682AE6388321BA6EF).
+     * **Tipo**: Includi o escludi gli utenti che usano un determinato browser. Consulta [Tipo](/help/main/c-target/c-audiences/c-target-rules/browser.md#section_6ADC758F23F145B3A310151546D83D56).
+     * **Lingua:** Includi o escludi alcuni browser impostati per l&#39;utilizzo di lingue specifiche. Consulta [Lingua](/help/main/c-target/c-audiences/c-target-rules/browser.md#section_7520D1AA464A45A6843EABE2D2B431A1).
+     * **Versione:** includi o escludi una determinata versione del browser. Consulta [Versione](/help/main/c-target/c-audiences/c-target-rules/browser.md#section_37CC8CE45DA04E8682AE6388321BA6EF).
 
-   1. (Facoltativo) Imposta regole aggiuntive per il pubblico.
-   1. Fai clic su **[!UICONTROL Fine]**.
+  1. (Facoltativo) Imposta regole aggiuntive per il pubblico.
+  1. Fai clic su **[!UICONTROL Fine]**.
 
   L&#39;esempio seguente mostra un pubblico che include [!DNL Microsoft Edge] utenti nelle versioni 91 o 92:
 
@@ -230,3 +230,5 @@ Se utilizzi `user.browserType` nei tipi di pubblico legacy [!DNL Target Classic]
   Con:
 
   `profile.mobile.deviceVendor != "Apple" || !profile.mobile.isTablet`
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-c-target-rules-browser.md}}

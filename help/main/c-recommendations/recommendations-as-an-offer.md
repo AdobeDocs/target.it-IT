@@ -4,6 +4,8 @@ description: Scopri come utilizzare Adobe Recommendations come offerta all’int
 title: Come si utilizza la funzione Recommendations (Consigli) come offerta in altri tipi di attività?
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=it#premium newtab=true" tooltip="Scopri cosa è incluso in Target Premium."
 feature: Recommendations
+role: User
+level: Intermediate
 exl-id: ec520555-b439-46a9-ab2d-f0981532bffb
 TQID: 'https://experienceleague.adobe.com/ZMOb5RdY6bES331INSM7VF-w4be-5Xmjqon0YvfuNG4'
 product_v2:
@@ -18,7 +20,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '571'
 ht-degree: 12%
@@ -107,3 +109,5 @@ Lo stato dell&#39;offerta (algoritmo) di consigli viene visualizzato nella parte
 ## Video di formazione: Recommendations (Consigli) come offerta ![Icona Panoramica](/help/main/assets/overview.png)
 
 >[!VIDEO](https://video.tv.adobe.com/v/28878)
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-recommendations-as-an-offer.md}}

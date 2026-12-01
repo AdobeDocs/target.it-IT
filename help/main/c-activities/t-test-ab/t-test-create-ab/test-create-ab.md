@@ -3,6 +3,8 @@ keywords: Creare test A/B;attività A/B;nuova attività A/B;creare test A/B
 description: Utilizza il [!UICONTROL Compositore esperienza visivo] (VEC) per creare attività di test A/B direttamente su una pagina abilitata per [!DNL Target].
 title: Come si crea un test A/B?
 feature: A/B Tests
+role: User
+level: Beginner, Intermediate
 exl-id: 76002873-0b7c-44a8-8e89-8ad28b63eccb
 TQID: 'https://experienceleague.adobe.com/3oJeJ1q8KeFLZhUJseG6hOe6xJqH4CKILIUglcL7E3M'
 product_v2:
@@ -25,7 +27,7 @@ topic_v2:
     internal-label: Machine learning
   - id: fd2e3797-f2ea-4b36-a9af-52acf5e90513
     internal-label: Customer profiles
-source-git-commit: 7eede3484d524e87127de9147aa786484fc87c7d
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '1119'
 ht-degree: 10%
@@ -168,3 +170,5 @@ Nella pagina **[!UICONTROL Obiettivi e impostazioni]**, indica a [!DNL Target] c
 1. Fai clic su **[!UICONTROL Salva e chiudi]** o **[!UICONTROL Salva]**.
 
 Dopo aver creato l&#39;attività, nella scheda **[!UICONTROL Panoramica]** vengono visualizzate informazioni sull&#39;attività, incluso un diagramma.
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-test-ab-t-test-create-ab-test-create-ab.md}}

@@ -4,6 +4,8 @@ description: Scopri le attività Consigli in Adobe [!DNL Target] che consentono 
 title: Quali sono le attività Consigli?
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=it#premium newtab=true" tooltip="Scopri cosa è incluso in Target Premium."
 feature: Recommendations
+role: User
+level: Beginner
 exl-id: bc4d9a46-ea21-4687-b8a0-7f2e1dc33ebf
 TQID: 'https://experienceleague.adobe.com/6jmXI9CsdCnyyQrQXKzq5WF8OQPQSCbE2Zb8AnpUvks'
 product_v2:
@@ -32,7 +34,7 @@ topic_v2:
     internal-label: Personalization
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: 4f38c80880eedd9b966cdb2f178f408bb529b60c
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '1633'
 ht-degree: 9%
@@ -147,3 +149,5 @@ Il passaggio successivo consiste nel scegliere una chiave e una logica per la ge
 L’ultimo passaggio consiste nell’applicare regole di business online, che migliorano gli algoritmi con la conoscenza del dominio e il contesto corrente, in base a ciò che il visitatore sta facendo sulla proprietà digitale.
 
 ![Illustrazione delle regole di business online. Contenuto: escludi i film già guardati, mostra film dello stesso regista e migliora i film dello stesso genere. Prodotti: escludi i prodotti esauriti, mostra gli articoli con un prezzo da $ 5 a $ 500 e incrementa quelli dello stesso marchio.](/help/main/c-recommendations/assets/intro-18.png)
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-introduction-to-recommendations.md}}

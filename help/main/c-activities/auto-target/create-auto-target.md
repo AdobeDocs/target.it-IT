@@ -4,6 +4,8 @@ description: Scopri come utilizzare il [!UICONTROL Compositore esperienza visivo
 title: Come si crea un'attività [!UICONTROL Targeting automatico]?
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=it#premium newtab=true" tooltip="Scopri cosa è incluso in Target Premium."
 feature: Auto-Target
+role: User
+level: Intermediate
 exl-id: 5521740c-eee2-4ba2-8931-cf56d56a4561
 TQID: 'https://experienceleague.adobe.com/qbt-h-4C4uVz6r6xmwKmSeU-RuBdWikmtDQq40dBq9k'
 product_v2:
@@ -28,7 +30,7 @@ topic_v2:
     internal-label: Machine learning
   - id: fd2e3797-f2ea-4b36-a9af-52acf5e90513
     internal-label: Customer profiles
-source-git-commit: 5f78680bff6489e51d7f0afb6db1c9360f5cb6d1
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '1168'
 ht-degree: 12%
@@ -173,3 +175,5 @@ Nella pagina **[!UICONTROL Obiettivi e impostazioni]**, indica a [!DNL Target] c
 1. Fai clic su **[!UICONTROL Salva e chiudi]** o **[!UICONTROL Salva]**.
 
 Dopo aver creato l&#39;attività, nella scheda **[!UICONTROL Panoramica]** vengono visualizzate informazioni sull&#39;attività, incluso un diagramma.
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-auto-target-create-auto-target.md}}

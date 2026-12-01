@@ -1,8 +1,10 @@
 ---
 keywords: pubblico;regole del pubblico;creare pubblico;creazione pubblico
-description: Scopri come creare tipi di pubblico personalizzati e salvarli nella libreria  [!DNL Adobe Target] [!UICONTROL Tipi di pubblico] per utilizzarli nelle attività.
+description: Scopri come creare tipi di pubblico personalizzati e salvarli nella libreria [!DNL Adobe Target] [!UICONTROL Tipi di pubblico] per utilizzarli nelle attività.
 title: Come Si Creano I Tipi Di Pubblico?
 feature: Audiences
+role: User
+level: Beginner, Intermediate
 exl-id: 59057461-d958-4d38-9725-53aacbe1f7eb
 TQID: https://experienceleague.adobe.com/-t5UqbGCl2EwCyScCq1B8X9bWxQQYWSd0e7RBoUoYQg
 product_v2:
@@ -14,13 +16,11 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 51d3993ca3daaae824b9c598529ff4038fdcdb77
+source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
 workflow-type: tm+mt
-source-wordcount: 538
+source-wordcount: '539'
 ht-degree: 47%
-
 ---
-
 # Crea tipi di pubblico in [!DNL Target]
 
 Crea tipi di pubblico personalizzati e salvali nella libreria [!DNL Adobe Target] [!UICONTROL Tipi di pubblico] per utilizzarli nelle attività. Puoi anche copiare un pubblico esistente da modificare per crearne uno simile e combinare più tipi di pubblico.
@@ -93,3 +93,5 @@ Questo video include informazioni su come creare i tipi di pubblico.
 * Definizione delle categorie di pubblico
 
 >[!VIDEO](https://video.tv.adobe.com/v/3507776?captions=ita)
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-create-audience.md}}

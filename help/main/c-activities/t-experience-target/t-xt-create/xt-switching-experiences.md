@@ -3,6 +3,8 @@ keywords: priorità;generare esperienze;esperienza;pubblico;passare a un’altra
 description: Scopri come i visitatori possono passare da un’esperienza all’altra in un’[!DNL Adobe Target] [!UICONTROL attività Targeting esperienza] (XT) mentre i loro profili evolvono.
 title: I visitatori possono cambiare esperienze in un'attività [!UICONTROL Targeting esperienze]?
 feature: Experience Targeting
+role: User
+level: Intermediate
 exl-id: 8d931764-8ba7-4eac-99db-60659086b8be
 TQID: 'https://experienceleague.adobe.com/4bBukCristluFUClhewMcSsNMTPjLjXEqM1QyyropKU'
 product_v2:
@@ -19,7 +21,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: aaa094f4f36b6088ca180637d8054b6d5ff59d60
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '825'
 ht-degree: 20%
@@ -94,3 +96,5 @@ Se preferisci evitare questa situazione, puoi creare un nuovo pubblico definito 
 Con un&#39;attività **[!UICONTROL Targeting esperienza]** per esperienza singola, i visitatori rimangono in un&#39;esperienza anche se non si qualificano più per il pubblico che li ha portati in tale esperienza. Se preferisci evitare questa situazione, puoi creare un’altra esperienza rivolta al pubblico inverso (ad esempio, &quot;Non Stati Uniti&quot; in contrapposizione a &quot;Stati Uniti&quot;). In alternativa, puoi creare un&#39;attività **[!UICONTROL Test A/B]** destinata al pubblico desiderato con un&#39;allocazione del traffico del 100%, come illustrato nell&#39;esempio seguente:
 
 ![Priorità una esperienza](/help/main/c-activities/t-experience-target/t-xt-create/assets/xt_priority_one_experience-refresh.png)
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-experience-target-t-xt-create-xt-switching-experiences.md}}

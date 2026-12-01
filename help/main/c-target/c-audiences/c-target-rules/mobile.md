@@ -3,6 +3,8 @@ keywords: targeting;dispositivi mobili;target dispositivi mobili;deviceatlas;iph
 description: Scopri come creare tipi di pubblico in [!DNL Adobe Target] per eseguire il targeting di dispositivi mobili.
 title: Posso indirizzare i visitatori in base alle opzioni mobile?
 feature: Audiences
+role: User, Developer
+level: Intermediate
 exl-id: 73d5c80c-bfa2-4806-8c04-652781b70bf2
 TQID: https://experienceleague.adobe.com/oCyCtd21XayR3G4ClrQwyqcrgyxS4nmUONE-iIwavOY
 product_v2:
@@ -21,7 +23,7 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
 workflow-type: tm+mt
 source-wordcount: '829'
 ht-degree: 31%
@@ -110,3 +112,5 @@ Questo video contiene informazioni sull&#39;utilizzo delle categorie di pubblico
 * Definizione delle categorie di pubblico
 
 >[!VIDEO](https://video.tv.adobe.com/v/3507776?captions=ita)
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-c-target-rules-mobile.md}}

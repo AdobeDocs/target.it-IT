@@ -3,8 +3,10 @@ keywords: calcolatore dimensione campione;A/B;Allocazione automatica;significati
 description: Utilizza il calcolatore delle dimensioni del campione di Adobe Target per stimare la durata dell’esperimento, il volume di traffico o l’effetto minimo rilevabile.
 title: Calcolatore delle dimensioni del campione
 feature: Activities
+role: User
+level: Intermediate, Experienced
 badge: label="Beta" type="Informative"
-source-git-commit: 39876928cad809220f39c0ffe104edf9422e2773
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '1632'
 ht-degree: 34%
@@ -180,3 +182,5 @@ Il pannello **[!UICONTROL Risultato]** visualizza la stima dopo aver completato 
 ![](assets/calculator-cja-analytics-4.png)
 
 Il calcolatore fornisce una stima per la pianificazione di un esperimento. Utilizza il risultato insieme alla progettazione dell’esperimento, al traffico previsto, alle prestazioni della linea di base e ai requisiti statistici per decidere per quanto tempo eseguire l’attività.
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-sample-size-calculator.md}}

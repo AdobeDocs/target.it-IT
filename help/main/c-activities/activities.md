@@ -3,6 +3,8 @@ keywords: elenco attività;attività;tipi di attività;modificare attività;azio
 description: Personalizzare contenuti e progettazioni di pagine di prova per tipi di pubblico specifici con [!DNL Adobe Target] attività.
 title: Come posso personalizzare contenuti e testare progettazioni di pagine con [!DNL Target]?
 feature: Activities
+role: User
+level: Beginner
 exl-id: 7e61525d-b2db-44f6-a7c2-df5a8d28eca2
 TQID: 'https://experienceleague.adobe.com/q3-Z8r2eEWTISBkZBBJTJ8XarLi-lTa2qsqj961hhEQ'
 product_v2:
@@ -28,7 +30,7 @@ topic_v2:
     internal-label: Personalization
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: de439134b0ee5aa795ae255bba852b9b6f10da12
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '2762'
 ht-degree: 21%
@@ -186,3 +188,5 @@ L’attività non può essere salvata se superi uno di questi limiti.
 L&#39;aumento del numero di questi elementi nell&#39;attività aumenta anche il tempo necessario per sincronizzare l&#39;attività in [!DNL Target].
 
 Per ulteriori limiti del **[!UICONTROL Compositore esperienza visivo]**, vedi [Limitazioni del Compositore esperienza visivo](/help/main/c-experiences/c-visual-experience-composer/experience-composer-best-practices.md#section_F33C2EA27F2E417AA036BC199DD6C721).
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-activities.md}}

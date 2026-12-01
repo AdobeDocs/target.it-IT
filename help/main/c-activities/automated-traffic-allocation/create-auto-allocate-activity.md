@@ -3,6 +3,8 @@ keywords: creare allocazione automatica;test A/B;allocazione automatica attivit�
 description: Scopri come utilizzare il [!UICONTROL Compositore esperienza visivo] (VEC) per creare [!UICONTROL attività di test A/B con allocazione automatica].
 title: Come si crea un'attività [!UICONTROL Allocazione automatica]?
 feature: Auto-Allocate
+role: User
+level: Intermediate
 exl-id: 30bc95e0-4f5e-4d1f-bad2-7b20b8f3c7d2
 TQID: 'https://experienceleague.adobe.com/dInypDH72qyoj5UygbEt-BWpq1gZkbxJiSXSheNPO54'
 product_v2:
@@ -25,7 +27,7 @@ topic_v2:
     internal-label: Machine learning
   - id: fd2e3797-f2ea-4b36-a9af-52acf5e90513
     internal-label: Customer profiles
-source-git-commit: 5f78680bff6489e51d7f0afb6db1c9360f5cb6d1
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '1172'
 ht-degree: 10%
@@ -172,3 +174,5 @@ Nella pagina **[!UICONTROL Obiettivi e impostazioni]**, indica a [!DNL Target] c
 1. Fai clic su **[!UICONTROL Salva e chiudi]** o **[!UICONTROL Salva]**.
 
 Dopo aver creato l&#39;attività, nella scheda **[!UICONTROL Panoramica]** vengono visualizzate informazioni sull&#39;attività, incluso un diagramma.
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-automated-traffic-allocation-create-auto-allocate-activity.md}}

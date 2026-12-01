@@ -3,6 +3,8 @@ keywords: offerta di reindirizzamento;creare offerta di reindirizzamento;aggiung
 description: Scopri come creare offerte di reindirizzamento per indirizzare facilmente i browser alle nuove pagine.
 title: Come si creano le offerte di reindirizzamento?
 feature: Experiences and Offers
+role: User
+level: Intermediate
 exl-id: b7b960cb-5057-455b-8fab-86dd37343a04
 TQID: 'https://experienceleague.adobe.com/-kFkgCCbzb34aNAxW-Q1CqmyK9rETL0qVMQeEP9JtrY'
 product_v2:
@@ -25,7 +27,7 @@ topic_v2:
     internal-label: Customer experience
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '1191'
 ht-degree: 24%
@@ -130,3 +132,5 @@ Il [!DNL Adobe Target] [!UICONTROL Compositore esperienza basato su moduli] è u
 1. Fai clic sull&#39;elenco a discesa **[!UICONTROL Contenuto]**, fai clic sull&#39;icona **[!UICONTROL Elenco]** ( ![Elenco](/help/main/assets/icons/MoreSmallList.svg) ), quindi fai clic su **[!UICONTROL Modifica offerta di reindirizzamento]**.
 1. Seleziona l&#39;offerta di reindirizzamento desiderata dalla finestra di dialogo [!UICONTROL Seleziona offerta di reindirizzamento], quindi fai clic su **[!UICONTROL Aggiungi]**.
 1. Termina la configurazione dell’attività.
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-manage-content-offer-redirect.md}}
