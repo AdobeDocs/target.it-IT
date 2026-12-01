@@ -151,6 +151,6 @@ Questo video illustra i seguenti argomenti:
 * Comprendere quando utilizzare il **[!UICONTROL Compositore esperienza basato su moduli]** invece del **[!UICONTROL Compositore esperienza visivo]**.
 * Utilizza i miglioramenti per eseguire il targeting di una posizione.
 
->[!VIDEO](https://video.tv.adobe.com/v/17390)
+>[!VIDEO](https://video.tv.adobe.com/v/3507886?captions=ita)
 
 {{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-form-experience-composer.md}}

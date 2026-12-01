@@ -182,7 +182,7 @@ Per ulteriori informazioni, vedere [AEM 6.5: rimozione di clientlibs da [!UICONT
 
 Nel video seguente viene illustrato come impostare e utilizzare [!UICONTROL Frammenti esperienza]:
 
->[!VIDEO](https://video.tv.adobe.com/v/22383)
+>[!VIDEO](https://video.tv.adobe.com/v/326989?captions=ita)
 
 >[!NOTE]
 >
