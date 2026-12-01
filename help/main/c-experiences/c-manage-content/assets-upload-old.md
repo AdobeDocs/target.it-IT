@@ -3,6 +3,8 @@ keywords: contenuto;aggiornare contenuto;risorse;caricare contenuto;caricare ris
 description: Scopri come caricare le immagini da utilizzare come offerte di immagini in Adobe Target.
 title: Come si caricano i contenuti nella libreria delle offerte?
 feature: Experiences and Offers
+role: User
+level: Beginner
 exl-id: c0fb26ca-4b98-4558-81c6-d84cf6841903
 product_v2:
   - id: e43347a8-f2c5-4aa4-8623-6f13875d7e3a
@@ -13,7 +15,7 @@ feature_v2:
 subfeature_v2:
   - id: ef98a6e0-f26c-4870-9bd4-e6b72e9cc699
     internal-label: Experiences and offers
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '235'
 ht-degree: 17%
@@ -46,8 +48,8 @@ Dalla [!UICONTROL Vista a elenco], fai clic sull&#39;immagine di miniatura dell&
 
 Questo video include informazioni sulla gestione del contenuto.
 
-* Connessione tra la [libreria delle risorse di Experience Cloud](https://experienceleague.adobe.com/docs/core-services/interface/assets/creative-cloud.html?lang=it) e la libreria dei contenuti di Target
+* Connessione tra la [libreria delle risorse di Experience Cloud](https://experienceleague.adobe.com/docs/core-services/interface/assets/creative-cloud.html) e la libreria dei contenuti di Target
 * Offerte HTML personalizzate
 * Offerta HTML personalizzata nel Compositore esperienza visivo
 
->[!VIDEO](https://video.tv.adobe.com/v/3507958?captions=ita)
+>[!VIDEO](https://video.tv.adobe.com/v/17387)

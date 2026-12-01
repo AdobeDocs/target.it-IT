@@ -3,6 +3,8 @@ keywords: targeting;target;sistema operativo target;sistema operativo;os target;
 description: Scopri come eseguire il targeting dei visitatori che utilizzano un determinato sistema operativo (Linux, Macintosh o Windows).
 title: Posso indirizzare i visitatori in base al sistema operativo?
 feature: Audiences
+role: User
+level: Beginner
 exl-id: 0d6b6b1c-5c00-49f5-ae2b-c70eb3f713fc
 TQID: https://experienceleague.adobe.com/gK1ZHjMBuGVhQdx5QMlvCGpRcl-8BYbibGLcw2UWBmw
 product_v2:
@@ -14,13 +16,11 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 51d3993ca3daaae824b9c598529ff4038fdcdb77
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
-source-wordcount: 138
+source-wordcount: '138'
 ht-degree: 41%
-
 ---
-
 # Sistema operativo
 
 Puoi eseguire il targeting dei visitatori utilizzando [!DNL Adobe Target] che utilizzano un determinato sistema operativo.
@@ -48,4 +48,4 @@ Questo video contiene informazioni sull&#39;utilizzo delle categorie di pubblico
 * Creazione di un pubblico
 * Definizione delle categorie di pubblico
 
->[!VIDEO](https://video.tv.adobe.com/v/3507776?captions=ita)
+>[!VIDEO](https://video.tv.adobe.com/v/17392)

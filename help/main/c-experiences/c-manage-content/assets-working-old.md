@@ -3,6 +3,8 @@ keywords: libreria di contenuti;risorsa;annota;copia;elimina risorsa;scarica ris
 description: Scopri come gestire le offerte di codice e immagini nella libreria Offerte di Adobe [!DNL Target]. Scopri come visualizzare i dettagli di un’offerta e come modificare, copiare, spostare o eliminare le offerte.
 title: Come si utilizzano i contenuti nella libreria delle offerte?
 feature: Experiences and Offers
+role: User
+level: Intermediate
 exl-id: 2668ba68-29c8-4c3f-bebc-ba62760a8a61
 product_v2:
   - id: e43347a8-f2c5-4aa4-8623-6f13875d7e3a
@@ -13,7 +15,7 @@ feature_v2:
 subfeature_v2:
   - id: ef98a6e0-f26c-4870-9bd4-e6b72e9cc699
     internal-label: Experiences and offers
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '773'
 ht-degree: 31%
@@ -93,8 +95,8 @@ Nella figura seguente sono illustrate le icone che si trovano al passaggio del m
 
 Questo video include informazioni sulla gestione del contenuto. (4:56)
 
-* Connessione tra la [libreria delle risorse di Experience Cloud](https://experienceleague.adobe.com/docs/core-services/interface/assets/creative-cloud.html?lang=it) e la libreria dei contenuti di Target
+* Connessione tra la [libreria delle risorse di Experience Cloud](https://experienceleague.adobe.com/docs/core-services/interface/assets/creative-cloud.html) e la libreria dei contenuti di Target
 * Offerte HTML personalizzate
 * Offerta HTML personalizzata nel Compositore esperienza visivo
 
->[!VIDEO](https://video.tv.adobe.com/v/3507958?captions=ita)
+>[!VIDEO](https://video.tv.adobe.com/v/17387)
