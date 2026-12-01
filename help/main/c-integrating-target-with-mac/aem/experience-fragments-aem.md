@@ -62,8 +62,8 @@ L’integrazione è descritta nella seguente documentazione:
 
 | Versione | Documentazione |
 |---|---|
-| [!DNL AEM] as a Cloud Service | [Integrazione con Adobe Target](https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/sites/integrations/integrating-adobe-target){target=_blank} |
-| Adobe Developer | [Integrazione con Adobe Target tramite Adobe I/O](https://experienceleague.adobe.com/docs/experience-manager-65/administering/integration/integration-target-ims-adobe-io.html){target=_blank} |
+| [!DNL AEM] as a Cloud Service | [Integrazione con Adobe Target](https://experienceleague.adobe.com/it/docs/experience-manager-cloud-service/content/sites/integrations/integrating-adobe-target){target=_blank} |
+| Adobe Developer | [Integrazione con Adobe Target tramite Adobe I/O](https://experienceleague.adobe.com/docs/experience-manager-65/administering/integration/integration-target-ims-adobe-io.html?lang=it){target=_blank} |
 | [!DNL AEM] 6.5 | [Accesso ad Adobe Analytics e Adobe Target](https://experienceleague.adobe.com/docs/experience-manager-65/administering/integration/opt-in.html?lang=it){target=_blank} |
 
 ### Passaggio 2: creare il frammento di esperienza
@@ -91,7 +91,7 @@ Le istruzioni dettagliate dipendono dalla versione [!DNL AEM]:
 
 | Versione | Documentazione |
 |---|---|
-| [!DNL AEM] as a Cloud Service | [Esportazione di [!UICONTROL Frammenti esperienza] in Adobe Target](https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/sites/integrations/experience-fragments-target?lang=en){target=_blank} |
+| [!DNL AEM] as a Cloud Service | [Esportazione di [!UICONTROL Frammenti esperienza] in Adobe Target](https://experienceleague.adobe.com/it/docs/experience-manager-cloud-service/content/sites/integrations/experience-fragments-target?lang=en){target=_blank} |
 | [!DNL AEM] 6.5 | [Esportazione di un frammento di esperienza in Target](https://experienceleague.adobe.com/docs/experience-manager-65/administering/integration/experience-fragments-target.html?lang=it){target=_blank} |
 
 ## Usa [!UICONTROL Frammenti esperienza] in [!DNL Target] attività {#section_17CE4BE6B2B74CCEBAE0C68DEB84ABB9}

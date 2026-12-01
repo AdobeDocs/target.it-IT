@@ -98,7 +98,7 @@ No. Il server MCP è progettato per utenti tecnici e di marketing. Gli addetti a
 
 +++I dati [!DNL Adobe Target] vengono inviati al provider client MCP?
 
-Quando viene inviato un prompt, il client MCP può inviare il contesto rilevante, inclusi i dati [!DNL Adobe Target] restituiti dal server MCP, al proprio modello per l&#39;elaborazione. Rivedi le politiche sulla privacy e la gestione dei dati del provider client MCP prima di connetterti ai dati di produzione. La gestione dei dati di Adobe è disciplinata dalle [Informativa sulla privacy di Adobe](https://www.adobe.com/privacy.html) e dalle [Condizioni sulla protezione dei dati](https://www.adobe.com/go/dpt-ww).
+Quando viene inviato un prompt, il client MCP può inviare il contesto rilevante, inclusi i dati [!DNL Adobe Target] restituiti dal server MCP, al proprio modello per l&#39;elaborazione. Rivedi le politiche sulla privacy e la gestione dei dati del provider client MCP prima di connetterti ai dati di produzione. La gestione dei dati di Adobe è disciplinata dalle [Informativa sulla privacy di Adobe](https://www.adobe.com/it/privacy.html) e dalle [Condizioni sulla protezione dei dati](https://www.adobe.com/go/dpt-ww).
 +++
 
 +++Le operazioni di scrittura possono causare modifiche non desiderate alle attività live?

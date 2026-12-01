@@ -56,7 +56,7 @@ L&#39;abilitazione di [!DNL Adobe Analytics] come origine per la generazione di 
 
 >[!NOTE]
 >
->Questa pagina si applica solo alle implementazioni at.js. Per informazioni sull&#39;implementazione di [!UICONTROL Analytics for Target] (A4T) con [!DNL Adobe Experience Platform Web SDK], vedere [Registrazione di Adobe Analytics for Target (A4T) in Experience Platform Web SDK](https://experienceleague.adobe.com/docs/target-dev/developer/a4t/overview-a4t.html){target=_blank}.
+>Questa pagina si applica solo alle implementazioni at.js. Per informazioni sull&#39;implementazione di [!UICONTROL Analytics for Target] (A4T) con [!DNL Adobe Experience Platform Web SDK], vedere [Registrazione di Adobe Analytics for Target (A4T) in Experience Platform Web SDK](https://experienceleague.adobe.com/docs/target-dev/developer/a4t/overview-a4t.html?lang=it){target=_blank}.
 
 ## Requisiti di implementazione {#section_A0D2EF18033D4C3997B08A6EBB34C17A}
 
@@ -123,7 +123,7 @@ L&#39;aumento della latenza inizia dopo l&#39;implementazione del servizio ID vi
 
 Affinché A4T funzioni correttamente, ogni chiamata [!DNL Target] utilizzata da un&#39;attività A4T per inviare contenuto o registrare la metrica di obiettivo deve avere un hit [!DNL Analytics] corrispondente che condivida l&#39;ID supplementare.
 
-Gli hit che contengono dati sia di [!DNL Analytics] che di [!DNL Target] contengono un ID dati supplementare. Questo ID è visibile nel [debugger di Adobe Experience Cloud](https://experienceleague.adobe.com/docs/debugger/using/experience-cloud-debugger.html) come parametro `sdid`, ad esempio `sdid=2F3C18E511F618CC-45F83E994AEE93A0`. L’ID viene generato ogni volta che vengono soddisfatti i seguenti criteri:
+Gli hit che contengono dati sia di [!DNL Analytics] che di [!DNL Target] contengono un ID dati supplementare. Questo ID è visibile nel [debugger di Adobe Experience Cloud](https://experienceleague.adobe.com/docs/debugger/using/experience-cloud-debugger.html?lang=it) come parametro `sdid`, ad esempio `sdid=2F3C18E511F618CC-45F83E994AEE93A0`. L’ID viene generato ogni volta che vengono soddisfatti i seguenti criteri:
 
 * Il servizio ID visitatore è implementato.
 

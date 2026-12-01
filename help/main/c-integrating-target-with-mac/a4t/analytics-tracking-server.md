@@ -64,7 +64,7 @@ Visualizza il server di tracciamento in una pagina in cui viene consegnata l’a
 
 1. Dalla pagina in cui viene creata l&#39;attività, apri [!DNL Adobe Experience Platform Debugger].
 
-   Se il debugger non è installato, vedere [Panoramica di Adobe Experience Platform Debugger](https://experienceleague.adobe.com/docs/platform-learn/data-collection/debugger/overview.html).
+   Se il debugger non è installato, vedere [Panoramica di Adobe Experience Platform Debugger](https://experienceleague.adobe.com/docs/platform-learn/data-collection/debugger/overview.html?lang=it).
 
 1. Fai clic su **[!UICONTROL Analytics]** nel menu di navigazione a sinistra. Il server di tracciamento [!DNL Analytics] si trova nella sezione **[!UICONTROL Hostname]** del debugger.
 

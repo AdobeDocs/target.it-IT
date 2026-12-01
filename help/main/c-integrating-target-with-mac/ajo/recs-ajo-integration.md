@@ -5,7 +5,7 @@ title: Integrare Target Recommendations e Adobe Journey Optimizer
 feature: Integrations
 role: User
 level: Intermediate
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Scopri cosa è incluso in Target Premium."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=it#premium newtab=true" tooltip="Scopri cosa è incluso in Target Premium."
 badgeBeta: label="Beta" type="Informative" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=it#beta newtab=true" tooltip="Quali sono le funzionalità di Beta in [!DNL Adobe Target]."
 hide: true
 hidefromtoc: true
@@ -45,8 +45,8 @@ I seguenti requisiti si applicano all&#39;integrazione di [!DNL Target Recommend
 
 | Requisito | Dettagli |
 |---|---|
-| [!DNL Adobe Target] | [[!DNL Adobe Target Premium]](/help/main/c-intro/intro.md#premium) implementato utilizzando [Adobe Experience Platform Web SDK](https://experienceleague.adobe.com/en/docs/target-dev/developer/client-side/aep/aep-web-sdk-overview){target=_blank}. Questa funzione non è disponibile con una licenza [!DNL Target Standard] o quando [!DNL Target] è implementato con at.js o altri SDK [!DNL Target]. |
-| [!DNL Adobe Journey Optimizer] | [[!DNL Adobe Journey Optimizer]](https://experienceleague.adobe.com/en/docs/journey-optimizer/using/ajo-home){target=_blank}. |
+| [!DNL Adobe Target] | [[!DNL Adobe Target Premium]](/help/main/c-intro/intro.md#premium) implementato utilizzando [Adobe Experience Platform Web SDK](https://experienceleague.adobe.com/it/docs/target-dev/developer/client-side/aep/aep-web-sdk-overview){target=_blank}. Questa funzione non è disponibile con una licenza [!DNL Target Standard] o quando [!DNL Target] è implementato con at.js o altri SDK [!DNL Target]. |
+| [!DNL Adobe Journey Optimizer] | [[!DNL Adobe Journey Optimizer]](https://experienceleague.adobe.com/it/docs/journey-optimizer/using/ajo-home){target=_blank}. |
 
 ## Casi d’uso di esempio {#sample-use-cases}
 

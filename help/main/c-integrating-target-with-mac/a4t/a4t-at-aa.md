@@ -57,7 +57,7 @@ L&#39;integrazione da [!DNL Adobe Target] a [!DNL Adobe Analytics], nota come [A
 
 ## Prima di iniziare {#before-you-begin}
 
-A4T deve essere [implementato per l&#39;utilizzo con attività di Test A/B ed Experience Targeting](/help/main/c-integrating-target-with-mac/a4t/a4timplementation.md). Quando si utilizza `analyticsLogging = client_side`, anche il valore `sessionId` deve essere passato a [!DNL Analytics]. Per ulteriori informazioni, consulta [Generazione rapporti di Analytics for Target (A4T)](https://experienceleague.adobe.com/docs/target-dev/developer/server-side/integration/a4t-reporting.html){target=_blank} nella *Guida per gli sviluppatori di Adobe Target*.
+A4T deve essere [implementato per l&#39;utilizzo con attività di Test A/B ed Experience Targeting](/help/main/c-integrating-target-with-mac/a4t/a4timplementation.md). Quando si utilizza `analyticsLogging = client_side`, anche il valore `sessionId` deve essere passato a [!DNL Analytics]. Per ulteriori informazioni, consulta [Generazione rapporti di Analytics for Target (A4T)](https://experienceleague.adobe.com/docs/target-dev/developer/server-side/integration/a4t-reporting.html?lang=it){target=_blank} nella *Guida per gli sviluppatori di Adobe Target*.
 
 ## Configurare l’attività {#set-up-activity}
 
@@ -189,7 +189,7 @@ Valuta di utilizzare [!UICONTROL Allocazione automatica] invece di [!UICONTROL T
 
 Quando [!DNL Analytics] è l&#39;origine dati per un&#39;attività di [!UICONTROL Targeting automatico], le sessioni terminano dopo sei ore. Le conversioni che si verificano dopo sei ore non vengono conteggiate.
 
-Per ulteriori informazioni, consulta [Modelli di attribuzione e intervalli di lookback](https://experienceleague.adobe.com/docs/analytics/analyze/analysis-workspace/attribution/models.html) nella *Guida agli strumenti di Analytics*.
+Per ulteriori informazioni, consulta [Modelli di attribuzione e intervalli di lookback](https://experienceleague.adobe.com/docs/analytics/analyze/analysis-workspace/attribution/models.html?lang=it) nella *Guida agli strumenti di Analytics*.
 
 +++
 

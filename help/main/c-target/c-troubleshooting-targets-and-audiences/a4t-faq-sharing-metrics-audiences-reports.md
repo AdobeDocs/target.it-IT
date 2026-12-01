@@ -43,7 +43,7 @@ Questa pagina risponde alle domande frequenti sulla condivisione di metriche, ti
 
 Spesso viene creata una visualizzazione di un test per diversi gruppi di utenti per consentire loro di esaminare più facilmente i risultati del test. In [!DNL Analytics] è possibile creare un segnalibro per salvare la visualizzazione corrente di un report, inclusi metriche, intervalli di date, segmenti e altri dati.
 
-Per ulteriori informazioni, vedere [Gestione segnalibri](https://experienceleague.adobe.com/docs/analytics/analyze/reports-analytics/bookmarks.html).
+Per ulteriori informazioni, vedere [Gestione segnalibri](https://experienceleague.adobe.com/docs/analytics/analyze/reports-analytics/bookmarks.html?lang=it).
 
 +++
 
@@ -51,6 +51,6 @@ Per ulteriori informazioni, vedere [Gestione segnalibri](https://experienceleagu
 
 Quando con un test vengono utilizzati segmenti e metriche speciali, puoi creare un gruppo di utenti per il team di ottimizzazione. Condividi tali metriche e segmenti con il gruppo anziché con i singoli membri, per assicurarti che tutti i membri abbiano accesso ai segmenti e alle metriche. Solo gli amministratori possono condividere con i gruppi.
 
-Per ulteriori informazioni, vedere [Condivisione di segmenti](https://experienceleague.adobe.com/docs/analytics/components/segmentation/segmentation-workflow/t-seg-share.html) e [Condivisione di metriche calcolate](https://experienceleague.adobe.com/docs/analytics/components/calculated-metrics/calcmetric-workflow/cm-sharing.html).
+Per ulteriori informazioni, vedere [Condivisione di segmenti](https://experienceleague.adobe.com/docs/analytics/components/segmentation/segmentation-workflow/t-seg-share.html?lang=it) e [Condivisione di metriche calcolate](https://experienceleague.adobe.com/docs/analytics/components/calculated-metrics/calcmetric-workflow/cm-sharing.html?lang=it).
 
 +++
