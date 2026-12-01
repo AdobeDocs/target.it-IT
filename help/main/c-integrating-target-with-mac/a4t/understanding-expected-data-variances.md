@@ -1,7 +1,7 @@
 ---
 keywords: varianze di dati;analytics;differenze;varianza;a4t;analytics for target;analytics come origine per la generazione di rapporti;discrepanze;discrepanza
 description: Scopri le varianze di dati previste tra Adobe [!DNL Target] e Analytics quando non si utilizza Analytics per [!DNL Target] (A4T), eliminando completamente la varianza di dati.
-title: Qual è la varianza dei dati prevista tra Analytics e A4T?
+title: Varianze di dati previste tra Target e Analytics
 feature: Analytics for Target (A4T)
 role: User
 level: Intermediate
@@ -22,36 +22,46 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 0a5bc47bcf8c00d3652a321e2b5d5f71cefb7a68
+source-git-commit: 2f3d902f07135a6cbb9692b234b230ad6ddaafe9
 workflow-type: tm+mt
-source-wordcount: '732'
-ht-degree: 45%
+source-wordcount: '722'
+ht-degree: 15%
 ---
-# Varianze di dati previste tra Adobe [!DNL Target] e Adobe Analytics durante l&#39;utilizzo con e senza A4T
+# Varianze di dati previste tra [!DNL Target] e [!DNL Analytics] {#expected-data-variances}
 
-Informazioni sulle varianze di dati previste tra [!DNL Target] e Adobe [!DNL Analytics] quando vengono utilizzati *con* e *senza* Analytics come origine per la generazione di rapporti (A4T). A4T riduce in modo significativo la varianza dei dati.
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri le varianze di dati previste tra [!DNL Adobe Target] e [!DNL Adobe Analytics] quando [!DNL Analytics] viene utilizzato e non viene utilizzato come origine per la generazione di rapporti (A4T).
+
+>[!ENDSHADEBOX]
+
+Sono previste varianze di dati tra [!DNL Target] e [!DNL Analytics] quando Analytics è *non* utilizzato come origine per la generazione di rapporti. A4T riduce in modo significativo la varianza dei dati.
 
 ## Varianza dei dati prevista quando si utilizza A4T {#expected-using-a4t}
 
-Con A4T, i rapporti delle attività di Analytics e di Target utilizzano esclusivamente i dati di Analytics, in modo che non ci sia varianza tra le soluzioni nei rapporti delle attività di Target. In alcune circostanze, tuttavia, i clienti confrontano i dati di Target con i dati di Analytics al di fuori dell’ambito dell’integrazione A4T e, pertanto, riscontrano i problemi di varianza descritti di seguito.
+Con A4T, i rapporti delle attività di [!DNL Analytics] e [!DNL Target] utilizzano esclusivamente dati di [!DNL Analytics], pertanto c&#39;è una piccola varianza tra le soluzioni nei rapporti delle attività di [!DNL Target]. In alcune circostanze, tuttavia, i clienti confrontano i dati [!DNL Target] con i dati [!DNL Analytics] al di fuori dell&#39;ambito dell&#39;integrazione A4T e, pertanto, riscontrano i problemi di varianza descritti in questa sezione.
 
-Di seguito sono riportati alcuni scenari in cui puoi riscontrare una varianza dei dati prevista:
+A4T prevede la possibilità che si verifichi un hit [!DNL Target] (nella parte superiore della pagina), ma non un hit [!DNL Analytics] (nella parte inferiore della pagina). Ad esempio, un visitatore carica la pagina, ma chiude il browser prima che venga attivata la chiamata [!DNL Analytics]. In questi casi, A4T esclude l&#39;hit [!DNL Target] dai dati. Consentendo a [!DNL Target] hit (nella parte superiore della pagina) di conteggiare come [!DNL Analytics] hit in assenza di una chiamata [!DNL Analytics] effettiva, si creano incoerenze con i dati impostati in [!DNL Analytics] (inflazione visitatori e così via).
 
-* In A4T è possibile che si verifichi un hit di Target (nella parte superiore della pagina), ma che non si verifichi un hit di Analytics (nella parte inferiore della pagina). Ad esempio, supponiamo che un visitatore carichi la pagina, ma chiuda il browser prima che venga attivata la chiamata Analytics. In questi casi, A4T esclude l’hit di Target dai dati. Consentendo agli hit di Target (nella parte superiore della pagina) di essere conteggiati come hit di Analytics in assenza di una chiamata Analytics effettiva, si creano incoerenze con i dati impostati in Analytics (inflazione dei visitatori e così via).
+Se in [!DNL Target] è configurato un test di reindirizzamento per dividere il traffico 50/50 (o 25/25/25/25 e così via), il comportamento dell&#39;utente potrebbe non essere diviso in modo uniforme. Una suddivisione irregolare indica che un gruppo di utenti non è riuscito a eseguire una chiamata [!DNL Analytics] sulla pagina di destinazione più spesso degli altri gruppi. La mancata esecuzione della chiamata [!DNL Analytics] per un gruppo ha causato l&#39;esclusione dell&#39;hit [!DNL Target] per l&#39;utente, creando una discrepanza.
 
-  Se in Target è configurato un test di reindirizzamento per suddividere il traffico 50/50 (o 25/25/25/25, e così via), il comportamento dell’utente potrebbe non essere diviso in modo uniforme. Se noti una suddivisione non uniforme, significa semplicemente che un gruppo di utenti non è riuscito a eseguire una chiamata Analytics sulla pagina di destinazione più degli altri gruppi. La mancata esecuzione della chiamata di Analytics per un gruppo ha causato l’esclusione dell’hit di Target per tali utenti, creando così una discrepanza nei dati.
+Adobe spera di affrontare questo problema in futuro, mentre i team di Adobe lavorano per A4T su Adobe Experience Platform. I team di Adobe stanno determinando come gestire questi diversi eventi che si verificano in momenti diversi della pagina.
 
-  Adobe spera di affrontare questo problema in futuro, mentre i team di Adobe lavorano per A4T su Adobe Experience Platform. I team di Adobe stanno determinando come gestire questi diversi eventi che si verificano in momenti diversi della pagina.
+## Varianza dei dati prevista quando non si utilizza A4T {#expected-not-using-a4t}
 
-## Varianza dei dati prevista quando *non si utilizza* A4T {#expected-not-using-a4t}
+Se [!DNL Analytics] non viene utilizzato come origine per la generazione di rapporti, la varianza prevista dipende dal conteggio dei due sistemi.
 
-Varianze del 15-20% sono normali, anche con set di dati simili. I sistemi che contano in modo diverso possono riportare varianze di dati molto più elevate, fino al 35-50%. A volte, le varianze possono essere anche più elevate.
+| Varianza | Significato |
+|---|---|
+| 15-20% | Normale, anche con set di dati simili. |
+| 35-50% | Possibile con sistemi che contano in modo diverso. |
+| Superiore | A volte, le varianze possono essere anche più elevate. |
 
-Anche se i dati reali possono variare significativamente, le tendenze di solito sono costanti. Fintanto che le differenze e le tendenze rimangono coerenti, i dati rimangono preziosi e utili. Se le differenze e le tendenze sono incoerenti, potrebbe significare che qualcosa è impostato in modo errato. In questo caso, rivolgiti al rappresentante del tuo account per richiedere assistenza.
+Anche se i dati reali possono variare significativamente, le tendenze di solito sono costanti. Fintanto che le differenze e le tendenze rimangono coerenti, i dati rimangono preziosi e utili. Se le differenze e le tendenze sono incoerenti, potrebbe significare che qualcosa è impostato in modo errato. In questo caso, contatta il rappresentante dell’account per assistenza.
 
 [!DNL Analytics] utilizza un sistema basato su visite e transazioni, mentre [!DNL Target] utilizza metriche basate sui visitatori. Ogni volta che un visitatore apre una pagina, conta una visita in [!DNL Analytics], ma [!DNL Target] non conta la visita finché non vengono soddisfatte le condizioni impostate nell&#39;attività.
 
-I rapporti in [!DNL Target] mostrano le prestazioni in base alla mbox di conversione selezionata durante la definizione dell&#39;attività. Tuttavia, questi dati della mbox di conversione non vengono inviati a [!DNL Analytics], che dispone di proprie variabili di conversione definite dall&#39;implementazione di assegnazione tag [!DNL Analytics]. Se prevedi dati identici (ad esempio, se un ordine di retailer conferma che la pagina contiene sia una mbox di conversione che un evento di acquisto [!DNL Analytics]), i dati possono differire a causa del posizionamento di questi tag. In generale, le tendenze nelle relazioni dei due prodotti sono simili.
+I rapporti in [!DNL Target] mostrano le prestazioni in base alla mbox di conversione selezionata quando l&#39;attività è definita. Tuttavia, questi dati della mbox di conversione non vengono inviati a [!DNL Analytics], che dispone di proprie variabili di conversione definite dall&#39;implementazione di assegnazione tag [!DNL Analytics]. Se sono previsti dati identici (ad esempio, se la pagina di conferma dell&#39;ordine di un retailer contiene sia una mbox di conversione che un evento di acquisto [!DNL Analytics]), i dati possono differire a causa del posizionamento di questi tag. In generale, le tendenze nelle relazioni dei due prodotti sono simili.
 
 Le varianze di dati previste possono essere causate da differenze tecniche e di business.
 
@@ -59,21 +69,21 @@ Le varianze di dati previste possono essere causate da differenze tecniche e di 
 
 I seguenti elementi possono causare varianze di dati in base a differenze tecniche:
 
-* I visitatori di [!DNL Target] devono consentire i cookie e JavaScript
-* I cookie di prime e di terze parti vengono elaborati in modo diverso; di conseguenza, i dati di questi tipi di cookie non corrispondono
-* Posizione relativa dei tag sulle pagine e “perdita” causata da visitatori che escono dalla pagina prima che questa sia stata caricata completamente
-* Considerazioni sul fuso orario
-* Differenze nel conteggio dei dispositivi
+* [!DNL Target] visitatori devono consentire i cookie e JavaScript.
+* I cookie di prima parte e di terze parti vengono elaborati in modo diverso. Di conseguenza, i dati di questi tipi di cookie non corrispondono.
+* Posizione relativa dei tag sulle pagine e &quot;perdita&quot; causata dai visitatori che escono dalla pagina prima del caricamento completo.
+* Considerazioni sul fuso orario.
+* Differenze tra i dispositivi conteggiabili.
 
 ### Esempi di varianze di business {#section_2E1EB5E15BB64A1A80E4CDB1A5062AEE}
 
 I seguenti elementi possono causare varianze di dati in base a differenze di business:
 
-* Differenze tra metriche di visitatori e visite
-* Il targeting sulle attività esclude alcuni visitatori
-* Una singola mbox su più pagine, contando i visitatori su ciascuna di esse
-* Le priorità delle attività possono includere alcuni visitatori ed escluderne altri in una pagina
-* I visitatori che si sono convertiti una volta possono essere conteggiati nuovamente quando rientrano nell’attività
-* [!DNL Analytics] conta tutte le conversioni per tutte le visite e i visitatori, mentre [!DNL Target] conta solo le conversioni per le visite e i visitatori inclusi nell’attività
+* Differenze tra le metriche visitatore e visita.
+* Il targeting delle attività esclude alcuni visitatori.
+* Una singola mbox su più pagine, contando i visitatori su ciascuna di esse.
+* Le priorità delle attività possono includere alcuni visitatori ed escluderne altri in una pagina.
+* I visitatori che si sono convertiti una volta possono essere conteggiati nuovamente quando rientrano nell’attività.
+* [!DNL Analytics] conta tutte le conversioni per tutte le visite e i visitatori, ma [!DNL Target] conta solo le conversioni per le visite e i visitatori inclusi nell&#39;attività.
 
 {{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-a4t-understanding-expected-data-variances.md}}

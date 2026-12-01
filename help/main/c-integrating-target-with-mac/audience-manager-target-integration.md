@@ -1,7 +1,7 @@
 ---
 keywords: segmenti;pubblico;aam;audience manager;adobe audience manager;integrare;integrazione;segments;audiences;aam;audience manager;adobe audience manager;integration;integration
 description: Scopri come utilizzare l’integrazione Target/Audience Manager per inviare segmenti Audience Manager (AAM) ad Adobe Target.
-title: Come posso integrare [!DNL Target] con Adobe Audience Manager (AAM)?
+title: Integrare Target con Adobe Audience Manager (AAM)
 feature: Integrations
 role: User, Admin
 level: Beginner, Intermediate
@@ -22,18 +22,23 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 2f3d902f07135a6cbb9692b234b230ad6ddaafe9
 workflow-type: tm+mt
-source-wordcount: '77'
+source-wordcount: '87'
 ht-degree: 0%
 ---
-# Integrare [!DNL Target] con [!DNL Adobe Audience Manager] (AAM)
+# Integrare [!DNL Target] con [!DNL Adobe Audience Manager] (AAM) {#audience-manager-target-integration}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri in che modo l&#39;integrazione [!DNL Target]/[!DNL Audience Manager] invia [!DNL Audience Manager] segmenti a [!DNL Target] e guarda il video sull&#39;integrazione.
+
+>[!ENDSHADEBOX]
 
 L&#39;integrazione di [!DNL Target]/[!DNL Audience Manager] consente di inviare [!DNL Audience Manager] segmenti a [!DNL Target].
 
-Per ulteriori informazioni, vedere [Integrare [!DNL Audience Manager] con [!DNL Target]](https://experienceleague.adobe.com/docs/audience-manager/user-guide/implementation-integration-guides/integration-other-solutions/aam-target-integration.html?lang=it) nella Guida utente di *[!DNL Audience Manager]*.
+Per ulteriori informazioni, vedere [Integrare [!DNL Audience Manager] con [!DNL Target]](https://experienceleague.adobe.com/docs/audience-manager/user-guide/implementation-integration-guides/integration-other-solutions/aam-target-integration.html).
 
-## Video: Integrare [!DNL Target] con [!DNL Adobe Audience Manager] (3:06)
+## Video: Integrare [!DNL Target] con [!DNL Adobe Audience Manager] (3:06) {#video}
 
->[!VIDEO](https://video.tv.adobe.com/v/3421744?captions=ita)
-
+>[!VIDEO](https://video.tv.adobe.com/v/35151)

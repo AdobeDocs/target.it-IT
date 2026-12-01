@@ -51,7 +51,7 @@ topic_v2:
     internal-label: Insights
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: 9cae5f17730b26a3c4f080bb63bbd4a25e4624e0
+source-git-commit: c5ad6ba3da0333592c2fe703780c543ba01aaf84
 workflow-type: tm+mt
 source-wordcount: '2620'
 ht-degree: 72%
@@ -97,7 +97,7 @@ Molti di voi potrebbero voler utilizzare [!DNL Target] per testare e personalizz
 
 | Tipo di implementazione | Dettagli |
 | --- | --- |
-| Lato client | In un’implementazione lato client di [!DNL Target], [!DNL Target] distribuisce le esperienze associate a un’attività direttamente al browser client. Il browser determina quale esperienza visualizzare e la visualizza. Con un&#39;esperienza lato client, puoi utilizzare un editor di WYSIWYG, il **[!UICONTROL Compositore esperienza visivo]**, o un&#39;interfaccia non visiva, il **[!UICONTROL Compositore esperienza basato su moduli]**, per creare esperienze di test e personalizzazione. [Per saperne di più](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/at-js/how-atjs-works.html?lang=it){target=_blank}. |
+| Lato client | In un’implementazione lato client di [!DNL Target], [!DNL Target] distribuisce le esperienze associate a un’attività direttamente al browser client. Il browser determina quale esperienza visualizzare e la visualizza. Con un&#39;esperienza lato client, puoi utilizzare un editor di WYSIWYG, il **[!UICONTROL Compositore esperienza visivo]**, o un&#39;interfaccia non visiva, il **[!UICONTROL Compositore esperienza basato su moduli]**, per creare esperienze di test e personalizzazione. [Per saperne di più](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/at-js/how-atjs-works.html){target=_blank}. |
 | Lato server | In questo tipo di implementazione di [!DNL Target], un dispositivo client richiede un’esperienza tramite il server, il server invia la richiesta a [!DNL Target], [!DNL Target] invia nuovamente la risposta al server e il server decide quale esperienza distribuire al dispositivo client affinché esegua il rendering. L’esperienza non deve necessariamente essere visualizzata in un browser; può essere visualizzata in un’e-mail o un chiosco, tramite un assistente vocale oppure tramite altre esperienze non visive o su un dispositivo non basato su browser. Poiché il server risiede tra il client e [!DNL Target], questo tipo di implementazione è ideale anche se hai bisogno di maggiore controllo e sicurezza oppure in presenza di processi di backend complessi che devono essere eseguiti sul server. [Per saperne di più](https://experienceleague.adobe.com/docs/target-dev/developer/server-side/server-side-overview.html?lang=it){target=_blank}. |
 | Implementazione ibrida | In questa implementazione, scegli l’approccio di implementazione più adatto per un dato caso d’uso. Ad esempio, puoi utilizzare un’implementazione lato client per eseguire test A/B su un’offerta in un hero banner hero sulla pagina home, ma anche un’implementazione lato server per determinare i risultati della ricerca interna da visualizzare su un browser client, un’esperienza da visualizzare su una dashboard smart car o una risposta vocale da consegnare tramite assistente vocale. |
 
@@ -140,7 +140,7 @@ le integrazioni possono essere utili per consentirti di accedere ai dati dei vis
 
 | Integrazione | Dettagli |
 | --- | --- |
-| Adobe Experience Cloud | [!DNL Target] dispone di funzionalità incorporate con altre soluzioni [!DNL Adobe Experience Cloud] per personalizzare le esperienze su larga scala. Sfrutta la potenza di [!DNL Target] insieme a [Adobe Analytics](/help/main/c-integrating-target-with-mac/a4t/a4t.md), [Experience Cloud Audiences](/help/main/c-integrating-target-with-mac/mmp.md), [Adobe Campaign](/help/main/c-integrating-target-with-mac/campaign-and-target.md), [Adobe Audience Manager](/help/main/c-integrating-target-with-mac/audience-manager-target-integration.md) (AAM) e [Adobe Experience Manager](/help/main/c-experiences/c-manage-content/aem-experience-fragments.md) (AEM). |
+| Adobe Experience Cloud | [!DNL Target] dispone di funzionalità incorporate con altre soluzioni [!DNL Adobe Experience Cloud] per personalizzare le esperienze su larga scala. Sfrutta la potenza di [!DNL Target] insieme a [Adobe Analytics](/help/main/c-integrating-target-with-mac/a4t/a4t.md), [Experience Cloud Audiences](/help/main/c-integrating-target-with-mac/mmp.md), [Adobe Campaign](/help/main/c-integrating-target-with-mac/campaign-and-target.md), [Adobe Audience Manager](/help/main/c-integrating-target-with-mac/audience-manager-target-integration.md) (AAM) e [Adobe Experience Manager](/help/main/c-integrating-target-with-mac/aem/aem-experience-and-content-fragments.md) (AEM). |
 | API di Target (Premium) | [!UICONTROL Target] offre più di 40 API che puoi utilizzare per integrare Adobe Target con sistemi di prime, seconde e terze parti. [Per saperne di più](/help/main/api/api-overview.md). |
 
 ## Nota bene

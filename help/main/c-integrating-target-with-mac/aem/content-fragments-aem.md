@@ -1,7 +1,7 @@
 ---
 keywords: esperienza;json;aem;adobe experience manager;esportare in adobe target;frammenti di contenuto;frammenti;CF;cf;headless;personalizzazione;sperimentazione
 description: Scopri come utilizzare [!DNL Adobe Experience Manager] [!UICONTROL Frammenti di contenuto] nelle attività [!DNL Adobe Target].
-title: Come Si Utilizzano [!DNL Adobe Experience Manager] (AEM) [!UICONTROL Frammenti Di Contenuto]?
+title: AEM [!UICONTROL Frammenti di contenuto]
 feature: Integrations
 role: User, Admin
 level: Intermediate
@@ -24,89 +24,79 @@ topic_v2:
     internal-label: Personalization
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: 0a5bc47bcf8c00d3652a321e2b5d5f71cefb7a68
+source-git-commit: 2f3d902f07135a6cbb9692b234b230ad6ddaafe9
 workflow-type: tm+mt
-source-wordcount: '777'
-ht-degree: 20%
+source-wordcount: '661'
+ht-degree: 13%
 ---
-# AEM [!UICONTROL Frammenti di contenuto]
+# AEM [!UICONTROL Frammenti di contenuto] {#aem-content-fragments}
 
-Utilizza [!UICONTROL Frammenti di contenuto] (FC) creati in [!DNL Adobe Experience Manager] (AEM) nelle attività [!DNL Target] per facilitare la personalizzazione e la sperimentazione headless.
+>[!BEGINSHADEBOX]
 
-## Considerazioni
+**In questa pagina:** Scopri come impostare [!DNL Adobe Experience Manager] (AEM) [!UICONTROL Frammenti di contenuto] e come utilizzarli nelle attività di [!DNL Target].
 
-Considera quanto segue mentre lavori con AEM [!UICONTROL Frammenti di contenuto] in [!DNL Target]:
+>[!ENDSHADEBOX]
 
-* Questa funzione richiede una licenza come cliente di [!DNL Adobe Experience Manager as a Cloud Service]. Per ulteriori informazioni, consulta [Requisiti](#requirements), di seguito.
-* [!UICONTROL Frammenti di esperienza] e [!UICONTROL Frammenti di contenuto] sono disponibili per i seguenti tipi di attività:
+I [!UICONTROL Frammenti di contenuto] (CF) creati in [!DNL Adobe Experience Manager] (AEM) possono essere utilizzati nelle attività [!DNL Target] per facilitare la personalizzazione e la sperimentazione headless.
 
-  * [[!UICONTROL Test A/B]](/help/main/c-activities/t-test-ab/test-ab.md)
-  * [[!UICONTROL Allocazione automatica]](/help/main/c-activities/automated-traffic-allocation/automated-traffic-allocation.md)
-  * [[!UICONTROL Targeting automatico]](/help/main/c-activities/auto-target/auto-target-to-optimize.md)
-  * [[!UICONTROL Automated Personalization] (AP)](/help/main/c-activities/t-automated-personalization/automated-personalization.md)
-  * [[!UICONTROL Targeting dell’esperienza] (XT)](/help/main/c-activities/t-experience-target/experience-target.md)
-
-* [!UICONTROL Frammenti di esperienza] e [!UICONTROL Frammenti di contenuto] non sono disponibili per i seguenti tipi di attività:
-
-  * [[!UICONTROL Test multivariato] (MVT)](/help/main/c-activities/c-multivariate-testing/multivariate-testing.md)
-  * [[!UICONTROL Funzione Consigli]](/help/main/c-recommendations/recommendations.md)
-
-* Puoi utilizzare [!UICONTROL Frammenti di contenuto] in [!DNL Target] attività utilizzando solo il [Compositore esperienza basato su moduli](/help/main/c-experiences/form-experience-composer.md). *impossibile* utilizzare [!UICONTROL Frammenti di contenuto] nelle attività [!DNL Target] utilizzando il [!UICONTROL Compositore esperienza visivo].
-
-Per ulteriori informazioni su [!UICONTROL Frammenti di contenuto] e [!UICONTROL Frammenti di esperienza] di AEM, consulta la [panoramica su [!UICONTROL Frammenti di esperienza] e [!UICONTROL Frammenti di contenuto] di AEM](/help/main/c-integrating-target-with-mac/aem/aem-experience-and-content-fragments.md).
+Per i tipi di attività e i compositori che supportano [!UICONTROL Frammenti di esperienza] e [!UICONTROL Frammenti di contenuto] e per ulteriori informazioni sui due tipi di frammenti, consulta [Panoramica sui frammenti di esperienza e sui frammenti di contenuto di AEM](/help/main/c-integrating-target-with-mac/aem/aem-experience-and-content-fragments.md#availability).
 
 ## Requisiti {#requirements}
 
-Devi usare [[!DNL AEM] as a Cloud Service](https://experienceleague.adobe.com/docs/experience-manager-cloud-service.html?lang=it){target=_blank}. Il rappresentante del tuo account può aiutarti a rispettare i requisiti per utilizzare questa funzione:
+Questa funzione richiede un account cliente [!DNL Adobe Experience Manager as a Cloud Service], quindi è necessario utilizzare [[!DNL AEM] as a Cloud Service](https://experienceleague.adobe.com/docs/experience-manager-cloud-service.html?lang=it){target=_blank}. Il rappresentante dell’account può contribuire a garantire il rispetto dei requisiti per utilizzare questa funzione.
 
-Per abilitare l’integrazione e ottenere i dettagli di autenticazione, contatta l’[Assistenza clienti per Adobe Target](/help/main/cmp-resources-and-contact-information.md#reference_ACA3391A00EF467B87930A450050077C).
+Contatta l&#39;[Assistenza clienti Adobe Target](/help/main/cmp-resources-and-contact-information.md#reference_ACA3391A00EF467B87930A450050077C) per abilitare l&#39;integrazione e ottenere i dettagli di autenticazione.
 
-## Configurazione e utilizzo di [!UICONTROL Frammenti di contenuto] in [!DNL AEM] {#section_745C8EFE29F547A2958FDBF61A5ADF7B}
+## Configura [!UICONTROL Frammenti di contenuto] in [!DNL AEM] {#section_745C8EFE29F547A2958FDBF61A5ADF7B}
 
-Per esportare [!UICONTROL Frammenti di contenuto] da utilizzare nelle attività [!DNL Target], è necessario eseguire alcuni passaggi preliminari in AEM. Per ulteriori informazioni, vedere [Esportazione di frammenti di contenuto in Adobe Target](https://experienceleague.adobe.com/docs/experience-manager-cloud-service/content/sites/integrations/content-fragments-target.html?lang=it){target=_blank} nella *documentazione di Experience Manager as a Cloud Service*.
+Per esportare [!UICONTROL Frammenti di contenuto] da utilizzare nelle attività [!DNL Target], è necessario eseguire alcuni passaggi preliminari in [!DNL AEM]. Nella documentazione seguente sono descritti:
 
-Per informazioni sulla progettazione, la creazione, la cura e la pubblicazione di [!UICONTROL frammenti di contenuto], vedere [[!UICONTROL Frammenti di contenuto]](https://experienceleague.adobe.com/docs/experience-manager-cloud-service/content/sites/authoring/fundamentals/content-fragments.html?lang=it){target=_blank} e [Utilizzo dei frammenti di contenuto](https://experienceleague.adobe.com/docs/experience-manager-cloud-service/content/sites/administering/content-fragments/content-fragments.html?lang=it){target=_blank} nella [documentazione di Experience Manager as a Cloud Service](https://experienceleague.adobe.com/docs/experience-manager-cloud-service/content/home.html?lang=it){target=_blank}.
+| Attività | Documentazione |
+|---|---|
+| Esportazione di [!UICONTROL frammenti di contenuto] in [!DNL Target] | [Esportazione di frammenti di contenuto in Adobe Target](https://experienceleague.adobe.com/docs/experience-manager-cloud-service/content/sites/integrations/content-fragments-target.html?lang=it){target=_blank} |
+| Progettazione, creazione, cura e pubblicazione di [!UICONTROL frammenti di contenuto] | [[!UICONTROL Frammenti di contenuto]](https://experienceleague.adobe.com/docs/experience-manager-cloud-service/content/sites/authoring/fundamentals/content-fragments.html?lang=it){target=_blank} e [Utilizzo dei frammenti di contenuto](https://experienceleague.adobe.com/docs/experience-manager-cloud-service/content/sites/administering/content-fragments/content-fragments.html?lang=it){target=_blank} |
 
-## Utilizzo di [!UICONTROL Frammenti di contenuto] in [!DNL Target] attività {#section_17CE4BE6B2B74CCEBAE0C68DEB84ABB9}
+## Usa [!UICONTROL Frammenti di contenuto] in [!DNL Target] attività {#section_17CE4BE6B2B74CCEBAE0C68DEB84ABB9}
 
-Dopo aver eseguito le attività precedenti, il [!UICONTROL frammento di contenuto] viene visualizzato nella pagina [!UICONTROL Offerte] in [!DNL Target].
+Dopo aver eseguito le attività precedenti, il [!UICONTROL frammento di contenuto] viene visualizzato nella pagina **[!UICONTROL Offerte]** in [!DNL Target].
 
-[!DNL Target] cerca attualmente [!UICONTROL Frammenti di contenuto] da importare ogni dieci minuti. Il [!UICONTROL frammento di contenuto] importato dovrebbe essere disponibile tra [!DNL Target] entro dieci minuti, ma questo intervallo di tempo dovrebbe accorciarsi in futuro.
+### Comportamento di importazione {#import-behavior}
 
-Il [!UICONTROL frammento di contenuto] è importato in [!DNL Target] come offerta JSON. La versione &quot;primaria&quot; del [!UICONTROL frammento di contenuto] rimane in [!DNL AEM]. Impossibile modificare il [!UICONTROL frammento di contenuto] in [!DNL Target].
+I punti seguenti descrivono come [!UICONTROL i frammenti di contenuto] vengono importati in [!DNL Target]:
 
-Puoi filtrare ed eseguire ricerche per [!UICONTROL XFs], [!UICONTROL XFs] JSON e [!UICONTROL Frammenti di contenuto] per distinguere tra diversi tipi di offerte esportati in [!DNL Target].
+* [!DNL Target] cerca attualmente [!UICONTROL Frammenti di contenuto] da importare ogni dieci minuti. Il [!UICONTROL frammento di contenuto] importato dovrebbe essere disponibile tra [!DNL Target] entro dieci minuti, ma questo intervallo di tempo dovrebbe accorciarsi in futuro.
+* Il [!UICONTROL frammento di contenuto] è importato in [!DNL Target] come offerta JSON. La versione &quot;primaria&quot; del [!UICONTROL frammento di contenuto] rimane in [!DNL AEM]. Impossibile modificare il [!UICONTROL frammento di contenuto] in [!DNL Target].
+* Impossibile creare [!UICONTROL frammenti di contenuto] con [!DNL Adobe I/O]. Crea [!UICONTROL frammenti di contenuto] con AEM, come descritto in precedenza.
+* Se il [!UICONTROL frammento di contenuto] è aggiornato in AEM, deve essere pubblicato ed esportato di nuovo in [!DNL Target] in modo che [!DNL Target] possa utilizzare le modifiche più recenti.
+
+### Visualizzare i frammenti di contenuto in Target {#view-fragments}
+
+L&#39;elenco delle offerte può essere filtrato e cercato da **[!UICONTROL XFs]**, **[!UICONTROL XFs]** JSON e **[!UICONTROL Frammenti di contenuto]** per distinguere i diversi tipi di offerta esportati in [!DNL Target].
 
 ![Filtrare per tipi di frammento di contenuto: HTML o JSON nell’interfaccia di Target](/help/main/c-integrating-target-with-mac/aem/assets/fragment-types.png)
 
-Puoi passare il cursore del mouse su un [!UICONTROL frammento di esperienza] nell&#39;elenco, quindi fare clic sull&#39;icona [!UICONTROL Visualizza] ![Informazioni](/help/main/assets/icons/InfoOutline.svg) per visualizzare ulteriori informazioni sul [!UICONTROL frammento di contenuto], incluso il relativo [!UICONTROL Nome], [!UICONTROL Tipo], [!UICONTROL ID offerta], [!UICONTROL Percorso offerta] e informazioni sulle ultime modifiche. Fai clic su [!UICONTROL [!UICONTROL Visualizza dettagli completi]] per visualizzare le attività che fanno riferimento a questa offerta.
+Per visualizzare ulteriori informazioni su un [!UICONTROL frammento di contenuto], passa il puntatore del mouse su di esso nell&#39;elenco, quindi fai clic sull&#39;icona **[!UICONTROL Visualizza]** ![Informazioni](/help/main/assets/icons/InfoOutline.svg). Le informazioni includono **[!UICONTROL Nome]**, **[!UICONTROL Tipo]**, **[!UICONTROL ID offerta]**, **[!UICONTROL Percorso offerta]** e le ultime modifiche. Fai clic su **[!UICONTROL Visualizza dettagli completi]** per visualizzare le attività che fanno riferimento a questa offerta.
 
-Puoi utilizzare [!UICONTROL Frammenti di contenuto] in [!DNL Target] attività utilizzando solo il [Compositore esperienza basato su moduli](/help/main/c-experiences/form-experience-composer.md). *impossibile* utilizzare [!UICONTROL Frammenti di contenuto] nelle attività [!DNL Target] utilizzando il [Compositore esperienza visivo](/help/main/c-experiences/c-visual-experience-composer/visual-experience-composer.md). [!UICONTROL I frammenti di contenuto] sono esportati come JSON in [!DNL Target] e non possono essere utilizzati nelle attività create utilizzando il Compositore esperienza visivo.
+### Consumare frammenti di contenuto nelle attività {#consume-fragments}
+
+[!UICONTROL I frammenti di contenuto] possono essere utilizzati in [!DNL Target] attività utilizzando solo il [Compositore esperienza basato su moduli](/help/main/c-experiences/form-experience-composer.md). *non possono* essere utilizzati nelle attività [!DNL Target] tramite il **[!UICONTROL Compositore esperienza visivo]** (VEC), perché [!UICONTROL i frammenti di contenuto] sono esportati come JSON in [!DNL Target] e non possono essere utilizzati nelle attività create tramite il [VEC](/help/main/c-experiences/c-visual-experience-composer/visual-experience-composer.md).
 
 >[!TIP]
 >
 >Utilizza l&#39;intelligenza artificiale, l&#39;apprendimento automatico e i consigli con [!UICONTROL frammenti di contenuto]:
 >
->* Per utilizzare completamente la funzionalità di IA e ML [!DNL Target], è possibile selezionare [Allocazione automatica](/help/main/c-activities/automated-traffic-allocation/automated-traffic-allocation.md#auto-allocate-overview) o [Targeting automatico](/help/main/c-activities/auto-target/auto-target-to-optimize.md) durante la creazione di un&#39;attività [!UICONTROL Test A/B].
+>* Per utilizzare completamente la funzionalità di IA e ML [!DNL Target], selezionare [Allocazione automatica](/help/main/c-activities/automated-traffic-allocation/automated-traffic-allocation.md#auto-allocate-overview) o [Targeting automatico](/help/main/c-activities/auto-target/auto-target-to-optimize.md) durante la creazione di un&#39;attività **[!UICONTROL Test A/B]**.
 >
->* [!UICONTROL I frammenti di contenuto] non sono supportati nelle attività [!DNL Recommendations]. Tuttavia, per utilizzare [!UICONTROL Frammenti di contenuto] per i consigli, puoi creare un&#39;attività [!UICONTROL Test A/B] (tra cui [!UICONTROL Allocazione automatica] e [!UICONTROL Targeting automatico]) o un&#39;attività [!UICONTROL Targeting esperienza] (XT) e [includere i consigli come offerta](/help/main/c-recommendations/recommendations-as-an-offer.md).
+>* [!UICONTROL I frammenti di contenuto] non sono supportati nelle attività [!DNL Recommendations]. Tuttavia, per utilizzare [!UICONTROL Frammenti di contenuto] per i consigli, crea un&#39;attività **[!UICONTROL Test A/B]** (tra cui **[!UICONTROL Allocazione automatica]** e **[!UICONTROL Targeting automatico]**) o un&#39;attività **[!UICONTROL Targeting esperienza]** (XT) e [includi i consigli come offerta](/help/main/c-recommendations/recommendations-as-an-offer.md).
 
-**Per utilizzare [!UICONTROL Frammenti di contenuto] tramite il [!UICONTROL Compositore esperienza basato su moduli]:**
+La procedura seguente inserisce un [!UICONTROL frammento di contenuto] in un&#39;esperienza nel **[!UICONTROL Compositore esperienza basato su moduli]**.
 
-1. In [!DNL Target], durante la creazione o la modifica di un&#39;esperienza nel [Compositore esperienza basato su moduli](/help/main/c-experiences/form-experience-composer.md#form-experience-composer), selezionare il percorso nella pagina in cui si desidera inserire il contenuto [!DNL AEM], quindi selezionare **[!UICONTROL Cambia frammento di contenuto]** per visualizzare l&#39;elenco [!UICONTROL Scegli un frammento di contenuto].
+1. In [!DNL Target], durante la creazione o la modifica di un&#39;esperienza nel [Compositore esperienza basato su moduli](/help/main/c-experiences/form-experience-composer.md#form-experience-composer), selezionare il percorso nella pagina in cui inserire il contenuto [!DNL AEM], quindi selezionare **[!UICONTROL Cambia frammento di contenuto]** per visualizzare l&#39;elenco **[!UICONTROL Cambia un frammento di contenuto]**.
 
-   ![content_fragment_list image](/help/main/c-integrating-target-with-mac/aem/assets/choose-content-fragment.png)
-
-   Nell&#39;elenco [!UICONTROL Frammento di contenuto] è visualizzato il contenuto creato in [!DNL AEM] che è ora disponibile in modo nativo in [!DNL Target].
+   Nell&#39;elenco **[!UICONTROL Frammento di contenuto]** è visualizzato il contenuto creato in [!DNL AEM] che è ora disponibile in modo nativo in [!DNL Target].
 
 1. Seleziona il [!UICONTROL frammento di contenuto] desiderato, quindi fai clic su **[!UICONTROL Salva]**.
+
 1. Termina la configurazione dell’attività.
-
-## Informazioni aggiuntive
-
-* [!DNL Target] cerca attualmente [!UICONTROL Frammenti di contenuto] da importare ogni dieci minuti. Il [!UICONTROL frammento di contenuto] importato dovrebbe essere disponibile tra [!DNL Target] entro dieci minuti, ma questo intervallo di tempo dovrebbe accorciarsi in futuro.
-* Il [!UICONTROL frammento di contenuto] è importato in [!DNL Target] come offerta JSON. La versione &quot;primaria&quot; del [!UICONTROL frammento di contenuto] rimane in [!DNL AEM]. Impossibile modificare il [!UICONTROL frammento di contenuto] in [!DNL Target].
-* Impossibile creare [!UICONTROL frammenti di contenuto] utilizzando [!DNL Adobe I/O]. Crea [!UICONTROL frammenti di contenuto] con AEM, come descritto in precedenza.
-* Se aggiorni il [!UICONTROL frammento di contenuto] in AEM, il [!UICONTROL frammento di contenuto] deve essere pubblicato ed esportato di nuovo in [!DNL Target] in modo che [!DNL Target] possa utilizzare le modifiche più recenti.
 
 {{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-aem-content-fragments-aem.md}}

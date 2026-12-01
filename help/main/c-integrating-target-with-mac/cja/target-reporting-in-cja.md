@@ -1,7 +1,7 @@
 ---
 keywords: analisi del percorso di clienti;analisi del percorso di clienti per target;origine per la generazione di rapporti analisi del percorso di clienti;analisi del percorso di clienti come origine per la generazione di rapporti per target;generazione di rapporti target in cja; generazione di rapporti target in Customer Journey Analytics
 description: Utilizza il reporting [!DNL Target] in [!DNL Adobe Customer Journey Analytics] per creare attività basate su [!DNL Customer Journey Analytics] metriche di conversione e segmenti di pubblico e utilizza i report [!DNL Customer Journey Analytics] per esaminare i risultati.
-title: Cosa è il reporting di [!DNL Target] in [!DNL Adobe Customer Journey Analytics]?
+title: Generazione di rapporti di Target in Adobe Customer Journey Analytics
 feature: Integrations
 role: User, Admin
 level: Intermediate, Experienced
@@ -37,54 +37,53 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 0a5bc47bcf8c00d3652a321e2b5d5f71cefb7a68
+source-git-commit: 3cce74b6ae449bda324bab63fe06889b44df3417
 workflow-type: tm+mt
-source-wordcount: '1935'
-ht-degree: 20%
+source-wordcount: '1868'
+ht-degree: 10%
 ---
-# Generazione rapporti per [!DNL Target] in [!DNL Adobe Customer Journey Analytics]
+# Generazione rapporti per [!DNL Target] in [!DNL Adobe Customer Journey Analytics] {#target-reporting-in-cja}
 
-L&#39;integrazione tra [Adobe Customer Journey Analytics](https://experienceleague.adobe.com/it/docs/customer-journey-analytics){target=_blank} e [!DNL Target] offre potenti strumenti di analisi che consentono di risparmiare tempo per il programma di ottimizzazione.
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri come utilizzare [!DNL Customer Journey Analytics] come origine per la generazione di rapporti per le attività [!DNL Target], inclusi i requisiti, i tipi di attività supportati, la configurazione della connessione e della visualizzazione dati e i rapporti sulle attività.
+
+>[!ENDSHADEBOX]
+
+L&#39;integrazione tra [Adobe Customer Journey Analytics](https://experienceleague.adobe.com/en/docs/customer-journey-analytics){target=_blank} e [!DNL Target] fornisce potenti strumenti di analisi che consentono di risparmiare tempo per un programma di ottimizzazione.
 
 I vantaggi principali dell’utilizzo di [!DNL Customer Journey Analytics] come origine di reporting per [!DNL Target] sono:
 
 * Gli addetti al marketing possono applicare dinamicamente le metriche di successo di [!DNL Customer Journey Analytics] ai rapporti delle attività di [!DNL Target] in qualsiasi momento. Non è necessario specificare tutte le impostazioni prima di eseguire l’attività.
-* Gli addetti al marketing possono sfruttare le funzionalità di [!DNL Customer Journey Analytics], ad esempio il [pannello Sperimentazione](https://experienceleague.adobe.com/it/docs/analytics-platform/using/cja-workspace/panels/experimentation){target=_blank}, per analizzare ulteriormente la personalizzazione del sito Web.
-* Gli addetti al marketing possono avere un&#39;unica origine per la generazione di rapporti per [!DNL Adobe Journey Optimizer] e [!DNL Target]. Entrambi i prodotti di personalizzazione possono essere collegati a [!DNL Customer Journey Analytics] per una visione più olistica della personalizzazione web.
-
-## Considerazioni
-
-Prima di utilizzare l&#39;integrazione di [!DNL Customer Journey Analytics] e [!DNL Target], considera le seguenti informazioni:
+* Gli addetti al marketing possono sfruttare le funzionalità di [!DNL Customer Journey Analytics], ad esempio il [pannello Sperimentazione](https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-workspace/panels/experimentation){target=_blank}, per analizzare ulteriormente la personalizzazione del sito Web.
+* Gli addetti al marketing possono avere un&#39;unica origine per la generazione di rapporti per [!DNL Adobe Journey Optimizer] e [!DNL Target]. Entrambi i prodotti di personalizzazione possono essere collegati a [!DNL Customer Journey Analytics] per una visualizzazione più olistica della personalizzazione Web.
 
 >[!IMPORTANT]
 >
->Questa integrazione è diversa da [[!UICONTROL Adobe Analytics for Target]](/help/main/c-integrating-target-with-mac/a4t/a4t.md) (A4T). I tipi di implementazione e attività supportate sono diversi. Assicurati di aver letto attentamente questo articolo prima di utilizzare questa integrazione per le attività di [!DNL Target].
+>Questa integrazione è diversa da [[!UICONTROL Adobe Analytics for Target]](/help/main/c-integrating-target-with-mac/a4t/a4t.md) (A4T). L’implementazione e i tipi di attività supportati sono diversi e l’integrazione non include un rapporto predefinito come A4T. I report attività devono essere generati in [!DNL Customer Journey Analytics]. Leggere attentamente questa pagina prima di utilizzare questa integrazione per le attività [!DNL Target].
 
-* Per utilizzare [!DNL Customer Journey Analytics] come origine per la generazione di rapporti per [!DNL Target], sia tu che la tua società dovete avere accesso ad [!DNL Customer Journey Analytics] e a [!DNL Target]. Se hai bisogno di accedere a una delle soluzioni, contatta l’amministratore della tua organizzazione o il rappresentante del tuo account.
-* Per creare attività [!DNL Target] con reporting [!DNL Customer Journey Analytics], è necessario avere il ruolo &quot;[!UICONTROL Approvatore]&quot; o &#39;[!UICONTROL Editor]&quot; in [!DNL Target].
-  * Se la tua organizzazione dispone di un account [Target Standard](/help/main/c-intro/intro.md#section_ACD5EFF17AAB4E979CBEFA0145CCD905), consulta [Specificare ruoli e autorizzazioni](/help/main/administrating-target/c-user-management/c-user-management/user-management.md#roles-permissions) in *Utenti*.
-  * Se si dispone di un account [Target Premium](/help/main/c-intro/intro.md#premium), consulta [Ruoli e autorizzazioni](/help/main/administrating-target/c-user-management/property-channel/property-channel.md#roles-permissions) in *Autorizzazioni per gli utenti Enterprise*.
+## Prima di iniziare {#before-you-begin}
 
-* Essere parte di un ruolo in [!DNL Adobe Experience Platform] per impostare un&#39;attività [!DNL Target] con [!DNL Customer Journey Analytics] come origine per la generazione di rapporti. Per ulteriori informazioni, vedere [Aggiungere un ruolo in [!DNL Adobe Experience Platform]](https://experienceleague.adobe.com/it/docs/platform-learn/getting-started-for-data-architects-and-data-engineers/configure-permissions#add-a-role-in-adobe-experience-platform-requires-a-system-administrator-or-product-admin){target=_blank} in *Configurare le autorizzazioni* nell&#39;esercitazione *Architetto dati e ingegnere.*
-* A seconda delle impostazioni, il reporting può essere modificato per attività o a livello di organizzazione. Consulta [Soluzione Reporting Cloud](/help/main/administrating-target/reporting.md#solution) in *Configurare il reporting in Target*.
-* Per la generazione dei rapporti, utilizza un’origine o l’altra. Non è possibile raccogliere dati per una singola attività da diverse origini di reporting.
-* Quando imposti [!DNL Customer Journey Analytics] come origine di reporting, ti viene richiesto di specificare la sandbox per la generazione dei rapporti. Per le attività A/B con suddivisione manuale del traffico o [!UICONTROL Allocazione automatica], puoi anche selezionare una visualizzazione dati e una metrica [!DNL Customer Journey Analytics] in [!DNL Target]. Queste opzioni di selezione non sono disponibili per le attività [!UICONTROL Targeting esperienza], [!UICONTROL Test multivariato] o [!UICONTROL Consigli]. Durante la configurazione, vengono visualizzate solo le sandbox e le visualizzazioni dati a cui hai accesso.
-* Tutte le attività [!DNL Target] esistenti continuano a utilizzare la raccolta dati [!DNL Target] e non sono interessate dall&#39;abilitazione di questa integrazione.
-* Per utilizzare questa integrazione, il metodo di implementazione preferito ha [[!DNL Adobe Experience Platform]](https://experienceleague.adobe.com/it/docs/experience-platform){target=_blank} e [!DNL Target] implementati tramite [[!DNL Adobe Experience Platform Web SDK]](https://experienceleague.adobe.com/it/docs/target-dev/developer/client-side/aep/aep-web-sdk-overview){target=_blank}.
+Prima di utilizzare [!DNL Customer Journey Analytics] come origine per la generazione di rapporti per le attività [!DNL Target], è necessario soddisfare i seguenti requisiti.
 
-  Se al momento non hai implementato [!DNL Adobe Experience Platform Web SDK], puoi anche creare una [[!DNL Adobe Analytics] connessione di origine](https://experienceleague.adobe.com/it/docs/experience-platform/sources/ui-tutorials/create/adobe-applications/analytics) per inserire i dati in [!DNL Adobe Experience Platform]. Se prevedi di utilizzare questo metodo, devi selezionare una suite di rapporti [!DNL Analytics] insieme alla sandbox [!DNL Adobe Experience Platform] utilizzata con [!DNL Customer Journey Analytics].
+| Requisito | Dettagli |
+|---|---|
+| Accesso | Sia l&#39;utente che la società devono avere accesso a [!DNL Customer Journey Analytics] e a [!DNL Target]. Per ottenere l’accesso a una delle soluzioni, contatta l’amministratore dell’organizzazione o il rappresentante dell’account. |
+| Ruolo [!DNL Target] | Il ruolo **[!UICONTROL Approvatore]** o **[!UICONTROL Editor]** in [!DNL Target] è necessario per creare [!DNL Target] attività con [!DNL Customer Journey Analytics] rapporti. Per un account [Target Standard](/help/main/c-intro/intro.md#section_ACD5EFF17AAB4E979CBEFA0145CCD905), vedere [Specificare ruoli e autorizzazioni](/help/main/administrating-target/c-user-management/c-user-management/user-management.md#roles-permissions). Per un account [Target Premium](/help/main/c-intro/intro.md#premium), vedi [Ruoli e autorizzazioni](/help/main/administrating-target/c-user-management/property-channel/property-channel.md#roles-permissions). |
+| Ruolo [!DNL Adobe Experience Platform] | L&#39;utente deve far parte di un ruolo in [!DNL Adobe Experience Platform] per impostare un&#39;attività [!DNL Target] con [!DNL Customer Journey Analytics] come origine per la generazione di rapporti. Per ulteriori informazioni, vedere [Aggiungere un ruolo in [!DNL Adobe Experience Platform]](https://experienceleague.adobe.com/en/docs/platform-learn/getting-started-for-data-architects-and-data-engineers/configure-permissions#add-a-role-in-adobe-experience-platform-requires-a-system-administrator-or-product-admin){target=_blank} |
+| Implementazione | Il metodo di implementazione preferito ha [[!DNL Adobe Experience Platform]](https://experienceleague.adobe.com/en/docs/experience-platform){target=_blank} e [!DNL Target] implementati tramite [[!DNL Adobe Experience Platform Web SDK]](https://experienceleague.adobe.com/en/docs/target-dev/developer/client-side/aep/aep-web-sdk-overview){target=_blank}. |
 
-  ![Opzione Sandbox nella finestra di dialogo Impostazioni reporting](/help/main/c-integrating-target-with-mac/cja/assets/aep-sandbox.png)
+Se [!DNL Adobe Experience Platform Web SDK] non è attualmente implementato, è possibile creare una [[!DNL Adobe Analytics] connessione di origine](https://experienceleague.adobe.com/en/docs/experience-platform/sources/ui-tutorials/create/adobe-applications/analytics) per inserire i dati in [!DNL Adobe Experience Platform]. Con questo metodo, è necessario selezionare una suite di rapporti [!DNL Analytics] insieme alla sandbox [!DNL Adobe Experience Platform] utilizzata con [!DNL Customer Journey Analytics].
 
-  >[!NOTE]
-  >
-  >Se si utilizza una connessione di origine [!DNL Adobe Analytics], sono presenti report in [!DNL Adobe Analytics] e [!DNL Customer Journey Analytics]. Tuttavia, a causa di diversi algoritmi tra queste due soluzioni, è improbabile che i risultati corrispondano.
+![Opzione Sandbox nella finestra di dialogo Impostazioni reporting](/help/main/c-integrating-target-with-mac/cja/assets/aep-sandbox.png)
 
-* Per qualsiasi domanda sulla tempistica, vedi [Considerazioni sulla latenza](https://experienceleague.adobe.com/it/docs/analytics-platform/using/cja-overview/cja-faq#latency){target=_blank} in *Domande frequenti* nella *[!DNL Adobe Customer Analytics]Guida*.
+>[!NOTE]
+>
+>Quando si utilizza una connessione di origine [!DNL Adobe Analytics], i report sono disponibili sia in [!DNL Adobe Analytics] che in [!DNL Customer Journey Analytics]. Tuttavia, poiché gli algoritmi differiscono tra le due soluzioni, è improbabile che i risultati corrispondano.
 
 ## Tipi di attività supportati {#supported-activities}
 
-I seguenti tipi di attività sono supportati quando si utilizza [Adobe Experience Platform Web SDK](https://experienceleague.adobe.com/it/docs/target-dev/developer/client-side/aep/aep-web-sdk-overview){target=_blank} o la libreria JavaScript [at.js](https://experienceleague.adobe.com/it/docs/target-dev/developer/client-side/at-js-implementation/overview){target=_blank}:
+I seguenti tipi di attività sono supportati quando si utilizza la libreria JavaScript [Adobe Experience Platform Web SDK](https://experienceleague.adobe.com/en/docs/target-dev/developer/client-side/aep/aep-web-sdk-overview){target=_blank} o [at.js](https://experienceleague.adobe.com/en/docs/target-dev/developer/client-side/at-js-implementation/overview){target=_blank}:
 
 | Tipi di attività | Supportate? | Visualizzazione dati supportata? |
 |--- |--- |--- |
@@ -96,19 +95,27 @@ I seguenti tipi di attività sono supportati quando si utilizza [Adobe Experienc
 | [Attività di Automated Personalization (AP)](/help/main/c-activities/t-automated-personalization/automated-personalization.md) | No | No |
 | [Attività di Consigli](/help/main/c-recommendations/recommendations.md) | Sì | No |
 
-Le attività [!UICONTROL Targeting automatico] e [!UICONTROL Automated Personalization] non supportano ancora [!DNL Customer Journey Analytics] come origine per la generazione di rapporti.
+Le attività **[!UICONTROL Targeting automatico]** e **[!UICONTROL Automated Personalization]** non supportano ancora [!DNL Customer Journey Analytics] come origine per la generazione di rapporti.
+
+## Considerazioni {#considerations}
+
+Prima di utilizzare l&#39;integrazione di [!DNL Customer Journey Analytics] e [!DNL Target], considera le seguenti informazioni:
+
+* A seconda delle impostazioni, il reporting può essere modificato per attività o a livello di organizzazione. Consulta [Soluzione Reporting Cloud](/help/main/administrating-target/reporting.md#solution).
+* Per la generazione dei rapporti, utilizza un’origine o l’altra. I dati per una singola attività non possono essere raccolti su più origini di reporting.
+* Quando [!DNL Customer Journey Analytics] è impostato come origine per la generazione di rapporti, un prompt richiede la sandbox per la generazione dei rapporti. Per le attività A/B con suddivisione manuale del traffico o **[!UICONTROL Allocazione automatica]**, è possibile selezionare una visualizzazione dati e una metrica [!DNL Customer Journey Analytics] anche in [!DNL Target]. Queste opzioni di selezione non sono disponibili per le attività **[!UICONTROL Targeting esperienza]**, **[!UICONTROL Test multivariato]** o **[!UICONTROL Consigli]**. Durante la configurazione, vengono visualizzate solo le sandbox e le visualizzazioni dati a cui l’utente ha accesso.
+* Tutte le attività [!DNL Target] esistenti continuano a utilizzare la raccolta dati [!DNL Target] e non sono interessate dall&#39;abilitazione di questa integrazione.
+* Per qualsiasi domanda sulla tempistica, vedi [Considerazioni sulla latenza](https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-overview/cja-faq#latency){target=_blank}.
 
 ## Creare un’attività che utilizza [!DNL Customer Journey Analytics] come origine di reporting {#create-an-activity-that-uses-customer-journey-analytics-as-the-reporting-source}
 
-La creazione di un’attività [!DNL Target] che utilizza [!DNL Customer Journey Analytics] come origine di reporting è simile alla configurazione di una normale attività [!DNL Target]. Questo flusso di lavoro si applica a tutti i tipi di attività supportati nella tabella precedente, inclusi i test A/B di [!UICONTROL Allocazione automatica].
+La creazione di un’attività [!DNL Target] che utilizza [!DNL Customer Journey Analytics] come origine di reporting è simile alla configurazione di una normale attività [!DNL Target]. Questo flusso di lavoro si applica a tutti i tipi di attività supportati nella tabella precedente, inclusi i test A/B di **[!UICONTROL Allocazione automatica]**.
 
->[!TIP]
->
->È inoltre possibile specificare che [!DNL Target] utilizza la creazione di rapporti in [!DNL Customer Journey Analytics] per tutte le attività create nel tuo account (**[!UICONTROL Amministrazione]** > **[!UICONTROL Generazione rapporti]** > **[!UICONTROL Soluzione Experience Cloud per la generazione di rapporti]**). Per ulteriori informazioni, consulta *Soluzione Reporting Cloud* in [Configurare la generazione di rapporti in [!DNL Target]](/help/main/administrating-target/reporting.md#solution).
+[!DNL Target] può anche essere impostato per l&#39;utilizzo del reporting in [!DNL Customer Journey Analytics] per tutte le attività create nell&#39;account (**[!UICONTROL Amministrazione]** > **[!UICONTROL Generazione rapporti]** > **[!UICONTROL Soluzione Reporting Experience Cloud]**). Per ulteriori informazioni, vedere [Configurare la generazione di rapporti in [!DNL Target]](/help/main/administrating-target/reporting.md#solution).
 
-1. Dall&#39;elenco **[!UICONTROL Attività]**, fai clic su **[!UICONTROL Crea attività]**, quindi seleziona il tipo di attività (in base al [grafico attività supportato sopra](#supported-activities)) e inizia a configurare l&#39;attività.
+1. Dall&#39;elenco **[!UICONTROL Attività]**, fai clic su **[!UICONTROL Crea attività]**, quindi seleziona il tipo di attività (in base ai [tipi di attività supportati](#supported-activities)) e inizia a configurare l&#39;attività.
 
-1. Quando si accede alla pagina **[!UICONTROL Obiettivi e impostazioni]** del flusso di lavoro di creazione attività in tre parti, selezionare **[!DNL Customer Journey Analytics]** come origine per la generazione di rapporti.
+1. Nella pagina **[!UICONTROL Obiettivi e impostazioni]** del flusso di lavoro di creazione attività in tre parti, seleziona **[!DNL Customer Journey Analytics]** come origine per la generazione di rapporti.
 
    ![Customer Journey Analytics come opzione di origine di reporting](/help/main/c-integrating-target-with-mac/cja/assets/cja-as-reporting-source.png)
 
@@ -116,47 +123,49 @@ La creazione di un’attività [!DNL Target] che utilizza [!DNL Customer Journey
    >
    >Impossibile modificare l’origine di reporting quando l’attività [!DNL Target] è già live.
 
-1. Selezionare la sandbox [!DNL Adobe Experience Platform] che corrisponde ai dati utilizzati per il reporting di [!DNL Customer Journey Analytics]. In questo elenco a discesa sono visualizzate solo le sandbox a cui hai accesso. Se una o più delle sandbox a cui hai accesso non è presente nell’elenco, verifica di avere l’accesso. Contatta l’[Assistenza clienti](/help/main/cmp-resources-and-contact-information.md#reference_ACA3391A00EF467B87930A450050077C) se i problemi persistono.
+1. Selezionare la sandbox [!DNL Adobe Experience Platform] che corrisponde ai dati utilizzati per il reporting di [!DNL Customer Journey Analytics]. L’elenco a discesa mostra solo le sandbox a cui l’utente ha accesso. Se una o più sandbox accessibili non sono presenti nell’elenco, verifica l’accesso alla sandbox. Se il problema persiste, contatta l&#39;[Assistenza clienti](/help/main/cmp-resources-and-contact-information.md#reference_ACA3391A00EF467B87930A450050077C).
 
    ![Seleziona opzione sandbox](/help/main/c-integrating-target-with-mac/cja/assets/sandbox.png)
 
-1. Per le attività A/B con suddivisione manuale del traffico o [!UICONTROL Allocazione automatica], seleziona una **[!UICONTROL Visualizzazione dati]**. Una visualizzazione dati funziona come una suite di rapporti [!DNL Analytics] per [!DNL Customer Journey Analytics]. Vengono visualizzate solo le visualizzazioni dati nella sandbox selezionata a cui hai accesso.
+1. Per le attività A/B con suddivisione manuale del traffico o **[!UICONTROL Allocazione automatica]**, seleziona una **[!UICONTROL Visualizzazione dati]**. Una visualizzazione dati funziona come una suite di rapporti [!DNL Analytics] per [!DNL Customer Journey Analytics]. Vengono visualizzate solo le visualizzazioni dati nella sandbox selezionata a cui l’utente ha accesso.
 
-   La visualizzazione dati è necessaria per le attività [!UICONTROL Allocazione automatica]. È facoltativo per le attività A/B con suddivisione manuale del traffico.
+   La visualizzazione dati è necessaria per le attività **[!UICONTROL Allocazione automatica]**. È facoltativo per le attività A/B con suddivisione manuale del traffico.
 
-   ➡️ [Ulteriori informazioni sulla visualizzazione dati nella documentazione di Adobe Customer Journey Analytics](https://experienceleague.adobe.com/it/docs/analytics-platform/using/cja-dataviews/data-views)
+   Per ulteriori informazioni, vedere [Visualizzazioni dati](https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-dataviews/data-views).
 
 1. Specifica la metrica di obiettivo. Scegliere una delle opzioni seguenti:
 
    * **[!UICONTROL Conversione]**: scegli l&#39;azione che il pubblico deve intraprendere per indicare che l&#39;obiettivo è stato raggiunto. [Ulteriori informazioni sulle metriche di successo](/help/main/c-activities/r-success-metrics/success-metrics.md).
 
-   * **[!UICONTROL Usa una metrica di Customer Journey Analytics]**: disponibile solo per attività A/B con suddivisione manuale del traffico o [!UICONTROL Allocazione automatica]. Scegliere una metrica [!DNL Customer Journey Analytics] o una metrica calcolata dalla visualizzazione dati selezionata. Questa metrica funge da criterio di ottimizzazione. Il modello viene eseguito sui dati [!DNL Customer Journey Analytics] e aggiorna i dati sulle prestazioni con la stessa frequenza utilizzata per il reporting [!DNL Customer Journey Analytics].
+   * **[!UICONTROL Usa una metrica di Customer Journey Analytics]**: disponibile solo per attività A/B con suddivisione manuale del traffico o **[!UICONTROL Allocazione automatica]**. Scegliere una metrica [!DNL Customer Journey Analytics] o una metrica calcolata dalla visualizzazione dati selezionata. Questa metrica funge da criterio di ottimizzazione. Il modello viene eseguito sui dati [!DNL Customer Journey Analytics] e aggiorna i dati sulle prestazioni con la stessa frequenza utilizzata per il reporting [!DNL Customer Journey Analytics].
 
-     La metrica è obbligatoria per le attività [!UICONTROL Allocazione automatica]. È facoltativo per le attività A/B con suddivisione manuale del traffico. Se scegli una metrica, devi selezionare anche una visualizzazione dati.
+     La metrica è obbligatoria per le attività **[!UICONTROL Allocazione automatica]**. È facoltativo per le attività A/B con suddivisione manuale del traffico. Quando si sceglie una metrica, è necessario selezionare anche una visualizzazione dati.
 
-   ![Utilizza un’opzione di metrica di Customer Journey Analytics in Metrica per obiettivo](/help/main/c-integrating-target-with-mac/cja/assets/goal-metric.png)
+     ![Utilizza un’opzione di metrica di Customer Journey Analytics in Metrica per obiettivo](/help/main/c-integrating-target-with-mac/cja/assets/goal-metric.png)
 
 1. Fai clic su **[!UICONTROL Salva e chiudi]**.
 
-## Configurare una connessione a [!DNL Customer Journey Analytics]
+## Configurare una connessione a [!DNL Customer Journey Analytics] {#set-up-connection}
 
-Dopo aver creato l&#39;attività [!DNL Target], configurare [!DNL Customer Journey Analytics] per estrarre i dati per il reporting. La configurazione segue il flusso di lavoro di connessione standard [!DNL Customer Journey Analytics]. Se hai già configurato una connessione, puoi usare quella esistente e passare a [Configura visualizzazioni dati](#set-up-data-views).
+Dopo la creazione dell&#39;attività [!DNL Target], [!DNL Customer Journey Analytics] deve essere configurato per estrarre i dati per il reporting. La configurazione segue il flusso di lavoro di connessione standard [!DNL Customer Journey Analytics]. È possibile utilizzare una connessione esistente, nel qual caso passare a [Configura visualizzazioni dati](#set-up-data-views).
 
 1. In [!DNL Customer Journey Analytics], vai a **[!UICONTROL Gestione dati]** > **[!UICONTROL Connessioni]**, quindi fai clic su **[!UICONTROL Crea una nuova connessione]**.
 
    ![Crea nuovo collegamento connessione in [!DNL Customer Journey Analytics]](/help/main/c-integrating-target-with-mac/cja/assets/create-connection.png)
 
-1. Configura la [connessione e le impostazioni dei dati](https://experienceleague.adobe.com/it/docs/analytics-platform/using/cja-connections/overview){target=_blank} con le informazioni corrette, inclusa la stessa sandbox [!DNL Adobe Experience Platform] selezionata per l&#39;attività.
-1. Aggiungi il set di dati evento utilizzato durante la configurazione dello stream di dati.
+1. Configurare le impostazioni [per la connessione e i dati](https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-connections/overview){target=_blank} con le informazioni corrette, inclusa la stessa sandbox [!DNL Adobe Experience Platform] selezionata per l&#39;attività.
+
+1. Aggiungi il set di dati dell’evento utilizzato al momento della configurazione dello stream di dati.
+
 1. Aggiungi il set di dati di ricerca **[!UICONTROL Adobe Target Classification Events]**, quindi fai clic su **[!UICONTROL Next]**.
 
    ![Finestra di dialogo Aggiungi set di dati in Customer Journey Analytics](/help/main/c-integrating-target-with-mac/cja/assets/add-datasets.png)
 
-1. Configura il set di dati evento.
+1. Configura il set di dati dell’evento.
 
-   Per ulteriori informazioni, vedere [Aggiungere e configurare i set di dati](https://experienceleague.adobe.com/it/docs/analytics-platform/using/cja-connections/create-connection#add-dataset){target=_blank} in *Creare una connessione* nella Guida di *[!DNL Adobe Customer Journey Analytics]*.
+   Per ulteriori informazioni, vedere [Aggiungere e configurare i set di dati](https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-connections/create-connection#add-dataset){target=_blank}.
 
-1. Configura il set di dati di ricerca con il campo [!UICONTROL Chiave] come &quot;chiave&quot; e il campo chiave [!UICONTROL Corrispondente] con il seguente percorso:
+1. Configura il set di dati di ricerca con il campo **[!UICONTROL Chiave]** come &quot;chiave&quot; e il campo chiave **[!UICONTROL Corrispondente]** con il seguente percorso:
 
    ```
    _experience.decisioning.propositions.scopeDetails.correlationID
@@ -164,72 +173,64 @@ Dopo aver creato l&#39;attività [!DNL Target], configurare [!DNL Customer Journ
 
    ![Finestra di dialogo dell’evento Classificazioni di Adobe Target in Customer Journey Analytics](/help/main/c-integrating-target-with-mac/cja/assets/classifications-events.png)
 
-1. Fai clic su **[!UICONTROL Aggiungi set di dati]**, quindi fai clic su **[!UICONTROL Salva]** nella schermata successiva per completare la connessione.
+1. Fai clic su **[!UICONTROL Aggiungi set di dati]**, quindi fai clic su **[!UICONTROL Salva]** nella schermata successiva per terminare la connessione.
 
 ## Impostare le visualizzazioni dati {#set-up-data-views}
 
-Configurare una visualizzazione dati in [!DNL Customer Journey Analytics] che punti alla connessione creata. Una visualizzazione dati garantisce che i dati della connessione possano essere utilizzati correttamente per l&#39;analisi e per il pannello [!UICONTROL Sperimentazione].
+Una visualizzazione dati in [!DNL Customer Journey Analytics] che punti alla connessione garantisce che i dati della connessione possano essere utilizzati correttamente per l&#39;analisi e per il pannello **[!UICONTROL Sperimentazione]**.
 
-1. Configura la visualizzazione dati e accertati che punti alla connessione creata in precedenza.
+1. Configura la visualizzazione dati e accertati che punti alla connessione creata.
 
-   Per ulteriori informazioni, vedere [Creare o modificare una visualizzazione dati](https://experienceleague.adobe.com/it/docs/analytics-platform/using/cja-dataviews/create-dataview){target=_blank} nella Guida di *[!DNL Adobe Customer Journey Analytics]*.
+   Per ulteriori informazioni, vedere [Creare o modificare una visualizzazione dati](https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-dataviews/create-dataview){target=_blank}.
 
-1. Per visualizzare correttamente i dati di [!DNL Target] in [!DNL Customer Journey Analytics], aggiungi i seguenti campi del set di dati di ricerca come dimensioni (incluso [!UICONTROL Experience ID] e [!UICONTROL Activity ID]):
+1. Per visualizzare correttamente i dati [!DNL Target] in [!DNL Customer Journey Analytics], aggiungi i campi seguenti dal set di dati di ricerca come dimensioni (incluso **[!UICONTROL Experience ID]** e **[!UICONTROL Activity ID]**):
 
-   * [!UICONTROL Nome esperienza]
-   * [!UICONTROL ID esperienza]
-   * [!UICONTROL Nome attività]
-   * [!UICONTROL ID attività]
+   * **[!UICONTROL Nome esperienza]**
+   * **[!UICONTROL ID esperienza]**
+   * **[!UICONTROL Nome attività]**
+   * **[!UICONTROL ID attività]**
 
-   ![Opzioni per nomi e ID in Customer Journey Analytics](/help/main/c-integrating-target-with-mac/cja/assets/names-and-ids.png){width="600" zoomable="yes"}
+     ![Opzioni per nomi e ID in Customer Journey Analytics](/help/main/c-integrating-target-with-mac/cja/assets/names-and-ids.png){width="600" zoomable="yes"}
 
-1. Per garantire che [!DNL Customer Journey Analytics] attribuisca le metriche all&#39;esperienza [!DNL Target] corretta nel percorso di visitatori, configura la persistenza per le dimensioni [!UICONTROL Nome attività] e [!UICONTROL ID attività].
+1. Per garantire che [!DNL Customer Journey Analytics] attribuisca le metriche all&#39;esperienza [!DNL Target] corretta nel percorso di visitatori, configura la persistenza per le dimensioni **[!UICONTROL Nome attività]** e **[!UICONTROL ID attività]**.
 
-   Senza la persistenza configurata, [!DNL Customer Journey Analytics] collega solo le metriche che si verificano sullo stesso evento dell&#39;esperienza [!DNL Target]. Ad esempio, se un visitatore visualizza un’esperienza Target sulla pagina home, la metrica di ricavo del visitatore derivante da un acquisto effettuato in una pagina successiva non viene attribuita all’attività Target.
+   Senza la persistenza configurata, [!DNL Customer Journey Analytics] collega solo le metriche che si verificano sullo stesso evento dell&#39;esperienza [!DNL Target]. Ad esempio, se un visitatore visualizza un&#39;esperienza [!DNL Target] sulla home page, la metrica dei ricavi di quel visitatore da un acquisto effettuato in una pagina successiva non viene attribuita all&#39;attività [!DNL Target].
 
-   Per ulteriori informazioni sulla persistenza, consulta la [documentazione di Adobe Customer Journey Analytics](https://experienceleague.adobe.com/it/docs/analytics-platform/using/cja-dataviews/component-settings/persistence){target=_blank}.
+   Per ulteriori informazioni sulla persistenza, vedere [Persistenza](https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-dataviews/component-settings/persistence){target=_blank}.
 
-1. Per utilizzare le dimensioni [!DNL Target] nel pannello [!UICONTROL Sperimentazione], imposta le seguenti etichette di contesto:
+1. Per utilizzare le dimensioni [!DNL Target] nel pannello **[!UICONTROL Sperimentazione]**, imposta le seguenti etichette di contesto:
 
-   * Per [!UICONTROL Nome attività], utilizzare &quot;Sperimentazione&quot;.
-   * [!UICONTROL Nome esperienza], utilizza &quot;Variante sperimentazione&quot;.
+   * Per **[!UICONTROL Nome attività]**, utilizzare &quot;Sperimentazione&quot;.
+   * Per **[!UICONTROL Nome esperienza]**, utilizzare &quot;Variante sperimentazione&quot;.
 
-   ![Etichette di contesto nel pannello Sperimentazione](/help/main/c-integrating-target-with-mac/cja/assets/context-labels.png){width="600" zoomable="yes"}
+     ![Etichette di contesto nel pannello Sperimentazione](/help/main/c-integrating-target-with-mac/cja/assets/context-labels.png){width="600" zoomable="yes"}
 
-1. Termina la configurazione di altri campi, quindi al termine fai clic su **[!UICONTROL Salva e continua]**.
+1. Completa la configurazione di altri campi, quindi fai clic su **[!UICONTROL Salva e continua]**.
 
-## Crea e visualizza i report attività in [!DNL Customer Journey Analytics]
+## Crea e visualizza i report attività in [!DNL Customer Journey Analytics] {#view-reports}
 
->[!BEGINSHADEBOX]
-
-Questa integrazione è diversa da [!UICONTROL Adobe Analytics for Target] (A4T).
-
-* L&#39;integrazione di [!DNL Target]/[!DNL Customer Journey Analytics] non include un rapporto predefinito come A4T. I report attività devono essere generati in [!DNL Customer Journey Analytics].
-
-* Se [!UICONTROL Utilizza una metrica di CJA] come metrica di obiettivo dell&#39;attività è selezionata, questa opzione offre flessibilità quando è necessario definire metriche di successo specifiche. La metrica di successo viene selezionata durante la configurazione del pannello [!UICONTROL Sperimentazione]. Incremento e affidabilità vengono calcolati dalla metrica CJA selezionata.
-
->[!ENDSHADEBOX]
-
-Dopo che l&#39;attività è attiva e hai completato la connessione e la configurazione della visualizzazione dati, i dati di reporting sono disponibili in [!DNL Customer Journey Analytics]. Dalla scheda **[!UICONTROL Report]** dell&#39;attività in [!DNL Target], utilizzare **[!UICONTROL Visualizza in Customer Journey Analytics]** per aprire [!DNL Customer Journey Analytics] per l&#39;analisi. Attualmente, questo collegamento ti reindirizza alla pagina di destinazione principale [!DNL Customer Journey Analytics].
+Una volta che l&#39;attività è attiva e la connessione e la visualizzazione dati sono state completate, i dati di reporting sono disponibili in [!DNL Customer Journey Analytics]. Dalla scheda **[!UICONTROL Report]** dell&#39;attività in [!DNL Target], utilizzare **[!UICONTROL Visualizza in Customer Journey Analytics]** per aprire [!DNL Customer Journey Analytics] per l&#39;analisi. Attualmente, questo collegamento viene reindirizzato alla home page di [!DNL Customer Journey Analytics].
 
 ![Collegamento per la generazione di rapporti di CJA](/help/main/c-integrating-target-with-mac/cja/assets/report-link.png)
 
+Quando si seleziona **[!UICONTROL Usa una metrica di Customer Journey Analytics]** come metrica di obiettivo dell&#39;attività, non è necessario definire in anticipo le metriche di successo. La metrica di successo viene selezionata quando è configurato il pannello **[!UICONTROL Sperimentazione]** e l&#39;incremento e l&#39;affidabilità vengono calcolati dalla metrica [!DNL Customer Journey Analytics] selezionata.
+
 1. In [!DNL Customer Journey Analytics], crea un pannello Sperimentazione, quindi seleziona l&#39;attività dal menu a discesa **[!UICONTROL Esperimento]**.
 
-   Per ulteriori informazioni, consulta la documentazione del [pannello Sperimentazione](https://experienceleague.adobe.com/it/docs/analytics-platform/using/cja-workspace/panels/experimentation?lang=en#use){target=_blank}.
+   Per ulteriori informazioni, vedere [Pannello Sperimentazione](https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-workspace/panels/experimentation?lang=en#use){target=_blank}.
 
    ![Pannello Sperimentazione in Customer Journey Analytics](/help/main/c-integrating-target-with-mac/cja/assets/experimentation-panel.png)
 
    >[!IMPORTANT]
    >
-   >Se l&#39;attività non viene visualizzata nell&#39;elenco a discesa [!UICONTROL Esperimento], verificare che sia selezionata la visualizzazione dati corretta e che le dimensioni [!DNL Target] includano le etichette di contesto richieste (vedere il passaggio 3 in [Configurare le visualizzazioni dati](https://experienceleague.adobe.com/it/docs/target/using/integrate/cja/target-reporting-in-cja#set-up-data-views){target=_blank}).
+   >Se l&#39;attività non viene visualizzata nell&#39;elenco a discesa **[!UICONTROL Esperimento]**, verificare che sia selezionata la visualizzazione dati corretta e che le dimensioni [!DNL Target] includano le etichette di contesto richieste (vedere il passaggio 4 in [Configurare le visualizzazioni dati](#set-up-data-views)).
 
 1. Fai clic su **[!UICONTROL Genera]**.
 
-   Il pannello [!UICONTROL Sperimentazione] restituisce un set completo di dati e visualizzazioni per consentirti di comprendere meglio le prestazioni degli esperimenti. Per ulteriori informazioni, vedere [[!UICONTROL Output pannello]](https://experienceleague.adobe.com/it/docs/analytics-platform/using/cja-workspace/panels/experimentation#panel-output){target=_blank} in *Pannello sperimentazioni* nella guida di *[!DNL Customer Journey Analytics]*.
+   Il pannello **[!UICONTROL Sperimentazione]** restituisce un set completo di dati e visualizzazioni per comprendere le prestazioni degli esperimenti. Per ulteriori informazioni, vedere [[!UICONTROL Output pannello]](https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-workspace/panels/experimentation#panel-output){target=_blank}.
 
    ![Sperimentazione](/help/main/c-integrating-target-with-mac/cja/assets/experimentation.png)
 
-Se il pannello [!UICONTROL Sperimentazione] mostra 0 per le colonne della metrica di successo [!UICONTROL Conversione], [!UICONTROL Incremento] e [!UICONTROL Affidabilità], la metrica di successo potrebbe non verificarsi nello stesso evento dell&#39;attività [!DNL Target]. Verifica se [persistenza](#set-up-data-views) è abilitato per le dimensioni [!DNL Target] e se è appropriato per il tuo caso d&#39;uso. Per ulteriori informazioni, vedere [Persistenza](https://experienceleague.adobe.com/it/docs/analytics-platform/using/cja-dataviews/component-settings/persistence){target=_blank}.
+Se il pannello **[!UICONTROL Sperimentazione]** mostra 0 per le colonne della metrica di successo **[!UICONTROL Conversione]**, **[!UICONTROL Incremento]** e **[!UICONTROL Affidabilità]**, la metrica di successo potrebbe non verificarsi nello stesso evento dell&#39;attività [!DNL Target]. Verificare se [persistenza](#set-up-data-views) è abilitata per le dimensioni [!DNL Target] e se è appropriata per il caso d&#39;uso. Per ulteriori informazioni, vedere [Persistenza](https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-dataviews/component-settings/persistence){target=_blank}.
 
 {{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-cja-target-reporting-in-cja.md}}

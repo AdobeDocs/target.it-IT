@@ -2,7 +2,7 @@
 solution: Target
 product: target
 title: Introduzione al server Adobe Target MCP
-description: Scopri come collegare il server Adobe Target MCP all’assistente AI, compresi i prerequisiti, la configurazione client e la risoluzione dei problemi.
+description: Scopri come collegare il server Adobe Target MCP a un assistente AI, inclusi prerequisiti, configurazione client e risoluzione dei problemi.
 feature: Integrations
 topic: Experimentation, Personalization, Artificial Intelligence
 role: User, Developer
@@ -23,18 +23,24 @@ level_v2:
     internal-label: Beginner
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: e40476928a33591d0812ff466314bc714cfe131b
+source-git-commit: c5ad6ba3da0333592c2fe703780c543ba01aaf84
 workflow-type: tm+mt
-source-wordcount: '743'
+source-wordcount: '771'
 ht-degree: 0%
 ---
 # Introduzione al server MCP [!DNL Adobe Target] {#target-mcp-get-started}
+
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri come connettere il server MCP [!DNL Adobe Target] a un assistente AI, verificare la connessione e risolvere i problemi di connessione comuni.
+
+>[!ENDSHADEBOX]
 
 >[!AVAILABILITY]
 >
 >Il server MCP [!DNL Adobe Target] è disponibile per tutti i clienti in **Beta pubblico**. Attualmente è supportato in **Claude Web**, **Claude Desktop**, **Claude Code**, **Cursor** e **ChatGPT**.
 
-In questa pagina vengono illustrati tutti gli elementi necessari per connettere il server MCP [!DNL Adobe Target] all&#39;assistente AI e verificare la configurazione.
+La connessione del server MCP [!DNL Adobe Target] a un assistente AI rende disponibili gli strumenti [!DNL Target] in tale assistente, in modo che le attività, i tipi di pubblico e le offerte possano essere esaminati e gestiti tramite prompt.
 
 >[!IMPORTANT]
 >
@@ -46,31 +52,33 @@ In questa pagina vengono illustrati tutti gli elementi necessari per connettere 
 
 ## Prerequisiti {#mcp-prerequisites}
 
-Prima di collegare il server MCP [!DNL Adobe Target] al client MCP, verificare quanto segue:
+Prima che il server MCP [!DNL Adobe Target] sia connesso a un client MCP, è necessario soddisfare le seguenti condizioni:
 
-* Hai una licenza [!DNL Adobe Target] attiva (abbonamento Adobe Experience Cloud) con un&#39;organizzazione Adobe Experience Platform.
-* Hai un’applicazione compatibile con MCP supportata (attualmente Claude Web, Claude Desktop, Claude Code, Cursor o ChatGPT).
-* Hai [!DNL Adobe Target] autorizzazioni configurate in Adobe Admin Console. Il ruolo richiesto dipende dalle operazioni che si desidera eseguire:
+* Una licenza [!DNL Adobe Target] attiva (abbonamento Adobe Experience Cloud) con un&#39;organizzazione Adobe Experience Platform.
+* Applicazione compatibile con MCP supportata (attualmente Claude Web, Claude Desktop, Claude Code, Cursor o ChatGPT).
+* [!DNL Adobe Target] autorizzazioni configurate in Adobe Admin Console. Il ruolo richiesto dipende dalle operazioni da eseguire:
   * **Ruolo osservatore** o superiore: accesso a tutti gli strumenti di sola lettura (controllo, report, controllo)
-  * Ruolo **Editor** o superiore: accesso a strumenti di lettura e strumenti di scrittura (creazione, aggiornamento)
+  * Ruolo **Editor** o superiore: accesso agli strumenti di lettura e scrittura (creazione, aggiornamento)
   * Ruolo **Approvatore**: accesso a tutti gli strumenti, inclusi attivazione e disattivazione
 
 ## Connetti il server MCP [!DNL Adobe Target] {#mcp-connect}
 
+Ogni client MCP registra il server con lo stesso URL e il primo utilizzo di uno strumento completa l&#39;autenticazione.
+
 >[!NOTE]
 >
->Il server MCP [!DNL Adobe Target] utilizza OAuth 2.0 per l&#39;autenticazione. Quando utilizzi uno strumento MCP di Target per la prima volta, vieni reindirizzato ad Adobe Experience Cloud per effettuare l’accesso, selezionare la tua organizzazione e concedere le autorizzazioni richieste. Non sono richieste credenziali statiche.
+>Il server MCP [!DNL Adobe Target] utilizza OAuth 2.0 per l&#39;autenticazione. Al primo utilizzo di uno strumento MCP [!DNL Target], il browser reindirizzerà ad Adobe Experience Cloud per effettuare l&#39;accesso, selezionare l&#39;organizzazione e concedere le autorizzazioni richieste. Non sono richieste credenziali statiche.
 
 **Per connettersi da Claude Desktop o Claude Web:**
 
-1. Apri le impostazioni del client MCP e aggiungi un nuovo server MCP.
+1. Aprire le impostazioni del client MCP e aggiungere un server MCP.
 1. Immettere l&#39;URL del server: `https://targetmcp.adobe.io/mcp`
 1. Quando richiesto, completa l’accesso Adobe IMS OAuth con le credenziali Adobe Experience Cloud.
-1. Una volta autenticati, tutti gli strumenti sono immediatamente disponibili. Prova &quot;Elenca tutte le attività Target attive&quot; per verificare la connessione.
+1. Dopo l’autenticazione, sono disponibili tutti gli strumenti. Per verificare la connessione, prova il prompt &quot;Elenca tutte le attività di Target attive&quot;.
 
 **Per connettersi da Claude Code:**
 
-Aggiungi quanto segue alla configurazione di Claude Code MCP:
+Aggiungi quanto segue alla configurazione MCP di Claude Code:
 
 ```json
 {
@@ -82,29 +90,25 @@ Aggiungi quanto segue alla configurazione di Claude Code MCP:
 }
 ```
 
-Quando richiesto al primo utilizzo, completa il flusso del browser OAuth.
+Al primo utilizzo, completa il flusso del browser OAuth quando richiesto.
 
 **Per connettersi dal cursore:**
 
-1. Apri **Cursore** e passa a **Impostazioni** → **MCP** → **Aggiungi nuovo server MCP globale**.
+1. Apri **Cursore** e passa a **Impostazioni** > **MCP** > **Aggiungi nuovo server MCP globale**.
 1. Aggiungi la seguente configurazione:
 
-```json
-{
-  "mcpServers": {
-    "target": {
-      "type": "streamable-http",
-      "url": "https://targetmcp.adobe.io/mcp"
-    }
-  }
-}
-```
+   ```json
+   {
+     "mcpServers": {
+       "target": {
+         "type": "streamable-http",
+         "url": "https://targetmcp.adobe.io/mcp"
+       }
+     }
+   }
+   ```
 
-1. Salva la configurazione. Il server MCP [!DNL Target] verrà visualizzato nei server MCP disponibili.
-
->[!TIP]
->
->Se vengono visualizzate attività o dati dell’organizzazione errata, esci completamente da Adobe Experience Cloud, ricollega il server MCP e seleziona con attenzione l’organizzazione corretta durante la riautenticazione.
+1. Salva la configurazione. Il server MCP [!DNL Target] viene quindi visualizzato tra i server MCP disponibili.
 
 ## Risoluzione dei problemi relativi al {#mcp-troubleshooting}
 
@@ -113,43 +117,43 @@ Quando richiesto al primo utilizzo, completa il flusso del browser OAuth.
 1. Esci completamente da Adobe Experience Cloud.
 1. Cancella i cookie del browser per i domini adobe.com.
 1. Riprovare il flusso di autenticazione.
-1. Quando richiesto, assicurati di selezionare l’organizzazione corretta.
+1. Quando richiesto, seleziona l’organizzazione corretta.
 +++
 
 +++Vengono visualizzate le attività o i dati dell’organizzazione errata
 
 1. Esci completamente da Adobe Experience Cloud.
 1. Disconnettere e riconnettere il server MCP nelle impostazioni client.
-1. Selezionare con attenzione l&#39;organizzazione corretta durante la riautenticazione.
+1. Seleziona con attenzione l’organizzazione corretta durante la nuova autenticazione.
 +++
 
 +++Uno strumento restituisce un messaggio di errore
 
-1. Verificare di disporre del ruolo richiesto in [!DNL Adobe Target] per l&#39;operazione che si sta tentando di eseguire (vedere [Prerequisiti](#mcp-prerequisites)). Gli strumenti di sola lettura richiedono Observer o versione successiva; gli strumenti di scrittura richiedono Editor o versione successiva; l&#39;attivazione e la disattivazione richiedono Approvatore.
-1. Verifica che nell’organizzazione siano presenti le risorse, ovvero attività, offerte e tipi di pubblico, a cui si fa riferimento.
-1. Verifica che gli ID attività e gli altri identificatori siano corretti.
+1. Verificare che l&#39;utente disponga del ruolo [!DNL Adobe Target] richiesto per l&#39;operazione (vedere [Prerequisiti](#mcp-prerequisites)). Gli strumenti di sola lettura richiedono Observer o versione successiva, gli strumenti di scrittura richiedono Editor o versione successiva e l&#39;attivazione e la disattivazione richiedono Approvatore.
+1. Verifica che nell’organizzazione siano presenti le risorse di riferimento (attività, offerte, tipi di pubblico).
+1. Conferma che gli ID attività e gli altri identificatori siano corretti.
 +++
 
 +++Impossibile connettersi al server MCP
 
-1. Verifica la connessione Internet.
-1. Verifica che l’URL del server MCP sia immesso correttamente nella configurazione client.
-1. Provare a rimuovere e aggiungere nuovamente il server nelle impostazioni client MCP.
+1. Verificare la connessione Internet.
+1. Verificare che l&#39;URL del server MCP sia immesso correttamente nella configurazione client.
+1. Rimuovere il server e aggiungerlo nuovamente nelle impostazioni client MCP.
 +++
 
 ## Sicurezza e autorizzazioni {#mcp-security}
 
-Il server MCP [!DNL Adobe Target] può accedere solo ai dati per i quali l&#39;account utente Adobe dispone dell&#39;autorizzazione per visualizzare o modificare. Tutte le operazioni rispettano le assegnazioni di ruolo [!DNL Target] e le autorizzazioni dell&#39;area di lavoro.
+Il server MCP [!DNL Adobe Target] può accedere solo ai dati per i quali l&#39;account utente di Adobe dispone dell&#39;autorizzazione per visualizzare o modificare. Tutte le operazioni rispettano le assegnazioni di ruolo [!DNL Target] e le autorizzazioni dell&#39;area di lavoro di tale utente.
 
 Il server richiede i seguenti ambiti OAuth:
 
-* `AdobeID` — Identità Adobe di base
-* `openid` — Autenticazione di connessione OpenID
-* `additional_info.projectedProductContext` — Individuazione tenant
-* `read_organizations` — Operazioni a livello di organizzazione
-* `additional_info.roles` — Controllo degli accessi basato sul ruolo
+* `AdobeID`: identità Adobe di base
+* `openid`: autenticazione di connessione OpenID
+* `additional_info.projectedProductContext`: individuazione tenant
+* `read_organizations`: operazioni a livello di organizzazione
+* `additional_info.roles`: controllo degli accessi basato su ruoli
 
-I token OAuth vengono convalidati su Adobe IMS a ogni richiesta, non vengono memorizzati in modo persistente dal server MCP e tutte le comunicazioni utilizzano HTTPS.
+I token OAuth vengono convalidati rispetto ad Adobe IMS su ogni richiesta e non vengono memorizzati in modo persistente dal server MCP. Tutte le comunicazioni utilizzano HTTPS.
 
 ## Risorse correlate {#mcp-get-started-related}
 

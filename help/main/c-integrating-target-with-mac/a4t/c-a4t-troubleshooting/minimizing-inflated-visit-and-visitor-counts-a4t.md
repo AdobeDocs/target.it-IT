@@ -12,7 +12,7 @@ product_v2:
 feature_v2:
   - id: 891742a5-242d-5099-966a-ca76c17cd2d2
     internal-label: Analytics for Target (A4T)
-source-git-commit: 0a5bc47bcf8c00d3652a321e2b5d5f71cefb7a68
+source-git-commit: 2f3d902f07135a6cbb9692b234b230ad6ddaafe9
 workflow-type: tm+mt
 source-wordcount: '1366'
 ht-degree: 90%
@@ -49,8 +49,8 @@ Le cause dei dati parziali identificate includono le seguenti:
 * **ID delle suite di rapporti non allineati (implementazione):** la suite di rapporti specificata durante la configurazione dell’attività non corrisponde alla suite di rapporti nella pagina in cui viene consegnato il test. Non è possibile riconciliare i dati sui server [!DNL Analytics], quindi i dati appaiono parziali.
 * **Pagine lente:** le chiamate [!DNL Target] si trovano nella parte superiore della pagina, mentre le chiamate [!DNL Analytics] si trovano solitamente nella parte inferiore. Se la pagina viene caricata lentamente, aumenta la probabilità che un visitatore lasci la pagina dopo l’attivazione della chiamata [!DNL Target], ma prima della chiamata [!DNL Analytics]. Le pagine lente possono essere particolarmente problematiche sui siti web mobili, che spesso hanno connessioni più lente.
 * **Errori di pagina:** se ci sono errori JavaScript o altri scenari in cui ciascuno dei punti di contatto non si attiva (servizio Experience Cloud ID, Target e Analytics), si ottengono dei dati parziali.
-* **Offerte di reindirizzamento nelle attività di [!DNL Target]:** per le offerte di reindirizzamento nelle attività che utilizzano A4T, l’implementazione deve soddisfare determinati requisiti minimi. Inoltre, è necessario conoscere alcune informazioni importanti. Per ulteriori informazioni, consulta [Offerte di reindirizzamento: domande frequenti su A4T](/help/main/c-integrating-target-with-mac/a4t/r-a4t-faq/a4t-faq-redirect-offers.md#section_FA9384C2AA9D41EDBCE263FFFD1D9B58).
-* **Versioni precedenti delle librerie:** nel corso degli anni Adobe ha apportato diversi miglioramenti alle librerie JavaScript ([!DNL appMeasurement.js], `at.js` e `visitorAPI.js`) per assicurarsi che i dati vengano inviati nel modo più efficiente possibile. Per ulteriori informazioni sui requisiti di implementazione, consulta [Prima dell&#39;implementazione](/help/main/c-integrating-target-with-mac/a4t/before-implement.md#concept_046BC89C03044417A30B63CE34C22543).
+* **Offerte di reindirizzamento nelle attività di [!DNL Target]:** per le offerte di reindirizzamento nelle attività che utilizzano A4T, l’implementazione deve soddisfare determinati requisiti minimi. Inoltre, è necessario conoscere alcune informazioni importanti. Per ulteriori informazioni, consulta [Offerte di reindirizzamento: domande frequenti su A4T](/help/main/c-integrating-target-with-mac/a4t/r-a4t-faq/a4t-faq-redirect-offers.md#a4t-faq-redirect-offers).
+* **Versioni precedenti delle librerie:** nel corso degli anni Adobe ha apportato diversi miglioramenti alle librerie JavaScript ([!DNL appMeasurement.js], `at.js` e `visitorAPI.js`) per assicurarsi che i dati vengano inviati nel modo più efficiente possibile. Per ulteriori informazioni sui requisiti di implementazione, consulta [Prima dell&#39;implementazione](/help/main/c-integrating-target-with-mac/a4t/before-implement.md#before-implement-a4t).
 
 ## Quali sono le best practice per ridurre i dati parziali? {#section_065C38501527451C8058278054A1818D}
 

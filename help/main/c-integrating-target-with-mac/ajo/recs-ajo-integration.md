@@ -1,11 +1,11 @@
 ---
 keywords: ajo;adobe percorsi optimizer;adobe percorsi optimizer integrazione target;recommendations;target recommendations;integrazione
 description: Integrare [!DNL Adobe Target Recommendations] con [!DNL Adobe Journey Optimizer].
-title: Come si utilizza [!DNL Target Recommendations] nei percorsi di clienti che utilizzano [!DNL Adobe Journey Optimizer]?
+title: Integrare Target Recommendations e Adobe Journey Optimizer
 feature: Integrations
 role: User
 level: Intermediate
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=it#premium newtab=true" tooltip="Scopri cosa è incluso in Target Premium."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Scopri cosa è incluso in Target Premium."
 badgeBeta: label="Beta" type="Informative" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=it#beta newtab=true" tooltip="Quali sono le funzionalità di Beta in [!DNL Adobe Target]."
 hide: true
 hidefromtoc: true
@@ -22,47 +22,58 @@ topic_v2:
     internal-label: Customer experience
   - id: d00e9f03-e50b-4162-b143-0c0817c937c2
     internal-label: Customer journeys
-source-git-commit: 0a5bc47bcf8c00d3652a321e2b5d5f71cefb7a68
+source-git-commit: 2f3d902f07135a6cbb9692b234b230ad6ddaafe9
 workflow-type: tm+mt
-source-wordcount: '647'
+source-wordcount: '701'
 ht-degree: 3%
 ---
-# Integrare [!DNL Adobe Target Recommendations] e [!DNL Adobe Journey Optimizer]
+# Integrare [!DNL Adobe Target Recommendations] e [!DNL Adobe Journey Optimizer] {#recs-ajo-integration}
 
-Questo articolo fornisce casi d&#39;uso e indicazioni per l&#39;integrazione di [!DNL Adobe Target Recommendations] con [!DNL Adobe Journey Optimizer], consentendo di fornire esperienze cliente connesse, contestuali e personalizzate.
+>[!BEGINSHADEBOX]
 
-Questa integrazione ti aiuta a stimolare più conversioni e a vedere l’impatto dei messaggi e-mail contenenti consigli personalizzati.
+**In questa pagina:** Scopri come [!DNL Adobe Target Recommendations] si integra con [!DNL Adobe Journey Optimizer], inclusi i requisiti e i casi d&#39;uso di esempio.
 
-## Prerequisiti
+>[!ENDSHADEBOX]
 
-Per utilizzare l&#39;integrazione di [!DNL Target Recommendations] e [!DNL Adobe Journey Optimizer], è necessario quanto segue:
+Questa pagina fornisce casi d&#39;uso e indicazioni per l&#39;integrazione di [!DNL Adobe Target Recommendations] con [!DNL Adobe Journey Optimizer], al fine di fornire esperienze cliente connesse, contestuali e personalizzate.
 
-* [[!DNL Adobe Target Premium]](/help/main/c-intro/intro.md#premium) implementato utilizzando [Adobe Experience Platform Web SDK](https://experienceleague.adobe.com/it/docs/target-dev/developer/client-side/aep/aep-web-sdk-overview){target=_blank}.
+L’integrazione aiuta a promuovere più conversioni e mostra l’impatto dei messaggi e-mail che contengono consigli personalizzati.
 
-  Questa funzione non è disponibile con una licenza [!DNL Target Standard] o quando si implementa [!DNL Target] con at.js o altri SDK [!DNL Target].
+## Requisiti {#requirements}
 
-* [[!DNL Adobe Journey Optimizer]](https://experienceleague.adobe.com/it/docs/journey-optimizer/using/ajo-home){target=_blank}.
+I seguenti requisiti si applicano all&#39;integrazione di [!DNL Target Recommendations] e [!DNL Adobe Journey Optimizer].
 
-## Casi d’uso di esempio
+| Requisito | Dettagli |
+|---|---|
+| [!DNL Adobe Target] | [[!DNL Adobe Target Premium]](/help/main/c-intro/intro.md#premium) implementato utilizzando [Adobe Experience Platform Web SDK](https://experienceleague.adobe.com/en/docs/target-dev/developer/client-side/aep/aep-web-sdk-overview){target=_blank}. Questa funzione non è disponibile con una licenza [!DNL Target Standard] o quando [!DNL Target] è implementato con at.js o altri SDK [!DNL Target]. |
+| [!DNL Adobe Journey Optimizer] | [[!DNL Adobe Journey Optimizer]](https://experienceleague.adobe.com/en/docs/journey-optimizer/using/ajo-home){target=_blank}. |
 
-Questi casi d&#39;uso sono solo alcuni possibili casi d&#39;uso per l&#39;integrazione di [!DNL Target Recommendations] con [!DNL Adobe Journey Optimizer]:
+## Casi d’uso di esempio {#sample-use-cases}
 
-* **[!DNL Adobe Journey Optimizer]invia un&#39;e-mail personalizzata dopo l&#39;abbandono del carrello**: questo caso d&#39;uso è basato su un cliente che visita un sito Web, inserisce articoli nel carrello e quindi lascia il sito senza completare il processo di acquisto.
+I seguenti casi di utilizzo sono alcuni dei possibili casi di utilizzo per l&#39;integrazione di [!DNL Target Recommendations] con [!DNL Adobe Journey Optimizer].
 
-  Supponiamo, ad esempio, che un visitatore visiti il sito web di un’azienda di abbigliamento e metta due cappotti invernali e una felpa nel carrello. Il visitatore viene quindi distratto e lascia il sito web o non è sicuro degli acquisti e chiude il browser o l’app.
+### E-mail personalizzata dopo l’abbandono del carrello
 
-  Dopo un determinato periodo, forse alcune ore o un giorno, un&#39;azione personalizzata in [!DNL Journey Optimizer] effettua una chiamata a [!DNL Target Recommendations] per determinare il contenuto del carrello abbandonato utilizzando un algoritmo di [consigli basati su carrello](/help/main/c-recommendations/c-algorithms/base-the-recommendation-on-a-recommendation-key.md). [!DNL Journey Optimizer] invia quindi al visitatore un&#39;e-mail personalizzata per ricordare che il processo di acquisto non è stato completato, insieme a immagini e collegamenti agli elementi abbandonati.
+[!DNL Adobe Journey Optimizer] invia un&#39;e-mail personalizzata dopo l&#39;abbandono del carrello. Questo caso d’uso si basa sulla visita di un cliente a un sito web, sul posizionamento di articoli nel carrello e sulla successiva uscita dal sito senza completare la procedura di acquisto.
 
-* **[!DNL Adobe Journey Optimizer]invia un&#39;e-mail in blocco dopo le visite al sito per ricordare ai visitatori quali elementi sono stati visualizzati**: questo caso d&#39;uso si basa sui visitatori che visitano un sito Web, visualizzano vari elementi e quindi lasciano il sito o l&#39;app senza inserire elementi nel carrello.
+Dopo un determinato periodo, forse alcune ore o un giorno, un&#39;azione personalizzata in [!DNL Journey Optimizer] effettua una chiamata a [!DNL Target Recommendations] per determinare il contenuto del carrello abbandonato utilizzando un algoritmo di [consigli basati su carrello](/help/main/c-recommendations/c-algorithms/base-the-recommendation-on-a-recommendation-key.md). [!DNL Journey Optimizer] invia quindi al visitatore un&#39;e-mail personalizzata per ricordare che il processo di acquisto non è stato completato, insieme a immagini e collegamenti agli elementi abbandonati.
 
-  Dopo un periodo specificato, un&#39;azione personalizzata in [!DNL Journey Optimizer] effettua una chiamata a [!DNL Target Recommendations] per determinare gli elementi visualizzati da ogni visitatore, utilizzando il [!DNL Adobe Experience Cloud Identifier] (EDID) di ogni visitatore, il profilo [!DNL Target] del visitatore e un algoritmo [basato sull&#39;utente](/help/main/c-recommendations/c-algorithms/base-the-recommendation-on-a-recommendation-key.md). [!DNL Adobe Journey Optimizer] invia quindi a ogni membro del pubblico qualificato un&#39;e-mail personalizzata con immagini e collegamenti agli elementi visualizzati di ogni visitatore, in modo da invitare il visitatore a tornare e a effettuare un acquisto.
+Ad esempio, un visitatore visita il sito web di un’azienda di abbigliamento e inserisce due cappotti invernali e una felpa nel carrello. Il visitatore viene quindi distratto e lascia il sito web, oppure non è sicuro degli acquisti e chiude il browser o l’app.
 
-  In questo scenario, l&#39;[!UICONTROL ID visitatore di Experience Cloud] (ECID) e il contenuto del profilo [!DNL Target] di ciascun visitatore vengono utilizzati per generare il consiglio in base all&#39;algoritmo visualizzato di recente.
+### Invia un messaggio e-mail in blocco dopo le visite al sito per ricordare ai visitatori quali elementi sono stati visualizzati
 
-  Supponiamo ad esempio che un visitatore visiti un sito web per la vendita al dettaglio e visualizzi diversi orologi. Il profilo [!DNL Target] del visitatore è stato aggiornato con un elenco degli orologi visualizzati. Utilizzando ECID e il profilo [!DNL Target] del visitatore, [!DNL Target] invia il consiglio a [!DNL Journey Optimizer]. [!DNL Journey Optimizer] invia quindi un messaggio e-mail contenente immagini e collegamenti agli orologi visualizzati dal visitatore, utilizzando l&#39;algoritmo visualizzato di recente. Un altro visitatore riceve un’e-mail personalizzata contenente immagini e collegamenti agli elementi visualizzati dal visitatore. Ogni messaggio e-mail è personalizzato per ogni visitatore.
+[!DNL Adobe Journey Optimizer] invia un&#39;e-mail in blocco dopo le visite al sito per ricordare ai visitatori quali elementi sono stati visualizzati. Questo caso d’uso si basa sui visitatori che visitano un sito web, visualizzano vari elementi e poi abbandonano il sito o l’app senza inserire elementi nel carrello.
 
-* **[!DNL Adobe Journey Optimizer]invia un&#39;e-mail in blocco a visitatori qualificati dopo la visita del sito per suggerire elementi popolari**: questo caso d&#39;uso si basa sulla visita di un visitatore a un sito Web, ma non sulla visualizzazione di elementi particolari. L’e-mail viene inviata in blocco a tutti i visitatori idonei per un determinato pubblico, ad esempio:
+Dopo un periodo specificato, un&#39;azione personalizzata in [!DNL Journey Optimizer] effettua una chiamata a [!DNL Target Recommendations] per determinare gli elementi visualizzati da ogni visitatore, utilizzando l&#39;identificatore [!DNL Adobe Experience Cloud Identifier] (ECID) di ogni visitatore, il profilo [!DNL Target] del visitatore e un algoritmo [basato sull&#39;utente](/help/main/c-recommendations/c-algorithms/base-the-recommendation-on-a-recommendation-key.md). [!DNL Adobe Journey Optimizer] invia quindi a ogni membro del pubblico qualificato un&#39;e-mail personalizzata con immagini e collegamenti agli elementi visualizzati dal visitatore, per chiedere a quest&#39;ultimo di tornare e fare un acquisto.
 
-  Supponiamo che il visitatore non visualizzi alcun orologio particolare. Forse il visitatore ha semplicemente fatto clic intorno al sito e ha visualizzato pagine di categorie o post di blog. Di conseguenza, il profilo [!DNL Target] non contiene informazioni specifiche sugli elementi visualizzati di recente. In questa situazione, [!DNL Target Recommendations] utilizza un [consiglio di backup](/help/main/c-recommendations/c-algorithms/backup-recs.md) in modo che [!DNL Journey Optimizer] possa inviare un&#39;e-mail con immagini e collegamenti agli elementi più popolari sul sito Web per richiedere al visitatore di tornare e di effettuare eventualmente un acquisto.
+In questo scenario, l&#39;**[!UICONTROL ID visitatore di Experience Cloud]** (ECID) e il contenuto del profilo [!DNL Target] di ciascun visitatore vengono utilizzati per generare il consiglio in base all&#39;algoritmo visualizzato di recente.
+
+Ad esempio, un visitatore visita un sito web per la vendita al dettaglio e visualizza diversi orologi. Il profilo [!DNL Target] di questo visitatore è stato aggiornato con un elenco degli orologi visualizzati. Utilizzando ECID e il profilo [!DNL Target] del visitatore, [!DNL Target] invia il consiglio a [!DNL Journey Optimizer]. [!DNL Journey Optimizer] invia quindi un messaggio e-mail contenente immagini e collegamenti agli orologi visualizzati dal visitatore, utilizzando l&#39;algoritmo visualizzato di recente. Un altro visitatore riceve un messaggio e-mail personalizzato contenente immagini e collegamenti agli elementi visualizzati dal visitatore. Ogni messaggio e-mail è personalizzato per ogni visitatore.
+
+### E-mail in blocco a visitatori qualificati dopo le visite al sito per suggerire articoli popolari
+
+[!DNL Adobe Journey Optimizer] invia un&#39;e-mail in blocco ai visitatori qualificati dopo le visite al sito per suggerire gli elementi più popolari. Questo caso d’uso si basa sulla visita di un visitatore a un sito web, ma non sulla visualizzazione di elementi particolari. L’e-mail viene inviata in blocco a tutti i visitatori idonei per un determinato pubblico.
+
+Ad esempio, un visitatore non visualizza alcun orologio particolare. Forse il visitatore ha semplicemente fatto clic intorno al sito e ha visualizzato pagine di categorie o post di blog. Di conseguenza, il profilo [!DNL Target] non contiene informazioni specifiche sugli elementi visualizzati di recente. In questa situazione, [!DNL Target Recommendations] utilizza un [consiglio di backup](/help/main/c-recommendations/c-algorithms/backup-recs.md) in modo che [!DNL Journey Optimizer] possa inviare un&#39;e-mail con immagini e collegamenti agli elementi più popolari sul sito Web, per ottenere il ritorno del visitatore ed eventualmente effettuare un acquisto.
 
 {{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-ajo-recs-ajo-integration.md}}

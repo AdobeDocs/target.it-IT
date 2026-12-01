@@ -1,7 +1,7 @@
 ---
 keywords: libreria di contenuti;risorse;ricerca;filtro
-description: Scopri come cercare offerte di codice e immagini nella libreria [!UICONTROL Offerte].
-title: Come posso cercare contenuti nella libreria delle offerte?
+description: Scopri come cercare offerte di codice e di immagini per parola chiave nella libreria [!UICONTROL Offerte] e come perfezionare i risultati con i filtri.
+title: Cercare e filtrare i contenuti
 feature: Experiences and Offers
 role: User
 level: Beginner
@@ -19,49 +19,58 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
+source-git-commit: c5ad6ba3da0333592c2fe703780c543ba01aaf84
 workflow-type: tm+mt
-source-wordcount: '281'
+source-wordcount: '373'
 ht-degree: 0%
 ---
-# Cercare e filtrare i contenuti
+# Cercare e filtrare i contenuti {#search-offers}
 
-Cerca le risorse per parole chiave nella libreria [!UICONTROL Offerte] in [!DNL Adobe Target].
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri come cercare offerte di codice e offerte di immagini per parola chiave nella libreria [!UICONTROL Offerte] di [!DNL Adobe Target] e come perfezionare i risultati con i filtri.
+
+>[!ENDSHADEBOX]
+
+È possibile eseguire ricerche nella libreria [!UICONTROL Offerte] di [!DNL Adobe Target] per parola chiave per individuare offerte di codice e offerte di immagini. I filtri quindi perfezionano i risultati.
 
 ## Cerca offerte di codice per parola chiave
 
+Una ricerca per parola chiave nella pagina [!UICONTROL Offerte di codice] individua le offerte di codice in base al nome o ai percorsi e ai tag di AEM.
+
 1. Fai clic su **[!UICONTROL Offerte]** > **[!UICONTROL Offerte codice]**.
-1. Digitare le parole chiave desiderate nella casella **[!UICONTROL Cerca in]**.
+1. Digitare le parole chiave nella casella **[!UICONTROL Cerca in]**.
 
-   È possibile utilizzare il menu a discesa per filtrare in base a [!UICONTROL Nome offerta], [!UICONTROL Percorsi AEM] o [!UICONTROL Tag AEM].
+   L&#39;elenco a discesa accanto alla casella limita la ricerca al **[!UICONTROL Nome offerta]**, ai **[!UICONTROL Percorsi AEM]** o ai **[!UICONTROL Tag AEM]**.
 
-   Puoi anche filtrare utilizzando le opzioni [!UICONTROL Tipo], [!UICONTROL Source] e [!UICONTROL Tipo AEM] facendo clic sull&#39;icona [!UICONTROL Mostra filtri] ![Mostra icona filtri](/help/main/assets/icons/Filter.svg) per perfezionare ulteriormente la ricerca.
+   ![Finestra di dialogo Cambia offerta di reindirizzamento con un&#39;offerta di reindirizzamento selezionata e il pulsante Aggiungi](assets/offers_edit.png)
+
+1. (Facoltativo) Per perfezionare la ricerca, fai clic sull&#39;icona **[!UICONTROL Mostra filtri]** ( ![Mostra icona filtri](/help/main/assets/icons/Filter.svg) ), quindi filtra per **[!UICONTROL Tipo]**, **[!UICONTROL Source]** o **[!UICONTROL Tipo AEM]**.
 
 ## Cerca offerte di immagini per parola chiave {#section_2465A71BC95942588F586B1EC8B9E5DB}
 
+Una ricerca per parola chiave nella pagina [!UICONTROL Offerte immagine] individua le offerte immagini e i filtri del riquadro di ricerca restringono i risultati in base a proprietà, stato e punteggi del file.
+
 1. Fai clic su **[!UICONTROL Offerte]** > **[!UICONTROL Offerte immagine]**.
+1. (Facoltativo) Per passare dalla [!UICONTROL Vista a schede] alla [!UICONTROL Vista a elenco], fai clic sull&#39;icona [!UICONTROL Vista a schede] (![Icona Vista a schede](/help/main/assets/icons/ViewCard.svg) ) o sull&#39;icona [!UICONTROL Vista a elenco] ( ![Icona Vista a elenco](/help/main/assets/icons/ViewList.svg) ) nell&#39;angolo superiore destro della libreria [!UICONTROL Offerte].
+1. Fai clic sull&#39;icona **[!UICONTROL Solo contenuto]** ( ![Icona Solo contenuto](/help/main/assets/icons/RailLeft.svg) ) nell&#39;angolo superiore sinistro per visualizzare la casella di ricerca.
+1. Nella casella di ricerca, digita una parola chiave per le risorse da individuare, quindi premi **[!UICONTROL Invio]**.
+1. (Condizionale) Per perfezionare la ricerca, utilizza il riquadro **[!UICONTROL Filtri e opzioni]** a sinistra.
 
-1. (Facoltativo) Passa da [!UICONTROL Vista a schede] a [!UICONTROL Vista a elenco] e fai clic sull&#39;icona [!UICONTROL Vista a schede] (![Icona Vista a schede](/help/main/assets/icons/ViewCard.svg) ) o sull&#39;icona [!UICONTROL Vista a elenco] ( ![Icona Vista a elenco](/help/main/assets/icons/ViewList.svg) ) nell&#39;angolo superiore destro della libreria [!UICONTROL Risorsa].
-1. Fai clic sull&#39;icona **[!UICONTROL Solo contenuto]** ( ![Icona Solo contenuto](/help/main/assets/icons/RailLeft.svg) ) nell&#39;angolo in alto a sinistra per visualizzare la casella di ricerca.
-1. Nella casella di ricerca, digita una parola chiave per le risorse da individuare, quindi premi [!UICONTROL Invio].
-1. (Condizionale) Utilizza il riquadro **[!UICONTROL Filtri e opzioni]** a sinistra per perfezionare la ricerca.
+   Sono disponibili i seguenti filtri:
 
-   Puoi filtrare per:
-
-   * **[!UICONTROL Tipo file]**:
-     * [!UICONTROL Immagini]
-     * [!UICONTROL Documenti]
-     * [!UICONTROL File multimediali]
-     * [!UICONTROL Archivi]
-   * **[!UICONTROL Dimensione file]**: utilizzare il dispositivo di scorrimento per selezionare le dimensioni di file desiderate: [!UICONTROL Più piccolo], [!UICONTROL Piccolo], [!UICONTROL Medium], [!UICONTROL Grande] o [!UICONTROL Più grande].
-   * **[!UICONTROL Ultima modifica]**: utilizza il cursore per selezionare il periodo di tempo: [!UICONTROL Recente], [!UICONTROL Ora], [!UICONTROL Giorno], [!UICONTROL Settimana], [!UICONTROL Mese], [!UICONTROL Anno] o [!UICONTROL Tutto Assets].
-   * **[!UICONTROL Stato approvazione]**: [!UICONTROL Approvato] o [!UICONTROL Rifiutato]
-   * **[!UICONTROL Stato scadenza]**: [!UICONTROL Scaduto].
-   * **[!UICONTROL Valutazione media]**: da 1 a 5.
-   * **[!UICONTROL Orientamento]**: [!UICONTROL Orizzontale], [!UICONTROL Verticale] o [!UICONTROL Quadrato].
-   * **[!UICONTROL Stile]**: [!UICONTROL Colore] o [!UICONTROL Bianco e nero].
-   * **[!UICONTROL Punteggio utilizzo]**: [!UICONTROL Minimo] a [!UICONTROL Massimo].
-   * **[!UICONTROL Punteggio impression]**: [!UICONTROL Minimo] a [!UICONTROL Massimo].
-   * **[!UICONTROL Punteggio clic]**: [!UICONTROL Minimo] a [!UICONTROL Massimo].
+   | Filtro | Valori |
+   |--- |--- |
+   | **[!UICONTROL Tipo file]** | **[!UICONTROL Immagini]**, **[!UICONTROL Documenti]**, **[!UICONTROL Multimedia]**, **[!UICONTROL Archivi]** |
+   | **[!UICONTROL Dimensione file]** | Un cursore: **[!UICONTROL Il più piccolo]**, **[!UICONTROL Il più piccolo]**, **[!UICONTROL Il Medium]**, **[!UICONTROL Il grande]**, **[!UICONTROL Il più grande]** |
+   | **[!UICONTROL Ultima modifica]** | Un cursore per il periodo di tempo: **[!UICONTROL Recente]**, **[!UICONTROL Ora]**, **[!UICONTROL Giorno]**, **[!UICONTROL Settimana]**, **[!UICONTROL Mese]**, **[!UICONTROL Anno]**, **[!UICONTROL Tutto Assets]** |
+   | **[!UICONTROL Stato approvazione]** | **[!UICONTROL Approvato]**, **[!UICONTROL Rifiutato]** |
+   | **[!UICONTROL Stato scadenza]** | **[!UICONTROL Scaduto]** |
+   | **[!UICONTROL Valutazione media]** | Da 1 a 5 |
+   | **[!UICONTROL Orientamento]** | **[!UICONTROL Orizzontale]**, **[!UICONTROL Verticale]**, **[!UICONTROL Quadrato]** |
+   | **[!UICONTROL Stile]** | **[!UICONTROL Colore]**, **[!UICONTROL Bianco e nero]** |
+   | **[!UICONTROL Punteggio utilizzo]** | Da **[!UICONTROL Minimo]** a **[!UICONTROL Massimo]** |
+   | **[!UICONTROL Punteggio impression]** | Da **[!UICONTROL Minimo]** a **[!UICONTROL Massimo]** |
+   | **[!UICONTROL Punteggio clic]** | Da **[!UICONTROL Minimo]** a **[!UICONTROL Massimo]** |
 
 {{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-manage-content-filter-and-search-content.md}}
