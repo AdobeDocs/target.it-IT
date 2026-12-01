@@ -2,7 +2,7 @@
 keywords: calcolatore di traffico;personalizzazione automatizzata;ap;stima traffico
 description: Utilizza [!UICONTROL Calcolatore traffico] per valutare se disponi di traffico sufficiente per il completamento di un'attività [!UICONTROL Automated Personalization].
 title: Quanto traffico è necessario per un'attività [!UICONTROL Automated Personalization] riuscita?
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Scopri cosa è incluso in Target Premium."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=it#premium newtab=true" tooltip="Scopri cosa è incluso in Target Premium."
 feature: Automated Personalization
 role: User
 level: Intermediate

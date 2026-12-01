@@ -2,7 +2,7 @@
 keywords: consigli;domande frequenti;FAQ
 description: Domande frequenti e relative risposte sulle progettazioni di [!DNL Target Recommendations]
 title: Domande frequenti sulle progettazioni
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Scopri cosa è incluso in Target Premium."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=it#premium newtab=true" tooltip="Scopri cosa è incluso in Target Premium."
 feature: Recommendations
 role: Developer, User
 level: Intermediate, Experienced

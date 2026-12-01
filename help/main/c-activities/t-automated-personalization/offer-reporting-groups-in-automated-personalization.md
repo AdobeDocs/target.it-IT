@@ -2,7 +2,7 @@
 keywords: personalizzazione automatizzata;offerta;reporting;gruppo;gruppo di reporting;ap
 description: Scopri come utilizzare i gruppi di reporting di offerte nelle attività [!DNL Adobe Target] [!UICONTROL Automated Personalization].
 title: Posso utilizzare i gruppi di reporting di offerte nelle [!UICONTROL attività Automated Personalization]?
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Scopri cosa è incluso in Target Premium."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=it#premium newtab=true" tooltip="Scopri cosa è incluso in Target Premium."
 feature: Reports
 role: User
 level: Intermediate, Experienced

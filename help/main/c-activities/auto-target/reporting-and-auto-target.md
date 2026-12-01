@@ -2,7 +2,7 @@
 keywords: targeting automatico;targeting;allocazione del traffico;domande frequenti;faq;risoluzione dei problemi;risoluzione dei problemi;segnalazione;report;rapporto riepilogo targeting automatico;rapporto riepilogo;segmenti automatizzati;attributi importanti
 description: Scopri come interpretare i rapporti attività di [!UICONTROL Targeting automatico] in [!DNL Target].
 title: Come si interpreta un report [!UICONTROL Targeting automatico]?
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Scopri cosa è incluso in Target Premium."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=it#premium newtab=true" tooltip="Scopri cosa è incluso in Target Premium."
 feature: Auto-Target
 role: User
 level: Intermediate
