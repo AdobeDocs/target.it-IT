@@ -29,23 +29,23 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 32d9f9b0ebb37f558bce5ea327eba5c7388cfd20
+source-git-commit: dea59f06248d922b1b38be8dda89b985d8d05f13
 workflow-type: tm+mt
-source-wordcount: '689'
+source-wordcount: '673'
 ht-degree: 24%
 ---
 # Note sulla versione (corrente) di [!DNL Target]
 
 Esplora le funzioni, i miglioramenti e le correzioni più recenti in [!DNL Adobe Target]. Queste note sulla versione descrivono anche gli aggiornamenti alle API [!DNL Target], agli SDK, a [!DNL Adobe Experience Platform Web SDK], at.js e ad altri componenti della piattaforma, se applicabili.
 
-[!BADGE Nuovo]{type=Positive} contrassegna una nuova funzionalità o un miglioramento. I numeri del problema, ad esempio TGT-12345, sono per uso interno di [!DNL Adobe].
+I numeri del problema, ad esempio TGT-12345, sono per uso interno di [!DNL Adobe].
 
 ## [!DNL Target Standard/Premium] 26.11.1 (12 novembre 2026)
 
 <table>
 <thead>
 <tr>
-<th>[!BADGE New]{type=Positive} <strong>Punti di ingresso collaboratori aggiunti all'elenco Attività</strong><br/></th>
+<th><strong>Punti di ingresso del collega aggiunti all’elenco Attività</strong><br/></th>
 </tr>
 </thead>
 <tbody>
@@ -65,7 +65,7 @@ Esplora le funzioni, i miglioramenti e le correzioni più recenti in [!DNL Adobe
 <table>
 <thead>
 <tr>
-<th>[!BADGE New]{type=Positive} <strong>Supporto Safari aggiunto ad Adobe Target</strong><br/></th>
+<th><strong>Supporto Safari aggiunto ad Adobe Target</strong><br/></th>
 </tr>
 </thead>
 <tbody>
@@ -80,7 +80,7 @@ Esplora le funzioni, i miglioramenti e le correzioni più recenti in [!DNL Adobe
 </tbody>
 </table>
 
-| Area | Correggi | Problema |
+| Area | Modifica | Problema |
 |---|---|---|
 | [!UICONTROL Attività] | **Impostazioni obiettivo errate visualizzate nella panoramica attività**<br>&#x200B;È stato risolto un problema che impediva la corretta visualizzazione delle impostazioni obiettivo nella pagina **[!UICONTROL Panoramica]** di un&#39;attività. Ad esempio, `https://` è stato aggiunto all&#39;URL della pagina e la condizione **[!UICONTROL URL contiene]** non è stata visualizzata, anche se la configurazione effettiva dell&#39;obiettivo era corretta. | TGT-56326 |
 | [!UICONTROL Funzione Consigli] | **Consigli di backup visualizzati dopo l&#39;aggiornamento di una promozione in un&#39;attività live**<br>&#x200B;È stato risolto un problema a causa del quale la modifica di una promozione in un&#39;attività live [!DNL Recommendations] causava la creazione di nuove promozioni e unità di consigli da parte di [!DNL Target], anche se la loro definizione non cambiava. | TGT-56369 |
@@ -88,7 +88,7 @@ Esplora le funzioni, i miglioramenti e le correzioni più recenti in [!DNL Adobe
 
 ## [!DNL Target Standard/Premium] 26.10.1 (13 ottobre 2026)
 
-| Area | Correggi | Problema |
+| Area | Modifica | Problema |
 |---|---|---|
 | [!UICONTROL Analytics per Target] | **La generazione di rapporti A4T non riesce e viene visualizzato l&#39;errore &quot;Si è verificato un errore&quot;**<br>&#x200B;È stato risolto un problema a causa del quale [!DNL A4T] attività che utilizzano una suite di rapporti appena aggiunta mostravano un errore &quot;Si è verificato un errore&quot; nel rapporto [!DNL Target] anziché nei risultati. Facendo clic su **[!UICONTROL Visualizza in Analytics]** viene visualizzato anche il messaggio &quot;Suite di rapporti non compatibile&quot; con informazioni di classificazione [!DNL Analytics for Target] mancanti. | TGT-56389 |
 | [!UICONTROL Compositore esperienza visivo] (VEC) | **È stato visualizzato un HTML non elaborato invece del nome dell&#39;offerta per [!DNL Experience Fragments] consegnato tramite una mbox**<br>&#x200B;È stato risolto un problema a causa del quale nel pannello **[!UICONTROL Modifiche]** veniva visualizzato codice/HTML non elaborato invece del nome dell&#39;offerta quando un [!DNL Experience Fragment] veniva consegnato tramite una mbox. | TGT-56241 |
@@ -119,5 +119,5 @@ Le risorse seguenti ti permettono di vedere cosa sta per succedere nella prossim
 
 | Risorsa | Dettagli |
 |---|---|
-| [Adobe Priority Product Update](https://www.adobe.com/it/subscription/priority-product-update.html){target=_blank} | Notifiche anticipate sui miglioramenti dei prodotti in arrivo per [!DNL Target] e altre soluzioni [!DNL Adobe Experience Cloud]. |
+| [Adobe Priority Product Update](https://www.adobe.com/subscription/priority-product-update.html){target=_blank} | Notifiche anticipate sui miglioramenti dei prodotti in arrivo per [!DNL Target] e altre soluzioni [!DNL Adobe Experience Cloud]. |
 | [Note sulla versione di Target: pre-release](/help/main/r-release-notes/target-release-notes.md){target=_blank} | Informazioni sulle versioni [!DNL Target] del mese corrente, incluse le informazioni prerelease. |
