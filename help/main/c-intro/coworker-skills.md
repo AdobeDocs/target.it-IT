@@ -8,9 +8,9 @@ level: Beginner, Intermediate
 product_v2:
   - id: e43347a8-f2c5-4aa4-8623-6f13875d7e3a
     internal-label: Target
-source-git-commit: 9cae5f17730b26a3c4f080bb63bbd4a25e4624e0
+source-git-commit: 2a60094d269e48a76b0e19613e743038d9316d87
 workflow-type: tm+mt
-source-wordcount: '799'
+source-wordcount: '807'
 ht-degree: 2%
 ---
 
@@ -27,7 +27,7 @@ Le competenze dei collaboratori consentono ai professionisti di Adobe Target di 
 Gli strumenti MCP di [!DNL Adobe Target] e il collaboratore sono documentati separatamente e forniscono diverse funzionalità:
 
 * [MCP](../c-integrating-target-with-mac/mcp/target-mcp-tools-reference.md) di destinazione documenta i singoli strumenti esposti dal server MCP diretto, inclusi i tipi di attività, i parametri, le autorizzazioni e l&#39;ambito di lettura o scrittura supportati.
-* [Collaboratore](https://experienceleague.adobe.com/it/docs/cx-enterprise-ai/experience-cloud-ai/coworker/chat/use-cases/overview#target-activities-and-audiences) fornisce un livello di orchestrazione del linguaggio naturale separato che può combinare le funzionalità e applicare flussi di lavoro aggiuntivi.
+* [Collaboratore](https://experienceleague.adobe.com/en/docs/cx-enterprise-ai/experience-cloud-ai/coworker/chat/use-cases/overview#target-activities-and-audiences) fornisce un livello di orchestrazione del linguaggio naturale separato che può combinare le funzionalità e applicare flussi di lavoro aggiuntivi.
 
 La tabella seguente presenta un confronto ad alto livello delle funzionalità correlate.
 
@@ -47,7 +47,7 @@ La tabella seguente presenta un confronto ad alto livello delle funzionalità co
 
 Le seguenti abilità sono disponibili nel plug-in **Target**:
 
-* **Sfoglia Target**
+* **Sfoglia entità di destinazione**
 
   Rilevamento, ispezione e conteggio in sola lettura delle entità Target, incluse attività, tipi di pubblico, offerte e configurazione correlata.
 
@@ -75,7 +75,7 @@ Le seguenti abilità sono disponibili nel plug-in **Target**:
 
 >[!ENDSHADEBOX]
 
-* **Progettazione destinazione**
+* **Gestione entità di destinazione**
 
   Crea e configura attività e offerte, genera URL di controllo qualità e crea o ottimizza il contenuto delle offerte.
 
@@ -89,7 +89,7 @@ Le seguenti abilità sono disponibili nel plug-in **Target**:
 
 >[!ENDSHADEBOX]
 
-* **VEC di Target**
+* **Compositore esperienza visivo di Target**
 
   Crea e modifica le attività del Compositore esperienza visivo e i relativi tipi di pubblico per la distribuzione delle pagine.
 
@@ -103,7 +103,7 @@ Le seguenti abilità sono disponibili nel plug-in **Target**:
 
 >[!ENDSHADEBOX]
 
-* **Installazione di Target**
+* **Configura attività di destinazione**
 
   Le guide completano la creazione di attività A/B, Targeting esperienza o Compositore esperienza visivo, inclusi i prerequisiti, la pianificazione, il QA e l’attivazione.
 
@@ -131,7 +131,7 @@ Le seguenti abilità sono disponibili nel plug-in **Target**:
 
 >[!ENDSHADEBOX]
 
-* **Stratega target**
+* **Strategia di destinazione**
 
   Analizza i dati storici di Target per i pattern vincenti e consiglia test futuri.
 
@@ -145,7 +145,7 @@ Le seguenti abilità sono disponibili nel plug-in **Target**:
 
 >[!ENDSHADEBOX]
 
-* **Calcolatore test di destinazione**
+* **Calcola dimensione test di destinazione**
 
   Pianifica la dimensione del campione A/B/n, la durata e l&#39;incremento rilevabile per le metriche di conversione e ricavi, con la correzione Bonferroni per più confronti.
 
@@ -173,7 +173,7 @@ Le seguenti abilità sono disponibili nel plug-in **Target**:
 
 >[!ENDSHADEBOX]
 
-* **Compositore pubblico di destinazione**
+* **Componi pubblico di destinazione**
 
   Crea o modifica i tipi di pubblico nativi di Target da descrizioni in linguaggio naturale o da regole esplicite.
 
@@ -187,7 +187,7 @@ Le seguenti abilità sono disponibili nel plug-in **Target**:
 
 >[!ENDSHADEBOX]
 
-* **Consigli di Target**
+* **Gestisci consigli di Target**
 
   Gestisce e lavora con le attività e le configurazioni di Target Recommendations.
 
@@ -201,7 +201,7 @@ Le seguenti abilità sono disponibili nel plug-in **Target**:
 
 >[!ENDSHADEBOX]
 
-* **Diagnosi consigli di destinazione**
+* **Diagnostica consigli di destinazione**
 
   Diagnostica i problemi relativi a distribuzione, configurazione, catalogo e feed dei consigli.
 
