@@ -21,10 +21,10 @@ topic_v2:
     internal-label: Metadata
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: c5ad6ba3da0333592c2fe703780c543ba01aaf84
+source-git-commit: e779571d172abdb677f6deaa92b790a422097fda
 workflow-type: tm+mt
-source-wordcount: '756'
-ht-degree: 3%
+source-wordcount: '1028'
+ht-degree: 2%
 ---
 
 # Utilizzare i contenuti della libreria {#work-with-offers}
@@ -58,6 +58,23 @@ Nella pagina **[!UICONTROL Offerte codice]**, le azioni di un&#39;offerta o di u
 * **[!UICONTROL Copia]**: fai clic sull&#39;icona **[!UICONTROL Altre azioni]** > **[!UICONTROL Copia]** per copiare l&#39;offerta. Una copia modificata diventa una nuova offerta simile.
 * **[!UICONTROL Elimina]**: fai clic sull&#39;icona **[!UICONTROL Altre azioni]** > **[!UICONTROL Elimina]** per eliminare l&#39;offerta o la cartella. Consulta [Considerazioni durante l&#39;eliminazione degli elementi](#delete).
 * **[!UICONTROL Sposta]**: fare clic sull&#39;icona **[!UICONTROL Altre azioni]** > **[!UICONTROL Sposta]**, passare alla destinazione dell&#39;offerta o della cartella, quindi fare clic su **[!UICONTROL Sposta]**. Ad esempio, se si spostano una o più cartelle in un&#39;altra cartella, vengono create delle sottocartelle.
+
+## Utilizzare Collaboratore dalla libreria delle offerte di codice {#coworker}
+
+Se hai accesso a [!DNL Coworker] con la tua organizzazione, la pagina **[!UICONTROL Offerte codice]** fornisce un menu **[!UICONTROL Chiedi al collega]** accanto a ogni offerta. Il menu non è disponibile nel selettore delle offerte di un&#39;attività, nella pagina **[!UICONTROL Offerte immagine]** o per [!DNL Visual] e [!DNL Offer Decisions] offerte.
+
+![Menu Collaboratore per elenco offerte](assets/offers_coworker.png){zoomable="yes"}
+
+Scegliere uno dei seguenti elementi per aprire [!DNL Coworker] con una domanda sull&#39;offerta:
+
+* **[!UICONTROL Verifica la presenza di errori in questa offerta]**: chiedi a [!DNL Coworker] di spiegare cosa mostrano i visitatori e di verificare se l&#39;offerta contiene HTML non funzionante o JSON non valido, collegamenti mancanti e token di personalizzazione non risolti. Questo elemento è disponibile per le offerte HTML e JSON, incluse le offerte AEM.
+* **[!UICONTROL Scrivi varianti test A/B]**: [!DNL Coworker] scrivi tre varianti dell&#39;offerta per un test A/B, ciascuna con un&#39;ipotesi. Questo elemento è disponibile per le offerte HTML e JSON, ad eccezione delle offerte AEM.
+* **[!UICONTROL Personalizza per i miei tipi di pubblico]**: chiedi a [!DNL Coworker] di suggerire i tre tipi di pubblico che meglio si adattano all&#39;offerta e di scrivere una versione dell&#39;offerta per ciascuno di essi. Questo elemento è disponibile per le offerte HTML e JSON, ad eccezione delle offerte AEM.
+* **[!UICONTROL Copia in un&#39;altra area di lavoro]**: [!DNL Coworker] copia l&#39;offerta in un&#39;altra area di lavoro in cui puoi modificarla. Questo elemento è disponibile solo se è possibile modificare l’offerta e un’altra area di lavoro e non per le offerte di AEM.
+* **[!UICONTROL Controlla dove viene utilizzata questa offerta]**: chiedi a [!DNL Coworker] di elencare le attività ed esperienze che utilizzano l&#39;offerta e di segnalare le attività live che verrebbero influenzate da una modifica all&#39;offerta.
+* **[!UICONTROL Chiedi al tuo collega informazioni su questa offerta]**: apri [!DNL Coworker] con l&#39;offerta come contesto, quindi fai la tua domanda.
+
+Per ulteriori informazioni sulle abilità disponibili, vedi [Abilità dei collaboratori per Adobe Target](/help/main/c-intro/coworker-skills.md).
 
 ## [!UICONTROL Offerte immagine] opzioni {#image-offers-options}
 
