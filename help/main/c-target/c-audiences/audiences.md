@@ -22,10 +22,10 @@ topic_v2:
     internal-label: Optimization
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
+source-git-commit: e779571d172abdb677f6deaa92b790a422097fda
 workflow-type: tm+mt
-source-wordcount: '847'
-ht-degree: 27%
+source-wordcount: '1039'
+ht-degree: 22%
 ---
 # Introduzione alla creazione di tipi di pubblico
 
@@ -84,7 +84,24 @@ Utilizza il pulsante [!UICONTROL Filtri] per filtrare l&#39;elenco [!UICONTROL T
 
 Utilizza la casella [!UICONTROL Cerca tipi di pubblico] per eseguire ricerche nell&#39;elenco [!UICONTROL Tipi di pubblico]. Puoi cercare qualsiasi parte del nome di un pubblico, oppure racchiudere tra virgolette una stringa specifica.
 
-Puoi ordinare lʼelenco [!UICONTROL Tipi di pubblico] in base al nome o alla data dellʼultima modifica. Per ordinare in base al nome o alla data, fai clic sull’intestazione di colonna, quindi seleziona la visualizzazione dei tipi di pubblico in ordine crescente o decrescente.
+Puoi ordinare lʼelenco [!UICONTROL Tipi di pubblico] in base al nome o alla data dellʼultima modifica. Per ordinare in base al nome o alla data, fai clic sull&#39;intestazione di colonna, quindi seleziona la visualizzazione dei tipi di pubblico in ordine crescente o decrescente.
+
+## Utilizzare Collaboratore dall’elenco Tipi di pubblico {#coworker}
+
+Se hai accesso a [!DNL Coworker] con la tua organizzazione, l&#39;elenco [!UICONTROL Tipi di pubblico] fornisce un menu **[!UICONTROL Chiedi al collega]** accanto a ogni pubblico creato in [!DNL Target]. Il menu non è disponibile per i tipi di pubblico importati, per i tipi di pubblico per sola attività o per il selettore dei tipi di pubblico di un’attività.
+
+![Menu Collaboratore per elenco tipi di pubblico](assets/audience_coworker.png){zoomable="yes"}
+
+Scegliere uno dei seguenti elementi per aprire [!DNL Coworker] con una domanda sul pubblico:
+
+* **[!UICONTROL Spiega le regole del pubblico]**: [!DNL Coworker] spiega le regole del pubblico in un linguaggio semplice.
+* **[!UICONTROL Crea una copia migliorata]**: chiedi a [!DNL Coworker] di creare un nuovo pubblico in base a quello selezionato, con i miglioramenti suggeriti. Questo elemento è disponibile solo se è possibile modificare e duplicare i tipi di pubblico.
+* **[!UICONTROL Trova tipi di pubblico duplicati o sovrapposti]**: chiedi a [!DNL Coworker] di confrontare le regole del pubblico con gli altri tipi di pubblico nella libreria e di consigliare se unirli, mantenerli o eliminarli.
+* **[!UICONTROL Controlla dove viene utilizzato questo pubblico]**: chiedi a [!DNL Coworker] di elencare le attività che lo utilizzano e di contrassegnare le attività live che verrebbero influenzate da una modifica al pubblico.
+* **[!UICONTROL Chiedi al tuo collega informazioni su questo pubblico]**: apri [!DNL Coworker] con il pubblico come contesto, quindi fai la tua domanda.
+
+
+Per ulteriori informazioni sulle abilità disponibili, vedi [Abilità dei collaboratori per Adobe Target](/help/main/c-intro/coworker-skills.md).
 
 ## Visualizzare le definizioni del pubblico {#section_11B9C4A777E14D36BA1E925021945780}
 
@@ -141,6 +158,6 @@ Questo video include informazioni sull&#39;utilizzo dei tipi di pubblico.
 * Indirizzare unʼattività a un pubblico
 * Utilizzare i tipi di pubblico per la reportistica passiva in un’attività
 
->[!VIDEO](https://video.tv.adobe.com/v/36328?captions=ita)
+>[!VIDEO](https://video.tv.adobe.com/v/17398)
 
 {{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-audiences.md}}
