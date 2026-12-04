@@ -211,7 +211,7 @@ Questo video spiega come creare aree di lavoro:
   * Aggiungere proprietà alle aree di lavoro
 * Comprendere le aree di lavoro predefinite
 
->[!VIDEO](https://video.tv.adobe.com/v/19463/)
+>[!VIDEO](https://video.tv.adobe.com/v/3421732?captions=ita)
 
 +++
 

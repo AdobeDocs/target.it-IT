@@ -306,7 +306,7 @@ Finalità di apprendimento:
 * I concetti di Proprietà e aree di lavoro e il funzionamento di questi limiti e raggruppamenti per consentire il controllo dei livelli di accesso degli utenti
 * Diversi esempi di proprietà che un’organizzazione deve considerare
 
->[!VIDEO](https://video.tv.adobe.com/v/19042/)
+>[!VIDEO](https://video.tv.adobe.com/v/3421738?captions=ita)
 
 +++
 
