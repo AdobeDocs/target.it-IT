@@ -45,7 +45,7 @@ ht-degree: 4%
 
 Utilizza **[!UICONTROL Amministrazione]** per configurare le impostazioni predefinite a livello di account per il **[!UICONTROL Compositore esperienza visivo]**, il reporting, l&#39;infrastruttura di consegna, il controllo degli accessi e [!DNL Recommendations].
 
-Quando si configura [!DNL Target] per la prima volta, iniziare con [Primi passi amministratore](/help/main/administrating-target/start-target.md). Per informazioni su come individuare **[!UICONTROL Amministrazione]** nell&#39;interfaccia aggiornata, vedere [Comprendere l&#39;interfaccia utente [!DNL Target] ](/help/main/c-intro/understand-the-target-ui.md).
+Quando si configura [!DNL Target] per la prima volta, iniziare con [Primi passi amministratore](/help/main/administrating-target/start-target.md). Per informazioni su come individuare **[!UICONTROL Amministrazione]** nell&#39;interfaccia aggiornata, vedere [Comprendere l&#39;interfaccia utente [!DNL Target] &#x200B;](/help/main/c-intro/understand-the-target-ui.md).
 
 Per aprire una pagina di amministrazione, fare clic su **[!UICONTROL Amministrazione]** nella barra dei menu superiore, quindi fare clic sulla scheda lungo il lato sinistro:
 

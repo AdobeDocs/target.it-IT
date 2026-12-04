@@ -171,7 +171,7 @@ La formula di affidabilità utilizzata dalle attività **[!UICONTROL Allocazione
 
 +++ Stato vincitore
 
-Attualmente, i badge [ &quot;Ancora nessun vincitore&quot; e &quot;Vincitore&quot;](/help/main/c-activities/automated-traffic-allocation/determine-winner.md) non sono disponibili nel pannello **[!UICONTROL A4T]** in [!DNL Analysis Workspace]. Questi badge non sono inoltre disponibili quando lo stesso report viene visualizzato in [!DNL Target]. Un badge vincitore &quot;star&quot; visualizzato in un report [!DNL Target] per un&#39;attività **[!UICONTROL Allocazione automatica]** che utilizza A4T deve essere ignorato. Questo badge riflette i normali calcoli di affidabilità, non i calcoli utilizzati da **[!UICONTROL Allocazione automatica]**.
+Attualmente, i badge [&#x200B; &quot;Ancora nessun vincitore&quot; e &quot;Vincitore&quot;](/help/main/c-activities/automated-traffic-allocation/determine-winner.md) non sono disponibili nel pannello **[!UICONTROL A4T]** in [!DNL Analysis Workspace]. Questi badge non sono inoltre disponibili quando lo stesso report viene visualizzato in [!DNL Target]. Un badge vincitore &quot;star&quot; visualizzato in un report [!DNL Target] per un&#39;attività **[!UICONTROL Allocazione automatica]** che utilizza A4T deve essere ignorato. Questo badge riflette i normali calcoli di affidabilità, non i calcoli utilizzati da **[!UICONTROL Allocazione automatica]**.
 
 +++
 

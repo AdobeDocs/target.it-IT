@@ -140,7 +140,7 @@ Il calcolo prevede quattro passaggi:
 
    <p style="text-align:center;"><img width="150px" src="img/standard_error_diff.png"></p>
 
-   In questo caso, le *mancanti<sup>2</sup><sub>v</sub>* e *mancanti<sup>2</sup><sub>v<sub>0</sub></sub>* sono le varianze delle due esperienze ** e *0</sub>* rispettivamente e *N<sub>v</sub>* e *N<sub>v<sub>0</sub></sub>* sono le dimensioni campione di ** e *Venti<sub>0</sub>* rispettivamente.<sub>
+   In questo caso, le *mancanti<sup>2</sup><sub>v</sub>* e *mancanti<sup>2</sup><sub>v<sub>0</sub></sub>* sono le varianze delle due esperienze **&#x200B; e *0</sub>* rispettivamente e *N<sub>v</sub>* e *N<sub>v<sub>0</sub></sub>* sono le dimensioni campione di &#x200B;** e *Venti<sub>0</sub>* rispettivamente.<sub>
 
 1. Calcola i gradi di libertà. Per il test t di Welch, i gradi di libertà sono calcolati come segue:
 

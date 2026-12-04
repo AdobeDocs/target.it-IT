@@ -46,7 +46,7 @@ ht-degree: 19%
 
 >[!ENDSHADEBOX]
 
-Per gli utenti di **[!UICONTROL attività di Automated Personalization]** (AP) e **[!UICONTROL Targeting automatico]** (AT) sono disponibili due rapporti specializzati: il rapporto [**[!UICONTROL Segmenti automatizzati ]**](/help/main/c-reports/c-personalization-insights-reports/automated-segments-report.md) e il rapporto [**[!UICONTROL Attributi importanti]**](/help/main/c-reports/c-personalization-insights-reports/important-attributes-report.md). Insieme, forniscono ulteriori informazioni su come i modelli di personalizzazione [!DNL Target] dietro le attività di AP e AT personalizzano il traffico del visitatore. L&#39;[algoritmo Foresta casuale](/help/main/c-activities/t-automated-personalization/algo-random-forest.md) è la base di questi modelli.
+Per gli utenti di **[!UICONTROL attività di Automated Personalization]** (AP) e **[!UICONTROL Targeting automatico]** (AT) sono disponibili due rapporti specializzati: il rapporto [**[!UICONTROL Segmenti automatizzati &#x200B;]**](/help/main/c-reports/c-personalization-insights-reports/automated-segments-report.md) e il rapporto [**[!UICONTROL Attributi importanti]**](/help/main/c-reports/c-personalization-insights-reports/important-attributes-report.md). Insieme, forniscono ulteriori informazioni su come i modelli di personalizzazione [!DNL Target] dietro le attività di AP e AT personalizzano il traffico del visitatore. L&#39;[algoritmo Foresta casuale](/help/main/c-activities/t-automated-personalization/algo-random-forest.md) è la base di questi modelli.
 
 Sono disponibili due rapporti di **[!UICONTROL Personalization Insights]**:
 

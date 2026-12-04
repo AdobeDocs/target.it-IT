@@ -53,8 +53,8 @@ Il report è disponibile dalla scheda **[!UICONTROL Report]** dell&#39;attività
    |--- |--- |
    | **[!UICONTROL Vista tabella]** ( ![Icona Vista tabella](/help/main/assets/icons/Table.svg) ) | Il rapporto sotto forma di tabella. Vedi [Vista tabella](#table-view). |
    | **[!UICONTROL Vista grafico]** ( ![Icona Vista grafico](/help/main/assets/icons/GraphTrend.svg) ) | Il rapporto sotto forma di grafico. Vedi [Vista grafico](#graph-view). |
-   | **[!UICONTROL Segmenti automatizzati]** ( ![Rapporto Segmenti automatizzati](/help/main/assets/icons/AutomatedSegment.svg) ) | Il report [**[!UICONTROL Segmenti automatizzati ]**](/help/main/c-reports/c-personalization-insights-reports/automated-segments-report.md). |
-   | **[!UICONTROL Attributi importanti]** ( ![Icona Attributi importanti](/help/main/assets/icons/ViewList.svg) ) | Il report [**[!UICONTROL Attributi importanti ]**](/help/main/c-reports/c-personalization-insights-reports/important-attributes-report.md). |
+   | **[!UICONTROL Segmenti automatizzati]** ( ![Rapporto Segmenti automatizzati](/help/main/assets/icons/AutomatedSegment.svg) ) | Il report [**[!UICONTROL Segmenti automatizzati &#x200B;]**](/help/main/c-reports/c-personalization-insights-reports/automated-segments-report.md). |
+   | **[!UICONTROL Attributi importanti]** ( ![Icona Attributi importanti](/help/main/assets/icons/ViewList.svg) ) | Il report [**[!UICONTROL Attributi importanti &#x200B;]**](/help/main/c-reports/c-personalization-insights-reports/important-attributes-report.md). |
 
 ## Vista tabella {#table-view}
 

@@ -44,7 +44,7 @@ Informazioni sulle risorse aggiuntive per scoprire di più sulle funzionalità d
 
 Scopri la **[!UICONTROL community di Adobe Target]**: il tuo hub per approfondimenti e collaborazione.
 
-Il **[!UICONTROL Adobe Target Community Forum]**è la destinazione di accesso per tutto [!DNL Adobe Targe]t. Che tu abbia appena iniziato o sia un professionista esperto, la community offre preziose opportunità per:
+Il **[!UICONTROL Adobe Target Community Forum]**&#x200B;è la destinazione di accesso per tutto [!DNL Adobe Targe]t. Che tu abbia appena iniziato o sia un professionista esperto, la community offre preziose opportunità per:
 
 * **Esplora le funzionalità di [!DNL Target]**: scopri le best practice e i nuovi modi in cui utilizzare [!DNL Target].
 * **Connettiti e collabora**: interagisci con colleghi ed esperti di [!DNL Adobe] per condividere informazioni e risolvere insieme le sfide.
