@@ -27,7 +27,7 @@ topic_v2:
     internal-label: Optimization
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 25f5877bbdb513b3a57efbbd207b13312322b9e1
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '728'
 ht-degree: 28%
@@ -58,7 +58,7 @@ L&#39;interfaccia utente è stata progettata per garantire chiarezza ed efficien
 
 *[!DNL *Targe]t Domande frequenti sull&#39;aggiornamento dell&#39;interfaccia utente**
 
-Queste domande frequenti riguardano le domande comuni sulla nuova interfaccia utente [!DNL Target] e sul Compositore esperienza visivo [!UICONTROL Compositore esperienza visivo], incluse le modifiche alla navigazione, le posizioni delle funzionalità e l&#39;attivazione/disattivazione della versione temporanea dell&#39;interfaccia utente. Che tu sia un addetto marketing, uno sviluppatore o un amministratore, queste domande frequenti consentono una transizione fluida e di sfruttare al massimo l’interfaccia utente aggiornata.
+Queste domande frequenti riguardano le domande comuni sulla nuova interfaccia utente [!DNL Target] e sul Compositore esperienza visivo **[!UICONTROL Compositore esperienza visivo]**, incluse le modifiche alla navigazione, le posizioni delle funzionalità e l&#39;attivazione/disattivazione della versione temporanea dell&#39;interfaccia utente. Che tu sia un addetto marketing, uno sviluppatore o un amministratore, queste domande frequenti consentono una transizione fluida e di sfruttare al massimo l’interfaccia utente aggiornata.
 
 [![Icona Ulteriori informazioni](/help/main/assets/learn-more.svg)](/help/main/c-intro/updated-ui-faq.md)
 

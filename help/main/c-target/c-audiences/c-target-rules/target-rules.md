@@ -16,7 +16,7 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '388'
 ht-degree: 49%
@@ -31,15 +31,15 @@ Quando viene selezionata una particolare categoria, puoi applicare una o più co
 
 Dopo aver creato una regola, fate clic su **[!UICONTROL Done (Fine)]**. Un riepilogo della regola viene visualizzato accanto al collegamento di targeting per il livello oggetto del targeting.
 
-Puoi perfezionare ulteriormente una regola aggiungendo più condizioni o creando regole aggiuntive in altre categorie. Ad esempio, puoi eseguire il targeting solo degli utenti Firefox di San Francisco che accedono al tuo sito da Google. Imposta la categoria [!UICONTROL Geo] per il targeting degli utenti di San Francisco, la categoria [!UICONTROL Browser] per il targeting degli utenti che utilizzano Firefox e la categoria [!UICONTROL Origini traffico] per il targeting degli utenti provenienti da [!UICONTROL Da Google]. Le regole create tra le categorie vengono combinate con l’operatore AND.
+Puoi perfezionare ulteriormente una regola aggiungendo più condizioni o creando regole aggiuntive in altre categorie. Ad esempio, puoi eseguire il targeting solo degli utenti Firefox di San Francisco che accedono al tuo sito da Google. Imposta la categoria **[!UICONTROL Geo]** per il targeting degli utenti di San Francisco, la categoria **[!UICONTROL Browser]** per il targeting degli utenti che utilizzano Firefox e la categoria **[!UICONTROL Origini traffico]** per il targeting degli utenti provenienti da **[!UICONTROL Da Google]**. Le regole create tra le categorie vengono combinate con l’operatore AND.
 
 Per creare regole di targeting complesse che includono operazioni OR tra le categorie, crea un target di espressione.
 
 Puoi inoltre eseguire il targeting di parametri di profilo personalizzati e parametri `user.`. Quando aggiungi un pubblico, trascina e rilascia **[!UICONTROL Profilo visitatore]**, quindi scegli il parametro da utilizzare per eseguire il targeting dell&#39;attività. Se il parametro desiderato non viene visualizzato, significa che non è stato attivato da una mbox.
 
-Utilizza la casella di ricerca per cercare nellʼelenco [!UICONTROL Tipi di pubblico]. Puoi cercare qualsiasi parte del nome di un pubblico, oppure racchiudere tra virgolette una stringa specifica.
+Utilizza la casella di ricerca per cercare nellʼelenco **[!UICONTROL Tipi di pubblico]**. Puoi cercare qualsiasi parte del nome di un pubblico, oppure racchiudere tra virgolette una stringa specifica.
 
-Puoi ordinare l&#39;elenco [!UICONTROL Pubblico] in base al nome del pubblico o alla data dell&#39;ultima modifica. Per ordinare in base al nome o alla data, fai clic sull’intestazione di colonna, quindi seleziona la visualizzazione dei tipi di pubblico in ordine crescente o decrescente.
+Puoi ordinare l&#39;elenco **[!UICONTROL Pubblico]** in base al nome del pubblico o alla data dell&#39;ultima modifica. Per ordinare in base al nome o alla data, fai clic sull’intestazione di colonna, quindi seleziona la visualizzazione dei tipi di pubblico in ordine crescente o decrescente.
 
 ## Video di formazione: Creazione di tipi di pubblico ![Icona esercitazione](/help/main/assets/tutorial.png)
 

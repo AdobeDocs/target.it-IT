@@ -21,9 +21,9 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: c04999d0bbdbac0ce3d84af43bf39c591aa757e4
 workflow-type: tm+mt
-source-wordcount: '1357'
+source-wordcount: '1347'
 ht-degree: 3%
 ---
 # Interpreta [!UICONTROL Allocazione automatica] report {#interpret-auto-allocate-reports}
@@ -106,7 +106,7 @@ Uno dei seguenti motivi descrive il motivo per cui lo 0% viene visualizzato nell
 
 I badge &quot;Ancora nessun vincitore&quot; e &quot;Vincitore&quot; vengono visualizzati nella finestra a comparsa delle informazioni sull&#39;attività nell&#39;elenco **[!UICONTROL Attività]**. Non vengono visualizzati nel pannello **[!UICONTROL A4T]** in [!DNL Analysis Workspace] o quando visualizzi lo stesso rapporto in [!DNL Target]. Se un report [!DNL Target] per un&#39;attività A4T **[!UICONTROL Allocazione automatica]** mostra un badge vincitore, ignoralo.
 
-Per ulteriori informazioni su questa e altre limitazioni e note, consulta [Allocazione automatica](/help/main/c-integrating-target-with-mac/a4t/a4t-at-aa.md#aa) in *Supporto A4T per [!UICONTROL Attività di allocazione automatica] e [!UICONTROL Attività di targeting automatico]*.
+Per ulteriori informazioni su questa e altre limitazioni e note, vedere [Allocazione automatica](/help/main/c-integrating-target-with-mac/a4t/a4t-at-aa.md#aa).
 
 +++
 

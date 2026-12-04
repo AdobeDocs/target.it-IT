@@ -19,7 +19,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: c5ad6ba3da0333592c2fe703780c543ba01aaf84
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '266'
 ht-degree: 0%
@@ -28,11 +28,11 @@ ht-degree: 0%
 
 >[!BEGINSHADEBOX]
 
-**In questa pagina:** scopri come caricare immagini nella libreria [!UICONTROL Offerte immagine] di [!DNL Adobe Target] per utilizzarle come offerte immagine nelle attività e come eliminare offerte immagine o cartelle che non sono più necessarie.
+**In questa pagina:** scopri come caricare immagini nella libreria **[!UICONTROL Offerte immagine]** di [!DNL Adobe Target] per utilizzarle come offerte immagine nelle attività e come eliminare offerte immagine o cartelle che non sono più necessarie.
 
 >[!ENDSHADEBOX]
 
-Le immagini caricate nella libreria [!UICONTROL Offerte immagine] diventano offerte immagine, che possono essere utilizzate dalle attività. È possibile eliminare le offerte di immagini non più necessarie per le attività.
+Le immagini caricate nella libreria **[!UICONTROL Offerte immagine]** diventano offerte immagine, che possono essere utilizzate dalle attività. È possibile eliminare le offerte di immagini non più necessarie per le attività.
 
 ## Aggiungere offerte di immagini all’elenco
 
@@ -47,11 +47,11 @@ Il caricamento di un’immagine la aggiunge alla libreria come offerta di immagi
 
 L’eliminazione rimuove un’offerta di immagine o una cartella dalla libreria. Per eliminare un’offerta di immagine o una cartella:
 
-1. (Condizionale) Per passare dalla [!UICONTROL Vista a schede] alla [!UICONTROL Vista a elenco], fai clic sull&#39;icona [!UICONTROL Vista a schede] (![Icona Vista a schede](/help/main/assets/icons/ViewCard.svg) ) o sull&#39;icona [!UICONTROL Vista a elenco] ( ![Icona Vista a elenco](/help/main/assets/icons/ViewList.svg) ) nell&#39;angolo superiore destro della libreria dei contenuti.
+1. (Condizionale) Per passare dalla **[!UICONTROL Vista a schede]** alla **[!UICONTROL Vista a elenco]**, fai clic sull&#39;icona **[!UICONTROL Vista a schede]** (![Icona Vista a schede](/help/main/assets/icons/ViewCard.svg) ) o sull&#39;icona **[!UICONTROL Vista a elenco]** ( ![Icona Vista a elenco](/help/main/assets/icons/ViewList.svg) ) nell&#39;angolo superiore destro della libreria dei contenuti.
 1. Seleziona l&#39;offerta o la cartella dell&#39;immagine:
 
-   * Nella [!UICONTROL Vista a schede], passa il puntatore sull&#39;offerta o sulla cartella di immagini, quindi fai clic sull&#39;icona **[!UICONTROL Seleziona]** ( ![Seleziona icona](/help/main/assets/icons/CheckmarkCircleOutline.svg) ).
-   * Nella [!UICONTROL Visualizzazione elenco], fare clic sulla miniatura sul lato sinistro dell&#39;elenco.
+   * Nella **[!UICONTROL Vista a schede]**, passa il puntatore sull&#39;offerta o sulla cartella di immagini, quindi fai clic sull&#39;icona **[!UICONTROL Seleziona]** ( ![Seleziona icona](/help/main/assets/icons/CheckmarkCircleOutline.svg) ).
+   * Nella **[!UICONTROL Visualizzazione elenco]**, fare clic sulla miniatura sul lato sinistro dell&#39;elenco.
 
 1. Fai clic sull&#39;icona **[!UICONTROL Elimina]** ( ![Elimina icona](/help/main/assets/icons/DeleteOutline.svg) ).
 

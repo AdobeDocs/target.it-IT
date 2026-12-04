@@ -23,9 +23,9 @@ topic_v2:
     internal-label: Machine learning
   - id: fd2e3797-f2ea-4b36-a9af-52acf5e90513
     internal-label: Customer profiles
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: c04999d0bbdbac0ce3d84af43bf39c591aa757e4
 workflow-type: tm+mt
-source-wordcount: '668'
+source-wordcount: '658'
 ht-degree: 19%
 ---
 # Introduzione ai test A/B {#test-ab}
@@ -65,7 +65,7 @@ Oltre all&#39;attività manuale **[!UICONTROL Test A/B]**, [!DNL Target] fornisc
 | Tipo di attività | Descrizione |
 | --- | --- |
 | **[!UICONTROL Test A/B manuale]** | Confronta due o più esperienze per vedere quale migliora in modo più efficace le conversioni durante un periodo di test pre-specificato.<P>In questa sezione viene descritto come impostare un&#39;attività **[!UICONTROL Test A/B]** manuale, ma i passaggi per gli altri tipi di attività **[!UICONTROL Test A/B]** sono simili. |
-| **[!UICONTROL Allocazione automatica]** | Identifica un vincitore tra due o più esperienze, quindi reindirizza il traffico verso il vincitore, aumentando la conversione mentre il test viene eseguito e appreso.<P>Per informazioni sui vantaggi dell&#39;utilizzo di un&#39;attività **[!UICONTROL Allocazione automatica]**, vedere [Allocazione automatica](/help/main/c-activities/t-test-ab/sample-size-determination.md#auto-allocate) in *Per quanto tempo si deve eseguire un test A/B* e [Panoramica dell&#39;allocazione automatica](/help/main/c-activities/automated-traffic-allocation/automated-traffic-allocation.md). |
+| **[!UICONTROL Allocazione automatica]** | Identifica un vincitore tra due o più esperienze, quindi reindirizza il traffico verso il vincitore, aumentando la conversione mentre il test viene eseguito e appreso.<P>Per informazioni sui vantaggi dell&#39;utilizzo di un&#39;attività **[!UICONTROL Allocazione automatica]**, vedere [Panoramica dell&#39;allocazione automatica](/help/main/c-activities/t-test-ab/sample-size-determination.md#auto-allocate) e [Panoramica dell&#39;allocazione automatica](/help/main/c-activities/automated-traffic-allocation/automated-traffic-allocation.md). |
 | ![Badge Premium](/help/main/assets/premium.png) **[!UICONTROL Targeting automatico]** | Utilizza l’apprendimento automatico avanzato per personalizzare i contenuti e favorire le conversioni identificando più esperienze ad alte prestazioni definite dall’addetto al marketing. L’esperienza più personalizzata viene quindi fornita ai visitatori in base ai loro profili cliente individuali e ai comportamenti passati di visitatori simili.<P>Per ulteriori informazioni, vedere [Targeting automatico](/help/main/c-activities/auto-target/auto-target-to-optimize.md). |
 
 Per ulteriori informazioni su quali di queste **[!UICONTROL attività Test A/B]** sono più adatte alle tue esigenze, consulta la [Guida delle attività di Adobe Target PDF](/help/main/c-activities/target-activities-guide.md) interattiva.

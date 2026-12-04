@@ -1,7 +1,7 @@
 ---
 keywords: kit di benvenuto;kit di benvenuto target;intro;introduzione;guida introduttiva
 description: Utilizza il modello Risultati di riepilogo esecutivo per comunicare i tuoi successi con le attività di Adobe [!DNL Target].
-title: Come posso condividere i risultati delle attività di [!DNL Target] con la mia organizzazione?
+title: 'Capitolo 8: comunicazione dei risultati dell’attività'
 feature: Overview
 role: User
 level: Beginner
@@ -21,17 +21,35 @@ topic_v2:
     internal-label: Customer experience
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 5563eeda339546c60472e8edcb3e719f5c51f0b6
 workflow-type: tm+mt
-source-wordcount: '221'
-ht-degree: 61%
+source-wordcount: '230'
+ht-degree: 10%
 ---
-# Capitolo 8: comunicazione dei risultati dell’attività
 
-Se esegui un’attività e ottieni risultati straordinari, devi condividere tali risultati con l’organizzazione. Forse hai appena acquisito nuovi clienti, aumentato i ricavi, risparmiato riducendo le chiamate al call center o aumentato il valore medio dell’ordine. Mostra agli interessati cosa puoi fare per l’azienda grazie all’ottimizzazione e alla personalizzazione con [!DNL Target].
+# Capitolo 8: comunicazione dei risultati dell’attività {#welcome-kit-8}
 
-Quando si comunicano questi risultati, è utile affrontarli come si sta raccontando una storia. Rendi interessante il resoconto e spiega chiaramente cosa è stato testato o personalizzato e perché, e quali sono stati i risultati. Utilizza lingua e terminologia facili da comprendere per coloro che stanno esaminando i risultati.
+>[!BEGINSHADEBOX]
 
-Abbiamo incluso un Microsoft PowerPoint con il [modello dei risultati del riepilogo esecutivo](/help/main/assets/executive-summary.zip). Puoi personalizzarlo con la combinazione di colori e il logo della tua azienda e utilizzarlo per presentare i risultati della prima attività di test o personalizzazione. Come Activity Planner, è incluso nel kit di benvenuto come file autonomo, ma abbiamo anche aggiunto qui un’immagine del file, insieme a un esempio del tipo di informazioni da includere in ogni area del modello.
+**In questa pagina:** Scopri come comunicare i risultati di un&#39;attività all&#39;organizzazione con il modello Risultati di riepilogo esecutivo.
+
+>[!ENDSHADEBOX]
+
+I risultati di un’attività, in particolare di quelle forti, devono essere condivisi con l’organizzazione. Possono mostrare, ad esempio:
+
+* Più clienti acquisiti
+* Aumento dei ricavi
+* Risparmio grazie alla riduzione delle chiamate al call center
+* Un valore ordine medio più alto
+
+La condivisione di questi risultati mostra alle parti interessate cosa si può fare per l&#39;azienda ottimizzando e personalizzando con [!DNL Target].
+
+Quando si comunicano i risultati, è utile considerare il compito come narrazione di una storia:
+
+* Rendi la storia interessante.
+* Spiega chiaramente cosa è stato testato o personalizzato, perché e quali sono stati i risultati.
+* Utilizza un linguaggio e una terminologia comprensibili da parte delle persone che esaminano i risultati.
+
+Il kit di benvenuto include un [modello Risultati di riepilogo esecutivo](/help/main/assets/executive-summary.zip) in Microsoft PowerPoint. Aggiorna il modello con la combinazione di colori e il logo dell’organizzazione e utilizzalo per presentare i risultati di una prima attività di test o personalizzazione. Come Activity Planner, il modello viene incluso nel kit di benvenuto come file autonomo. L’immagine seguente mostra il modello, con un esempio del tipo di informazioni da includere in ogni area.
 
 ![Rapporto di sintesi esecutiva](/help/main/c-intro/assets/executive-summary-report.png)

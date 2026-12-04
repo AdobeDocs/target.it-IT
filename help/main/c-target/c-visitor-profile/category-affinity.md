@@ -16,7 +16,7 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '881'
 ht-degree: 57%
@@ -152,6 +152,6 @@ Le sezioni seguenti contengono informazioni utili per utilizzare un pubblico di 
 
 ### Utilizzare il pubblico di affinità tra categorie in un’attività {#section_91526B942D1B4AEBB8FCDF4EBFF931CF}
 
-Puoi utilizzare i tipi di pubblico di affinità tra categorie in qualsiasi attività. Durante il flusso di lavoro guidato in tre passaggi, scegli il pubblico desiderato nel passaggio [!UICONTROL Target].
+Puoi utilizzare i tipi di pubblico di affinità tra categorie in qualsiasi attività. Durante il flusso di lavoro guidato in tre passaggi, scegli il pubblico desiderato nel passaggio **[!UICONTROL Target]**.
 
 {{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-visitor-profile-category-affinity.md}}

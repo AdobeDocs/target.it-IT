@@ -16,7 +16,7 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '456'
 ht-degree: 26%
@@ -33,7 +33,7 @@ Ad esempio, utilizzando la [funzione tipi di pubblico combinati ad hoc](/help/ma
 
    ![immagine target_timeframe_dialog](assets/target_timeframe_dialog.png)
 
-1. Specifica le date e le ore [!UICONTROL Inizio] e [!UICONTROL Fine] per il pubblico.
+1. Specifica le date e le ore **[!UICONTROL Inizio]** e **[!UICONTROL Fine]** per il pubblico.
 
    Lascia la data di inizio vuota per avviare il targeting in base alla pianificazione dellʼattività. Lascia la data di fine vuota per continuare il targeting fino alla data e allʼora di fine dellʼattività.
 
@@ -51,13 +51,13 @@ Ad esempio, utilizzando la [funzione tipi di pubblico combinati ad hoc](/help/ma
 
    ![Ripartizione settimanale e giornaliera](assets/week_and_day_parting.png)
 
-   Puoi usare le opzioni [!UICONTROL Frequenza], ad esempio, per visualizzare un&#39;opzione &quot;Chat ora&quot; ai visitatori solo nei giorni e nelle ore in cui il call center dispone di personale.
+   Puoi usare le opzioni **[!UICONTROL Frequenza]**, ad esempio, per visualizzare un&#39;opzione &quot;Chat ora&quot; ai visitatori solo nei giorni e nelle ore in cui il call center dispone di personale.
 
    Seleziona uno o più giorni della settimana, quindi imposta gli orari di inizio e fine. Fare clic su **[!UICONTROL Aggiungi frequenza]** per specificare altri pattern, come desiderato.
 
    >[!NOTE]
    >
-   >Il fuso orario per [!UICONTROL Ripartizione settimanale e giornaliera] viene visualizzato come GMT +/- NN:NN, dove NN:NN è lo scostamento da GMT e riflette il fuso orario a livello di account anziché quello del visitatore. Ad esempio, il fuso orario della California per ora legale del Pacifico verrà visualizzato come GMT -07:00.
+   >Il fuso orario per **[!UICONTROL Ripartizione settimanale e giornaliera]** viene visualizzato come GMT +/- NN:NN, dove NN:NN è lo scostamento da GMT e riflette il fuso orario a livello di account anziché quello del visitatore. Ad esempio, il fuso orario della California per ora legale del Pacifico verrà visualizzato come GMT -07:00.
 
 1. (Facoltativo) Imposta regole aggiuntive per il pubblico.
 

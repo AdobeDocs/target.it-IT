@@ -25,10 +25,10 @@ topic_v2:
     internal-label: Measurement
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: c04999d0bbdbac0ce3d84af43bf39c591aa757e4
 workflow-type: tm+mt
-source-wordcount: '1004'
-ht-degree: 50%
+source-wordcount: '999'
+ht-degree: 49%
 ---
 # Tracciamento dei clic {#click-tracking}
 
@@ -98,7 +98,7 @@ Se conosci già il percorso DOM del selettore, puoi aggiungerlo manualmente face
 
   ![Selettore percorso DOM](../assets/click-tracking-5.png)
 
-  Per ulteriori informazioni, consulta [Navigare tra gli elementi utilizzando il percorso DOM](/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md#dom-path) in *Opzioni del Compositore esperienza visivo*.
+  Per ulteriori informazioni, vedere [Navigare tra gli elementi utilizzando il percorso DOM](/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md#dom-path).
 
 * È possibile passare a una pagina diversa per monitorare i clic su una pagina in cui non è possibile modificare il contenuto. Questa pagina diversa deve essere inclusa nell&#39;attività utilizzando la [funzionalità multipagina](/help/main/c-experiences/c-visual-experience-composer/multipage-activity.md) e [!DNL at.js] deve essere implementato su di essa.
 * Assicurati di selezionare il livello di elemento di cui desideri tenere traccia. Ad esempio, quando definisci un pulsante, assicurati di selezionare il collegamento e non il testo del pulsante.

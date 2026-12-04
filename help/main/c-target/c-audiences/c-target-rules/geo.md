@@ -21,7 +21,7 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '1079'
 ht-degree: 40%
@@ -40,18 +40,18 @@ I parametri di geolocalizzazione consentono di eseguire il targeting di attivit�
 
 1. Fai clic su **[!UICONTROL Seleziona]**, quindi scegli una delle seguenti opzioni:
 
-   * [!UICONTROL Paese]
-   * [!UICONTROL Stato]
-   * [!UICONTROL Città]
-   * [!UICONTROL Codice postale]
-   * [!UICONTROL Longitudine]
-   * [!UICONTROL Latitudine]
-   * [!UICONTROL DMA]
-   * [!UICONTROL Gestore di telefonia mobile]
+   * **[!UICONTROL Paese]**
+   * **[!UICONTROL Stato]**
+   * **[!UICONTROL Città]**
+   * **[!UICONTROL Codice postale]**
+   * **[!UICONTROL Longitudine]**
+   * **[!UICONTROL Latitudine]**
+   * **[!UICONTROL DMA]**
+   * **[!UICONTROL Gestore di telefonia mobile]**
 
    Le informazioni geografiche di un visitatore sono determinate dall’indirizzo IP di origine di una richiesta di posizione [!DNL Target] (richiesta mbox). La risoluzione IP-to-geo viene eseguita per la prima chiamata di una nuova sessione. Ciò significa che, se l’indirizzo IP di un visitatore cambia durante la sessione di una visita, le informazioni geografiche si basano comunque sull’indirizzo IP della prima chiamata.
 
-   Per [!UICONTROL Operatore mobile], [!DNL Target] utilizza i dati di registrazione dell&#39;indirizzo IP (proprietario del blocco di indirizzi IP) per determinare il gestore telefonico appropriato utilizzando [i codici nazionali (MCC) e i codici di rete mobile (MCC)](https://www.mcc-mnc.com).
+   Per **[!UICONTROL Operatore mobile]**, [!DNL Target] utilizza i dati di registrazione dell&#39;indirizzo IP (proprietario del blocco di indirizzi IP) per determinare il gestore telefonico appropriato utilizzando [i codici nazionali (MCC) e i codici di rete mobile (MCC)](https://www.mcc-mnc.com).
 
 1. Specifica un operatore e il valore appropriato.
 1. (Facoltativo) Imposta regole aggiuntive per il pubblico.

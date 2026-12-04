@@ -16,7 +16,7 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '251'
 ht-degree: 36%
@@ -35,13 +35,13 @@ Crea tipi di pubblico in [!DNL Adobe Target] per eseguire il targeting dei visit
 
    I parametri del profilo del visitatore vengono trasmessi tramite mbox (profilo). Puoi eseguire il targeting dei visitatori nuovi o di ritorno, o includere tutti gli utenti.
 
-   * [!UICONTROL Nuovo visitatore]
-   * [!UICONTROL Visitatore di ritorno]
-   * [!UICONTROL In Altri Test]
-   * [!UICONTROL Non In Altri Test]
-   * [!UICONTROL Prima pagina della sessione]
-   * [!UICONTROL Non prima pagina della sessione]
-   * [!UICONTROL Affinità tra categorie]
+   * **[!UICONTROL Nuovo visitatore]**
+   * **[!UICONTROL Visitatore di ritorno]**
+   * **[!UICONTROL In Altri Test]**
+   * **[!UICONTROL Non In Altri Test]**
+   * **[!UICONTROL Prima pagina della sessione]**
+   * **[!UICONTROL Non prima pagina della sessione]**
+   * **[!UICONTROL Affinità tra categorie]**
 
    Un profilo visitatore viene creato nella memoria Edge locale per ogni chiamata mbox con nuovo `mboxPC`. Dopo 30 minuti di inattività, il profilo viene salvato nel database [!DNL Target] ed è accessibile da altri server Edge.
 

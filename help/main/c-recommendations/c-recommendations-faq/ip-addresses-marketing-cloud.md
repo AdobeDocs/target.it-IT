@@ -20,7 +20,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '193'
 ht-degree: 19%
@@ -37,7 +37,7 @@ ht-degree: 19%
 >
 >Il team [!DNL Target] sta aggiornando gli indirizzi gateway NAT per il download di [!DNL Recommendations] feed. Quando si implementa la inserisce nell&#39;elenco Consentiti di IP, è possibile inserire nell&#39;elenco Consentiti i seguenti nuovi host AWS. La disattivazione degli host esistenti è prevista per il 30 giugno 2024. Per garantire una transizione fluida, inserisce nell&#39;elenco Consentiti tutti e nove gli indirizzi di, in quanto tutti i messaggi sono stati inseriti in un unico file. Non vi è alcuna urgenza di rimuovere gli indirizzi esistenti.
 
-[!DNL Target] [!UICONTROL Le attività Recommendations] utilizzano i seguenti host AWS per accedere ai server FTP dei clienti.
+[!DNL Target] **[!UICONTROL Le attività Recommendations]** utilizzano i seguenti host AWS per accedere ai server FTP dei clienti.
 
 **Nuovi host**:
 
@@ -58,4 +58,4 @@ ht-degree: 19%
 | Oregon | `44.232.167.82` |
 | Oregon | `52.41.252.205` |
 
-Anche le API [!DNL Target] [!UICONTROL Recommendations] utilizzano gli stessi host AWS.
+Anche le API [!DNL Target] **[!UICONTROL Recommendations]** utilizzano gli stessi host AWS.

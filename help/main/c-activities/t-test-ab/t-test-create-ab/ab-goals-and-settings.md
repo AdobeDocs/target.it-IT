@@ -27,7 +27,7 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '1732'
 ht-degree: 18%
@@ -44,7 +44,7 @@ Nella pagina **[!UICONTROL Obiettivi e impostazioni]** di [!DNL Adobe Target] è
 
 Le impostazioni disponibili dipendono dall&#39;utilizzo di Target o [Analytics come origine per la generazione di rapporti](/help/main/c-integrating-target-with-mac/a4t/a4t.md).
 
-Le stesse impostazioni si applicano alle attività [!UICONTROL Targeting esperienza] (XT) e [!UICONTROL Test multivariato] (MVT), ad eccezione di [Metodologia statistica](#section_statistical-methodology), che è disponibile solo per le attività A/B.
+Le stesse impostazioni si applicano alle attività **[!UICONTROL Targeting esperienza]** (XT) e **[!UICONTROL Test multivariato]** (MVT), ad eccezione di [Metodologia statistica](#section_statistical-methodology), che è disponibile solo per le attività A/B.
 
 * [Impostazioni attività](#section_DCBDC354261F420EBD4B43EA34947BAC): finalità, priorità e durata
 * [Impostazioni reporting](#section_13119392051044FBA6387D9B3B1C43CF): origine per la generazione di rapporti, metrica obiettivo, metriche aggiuntive e pubblico

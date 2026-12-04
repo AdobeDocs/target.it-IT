@@ -20,36 +20,47 @@ topic_v2:
     internal-label: Customer experience
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 9e4196027195539cbd7ececa1ebc02f463636c4f
+source-git-commit: e60373ec2883d526376bbe8d9acf8488c5cb95fa
 workflow-type: tm+mt
-source-wordcount: '333'
-ht-degree: 74%
+source-wordcount: '407'
+ht-degree: 13%
 ---
-# [!UICONTROL Rapporto Prestazioni Esperienza] (MVT)
+# [!UICONTROL Rapporto Prestazioni Esperienza] (MVT) {#experience-performance-report}
 
-Il report [!UICONTROL Prestazioni esperienza] mostra le prestazioni di ogni esperienza nell&#39;attività. Questo rapporto include informazioni sul numero di partecipanti, il tasso di conversione, l’incremento e l’affidabilità.
+>[!BEGINSHADEBOX]
 
-Puoi selezionare una o più esperienze per confrontarle. Fai clic su un&#39;esperienza e seleziona **[!UICONTROL Anteprima]** per aprirla in una scheda del browser.
+**In questa pagina:** Scopri come leggere il report **[!UICONTROL Prestazioni esperienza]** di un test multivariato, inclusi il grafico, la tabella e i filtri esperienza.
 
-La parte superiore del rapporto mostra la metrica, le date di inizio e di fine e il pubblico utilizzato nel rapporto. Puoi modificare ciascuno di questi fattori.
+>[!ENDSHADEBOX]
+
+Il report **[!UICONTROL Prestazioni esperienza]** mostra le prestazioni di ogni esperienza in un&#39;attività Test multivariato (MVT). Include informazioni sul numero di partecipanti, il tasso di conversione, l’incremento e l’affidabilità.
+
+Per visualizzare il report, fai clic sull&#39;icona **[!UICONTROL Prestazioni esperienza]** ( ![Icona Prestazioni esperienza](/help/main/assets/icons/Experience.svg) ) nella scheda **[!UICONTROL Rapporti]** dell&#39;attività. Per altre visualizzazioni e report, vedere [Visualizzazione di un report](/help/main/c-reports/reports.md#section_C4591A32F6D04C95A1AD5A377C27C28B).
+
+## Elementi del rapporto
+
+La tabella seguente descrive gli elementi del rapporto, dall’alto verso il basso:
+
+| Elemento | Dettagli |
+|--- |--- |
+| Inizio report | Mostra la metrica, le date di inizio e di fine e il pubblico utilizzato nel rapporto. Puoi modificare ciascuno di questi fattori.<br>I selettori di pubblico e metriche sono disponibili solo se [!DNL Analytics] è utilizzato come origine per la generazione di rapporti. |
+| Grafico a linee | Fornisce un confronto visivo di ogni esperienza a intervalli di tempo specifici. Questo grafico consente di visualizzare le prestazioni di ogni esperienza e il modo in cui l’ora del giorno incide su di esse. |
+| Tabella | Mostra quanti partecipanti hanno visto ogni esperienza, così come altre informazioni rilevanti per la metrica di successo. |
+| Esperienze | Select una o più esperienze per confrontarle. Fai clic su un&#39;esperienza e seleziona **[!UICONTROL Anteprima]** per aprirla in una scheda del browser. |
+
+## Le migliori cinque, le peggiori cinque o tutte le esperienze
+
+Puoi visualizzare le cinque esperienze migliori, le cinque peggiori o tutte le esperienze nel grafico. Le cinque esperienze migliori e peggiori sono determinate in base all’incremento e includono una sesta esperienza che ne mostra il controllo per il confronto.
+
+Visualizza le cinque esperienze migliori e peggiori per determinarne il successo. La visualizzazione di tutte le esperienze rende difficile estrarre le informazioni desiderate ed è possibile che nel grafico non vengano visualizzate tutte le esperienze. Consulta un’esperienza specifica non inclusa tra le cinque migliori o peggiori con Visualizza tutto.
 
 >[!NOTE]
 >
->I selettori di pubblico e metriche sono disponibili solo se [!DNL Analytics] è utilizzato come origine per la generazione di rapporti.
-
-La parte successiva presenta un grafico a linee che fornisce un confronto visivo di ogni esperienza a intervalli di tempo specifici. Questo grafico consente di visualizzare le prestazioni di ogni esperienza e il modo in cui l’ora del giorno incide su di esse.
-
-Puoi scegliere di visualizzare le cinque esperienze migliori o peggiori, oppure tutte le esperienze. Le cinque esperienze migliori e peggiori sono determinate in base all’incremento, e comprendono una sesta esperienza che funge da controllo per il confronto. È consigliabile visualizzare le cinque esperienze migliori e peggiori per determinare la riuscita delle esperienze definite. La visualizzazione di tutte le esperienze rende difficile estrarre le informazioni desiderate. Non tutte le esperienze possono essere visualizzate nel grafico. Consulta un’esperienza specifica non inclusa tra le cinque migliori o peggiori con Visualizza tutto.
-
->[!NOTE]
->
->I rapporti dei test multivariati non mostrano alcuna esperienza esclusa quando viene selezionato il filtro Migliori 5 o Peggiori 5.
-
-Sotto il grafico, una tabella mostra il numero di partecipanti che hanno visualizzato ogni esperienza, così come altre informazioni rilevanti per la metrica di successo.
+>I rapporti dei test multivariati non mostrano alcuna esperienza esclusa quando viene selezionato il filtro Migliori cinque o Peggiori cinque.
 
 ## Video di formazione: crea un test MVT ![Icona esercitazione](/help/main/assets/tutorial.png)
 
-In questo video viene illustrato come creare un test multivariato utilizzando il flusso di lavoro guidato in tre passaggi di Target. Il rapporto Prestazioni esperienza è descritto a partire dal minuto 8:20.
+Questo video illustra come creare un test multivariato utilizzando il flusso di lavoro guidato in tre passaggi di [!DNL Target]. Il report **[!UICONTROL Prestazioni esperienza]** è descritto a partire dal minuto 8:20.
 
 >[!VIDEO](https://video.tv.adobe.com/v/36329?captions=ita)
 

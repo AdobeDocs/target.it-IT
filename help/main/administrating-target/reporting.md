@@ -1,7 +1,7 @@
 ---
 keywords: report;report;reporting;soluzione experience cloud;fuso orario;fuso orario;valuta;escludere gli IP;incremento stimato dei ricavi;ricavi;incremento dei ricavi;priorità dettagliate;fine-grained
 description: Utilizza [!DNL Target], [!DNL Adobe Analytics] o [!DNL Adobe Customer Journey Analytics] come origine per la generazione di rapporti, specifica il fuso orario e il formato di valuta predefiniti, aggiungi indirizzi IP da escludere dalla generazione di rapporti e altro ancora.
-title: Come si configura il reporting in [!DNL Target]?
+title: Configura reporting in [!DNL Target]
 feature: Administration & Configuration
 role: Admin
 level: Intermediate
@@ -25,91 +25,67 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 3c19f1871b617d86c6ba2ce7842db3aa6e03edab
+source-git-commit: 60553a251a16f32ddc57cdbfb6d53a5d9e5e06b7
 workflow-type: tm+mt
-source-wordcount: '825'
-ht-degree: 21%
+source-wordcount: '686'
+ht-degree: 6%
 ---
-# Configura reporting in [!DNL Target]
+# Configura reporting in [!DNL Target] {#reporting}
 
-Configurare le impostazioni generali da utilizzare nel reporting di [!DNL Adobe Target] applicabili all&#39;intero account di [!DNL Target].
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri come configurare le impostazioni di reporting a livello di account: la soluzione di reporting, il fuso orario e la valuta, gli indirizzi IP da escludere, l&#39;incremento stimato dei ricavi e le priorità dettagliate.
+
+>[!ENDSHADEBOX]
+
+Configurare le impostazioni generali utilizzate nel reporting di [!DNL Adobe Target]. Queste impostazioni si applicano all&#39;intero account [!DNL Target].
 
 {{permissions-update}}
 
-Per accedere alla pagina di configurazione [!UICONTROL Reporting], fare clic su **[!UICONTROL Amministrazione]** > **[!UICONTROL Reporting].**
-
-In questa pagina è possibile specificare le impostazioni seguenti:
-
-* La soluzione Adobe Experience Cloud da utilizzare per il reporting
-* Fuso orario da utilizzare per il reporting
-* Valuta da utilizzare per il reporting
-* Indirizzi IP da escludere dal reporting
-* Se mostrare l’incremento stimato dei ricavi nel reporting
-* Se abilitare le priorità dettagliate
+Per accedere alla pagina di configurazione **[!UICONTROL Reporting]**, fare clic su **[!UICONTROL Amministrazione]** > **[!UICONTROL Reporting].**
 
 >[!NOTE]
 >
->Tenere presente che il fuso orario, la valuta e gli indirizzi IP da escludere si applicano alle attività che utilizzano la generazione rapporti di [!DNL Target]. Queste impostazioni non si applicano alle attività che utilizzano [Analytics for Target (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md) o [!DNL Customer Journey Analytics] come origine per la generazione di rapporti.
+>Il fuso orario, la valuta e gli indirizzi IP da escludere si applicano alle attività che utilizzano la generazione rapporti [!DNL Target]. Queste impostazioni non si applicano alle attività che utilizzano [Analytics for Target (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md) o [!DNL Customer Journey Analytics] come origine per la generazione di rapporti.
 
 ![Pagina di reporting](/help/main/administrating-target/assets/reporting.png)
 
-## Soluzione Reporting Cloud {#solution}
+In questa pagina sono disponibili le seguenti impostazioni, oltre alla [soluzione per la generazione di rapporti](#solution):
 
-Imposta le opzioni che determinano quali dati vengono utilizzati per i risultati e i rapporti.
+* **Fuso orario per il reporting:** Specificare il fuso orario da utilizzare per il reporting.
+* **Valuta per il reporting:** Specificare la valuta da utilizzare per il reporting.
+* **IP da escludere dai dati di reporting di [!DNL Target]:** Specificare gli indirizzi IP da escludere dai dati di reporting, immettendo ogni indirizzo IP in una nuova riga. Ad esempio, l’esclusione degli indirizzi aziendali interni contribuisce a garantire che i dati di reporting riflettano le interazioni dei clienti sul sito web.
+* **Mostra incremento stimato dei ricavi:** L&#39;incremento stimato dei ricavi può essere visualizzato quando si immette un valore monetario per l&#39;obiettivo. [!DNL Target] può stimare l&#39;incremento dei ricavi che si otterrebbe se tutti gli utenti visualizzassero l&#39;esperienza vincente. La funzione di stima dell&#39;incremento è disabilitata per impostazione predefinita.
 
-Selezionare l&#39;origine per la generazione di rapporti per le attività, [!DNL Target], [!DNL Adobe Analytics] o [!DNL Adobe Customer Journey Analytics]. Puoi anche scegliere di selezionare l’origine per la generazione di rapporti per attività nell’ambito del flusso di lavoro guidato in tre parti durante la creazione dell’attività.
+  Solo [!DNL Experience Cloud] utenti amministratori possono abilitare o disabilitare questa funzione. Quando l’incremento stimato è disattivato, i campi corrispondenti non vengono visualizzati nell’interfaccia. La disattivazione della funzione non comporta una perdita di dati, inclusi i dati utilizzati per le stime, poiché le stime si basano su dati raccolti indipendentemente dal fatto che la funzione sia abilitata o meno. Per ulteriori informazioni, consulta [Stimare l&#39;incremento dei ricavi](/help/main/administrating-target/r-target-account-preferences/estimating-lift-in-revenue.md).
 
-Considera le seguenti informazioni nella scelta dell&#39;origine per la generazione di rapporti:
+* **Abilita priorità precise:** consente voci di priorità numeriche da 0 a 999. A seconda delle impostazioni, l&#39;interfaccia utente e le opzioni per **[!UICONTROL Priorità]** variano: sono disponibili le impostazioni legacy Bassa, Medium o Alta oppure è possibile abilitare priorità precise da 0 a 999.
 
-* **[!DNL Adobe Target]**: se l&#39;origine per la generazione di rapporti è impostata su **[!DNL Target]** qui, non è consentito creare o attivare un&#39;attività che utilizza [!DNL Analytics] o [!DNL Customer Journey Analytics] come origine per la generazione di rapporti. È necessario modificare l&#39;origine per la generazione di rapporti in **[!UICONTROL Seleziona per attività]**.
-* **[!DNL Adobe Analytics]**: se l&#39;origine per la generazione di rapporti è impostata su **[!DNL Analytics]** qui, non è consentito creare o attivare un&#39;attività che utilizza [!DNL Target] o [!DNL Customer Journey Analytics] come origine per la generazione di rapporti. È necessario modificare l&#39;origine per la generazione di rapporti in **[!UICONTROL Seleziona per attività]**.
-* **[!DNL Adobe Customer Journey Analytics]**: se l&#39;origine per la generazione di rapporti è impostata su **[!DNL Customer Journey Analytics]** qui, non è consentito creare o attivare un&#39;attività che utilizza [!DNL Target] o [!DNL Analytics] come origine per la generazione di rapporti. È necessario modificare l&#39;origine per la generazione di rapporti in **[!UICONTROL Seleziona per attività]**.
-* **Seleziona per attività**: se l&#39;origine per la generazione di rapporti è impostata su **[!UICONTROL Seleziona per attività]** qui, puoi creare e attivare attività supportate dall&#39;origine per la generazione di rapporti selezionata.
+  La priorità è utilizzata se più attività vengono assegnate alla stessa posizione con lo stesso pubblico. Se due o più attività vengono assegnate alla posizione, viene visualizzata l’attività con priorità maggiore.
 
-Quando determini l’origine per la generazione di rapporti, considera le seguenti informazioni:
+## Soluzione di reporting {#solution}
 
-* **[!DNL Analytics]**: per una matrice di attività supportate che utilizzano [!DNL Analytics] come origine per la generazione di rapporti (A4T), vedere [Tipi di attività supportati](/help/main/c-integrating-target-with-mac/a4t/a4t.md#section_F487896214BF4803AF78C552EF1669AA) in *Adobe Analytics come origine per la generazione di rapporti per Adobe Target (A4T)*.
+Impostare le opzioni che determinano i dati utilizzati per i risultati e i rapporti.
 
-  La creazione e l&#39;attivazione delle attività di [!UICONTROL Automated Personalization] (AP) sono consentite indipendentemente dall&#39;origine per la generazione di rapporti selezionata. Le attività di [!UICONTROL Automated Personalization] non sono supportate quando si sceglie [Adobe Analytics come origine per la generazione di rapporti per Adobe Target (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md).
+Select è l&#39;origine per la generazione di rapporti per le attività: [!DNL Target], [!DNL Adobe Analytics] o [!DNL Adobe Customer Journey Analytics]. L’origine per la generazione di rapporti può essere selezionata anche per attività nel flusso di lavoro guidato in tre parti durante la creazione dell’attività.
 
-  Anche se si specifica [!DNL Analytics] come origine per la generazione di rapporti, [!DNL Target] viene utilizzato come origine per la generazione di rapporti per le attività [!DNL Automated Personalization].
+L’impostazione a livello di account determina quali attività possono essere create e attivate:
 
-* **[!DNL Customer Journey Analytics]**: per una matrice di attività supportate che utilizzano la generazione di rapporti [!DNL Target] in [!DNL Customer Journey Analytics], vedere [Tipi di attività supportati](/help/main/c-integrating-target-with-mac/cja/target-reporting-in-cja.md#supported-activities) in *[!DNL Target]generazione di rapporti in[!DNL Adobe Customer Journey Analytics]*.
+| Impostazione a livello di account | Attività che possono essere create e attivate |
+|---|---|
+| **[!DNL Adobe Target]** | Attività che utilizzano il reporting [!DNL Target] |
+| **[!DNL Adobe Analytics]** | Attività che utilizzano il reporting di [!DNL Analytics] (A4T) |
+| **[!DNL Adobe Customer Journey Analytics]** | Attività che utilizzano il reporting [!DNL Customer Journey Analytics] |
+| **[!UICONTROL Select per attività]** | Qualsiasi attività supportata dall’origine per la generazione di rapporti selezionata per essa |
 
-  La creazione e l&#39;attivazione delle attività di [!UICONTROL Automated Personalization] (AP) e [!UICONTROL Targeting automatico] sono consentite indipendentemente dall&#39;origine per la generazione di rapporti selezionata a livello di account. Questi tipi di attività non sono supportati quando si sceglie [Adobe Customer Journey Analytics come origine per la generazione di rapporti](/help/main/c-integrating-target-with-mac/cja/target-reporting-in-cja.md) per un&#39;attività.
+Per utilizzare un&#39;attività con un&#39;origine per la generazione di rapporti diversa dall&#39;impostazione a livello di account, modificare l&#39;impostazione in **[!UICONTROL Select per attività]**.
 
-  Anche se si specifica [!DNL Customer Journey Analytics] come origine per la generazione di rapporti a livello di account, [!DNL Target] viene utilizzato come origine per la generazione di rapporti per le attività [!DNL Automated Personalization].
+Alcuni tipi di attività presentano eccezioni:
 
-  [!UICONTROL Le attività Allocazione automatica] possono utilizzare [!DNL Customer Journey Analytics] come origine per la generazione di rapporti. Vedi [Crea un&#39;attività che utilizza [!DNL Customer Journey Analytics] come origine per la generazione di rapporti](/help/main/c-integrating-target-with-mac/cja/target-reporting-in-cja.md#create-an-activity-that-uses-customer-journey-analytics-as-the-reporting-source) in *[!DNL Target]per la generazione di rapporti in[!DNL Adobe Customer Journey Analytics]*. Se si specifica [!DNL Customer Journey Analytics] come origine per la generazione di rapporti per le attività [!UICONTROL Targeting automatico], è possibile utilizzare [!DNL Target] o [!DNL Analytics] come origine per la generazione di rapporti.
+* **[!UICONTROL Automated Personalization]** (AP): creazione e attivazione consentite indipendentemente dall&#39;origine per la generazione di rapporti selezionata. Le attività di Personalizzazione automatizzata non sono supportate quando per un&#39;attività viene scelto [!DNL Analytics] ([Adobe Analytics come origine per la generazione di rapporti per Adobe Target (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md)) o [!DNL Customer Journey Analytics] ([Adobe Customer Journey Analytics come origine per la generazione di rapporti](/help/main/c-integrating-target-with-mac/cja/target-reporting-in-cja.md)). Anche se uno dei due è specificato come origine per la generazione di rapporti, [!DNL Target] viene utilizzato come origine per la generazione di rapporti per le attività di Personalizzazione automatizzata.
+* **[!UICONTROL Targeting automatico]**: la creazione e l&#39;attivazione sono consentite indipendentemente dall&#39;origine per la generazione di rapporti selezionata a livello di account. Le attività di Targeting automatico non sono supportate quando [!DNL Customer Journey Analytics] viene scelto come origine per la generazione di rapporti per un&#39;attività. Se [!DNL Customer Journey Analytics] è specificato come origine per la generazione di rapporti per le attività di Targeting automatico, è possibile utilizzare [!DNL Target] o [!DNL Analytics] come origine per la generazione di rapporti.
+* **[!UICONTROL Allocazione automatica]**: queste attività possono utilizzare [!DNL Customer Journey Analytics] come origine per la generazione di rapporti. Vedi [Crea un&#39;attività che utilizza [!DNL Customer Journey Analytics] come origine per la generazione di rapporti](/help/main/c-integrating-target-with-mac/cja/target-reporting-in-cja.md#create-an-activity-that-uses-customer-journey-analytics-as-the-reporting-source).
 
-## Fuso orario per il reporting
-
-Specifica il fuso orario da utilizzare per i rapporti.
-
-## Valuta per il reporting
-
-Specifica la valuta da utilizzare per il reporting.
-
-## IP da escludere dai dati di reporting di [!DNL Target]
-
-Specifica eventuali indirizzi IP da escludere dai dati di reporting. Ad esempio, escludere gli indirizzi aziendali interni è un buon modo per garantire che i dati di reporting riflettano le interazioni dei clienti sul sito web.
-
-Inserisci ogni indirizzo IP su una nuova riga.
-
-## Mostra incremento stimato nei ricavi
-
-Se inserisci un valore monetario per l’obiettivo, puoi scegliere di visualizzare l’incremento stimato dei ricavi. Con [!DNL Target] puoi stimare l’incremento dei ricavi potenziali se tutti gli utenti visualizzano l’esperienza vincente. La funzione di stima dell&#39;incremento è disabilitata per impostazione predefinita.
-
-Solo [!DNL Experience Cloud] utenti amministratori possono abilitare o disabilitare questa funzione. Se la stima dell’incremento è disattivata, i campi corrispondenti non vengono visualizzati nell’interfaccia. La disattivazione della funzione non si traduce in una perdita di dati, compresi i dati utilizzati per le stime. Le stime si basano sui dati raccolti indipendentemente dallo stato di attivazione della funzione.
-
-Per informazioni dettagliate, vedi [Stima dell’incremento dei ricavi](/help/main/administrating-target/r-target-account-preferences/estimating-lift-in-revenue.md).
-
-## Abilita priorità precise
-
-Consente di specificare voci numeriche per priorità da 0 a 999.
-
-L’interfaccia utente e le opzioni per Priorità variano a seconda delle impostazioni. È possibile utilizzare le impostazioni legacy Bassa, Media o Alta, oppure abilitare la priorità granulare da 0 a 999.
-
-La priorità è utilizzata se più attività vengono assegnate alla stessa posizione con lo stesso pubblico. Se due o più attività vengono assegnate alla posizione, viene visualizzata l’attività con priorità maggiore.
+Per una matrice delle attività supportate, vedere [Tipi di attività supportati](/help/main/c-integrating-target-with-mac/a4t/a4t.md#section_F487896214BF4803AF78C552EF1669AA) per [!DNL Analytics] (A4T) e [Tipi di attività supportati](/help/main/c-integrating-target-with-mac/cja/target-reporting-in-cja.md#supported-activities) per [!DNL Customer Journey Analytics].
 
 {{$include /help/_includes/do-not-localize/administrating-target/ai-augmented-reporting.md}}

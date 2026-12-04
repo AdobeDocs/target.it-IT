@@ -18,19 +18,19 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '479'
 ht-degree: 27%
 ---
 # Creare un pubblico per sola attività
 
-Durante la creazione di un&#39;attività puoi creare tipi di pubblico per sola attività dal flusso di lavoro guidato in tre passaggi di [!DNL Adobe Target]. Questi tipi di pubblico specifici possono essere utilizzati in altre aree della stessa attività, ma non vengono memorizzati nella [!UICONTROL Libreria tipi di pubblico] per l&#39;utilizzo in altre attività.
+Durante la creazione di un&#39;attività puoi creare tipi di pubblico per sola attività dal flusso di lavoro guidato in tre passaggi di [!DNL Adobe Target]. Questi tipi di pubblico specifici possono essere utilizzati in altre aree della stessa attività, ma non vengono memorizzati nella **[!UICONTROL Libreria tipi di pubblico]** per l&#39;utilizzo in altre attività.
 
 I tipi di pubblico per sola attività forniscono i seguenti vantaggi:
 
-* È possibile utilizzare i tipi di pubblico per sola attività per creare un pubblico da utilizzare una sola volta, senza archiviarlo nella [!UICONTROL Libreria tipi di pubblico]. I tipi di pubblico per sola attività consentono di evitare che la [!UICONTROL Libreria tipi di pubblico] si riempia di tipi di pubblico che non verranno più utilizzati.
-* Il pubblico per sola attività non è visibile nella [!UICONTROL Libreria tipi di pubblico]. Poiché questi tipi di pubblico non sono visibili nella libreria, sono protetti da modifiche indesiderate da parte di altri utenti dell’organizzazione.
+* È possibile utilizzare i tipi di pubblico per sola attività per creare un pubblico da utilizzare una sola volta, senza archiviarlo nella **[!UICONTROL Libreria tipi di pubblico]**. I tipi di pubblico per sola attività consentono di evitare che la **[!UICONTROL Libreria tipi di pubblico]** si riempia di tipi di pubblico che non verranno più utilizzati.
+* Il pubblico per sola attività non è visibile nella **[!UICONTROL Libreria tipi di pubblico]**. Poiché questi tipi di pubblico non sono visibili nella libreria, sono protetti da modifiche indesiderate da parte di altri utenti dell’organizzazione.
 
 1. Durante la creazione di un&#39;[attività](/help/main/c-activities/activities.md), nella pagina **[!UICONTROL Targeting]**, fai clic sui tre puntini di sospensione verticali e quindi su **[!UICONTROL Sostituisci pubblico]**.
 
@@ -53,10 +53,10 @@ I tipi di pubblico per sola attività forniscono i seguenti vantaggi:
 
 Quando lavori con tipi di pubblico per sola attività, considera quanto segue:
 
-* È possibile creare tipi di pubblico per sola attività nel [!UICONTROL Compositore esperienza visivo] o nel [!UICONTROL Compositore esperienza basato su moduli]. Questa funzionalità sostituisce le regole di ottimizzazione delle versioni precedenti di [!DNL Target].
-* È possibile creare un&#39;attività da archiviare nella [!UICONTROL Libreria tipi di pubblico] per riutilizzarla in altre attività oppure creare un pubblico per sola attività. Dopo aver salvato il pubblico, non puoi cambiare tipo di pubblico.
+* È possibile creare tipi di pubblico per sola attività nel **[!UICONTROL Compositore esperienza visivo]** o nel **[!UICONTROL Compositore esperienza basato su moduli]**. Questa funzionalità sostituisce le regole di ottimizzazione delle versioni precedenti di [!DNL Target].
+* È possibile creare un&#39;attività da archiviare nella **[!UICONTROL Libreria tipi di pubblico]** per riutilizzarla in altre attività oppure creare un pubblico per sola attività. Dopo aver salvato il pubblico, non puoi cambiare tipo di pubblico.
 * I perfezionamenti per le attività esistenti vengono trasferiti ai tipi di pubblico per sola attività.
-* I tipi di pubblico per sola attività hanno lo stato [!UICONTROL Usato] o [!UICONTROL Non utilizzato]. I tipi di pubblico per sola attività non utilizzati vengono visualizzate finché l’attività non viene salvata. Se restano inutilizzati e tenti di salvare l’attività, un messaggio di avvertenza ti informa che i tipi di pubblico per sola attività inutilizzati verranno eliminati.
+* I tipi di pubblico per sola attività hanno lo stato **[!UICONTROL Usato]** o **[!UICONTROL Non utilizzato]**. I tipi di pubblico per sola attività non utilizzati vengono visualizzate finché l’attività non viene salvata. Se restano inutilizzati e tenti di salvare l’attività, un messaggio di avvertenza ti informa che i tipi di pubblico per sola attività inutilizzati verranno eliminati.
 * Puoi visualizzare i dettagli della definizione del pubblico in una scheda a comparsa dal selettore del pubblico, senza aprire il pubblico.
 * È possibile [combinare più tipi di pubblico](/help/main/c-target/combining-multiple-audiences.md#concept_A7386F1EA4394BD2AB72399C225981E5) per creare un pubblico per sola attività.
 * I tipi di pubblico per sola attività non supportano le regole di esclusione.

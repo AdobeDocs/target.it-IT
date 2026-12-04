@@ -29,7 +29,7 @@ topic_v2:
     internal-label: Measurement
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 2f3d902f07135a6cbb9692b234b230ad6ddaafe9
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '1316'
 ht-degree: 14%
@@ -146,7 +146,7 @@ Con questa doppia codifica, l&#39;API visitatore non può estrarre il valore SDI
 
 +++ Minimizzare le discrepanze nella distribuzione del traffico con le offerte di reindirizzamento nelle attività A4T
 
-Un numero limitato di clienti ha segnalato maggiore varianza nella distribuzione del traffico quando si utilizzano offerte di reindirizzamento in attività configurate con [!UICONTROL Analytics for Target] (A4T).
+Un numero limitato di clienti ha segnalato maggiore varianza nella distribuzione del traffico quando si utilizzano offerte di reindirizzamento in attività configurate con **[!UICONTROL Analytics for Target]** (A4T).
 
 Considera i seguenti aspetti:
 

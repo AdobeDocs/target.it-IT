@@ -34,9 +34,9 @@ topic_v2:
     internal-label: Insights
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: c04999d0bbdbac0ce3d84af43bf39c591aa757e4
 workflow-type: tm+mt
-source-wordcount: '2038'
+source-wordcount: '2034'
 ht-degree: 48%
 ---
 # Dati utilizzati da [!DNL Target] algoritmi di apprendimento automatico {#ap-data}
@@ -81,7 +81,7 @@ La tabella seguente mostra i dati forniti dal cliente raccolti dalle attività *
 
 Le funzionalità possono essere bloccate da [!DNL Target] algoritmi di apprendimento automatico, impedendo che vengano utilizzate in qualsiasi modello o attività di **[!UICONTROL Automated Personalization]** o **[!UICONTROL Targeting automatico]**.
 
-Per ulteriori informazioni, vedere [Panoramica di Models API (Inserisce nell&#39;elenco Bloccati di modelli) (Guida per gli sviluppatori di *[!DNL Adobe Target]](https://experienceleague.adobe.com/docs/target-dev/developer/api/models-api/models-api.html?lang=it){target=_blank}) (in lingua inglese).*
+Per ulteriori informazioni, consulta [Panoramica di Models API (Inserisce nell&#39;elenco Bloccati di modelli) ()](https://experienceleague.adobe.com/docs/target-dev/developer/api/models-api/models-api.html?lang=it){target=_blank}.
 
 ## Dati mobili e sul dispositivo {#device-mobile}
 

@@ -22,9 +22,9 @@ topic_v2:
     internal-label: Optimization
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: e779571d172abdb677f6deaa92b790a422097fda
+source-git-commit: 465cefb71c06567cdb9d1ec005f14704a5ecac20
 workflow-type: tm+mt
-source-wordcount: '1039'
+source-wordcount: '1031'
 ht-degree: 22%
 ---
 # Introduzione alla creazione di tipi di pubblico
@@ -33,11 +33,11 @@ I tipi di pubblico in [!DNL Adobe Target] determinano chi visualizzerà il conte
 
 I tipi di pubblico sono utilizzati in tutte le situazioni in cui è disponibile il targeting. Quando esegui il targeting di un’attività, disponi delle seguenti opzioni:
 
-* Seleziona un pubblico riutilizzabile dall&#39;elenco [!UICONTROL Tipi di pubblico]
+* Seleziona un pubblico riutilizzabile dall&#39;elenco **[!UICONTROL Tipi di pubblico]**
 * [Crea un pubblico specifico per l&#39;attività](/help/main/c-target/creating-activity-only-audience.md) e impostalo come destinazione
 * [Combina più tipi di pubblico](/help/main/c-target/combining-multiple-audiences.md#concept_A7386F1EA4394BD2AB72399C225981E5) per creare un pubblico ad hoc
 
-È inoltre possibile utilizzare i dati del pubblico raccolti da [!DNL Adobe Analytics] per il targeting e la personalizzazione in tempo reale in [!DNL Target] e in altre applicazioni [!DNL Adobe Experience Cloud]. Consulta [Experience Cloud Audiences](https://experienceleague.adobe.com/docs/core-services/interface/audiences/audience-library.html?lang=it) nella *guida ai componenti dell&#39;interfaccia centrale di Experience Cloud*.
+È inoltre possibile utilizzare i dati del pubblico raccolti da [!DNL Adobe Analytics] per il targeting e la personalizzazione in tempo reale in [!DNL Target] e in altre applicazioni [!DNL Adobe Experience Cloud]. Consulta [Tipi di pubblico di Experience Cloud](https://experienceleague.adobe.com/docs/core-services/interface/audiences/audience-library.html?lang=it).
 
 Esistono due tipi di pubblico in [!DNL Target]:
 
@@ -48,11 +48,11 @@ Esistono due tipi di pubblico in [!DNL Target]:
 
 ## Utilizza l&#39;elenco [!UICONTROL Tipi di pubblico] {#use-list}
 
-Per accedere all&#39;elenco [!UICONTROL Tipi di pubblico], fai clic su **[!UICONTROL Tipi di pubblico]** nella barra dei menu superiore:
+Per accedere all&#39;elenco **[!UICONTROL Tipi di pubblico]**, fai clic su **[!UICONTROL Tipi di pubblico]** nella barra dei menu superiore:
 
 ![[!UICONTROL Tipi di pubblico] elenco](assets/audiences_list.png)
 
-L&#39;elenco [!UICONTROL Tipi di pubblico] contiene i tipi di pubblico che è possibile utilizzare nelle attività. Utilizza l&#39;elenco [!UICONTROL Tipi di pubblico] per creare, modificare, duplicare, copiare o combinare i tipi di pubblico. È possibile modificare qualsiasi pubblico, inclusi quelli creati tramite l&#39;API [!DNL Adobe Target] o il server [[!DNL Adobe Target] MCP](/help/main/c-integrating-target-with-mac/mcp/target-mcp.md). L’elenco mostra anche l’origine in cui è stato creato il pubblico:
+L&#39;elenco **[!UICONTROL Tipi di pubblico]** contiene i tipi di pubblico che è possibile utilizzare nelle attività. Utilizza l&#39;elenco **[!UICONTROL Tipi di pubblico]** per creare, modificare, duplicare, copiare o combinare i tipi di pubblico. È possibile modificare qualsiasi pubblico, inclusi quelli creati tramite l&#39;API [!DNL Adobe Target] o il server [[!DNL Adobe Target] MCP](/help/main/c-integrating-target-with-mac/mcp/target-mcp.md). L’elenco mostra anche l’origine in cui è stato creato il pubblico:
 
 * [!DNL Adobe Target]
 * API [!DNL Adobe Target]
@@ -65,26 +65,26 @@ L&#39;elenco [!UICONTROL Tipi di pubblico] contiene i tipi di pubblico che è po
   >
   >L&#39;origine [!DNL Adobe Experience Platform] è disponibile per tutti i clienti [!DNL Target] che utilizzano [Adobe Experience Platform Web SDK](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/aep-web-sdk.html?lang=it){target=_blank}. I tipi di pubblico disponibili da [!DNL Adobe Experience Platform] possono essere utilizzati così come sono o [combinati con tipi di pubblico esistenti](/help/main/c-target/combining-multiple-audiences.md).
   >
-  >Gli utenti devono avere lo stato [!UICONTROL Approvatore] o superiore in [!DNL Target] per configurare le schede [!DNL Target] [!UICONTROL Destinazioni] in AEP/RTCDP ([!DNL Real-time Customer Data Platform]).
+  >Gli utenti devono avere lo stato **[!UICONTROL Approvatore]** o superiore in [!DNL Target] per configurare le schede [!DNL Target] **[!UICONTROL Destinazioni]** in AEP/RTCDP ([!DNL Real-time Customer Data Platform]).
   >
   >Per ulteriori informazioni, vedere [Utilizzare i tipi di pubblico di Adobe Experience Platform](#aep).
 
-Impossibile rinominare i tipi di pubblico predefiniti, ad esempio &quot;[!UICONTROL Nuovi visitatori]&quot; e &quot;[!UICONTROL Visitatori di ritorno]&quot;.
+I tipi di pubblico predefiniti, ad esempio **[!UICONTROL Nuovi visitatori]** e **[!UICONTROL Visitatori di ritorno]**, non possono essere rinominati.
 
 Quando si lavora con tipi di pubblico creati originariamente in [!DNL Experience Cloud] o [!DNL Adobe Experience Platform], [!DNL Target] ti avvisa se si fa riferimento a un pubblico in [!DNL Target] attività che sono state successivamente eliminate in [!DNL Experience Cloud] o [!DNL Adobe Experience Platform].
 
-* Se un pubblico è stato eliminato in [!DNL Experience Cloud] o [!DNL Adobe Experience Platform], viene visualizzata un&#39;icona di avviso sia nell&#39;elenco [!UICONTROL Pubblico] che nel selettore del pubblico. Una descrizione comandi nell&#39;interfaccia utente di [!DNL Target] indica inoltre che il pubblico è stato eliminato in [!DNL Experience Cloud] o [!DNL Adobe Experience Platform].
+* Se un pubblico è stato eliminato in [!DNL Experience Cloud] o [!DNL Adobe Experience Platform], viene visualizzata un&#39;icona di avviso sia nell&#39;elenco **[!UICONTROL Pubblico]** che nel selettore del pubblico. Una descrizione comandi nell&#39;interfaccia utente di [!DNL Target] indica inoltre che il pubblico è stato eliminato in [!DNL Experience Cloud] o [!DNL Adobe Experience Platform].
 * Se si tenta di combinare più tipi di pubblico con un pubblico eliminato o se si tenta di salvare un&#39;attività che fa riferimento a un pubblico eliminato, viene visualizzato un messaggio di avviso.
 
-Puoi inoltre eseguire il targeting di parametri di profilo personalizzati e parametri `user.`. Durante la creazione di un pubblico, trascina gli attributi che desideri utilizzare per eseguire il targeting dell’attività nella finestra di audience builder. Se l&#39;attributo desiderato non viene visualizzato, significa che non è stato attivato da una mbox. Sono disponibili altri parametri mbox personalizzati nellʼelenco a discesa [!UICONTROL Parametri personalizzati].
+Puoi inoltre eseguire il targeting di parametri di profilo personalizzati e parametri `user.`. Durante la creazione di un pubblico, trascina gli attributi che desideri utilizzare per eseguire il targeting dell’attività nella finestra di audience builder. Se l&#39;attributo desiderato non viene visualizzato, significa che non è stato attivato da una mbox. Sono disponibili altri parametri mbox personalizzati nellʼelenco a discesa **[!UICONTROL Parametri personalizzati]**.
 
-Utilizza il pulsante [!UICONTROL Filtri] per filtrare l&#39;elenco [!UICONTROL Tipi di pubblico] per origine: [!DNL Adobe Target], [!DNL Adobe Target Classic], [!DNL Experience Cloud] e [!DNL Adobe Experience Platform].
+Utilizza il pulsante **[!UICONTROL Filtri]** per filtrare l&#39;elenco **[!UICONTROL Tipi di pubblico]** per origine: [!DNL Adobe Target], [!DNL Adobe Target Classic], [!DNL Experience Cloud] e [!DNL Adobe Experience Platform].
 
 ![Opzione Filtri nell&#39;elenco [!UICONTROL Tipi di pubblico]](assets/filters.png)
 
-Utilizza la casella [!UICONTROL Cerca tipi di pubblico] per eseguire ricerche nell&#39;elenco [!UICONTROL Tipi di pubblico]. Puoi cercare qualsiasi parte del nome di un pubblico, oppure racchiudere tra virgolette una stringa specifica.
+Utilizza la casella **[!UICONTROL Cerca tipi di pubblico]** per eseguire ricerche nell&#39;elenco **[!UICONTROL Tipi di pubblico]**. Puoi cercare qualsiasi parte del nome di un pubblico, oppure racchiudere tra virgolette una stringa specifica.
 
-Puoi ordinare lʼelenco [!UICONTROL Tipi di pubblico] in base al nome o alla data dellʼultima modifica. Per ordinare in base al nome o alla data, fai clic sull&#39;intestazione di colonna, quindi seleziona la visualizzazione dei tipi di pubblico in ordine crescente o decrescente.
+Puoi ordinare lʼelenco **[!UICONTROL Tipi di pubblico]** in base al nome o alla data dellʼultima modifica. Per ordinare in base al nome o alla data, fai clic sull&#39;intestazione di colonna, quindi seleziona la visualizzazione dei tipi di pubblico in ordine crescente o decrescente.
 
 ## Utilizzare Collaboratore dall’elenco Tipi di pubblico {#coworker}
 
@@ -107,17 +107,17 @@ Per ulteriori informazioni sulle abilità disponibili, vedi [Abilità dei collab
 
 Puoi visualizzare i dettagli della definizione del pubblico in una scheda a comparsa in varie posizioni nell&#39;interfaccia utente di [!DNL Target] senza aprire il pubblico. Questa funzionalità si applica ai tipi di pubblico creati in [!DNL Target Standard/Premium] e ai tipi di pubblico importati da [!DNL Target Classic] o creati tramite API.
 
-Ad esempio, per accedere alla scheda di definizione del pubblico seguente fai clic sull&#39;icona [!UICONTROL Visualizza dettagli] per il pubblico desiderato:
+Ad esempio, per accedere alla scheda di definizione del pubblico seguente fai clic sull&#39;icona **[!UICONTROL Visualizza dettagli]** per il pubblico desiderato:
 
 ![Attività > Definizione pubblico](assets/audience_definition_list.png)
 
-Per accedere alla scheda di definizione del pubblico seguente fai clic sull&#39;icona [!UICONTROL Visualizza dettagli] nella pagina [!UICONTROL Panoramica] di un&#39;attività:
+Per accedere alla scheda di definizione del pubblico seguente fai clic sull&#39;icona **[!UICONTROL Visualizza dettagli]** nella pagina **[!UICONTROL Panoramica]** di un&#39;attività:
 
 ![Attività > Definizione pubblico](assets/view-details-activity-overview.png)
 
-La scheda di definizione del pubblico mostra il tipo, l’origine e gli attributi del pubblico. Fai clic su **[!UICONTROL Visualizza dettagli completi]** per visualizzare altre attività che fanno riferimento a tale pubblico, se applicabile. Se visualizzi una scheda di definizione del pubblico dalla pagina [!UICONTROL Panoramica] di un&#39;attività, fai clic su **[!UICONTROL Utilizzo pubblico]**.
+La scheda di definizione del pubblico mostra il tipo, l’origine e gli attributi del pubblico. Fai clic su **[!UICONTROL Visualizza dettagli completi]** per visualizzare altre attività che fanno riferimento a tale pubblico, se applicabile. Se visualizzi una scheda di definizione del pubblico dalla pagina **[!UICONTROL Panoramica]** di un&#39;attività, fai clic su **[!UICONTROL Utilizzo pubblico]**.
 
-Le informazioni sull’utilizzo del pubblico possono aiutarti a evitare un impatto accidentale su altre attività mentre modifichi i tipi di pubblico. Le informazioni includono [!UICONTROL Attività live], [!UICONTROL Attività inattive], [!UICONTROL Attività archiviate] e [!UICONTROL Attività di sincronizzazione]. Questa funzione è disponibile per tutti i tipi di pubblico (pubblico della libreria e [pubblico per sola attività](/help/main/c-target/creating-activity-only-audience.md#concept_A6BADCF530ED4AE1852E677FEBE68483)).
+Le informazioni sull’utilizzo del pubblico possono aiutarti a evitare un impatto accidentale su altre attività mentre modifichi i tipi di pubblico. Le informazioni includono **[!UICONTROL Attività live]**, **[!UICONTROL Attività inattive]**, **[!UICONTROL Attività archiviate]** e **[!UICONTROL Attività di sincronizzazione]**. Questa funzione è disponibile per tutti i tipi di pubblico (pubblico della libreria e [pubblico per sola attività](/help/main/c-target/creating-activity-only-audience.md#concept_A6BADCF530ED4AE1852E677FEBE68483)).
 
 Se un pubblico è [combinato con un altro pubblico](/help/main/c-target/combining-multiple-audiences.md) e il pubblico combinato viene utilizzato per creare un&#39;attività, le informazioni di utilizzo per entrambi i tipi di pubblico elencano l&#39;attività appena creata.
 

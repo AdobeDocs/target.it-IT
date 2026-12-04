@@ -21,10 +21,10 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
+source-git-commit: c04999d0bbdbac0ce3d84af43bf39c591aa757e4
 workflow-type: tm+mt
-source-wordcount: '1347'
-ht-degree: 54%
+source-wordcount: '1341'
+ht-degree: 53%
 ---
 # Attributi di entità personalizzati {#custom-entity-attributes}
 
@@ -71,7 +71,7 @@ Dopo che un attributo personalizzato viene inviato come array JSON valido, viene
 
 >[!NOTE]
 >
->Per cambiare un attributo con più valori in attributo con valore singolo, devi cancellare il catalogo e caricare i dati prodotto corretti. L’eliminazione del catalogo non comporta l’eliminazione dei dati cronologici associati agli ID dei prodotti. Per ulteriori informazioni, consulta [Eliminazione di tutti gli elementi dal sistema](/help/main/assets/adobe-recommendations-classic.pdf) nella documentazione di *Adobe Recommendations Classic*.
+>Per cambiare un attributo con più valori in attributo con valore singolo, devi cancellare il catalogo e caricare i dati prodotto corretti. L’eliminazione del catalogo non comporta l’eliminazione dei dati cronologici associati agli ID dei prodotti. Per ulteriori informazioni, vedere [Eliminazione di tutti gli elementi dal sistema](/help/main/assets/adobe-recommendations-classic.pdf).
 
 **Limitazioni**:
 

@@ -19,7 +19,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: c5ad6ba3da0333592c2fe703780c543ba01aaf84
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '373'
 ht-degree: 0%
@@ -28,15 +28,15 @@ ht-degree: 0%
 
 >[!BEGINSHADEBOX]
 
-**In questa pagina:** Scopri come cercare offerte di codice e offerte di immagini per parola chiave nella libreria [!UICONTROL Offerte] di [!DNL Adobe Target] e come perfezionare i risultati con i filtri.
+**In questa pagina:** Scopri come cercare offerte di codice e offerte di immagini per parola chiave nella libreria **[!UICONTROL Offerte]** di [!DNL Adobe Target] e come perfezionare i risultati con i filtri.
 
 >[!ENDSHADEBOX]
 
-È possibile eseguire ricerche nella libreria [!UICONTROL Offerte] di [!DNL Adobe Target] per parola chiave per individuare offerte di codice e offerte di immagini. I filtri quindi perfezionano i risultati.
+È possibile eseguire ricerche nella libreria **[!UICONTROL Offerte]** di [!DNL Adobe Target] per parola chiave per individuare offerte di codice e offerte di immagini. I filtri quindi perfezionano i risultati.
 
 ## Cerca offerte di codice per parola chiave
 
-Una ricerca per parola chiave nella pagina [!UICONTROL Offerte di codice] individua le offerte di codice in base al nome o ai percorsi e ai tag di AEM.
+Una ricerca per parola chiave nella pagina **[!UICONTROL Offerte di codice]** individua le offerte di codice in base al nome o ai percorsi e ai tag di AEM.
 
 1. Fai clic su **[!UICONTROL Offerte]** > **[!UICONTROL Offerte codice]**.
 1. Digitare le parole chiave nella casella **[!UICONTROL Cerca in]**.
@@ -49,10 +49,10 @@ Una ricerca per parola chiave nella pagina [!UICONTROL Offerte di codice] indivi
 
 ## Cerca offerte di immagini per parola chiave {#section_2465A71BC95942588F586B1EC8B9E5DB}
 
-Una ricerca per parola chiave nella pagina [!UICONTROL Offerte immagine] individua le offerte immagini e i filtri del riquadro di ricerca restringono i risultati in base a proprietà, stato e punteggi del file.
+Una ricerca per parola chiave nella pagina **[!UICONTROL Offerte immagine]** individua le offerte immagini e i filtri del riquadro di ricerca restringono i risultati in base a proprietà, stato e punteggi del file.
 
 1. Fai clic su **[!UICONTROL Offerte]** > **[!UICONTROL Offerte immagine]**.
-1. (Facoltativo) Per passare dalla [!UICONTROL Vista a schede] alla [!UICONTROL Vista a elenco], fai clic sull&#39;icona [!UICONTROL Vista a schede] (![Icona Vista a schede](/help/main/assets/icons/ViewCard.svg) ) o sull&#39;icona [!UICONTROL Vista a elenco] ( ![Icona Vista a elenco](/help/main/assets/icons/ViewList.svg) ) nell&#39;angolo superiore destro della libreria [!UICONTROL Offerte].
+1. (Facoltativo) Per passare dalla **[!UICONTROL Vista a schede]** alla **[!UICONTROL Vista a elenco]**, fai clic sull&#39;icona **[!UICONTROL Vista a schede]** (![Icona Vista a schede](/help/main/assets/icons/ViewCard.svg) ) o sull&#39;icona **[!UICONTROL Vista a elenco]** ( ![Icona Vista a elenco](/help/main/assets/icons/ViewList.svg) ) nell&#39;angolo superiore destro della libreria **[!UICONTROL Offerte]**.
 1. Fai clic sull&#39;icona **[!UICONTROL Solo contenuto]** ( ![Icona Solo contenuto](/help/main/assets/icons/RailLeft.svg) ) nell&#39;angolo superiore sinistro per visualizzare la casella di ricerca.
 1. Nella casella di ricerca, digita una parola chiave per le risorse da individuare, quindi premi **[!UICONTROL Invio]**.
 1. (Condizionale) Per perfezionare la ricerca, utilizza il riquadro **[!UICONTROL Filtri e opzioni]** a sinistra.

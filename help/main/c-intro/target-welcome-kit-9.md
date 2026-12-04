@@ -1,7 +1,7 @@
 ---
 keywords: kit di benvenuto;kit di benvenuto target;intro;introduzione;guida introduttiva
-description: Hai creato la tua prima attività in Adobe Target. Cosa succede ora? Utilizza questo articolo per trovare collegamenti a risorse aggiuntive, tutorial e video dimostrativi.
-title: Dove posso trovare risorse aggiuntive per utilizzare più efficacemente Target?
+description: Sono disponibili collegamenti a risorse aggiuntive, tutorial di formazione e video dimostrativi da sviluppare su una prima attività Adobe [!DNL Target].
+title: 'Capitolo 9: passaggi successivi e risorse'
 feature: Overview
 role: User
 level: Beginner
@@ -31,44 +31,47 @@ topic_v2:
     internal-label: Optimization
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 9cae5f17730b26a3c4f080bb63bbd4a25e4624e0
+source-git-commit: 5563eeda339546c60472e8edcb3e719f5c51f0b6
 workflow-type: tm+mt
-source-wordcount: '708'
-ht-degree: 77%
+source-wordcount: '573'
+ht-degree: 15%
 ---
-# Capitolo 9: passaggi successivi e risorse
+# Capitolo 9: passaggi successivi e risorse {#welcome-kit-9}
 
-Abbiamo trattato le nozioni di base sull’esecuzione della tua prima attività. Ci auguriamo che l’attività abbia mostrato a te e alla tua azienda l’incredibile potenziale di influenza sui profitti aziendali dell’utilizzo di [!DNL Adobe Target] per ottimizzare e personalizzare. Questo è solo un inizio. È ora di pensare a cosa ti concentrerai per la seconda attività? Prendi in considerazione la creazione di un elenco con priorità delle attività da eseguire. Sarai sorpreso di quanto rapidamente, attività dopo attività, riesci a migliorare l’esperienza del cliente e promuovere il successo aziendale.
+>[!BEGINSHADEBOX]
 
-In ogni caso, ci sono svariati modi per saperne di più su test, personalizzazione e utilizzo di [!DNL Target]. Rivedi l’elenco delle risorse riportato di seguito e inizia ad approfondire le tue conoscenze. Ascolta i nostri webinar, leggi il blog di Adobe Target, partecipa ad Adobe Summit e partecipa attivamente nella community online di Adobe Target. Non dimenticare che siamo sempre qui per aiutarti a lanciare il tuo programma e a indirizzarlo sulla strada giusta per garantirne il successo. Contattaci in qualsiasi momento.
+**In questa pagina:** Trova la documentazione, le risorse di formazione, la community e le risorse di supporto che consentono di sviluppare una prima attività [!DNL Target].
 
-Abbiamo compilato un elenco organizzato di informazioni importanti per consentirti di acquisire ulteriori conoscenze sull&#39;ottimizzazione e la personalizzazione con [!DNL Target].
+>[!ENDSHADEBOX]
+
+Una prima attività mostra all&#39;organizzazione il potenziale di ottimizzazione e personalizzazione con [!DNL Adobe Target] per influire sui profitti aziendali, ma è solo un inizio. Un buon passaggio successivo consiste nel creare un elenco prioritario delle attività da eseguire successivamente. Attività per attività, l’esperienza del cliente migliora e segue il successo aziendale.
+
+Sono disponibili molte risorse per ulteriori informazioni su test, personalizzazione e [!DNL Target]. Gli elenchi seguenti li raggruppano per scopo.
 
 ## Collegamenti alle risorse
 
-* **Configurazione di Adobe Target**: informazioni utili per l&#39;amministrazione di [!DNL Adobe Target], incluse le impostazioni di configurazione per il [!UICONTROL Compositore esperienza visivo], il reporting, la configurazione di [!DNL Scene7], l&#39;implementazione, gli host, gli ambienti, i token di risposta e gli utenti. Consulta la [Panoramica sull’amministrazione di Target](/help/main/administrating-target/administrating-target.md).
-* **Documentazione del prodotto Adobe Target**: tutto ciò che devi sapere su Adobe Target. Consulta la [documentazione del prodotto Adobe Target](https://experienceleague.adobe.com/docs/target/using/target-home.html?lang=it).
-* **Documentazione API e SDK di Adobe Target**: scopri come implementare [!DNL Target] su applicazioni lato client, applicazioni lato server, app mobili, IoT e altro ancora. Inoltre, scopri come scambiare i dati di [!DNL Target] con soluzioni di terze parti. Consulta [Panoramica dell’API di Adobe Target](/help/main/api/api-overview.md).
-* **Guida alle attività di Adobe Target**: introduzione alle diverse attività utilizzabili in [!DNL Target]. Consulta [Tipi di attività di Target](/help/main/c-activities/target-activities-guide.md).
-* **Assistenza clienti per Adobe Target**: bloccato su un problema? Gli utenti di Adobe Target possono inviare e-mail o chiamare in qualsiasi momento per richiedere supporto. Consulta la pagina dedicata al [Supporto Enterprise per Target](https://helpx.adobe.com/it/contact/enterprise-support.ec.html#target).
+* **Configurazione di Adobe Target:** Informazioni utili per l&#39;amministrazione di [!DNL Adobe Target], incluse le impostazioni di configurazione per il **[!UICONTROL Compositore esperienza visivo]**, il reporting, la configurazione di [!DNL Scene7], l&#39;implementazione, gli host, gli ambienti, i token di risposta e gli utenti. Per ulteriori informazioni, consulta [Panoramica sull’amministrazione di Target](/help/main/administrating-target/administrating-target.md).
+* **Documentazione del prodotto Adobe Target:** Tutto ciò che devi sapere su [!DNL Adobe Target]. Per ulteriori informazioni, consulta la [documentazione del prodotto Adobe Target](https://experienceleague.adobe.com/docs/target/using/target-home.html?lang=it).
+* **Documentazione API e SDK di Adobe Target:** come implementare [!DNL Target] su applicazioni lato client, applicazioni lato server, app mobili, IoT e altro ancora e come scambiare dati [!DNL Target] con soluzioni di terze parti. Per ulteriori informazioni, consulta [Panoramica API di Adobe Target](/help/main/api/api-overview.md).
+* **Guida alle attività di Adobe Target:** Introduzione alle diverse attività disponibili in [!DNL Target]. Per ulteriori informazioni, consulta [Tipi di attività di Target](/help/main/c-activities/target-activities-guide.md).
+* **Note sulla versione di Adobe Target:** informazioni su funzioni, miglioramenti e correzioni per ogni versione di [!DNL Target Standard] e [!DNL Target Premium]. Se applicabile, le note riguardano anche API di Target, SDK, la libreria JavaScript (at.js) e altre modifiche alla piattaforma. Per ulteriori informazioni, consulta [Note sulla versione di Target (corrente)](/help/main/r-release-notes/release-notes.md).
 
 ## Formazione e abilitazione
 
-* **Tutorial su Adobe Target**: scopri le basi o perfeziona le tue competenze. Consulta la [pagina dedicata ai tutorial su Adobe Target](https://experienceleague.adobe.com/docs/target-learn/tutorials/overview.html?lang=it).
-* **Formazione on-demand su Adobe Target**: esplora i vari corsi disponibili per Target. Consulta la pagina [Formazione e tutorial Adobe](https://helpx.adobe.com/it/learning.html?promoid=KAUDK).
-* **Video su Adobe Target:** guarda tutti i video su [!DNL Target], con storie di successo e funzionalità delle soluzioni. Consulta [Video di formazione su Adobe Target Standard e Premium](/help/main/c-intro/target-standard-premium-training-videos.md)
-* **Serie di webinar**: nozioni di base su Adobe Target. Iscriviti alla serie di webinar Customer Success per approfondire le nozioni di base sull’ottimizzazione, tramite le testimonianze di altri utenti Adobe Target. Guarda la [serie di webinar sui concetti di base di Target](/help/main/cmp-resources-and-contact-information.md#concept_11902FAC95C64479AABE020557A7EEE4).
-* **Adobe Customer Care Office Hours**: “Office Hours” è un’iniziativa gestita dal team di assistenza clienti Adobe. Queste sessioni sono progettate per informare e aiutare i partecipanti a risolvere problemi e fornire suggerimenti e trucchi utili per le soluzioni [!DNL Adobe Experience Cloud], tra cui [!DNL Target]. Visita [Adobe Customer Care Office Hours](/help/main/cmp-resources-and-contact-information.md#concept_58EA30379D3B48C4848BA2A8C464A5B7).
-* **Adobe Summit**: partecipa al più grande evento professionale dell’anno per gli esperti di marketing digitale.
+* **Esercitazioni Adobe Target:** Scopri le nozioni di base o perfeziona le abilità esistenti. Per ulteriori informazioni, vedere la [pagina dei tutorial su Adobe Target](https://experienceleague.adobe.com/docs/target-learn/tutorials/overview.html?lang=it).
+* **Formazione on-demand su Adobe Target:** i vari [!DNL Target] corsi offerti da Adobe. Per ulteriori informazioni, consulta la pagina [Formazione e tutorial su Adobe](https://helpx.adobe.com/it/learning.html?promoid=KAUDK).
+* **Certificazione Adobe Target:** ottieni lo stato di Adobe Certified Expert con gli esami Adobe Target e pianifica un esame o corsi di formazione. Per ulteriori informazioni, vedere [Formazione e certificazione](/help/main/c-intro/training-and-certification.md).
+* **Serie di webinar:** La serie di webinar sulle nozioni di base di Adobe Target di Customer Success illustra le nozioni di base sull&#39;ottimizzazione con [!DNL Adobe Target] utenti. Per ulteriori informazioni, consulta [Serie di webinar sui fondamenti di Target](/help/main/cmp-resources-and-contact-information.md#concept_11902FAC95C64479AABE020557A7EEE4).
+* **Office Hours del Servizio clienti di Adobe:** Office Hours è un&#39;iniziativa gestita dal team di Assistenza clienti di Adobe. Le sessioni informano i partecipanti, li aiutano a risolvere i problemi e condividono suggerimenti e trucchi per il successo con le soluzioni [!DNL Adobe Experience Cloud], incluso [!DNL Target]. Per ulteriori informazioni, consulta [Office Hours del Servizio clienti di Adobe](/help/main/cmp-resources-and-contact-information.md#concept_58EA30379D3B48C4848BA2A8C464A5B7).
+* **Assistenza clienti Adobe Target:** supporto per qualsiasi problema, tramite e-mail o telefono, in qualsiasi momento. Per ulteriori informazioni, vedere la [pagina Supporto Enterprise di Target](https://helpx.adobe.com/it/contact/enterprise-support.ec.html#target).
+* **Adobe Summit:** il più grande evento professionale dell&#39;anno per gli esperti di marketing digitale, che si tiene in due aree geografiche:
   * [Adobe Summit](https://summit.adobe.com/na/) (Nord America)
   * [Adobe Summit](https://summit-emea.adobe.com/emea/) (EMEA)
 
 ## Risorse aggiuntive
 
-* **Home page di Adobe Target**: la home page di [!DNL Adobe Target], dove puoi scoprire le funzionalità e conoscere le ultime storie di successo. Visita [Adobe Target](https://www.adobe.com/it/marketing/target.html).
-* **Blog**: resta aggiornato sulle ultime notizie, i suggerimenti e le storie di successo seguendo il [blog di Target](https://blog.adobe.com/en/topics/target).
-* **Experience League**: scopri le guide, gli eventi e i corsi di formazione necessari per avviare attività incentrate sulle esperienze, entrare in contatto con la community di Target e trovare le risposte che cerchi. Consulta la [home page di Adobe Experience League](https://experienceleague.adobe.com/it?lang=it#home).
-* **Certificazione Adobe Target**: ottieni lo stato di Adobe Certified Expert con i nuovi esami Adobe Target. Qui puoi pianificare un esame o corsi di formazione. Consulta [Formazione e certificazione](/help/main/c-intro/training-and-certification.md).
-* **Note sulla versione di Adobe Target**: informazioni su funzioni, miglioramenti e correzioni per ogni versione di [!DNL Target Standard] e [!DNL Target Premium]. Sono inoltre incluse, ove applicabili, le note sulla versione per API di Target, SDK, libreria JavaScript (at.js) e altre modifiche alla piattaforma. Consulta [Note sulla versione di Target (corrente)](/help/main/r-release-notes/release-notes.md).
+* **Home page di Adobe Target:** funzionalità di [!DNL Adobe Target] e ultime storie di successo. Per ulteriori informazioni, vedere [Adobe Target](https://www.adobe.com/it/marketing/target.html).
+* **Blog Adobe Target:** ultime notizie, suggerimenti e storie di successo. Per ulteriori informazioni, consulta il [blog di Target](https://blog.adobe.com/en/topics/target).
+* **Experience League:** guide, eventi e corsi di formazione per avviare un&#39;attività incentrata sulle esperienze, oltre all&#39;accesso alla community [!DNL Target] per trovare le risposte. Per ulteriori informazioni, consulta la [home page di Adobe Experience League](https://experienceleague.adobe.com/it?lang=it#home).
 
 {{$include /help/_includes/do-not-localize/c-intro/ai-augmented-target-welcome-kit-9.md}}

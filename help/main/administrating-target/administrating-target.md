@@ -1,7 +1,7 @@
 ---
 keywords: configurazione;configurazione;configurazione;configurare;amministrazione;setup;setup;set up;administration
 description: Configura Adobe Target, compresi preferenze, implementazione, gestione degli utenti, proprietà, configurazione Scene7, gestione degli host e token di risposta.
-title: Come posso amministrare Target?
+title: Introduzione all'amministrazione di [!DNL Target]
 feature: Administration & Configuration
 role: Admin
 exl-id: 89023213-b109-4d07-af4e-4b8da481806d
@@ -30,23 +30,29 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: de439134b0ee5aa795ae255bba852b9b6f10da12
+source-git-commit: fc950ec2e0a310083200c85bfbfa5a8c977b094a
 workflow-type: tm+mt
-source-wordcount: '240'
-ht-degree: 5%
+source-wordcount: '250'
+ht-degree: 4%
 ---
-# Introduzione all&#39;amministrazione di [!DNL Target]
+# Introduzione all&#39;amministrazione di [!DNL Target] {#administer-target}
 
-Utilizza **[!UICONTROL Amministrazione]** per configurare le impostazioni predefinite a livello di account per il [!UICONTROL Compositore esperienza visivo], il reporting, l&#39;infrastruttura di consegna, il controllo degli accessi e [!DNL Recommendations].
+>[!BEGINSHADEBOX]
 
-Se stai configurando [!DNL Target] per la prima volta, inizia con [Primi passaggi per amministratori](/help/main/administrating-target/start-target.md). Per informazioni su come individuare **[!UICONTROL Amministrazione]** nell&#39;interfaccia aggiornata, vedere [Comprendere l&#39;interfaccia utente [!DNL Target] &#x200B;](/help/main/c-intro/understand-the-target-ui.md).
+**In questa pagina:** Scopri dove trovare le impostazioni di **[!UICONTROL Amministrazione]** e ciò che ogni scheda configura.
 
-Per aprire una pagina di amministrazione, fare clic su **[!UICONTROL Amministrazione]** nella barra dei menu superiore, quindi fare clic sulla scheda desiderata lungo il lato sinistro:
+>[!ENDSHADEBOX]
+
+Utilizza **[!UICONTROL Amministrazione]** per configurare le impostazioni predefinite a livello di account per il **[!UICONTROL Compositore esperienza visivo]**, il reporting, l&#39;infrastruttura di consegna, il controllo degli accessi e [!DNL Recommendations].
+
+Quando si configura [!DNL Target] per la prima volta, iniziare con [Primi passi amministratore](/help/main/administrating-target/start-target.md). Per informazioni su come individuare **[!UICONTROL Amministrazione]** nell&#39;interfaccia aggiornata, vedere [Comprendere l&#39;interfaccia utente [!DNL Target] &#x200B;](/help/main/c-intro/understand-the-target-ui.md).
+
+Per aprire una pagina di amministrazione, fare clic su **[!UICONTROL Amministrazione]** nella barra dei menu superiore, quindi fare clic sulla scheda lungo il lato sinistro:
 
 | Scheda Amministrazione | Descrizione |
-| --- | --- |
-| [Compositore esperienza visivo](/help/main/administrating-target/visual-experience-composer-set-up.md) | Imposta l’URL predefinito della pagina e le opzioni utilizzate quando crei le esperienze nel Compositore esperienza visivo. |
-| [Generazione di rapporti](/help/main/administrating-target/reporting.md) | Scegli la soluzione di reporting, il fuso orario, la valuta e altri valori predefiniti per la generazione di rapporti per la tua organizzazione. Vedi anche [Stima dell&#39;incremento dei ricavi](/help/main/administrating-target/r-target-account-preferences/estimating-lift-in-revenue.md). |
+|---|---|
+| [Compositore esperienza visivo](/help/main/administrating-target/visual-experience-composer-set-up.md) | Imposta l’URL della pagina predefinito e le opzioni utilizzate per la creazione di esperienze nel Compositore esperienza visivo. |
+| [Generazione di rapporti](/help/main/administrating-target/reporting.md) | Scegli la soluzione di reporting, il fuso orario, la valuta e altri valori predefiniti per la generazione di rapporti per l’organizzazione. Vedi anche [Stima dell&#39;incremento dei ricavi](/help/main/administrating-target/r-target-account-preferences/estimating-lift-in-revenue.md). |
 | [Configurazione Scene7](/help/main/administrating-target/scene7-settings.md) | Connetti [!DNL Dynamic Media] (Scene7) per la consegna delle immagini in offerte ed esperienze. |
 | [Implementazione](/help/main/administrating-target/implementation.md) | Rivedi le impostazioni di implementazione globali nella pagina **[!UICONTROL Amministrazione]**. Per istruzioni complete sull&#39;implementazione, consulta [Implementare Target](/help/main/c-implementing-target/implementing-target.md). |
 | [Host](/help/main/administrating-target/hosts.md) | Organizza i siti e gli ambienti di pre-produzione in cui [!DNL Target] riceve le richieste. |
@@ -54,5 +60,5 @@ Per aprire una pagina di amministrazione, fare clic su **[!UICONTROL Amministraz
 | [URL Inseriti nell&#39;elenco Consentiti](/help/main/administrating-target/allowlisted-urls.md) | Gestisci i pattern URL affidabili per le offerte remote e le convalide correlate. |
 | [Token di risposta](/help/main/administrating-target/response-tokens.md) | Includi i dati di profilo e attività nelle risposte [!DNL Target] per il debug e le integrazioni. |
 | [Proprietà](/help/main/administrating-target/c-user-management/property-channel/property-channel.md) | Crea aree di lavoro e assegna ruoli enterprise ([solo Target Premium](/help/main/c-intro/intro.md#premium)). |
-| [Utenti](/help/main/administrating-target/c-user-management/user-management.md) | Aggiungere utenti e assegnare ruoli e autorizzazioni [!DNL Target]. |
+| [Utenti](/help/main/administrating-target/c-user-management/c-user-management/user-management.md) | Aggiungere utenti e assegnare ruoli e autorizzazioni [!DNL Target]. |
 | [Funzione Consigli](/help/main/administrating-target/recommendations-settings.md) | Configurare le impostazioni predefinite per le attività [!DNL Recommendations]. |

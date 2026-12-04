@@ -21,7 +21,7 @@ topic_v2:
     internal-label: Metadata
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: e779571d172abdb677f6deaa92b790a422097fda
+source-git-commit: 465cefb71c06567cdb9d1ec005f14704a5ecac20
 workflow-type: tm+mt
 source-wordcount: '1028'
 ht-degree: 2%
@@ -31,11 +31,11 @@ ht-degree: 2%
 
 >[!BEGINSHADEBOX]
 
-**In questa pagina:** Scopri quali attività sono disponibili nelle offerte codice, nelle offerte immagine e nelle cartelle nella libreria [!UICONTROL Offerte] di [!DNL Adobe Target].
+**In questa pagina:** Scopri quali attività sono disponibili nelle offerte codice, nelle offerte immagine e nelle cartelle nella libreria **[!UICONTROL Offerte]** di [!DNL Adobe Target].
 
 >[!ENDSHADEBOX]
 
-Le offerte di codice, le offerte di immagini e le relative cartelle sono gestite nella libreria [!UICONTROL Offerte] di [!DNL Adobe Target]. Le attività disponibili includono l’annotazione, la copia, l’eliminazione, il download, la modifica, la condivisione e la visualizzazione delle proprietà.
+Le offerte di codice, le offerte di immagini e le relative cartelle sono gestite nella libreria **[!UICONTROL Offerte]** di [!DNL Adobe Target]. Le attività disponibili includono l’annotazione, la copia, l’eliminazione, il download, la modifica, la condivisione e la visualizzazione delle proprietà.
 
 ## Accedere alla libreria delle offerte
 
@@ -43,9 +43,9 @@ La libreria dà accesso a ogni offerta di codice e di immagine, in modo che poss
 
 1. Fai clic su **[!UICONTROL Offerte]** > **[!UICONTROL Offerte codice]** o **[!UICONTROL Offerte immagine]**.
 
-   Per informazioni sulla ricerca nella libreria [!UICONTROL Offerte], vedere [Ricerca e filtro contenuto](/help/main/c-experiences/c-manage-content/filter-and-search-content.md).
+   Per informazioni sulla ricerca nella libreria **[!UICONTROL Offerte]**, vedere [Ricerca e filtro contenuto](/help/main/c-experiences/c-manage-content/filter-and-search-content.md).
 
-1. (Condizionale) Per le offerte di immagini, per passare dalla [!UICONTROL Vista a schede] alla [!UICONTROL Vista a elenco], fai clic sull&#39;icona [!UICONTROL Vista a schede] (![Icona Vista a schede](/help/main/assets/icons/ViewCard.svg) ) o sull&#39;icona [!UICONTROL Vista a elenco] ( ![Icona Vista a elenco](/help/main/assets/icons/ViewList.svg) ) nell&#39;angolo superiore destro della libreria.
+1. (Condizionale) Per le offerte di immagini, per passare dalla **[!UICONTROL Vista a schede]** alla **[!UICONTROL Vista a elenco]**, fai clic sull&#39;icona **[!UICONTROL Vista a schede]** (![Icona Vista a schede](/help/main/assets/icons/ViewCard.svg) ) o sull&#39;icona **[!UICONTROL Vista a elenco]** ( ![Icona Vista a elenco](/help/main/assets/icons/ViewList.svg) ) nell&#39;angolo superiore destro della libreria.
 
 Le azioni disponibili sono descritte in [Opzioni offerte codice](#code-offers-options) e [Opzioni offerte immagine](#image-offers-options).
 
@@ -104,6 +104,6 @@ I punti seguenti si applicano quando le offerte e le cartelle vengono eliminate.
 
 * È possibile eliminare un’intera cartella con un numero qualsiasi di risorse e sottocartelle. Questa funzionalità è disponibile nell&#39;interfaccia utente di [!DNL Target] e nell&#39;interfaccia utente di [!DNL Adobe Experience Cloud Assets].
 * Quando si elimina una cartella con un numero elevato di immagini, il processo in background può richiedere diversi minuti prima che l’interfaccia si aggiorni e mostri lo stato finale. Il tempo dipende dal numero di immagini, non dalle loro dimensioni: una stima valida è dieci minuti per 2.000 immagini. Altri lavori possono continuare nel frattempo e lo stato finale può essere controllato in un secondo momento per verificare l’eliminazione.
-* Le cartelle non vuote nella libreria [!UICONTROL Offerte immagine] possono essere eliminate. Quando in un’attività non viene fatto riferimento a alcuna immagine nella cartella, l’intera cartella e il relativo contenuto vengono eliminati. Quando in un&#39;attività si fa riferimento ad alcune immagini nella cartella, vengono eliminate tutte le immagini senza riferimenti e vengono mantenute le immagini di riferimento e le cartelle che le contengono.
+* Le cartelle non vuote nella libreria **[!UICONTROL Offerte immagine]** possono essere eliminate. Quando in un’attività non viene fatto riferimento a alcuna immagine nella cartella, l’intera cartella e il relativo contenuto vengono eliminati. Quando in un&#39;attività si fa riferimento ad alcune immagini nella cartella, vengono eliminate tutte le immagini senza riferimenti e vengono mantenute le immagini di riferimento e le cartelle che le contengono.
 
 {{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-manage-content-assets-working.md}}

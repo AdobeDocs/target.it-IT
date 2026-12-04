@@ -16,7 +16,7 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '508'
 ht-degree: 38%
@@ -36,13 +36,13 @@ Durante la creazione di un pubblico personalizzato basato su un parametro mbox, 
    Per selezionare il parametro desiderato:
 
    * Durante la creazione di un pubblico, seleziona un nome di parametro dall’elenco, inizia a digitare i primi caratteri del nome di parametro desiderato o digita il nome completo del nome di parametro desiderato.
-   * Se ricordi il nome mbox ma non il nome del parametro, utilizza l&#39;elenco a discesa [!UICONTROL Filtra per] per filtrare in base a una mbox nota che trasmette il parametro desiderato.
+   * Se ricordi il nome mbox ma non il nome del parametro, utilizza l&#39;elenco a discesa **[!UICONTROL Filtra per]** per filtrare in base a una mbox nota che trasmette il parametro desiderato.
 
    Con uno di questi metodi, non esiste alcun collegamento tra mbox e il parametro. Il pubblico funziona in base al parametro su tutte le mbox che trasmettono tale parametro.
 
    >[!NOTE]
    >
-   >La mbox selezionata dall&#39;elenco a discesa [!UICONTROL Filtra per] non viene salvata durante la creazione dell&#39;attività. Questa opzione consente di filtrare i parametri in base alla mbox selezionata.
+   >La mbox selezionata dall&#39;elenco a discesa **[!UICONTROL Filtra per]** non viene salvata durante la creazione dell&#39;attività. Questa opzione consente di filtrare i parametri in base alla mbox selezionata.
 
    Se modifichi un pubblico esistente, i criteri di filtraggio vengono visualizzati con il nome mbox fornito durante la creazione.
 

@@ -31,7 +31,7 @@ topic_v2:
     internal-label: Web experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
+source-git-commit: 60553a251a16f32ddc57cdbfb6d53a5d9e5e06b7
 workflow-type: tm+mt
 source-wordcount: '829'
 ht-degree: 4%
@@ -58,12 +58,12 @@ Un sito web potrebbe non aprirsi in modo affidabile nel Compositore esperienza v
 * Il sito web si trova in un iframe.
 * Il sito di controllo qualità o di gestione temporanea del cliente è interno e non disponibile all’esterno della rete.
 
-L&#39;estensione risolve questi problemi di caricamento del sito, per i quali i clienti si affidano altrimenti al [Compositore esperienza avanzato](/help/main/administrating-target/visual-experience-composer-set-up.md#eec) o ad estensioni di terze parti come Requestly.
+L&#39;estensione risolve questi problemi di caricamento del sito, per i quali i clienti si affidano altrimenti al [Compositore esperienza avanzato](/help/main/administrating-target/visual-experience-composer-set-up.md#general-settings) o ad estensioni di terze parti come Requestly.
 
 ## Vantaggi dell’estensione
 
 * **Intestazioni non compatibili con Iframe rimosse:** l&#39;estensione rimuove implicitamente dal sito Web intestazioni quali `X-Frame-Options` e `Content-Security-Policy`, pertanto non sono necessarie regole complesse di Requestly.
-* **iniezione at.js:** quando una pagina web non contiene ancora la libreria at.js [!DNL Target], l&#39;estensione può inserirla. Le esperienze possono quindi essere create per il sito web e le attività possono essere create e controllate con collegamenti di anteprima. Con [Compositore esperienza avanzato](/help/main/administrating-target/visual-experience-composer-set-up.md#eec) (EEC), l&#39;estensione non inserisce at.js, ma la funzionalità per cookie SameSite rimane. Per inserire at.js nella pagina web, disattiva il Compositore esperienza avanzato.
+* **iniezione at.js:** quando una pagina web non contiene ancora la libreria at.js [!DNL Target], l&#39;estensione può inserirla. Le esperienze possono quindi essere create per il sito web e le attività possono essere create e controllate con collegamenti di anteprima. Con [Compositore esperienza avanzato](/help/main/administrating-target/visual-experience-composer-set-up.md#general-settings) (EEC), l&#39;estensione non inserisce at.js, ma la funzionalità per cookie SameSite rimane. Per inserire at.js nella pagina web, disattiva il Compositore esperienza avanzato.
 * **Riquadri di visualizzazione per dispositivi mobili:** [riquadri di visualizzazione per dispositivi mobili](/help/main/c-experiences/c-visual-experience-composer/mobile-viewports.md) sono supportati anche senza il **[!UICONTROL Compositore esperienza avanzato]** (EEC).
 * **Nuovi clienti [!DNL Target]:** l&#39;estensione consente di sperimentare [!DNL Target] anche quando gli sviluppatori IT non hanno ancora implementato [!DNL Target] sul sito Web.
 * **Partner:** partner che gestiscono siti Web e [!DNL Target] account di più clienti ottengono un meccanismo per supportare il caricamento del Compositore esperienza visivo, invece di più regole in strumenti di terze parti.

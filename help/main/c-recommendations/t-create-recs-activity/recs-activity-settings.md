@@ -26,7 +26,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '488'
 ht-degree: 13%
@@ -47,7 +47,7 @@ Fai clic sull&#39;icona Altre azioni ( ![Icona Altre azioni](/help/main/assets/i
 
 I seguenti caratteri non sono consentiti nel nome di un&#39;attività: `/`, `?`, `#`, `:`, `=`, `+`, `-` e `@`.
 
-Se il nome di un&#39;attività [!DNL Recommendations] esiste già per un&#39;altra attività in [!UICONTROL Recommendations Classic], la nuova attività verrà risincronizzata con un nuovo nome. Il nuovo nome è il nome originale con una marca temporale aggiunta, per renderlo univoco. Viene visualizzato in [!DNL Target Standard/Premium] e [!UICONTROL Recommendations Classic].
+Se il nome di un&#39;attività [!DNL Recommendations] esiste già per un&#39;altra attività in **[!UICONTROL Recommendations Classic]**, la nuova attività verrà risincronizzata con un nuovo nome. Il nuovo nome è il nome originale con una marca temporale aggiunta, per renderlo univoco. Viene visualizzato in [!DNL Target Standard/Premium] e **[!UICONTROL Recommendations Classic]**.
 
 ## Finalità
 

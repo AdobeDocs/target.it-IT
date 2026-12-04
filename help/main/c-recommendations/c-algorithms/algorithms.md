@@ -26,9 +26,9 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
+source-git-commit: c04999d0bbdbac0ce3d84af43bf39c591aa757e4
 workflow-type: tm+mt
-source-wordcount: '743'
+source-wordcount: '735'
 ht-degree: 5%
 ---
 # Introduzione a [!UICONTROL Criteri] {#get-started-criteria}
@@ -61,7 +61,7 @@ Il tipo di algoritmo selezionato determina quelli disponibili. Nella tabella seg
 
 | Tipo di algoritmo | Quando utilizzare | Algoritmi disponibili |
 | --- | --- | --- |
-| **[!UICONTROL Basato su carrello]** | Creare consigli in base al contenuto del carrello dell’utente. | <ul><li>**[!UICONTROL Persone Che Hanno Visualizzato Questi, Hanno Visualizzato Anche]**</li><li>**[!UICONTROL Chi ha visualizzato questi elementi ha acquistato anche]**</li><li>**[!UICONTROL Chi ha acquistato questi, ha acquistato anche]**</li></ul>Per ulteriori informazioni, vedi [In base al carrello](/help/main/c-recommendations/c-algorithms/base-the-recommendation-on-a-recommendation-key.md#cart-based) in *Basare il consiglio su una chiave consiglio*. |
+| **[!UICONTROL Basato su carrello]** | Creare consigli in base al contenuto del carrello dell’utente. | <ul><li>**[!UICONTROL Persone Che Hanno Visualizzato Questi, Hanno Visualizzato Anche]**</li><li>**[!UICONTROL Chi ha visualizzato questi elementi ha acquistato anche]**</li><li>**[!UICONTROL Chi ha acquistato questi, ha acquistato anche]**</li></ul>Per ulteriori informazioni, consulta [In base al carrello](/help/main/c-recommendations/c-algorithms/base-the-recommendation-on-a-recommendation-key.md#cart-based). |
 | **[!UICONTROL Basato Sulla Popolarità]** | Puoi formulare raccomandazioni in base alla popolarità complessiva di un elemento nel sito o alla popolarità degli elementi nella categoria, nel brand, nel genere e così via preferiti o più visualizzati dall’utente. | <ul><li>**[!UICONTROL Più visualizzati nel sito]**</li><li>**[!UICONTROL Più visualizzati per categoria]**</li><li>**[!UICONTROL Più visualizzati per attributo elemento]**</li><li>**[!UICONTROL Più visualizzati per attributo profilo]**</li><li>**[!UICONTROL Più venduti nel sito]**</li><li>**[!UICONTROL Più venduti per categoria]**</li><li>**[!UICONTROL Più venduti per attributo articolo]**</li><li>**[!UICONTROL Più venduti per attributo profilo]**</li><li>**[!UICONTROL Primi per metrica di Analytics]**</li></ul> |
 | **[!UICONTROL Basato su elemento]** | Creare consigli in base a elementi simili a un elemento attualmente visualizzato o visualizzato di recente dall’utente. | <ul><li>**[!UICONTROL Chi ha visualizzato questo ha visualizzato anche quello]**</li><li>**[!UICONTROL Chi ha visualizzato questo ha acquistato anche quello]**</li><li>**[!UICONTROL Chi ha acquistato questo ha acquistato anche quello]**</li><li>**[!UICONTROL Elementi con attributi simili]**</li></ul> |
 | **[!UICONTROL Basato su utente]** | Creare consigli in base al comportamento dell’utente. | <ul><li>**[!UICONTROL Elementi visualizzati di recente]**</li><li>**[!UICONTROL Consigliato per te]**</li></ul> |

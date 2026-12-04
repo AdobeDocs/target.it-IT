@@ -24,10 +24,10 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
-source-wordcount: '2523'
-ht-degree: 86%
+source-wordcount: '2513'
+ht-degree: 87%
 ---
 # Attributi del profilo
 
@@ -51,7 +51,7 @@ Configurazione degli attributi del profilo:
 
    | Tipo di parametro | Descrizione |
    |--- |--- |
-   | mbox | Passaggio diretto attraverso il codice della pagina quando viene creata la mbox. Vedi [Trasmettere parametri a una mbox globale](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/global-mbox/pass-parameters-to-global-mbox.html?lang=it){target=_blank} nella *Guida per gli sviluppatori di Target*..<P>**Nota**: [!DNL Target] ha un limite di 50 attributi di profilo univoci per chiamata mbox. Se è necessario passare più di 50 attributi di profilo a [!DNL Target], passarli utilizzando il metodo [!UICONTROL API aggiornamento profilo]. Per ulteriori informazioni, vedere [Aggiornare i profili](https://experienceleague.adobe.com/docs/target-dev/developer/api/profile-apis/profile-api-overview.html?lang=it){target=_blank} nella *Guida per gli sviluppatori di Target*. |
+   | mbox | Passaggio diretto attraverso il codice della pagina quando viene creata la mbox. Vedi [Trasmettere parametri a una mbox globale](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/global-mbox/pass-parameters-to-global-mbox.html?lang=it){target=_blank}.<P>**Nota**: [!DNL Target] ha un limite di 50 attributi di profilo univoci per chiamata mbox. Se è necessario passare più di 50 attributi di profilo a [!DNL Target], passarli utilizzando il metodo **[!UICONTROL API aggiornamento profilo]**. Per ulteriori informazioni, vedere [Aggiorna profili](https://experienceleague.adobe.com/docs/target-dev/developer/api/profile-apis/profile-api-overview.html?lang=it){target=_blank}. |
    | Profilo | Definito direttamente con uno snippet di codice JavaScript. Questi snippet possono memorizzare i totali correnti come il denaro totale speso dal consumatore e sono eseguiti dietro ogni richiesta mbox. Consulta *Attributi degli script di profilo* qui di seguito. |
 
 ## Attributi degli script di profilo {#concept_8C07AEAB0A144FECA8B4FEB091AED4D2}
@@ -64,13 +64,13 @@ Gli script di profilo sono diversi dai parametri di profilo. I parametri di prof
 
 ## Creazione di script di profilo {#section_CB02F8B97CAF407DA84F7591A7504810}
 
-Gli script di profilo sono disponibili nella scheda [!UICONTROL Tipi di pubblico] nell&#39;interfaccia [!DNL Target].
+Gli script di profilo sono disponibili nella scheda **[!UICONTROL Tipi di pubblico]** nell&#39;interfaccia [!DNL Target].
 
 Per aggiungere uno script di profilo, fai clic sulla scheda **[!UICONTROL Script di profilo]**, **[!UICONTROL Crea script]**, quindi scrivi lo script.
 
 Oppure
 
-Per copiare uno script di profilo esistente, dall&#39;elenco [!UICONTROL Script di profilo] fare clic sull&#39;icona dei puntini di sospensione dello script desiderato, quindi fare clic su **[!UICONTROL Duplica]**.
+Per copiare uno script di profilo esistente, dall&#39;elenco **[!UICONTROL Script di profilo]** fare clic sull&#39;icona dei puntini di sospensione dello script desiderato, quindi fare clic su **[!UICONTROL Duplica]**.
 
 Ora puoi modificare il pubblico per crearne uno simile.
 
@@ -103,9 +103,9 @@ Considera le seguenti informazioni:
 
 Puoi visualizzare schede a comparsa di script di profilo simili come schede informative. Queste schede informative sullo script di profilo ti permettono di visualizzare l&#39;elenco delle attività che si riferiscono allo script di profilo selezionato, insieme ad altri metadati utili.
 
-Ad esempio, per accedere alla scheda di informazioni sullo script di profilo seguente fai clic sull&#39;icona [!UICONTROL Info] dello script di profilo desiderato dall&#39;elenco ([!UICONTROL Tipi di pubblico] > [!UICONTROL Script di profilo]).
+Ad esempio, per accedere alla scheda di informazioni sullo script di profilo seguente fai clic sull&#39;icona **[!UICONTROL Info]** dello script di profilo desiderato dall&#39;elenco (**[!UICONTROL Tipi di pubblico]** > **[!UICONTROL Script di profilo]**).
 
-La scheda [!UICONTROL Informazioni script] contiene le informazioni seguenti: nome, descrizione e codice script.
+La scheda **[!UICONTROL Informazioni script]** contiene le informazioni seguenti: nome, descrizione e codice script.
 
 ![Scheda di informazioni Script di profilo](assets/profile_script_info_card.png)
 
@@ -115,9 +115,9 @@ Fai clic su **[!UICONTROL Visualizza dettagli completi]** per visualizzare i tip
 
 >[!NOTE]
 >
->Nella scheda [!UICONTROL Utilizzo script] non vengono visualizzate le attività che fanno riferimento allo script di profilo selezionato nelle situazioni seguenti:
+>Nella scheda **[!UICONTROL Utilizzo script]** non vengono visualizzate le attività che fanno riferimento allo script di profilo selezionato nelle situazioni seguenti:
 >
-> * L&#39;attività è nello stato [!UICONTROL Bozza].
+> * L&#39;attività è nello stato **[!UICONTROL Bozza]**.
 > * Il contenuto o l’offerta utilizzati nell&#39;attività impiegano variabili di script (un’offerta in linea all’interno dell’attività o un’offerta nella libreria Offerte).
 
 ## Target disabilita gli script di profilo in determinate situazioni {#section_C0FCB702E60D4576AD1174D39FBBE1A7}
@@ -182,7 +182,7 @@ Per eseguire il debug degli script di profilo possono essere utilizzati i seguen
 
 * **Utilizza lo strumento di debug mboxTrace per eseguire il debug degli script di profilo.**
 
-  Questo metodo richiede un token di autorizzazione che può essere generato facendo clic su **[!UICONTROL Target]** > **[!UICONTROL Amministrazione]** > **[!UICONTROL Implementazione]** > **[!UICONTROL Genera token di autorizzazione]** nella sezione [!UICONTROL Strumenti di debug].
+  Questo metodo richiede un token di autorizzazione che può essere generato facendo clic su **[!UICONTROL Target]** > **[!UICONTROL Amministrazione]** > **[!UICONTROL Implementazione]** > **[!UICONTROL Genera token di autorizzazione]** nella sezione **[!UICONTROL Strumenti di debug]**.
 
   Quindi aggiungi questi due parametri all’URL della tua pagina dopo il “?”: `mboxTrace=window&authorization=YOURTOKEN`.
 

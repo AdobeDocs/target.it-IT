@@ -27,7 +27,7 @@ topic_v2:
     internal-label: Customer experience
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: c5ad6ba3da0333592c2fe703780c543ba01aaf84
+source-git-commit: 60553a251a16f32ddc57cdbfb6d53a5d9e5e06b7
 workflow-type: tm+mt
 source-wordcount: '1076'
 ht-degree: 1%
@@ -44,13 +44,13 @@ ht-degree: 1%
 >
 >Consulta il consulente per l’implementazione prima di avviare test che utilizzano le offerte di reindirizzamento.
 
-Un’offerta di reindirizzamento invia i visitatori a una pagina diversa invece di modificare parti di contenuto all’interno di una pagina. Si adatta al confronto di due pagine completamente diverse, dove un test A/B confronta la pagina A con la pagina B. L&#39;attività [!UICONTROL A/B Test] dispone di due esperienze: una punta alla pagina predefinita A e l&#39;altra utilizza un&#39;offerta di reindirizzamento per inviare il visitatore alla pagina B.
+Un’offerta di reindirizzamento invia i visitatori a una pagina diversa invece di modificare parti di contenuto all’interno di una pagina. Si adatta al confronto di due pagine completamente diverse, dove un test A/B confronta la pagina A con la pagina B. L&#39;attività **[!UICONTROL A/B Test]** dispone di due esperienze: una punta alla pagina predefinita A e l&#39;altra utilizza un&#39;offerta di reindirizzamento per inviare il visitatore alla pagina B.
 
 L’offerta di reindirizzamento esegue il codice JavaScript che reindirizza il browser. Il codice utilizza il metodo `window.location.replace();`, pertanto la pagina a cui il visitatore è reindirizzato non viene memorizzata nella cronologia del browser. I visitatori possono quindi continuare a utilizzare il pulsante Indietro del browser. Per trasmettere il valore referente della pagina di destinazione, utilizza un’offerta HTML invece di un’offerta di reindirizzamento.
 
 >[!NOTE]
 >
->* Le offerte di reindirizzamento possono essere create nella pagina **[!UICONTROL Offerte]** > **[!UICONTROL Offerte codice]** o nel [Compositore esperienza basato su moduli](/help/main/c-experiences/form-experience-composer.md). Non possono essere create o applicate nel [!UICONTROL Compositore esperienza visivo] (VEC), perché il contenuto viene inserito nei percorsi di richiesta [!DNL Target], che molto probabilmente non sono appropriati per una richiesta [!DNL Target] globale.
+>* Le offerte di reindirizzamento possono essere create nella pagina **[!UICONTROL Offerte]** > **[!UICONTROL Offerte codice]** o nel [Compositore esperienza basato su moduli](/help/main/c-experiences/form-experience-composer.md). Non possono essere create o applicate nel **[!UICONTROL Compositore esperienza visivo]** (VEC), perché il contenuto viene inserito nei percorsi di richiesta [!DNL Target], che molto probabilmente non sono appropriati per una richiesta [!DNL Target] globale.
 >
 >* Le offerte di reindirizzamento non possono essere utilizzate nelle mbox di AJAX (`mboxUpdate`).
 >
@@ -81,7 +81,7 @@ Le seguenti opzioni personalizzano un’offerta di reindirizzamento:
 
 ## Crea un&#39;offerta di reindirizzamento dalla pagina [!UICONTROL Offerte codice] {#create-from-code-offers}
 
-Un&#39;offerta di reindirizzamento creata nella pagina [!UICONTROL Offerte codice] invia i visitatori a una pagina diversa, ad esempio per confrontare due pagine completamente diverse in un test A/B.
+Un&#39;offerta di reindirizzamento creata nella pagina **[!UICONTROL Offerte codice]** invia i visitatori a una pagina diversa, ad esempio per confrontare due pagine completamente diverse in un test A/B.
 
 1. Fai clic su **[!UICONTROL Offerte]**, quindi seleziona la scheda **[!UICONTROL Offerte di codice]**.
 
@@ -91,9 +91,9 @@ Un&#39;offerta di reindirizzamento creata nella pagina [!UICONTROL Offerte codic
 
 1. Immetti un nome descrittivo per l’offerta.
 
-   Un nome descrittivo consente agli utenti di individuare rapidamente l&#39;offerta nella libreria [!UICONTROL Assets].
+   Un nome descrittivo consente agli utenti di individuare rapidamente l&#39;offerta nella libreria **[!UICONTROL Assets]**.
 
-1. (Condizionale) Per un account [[!DNL Target Premium] account](/help/main/c-intro/intro.md#premium), selezionare l&#39;[area di lavoro](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md#section_B82EB409B67C4D9D9D20CE30E48DB1DC).
+1. (Condizionale) Per un account [[!DNL Target Premium] account](/help/main/c-intro/intro.md#premium), selezionare l&#39;[area di lavoro](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md#create-workspace).
 
 1. Immetti l’URL assoluto del contenuto o della destinazione a cui reindirizzare.
 
@@ -119,7 +119,7 @@ Un&#39;offerta di reindirizzamento creata nella pagina [!UICONTROL Offerte codic
 
 1. Immetti un nome descrittivo per l’offerta.
 
-   Un nome descrittivo consente agli utenti di individuare rapidamente l&#39;offerta nella libreria [!UICONTROL Assets].
+   Un nome descrittivo consente agli utenti di individuare rapidamente l&#39;offerta nella libreria **[!UICONTROL Assets]**.
 
 1. Immetti l’URL assoluto del contenuto o della destinazione a cui reindirizzare.
 
@@ -131,9 +131,9 @@ Un&#39;offerta di reindirizzamento creata nella pagina [!UICONTROL Offerte codic
 
 ## Utilizzare le offerte di reindirizzamento nelle attività {#use-redirect-offers}
 
-Le offerte di reindirizzamento vengono applicate con [[!UICONTROL Compositore esperienza basato su moduli]](/help/main/c-experiences/form-experience-composer.md), un&#39;interfaccia non visiva per la creazione di esperienze e offerte. Il compositore è utile nelle attività [!UICONTROL Test A/B], [!UICONTROL Targeting esperienza] (XT), [!UICONTROL Automated Personalization] (AP) e [!UICONTROL Consigli] quando [!UICONTROL Compositore esperienza visivo] non è disponibile o pratico, ad esempio per creare esperienze che utilizzano offerte di reindirizzamento. Al momento non è possibile applicare le offerte di reindirizzamento nel [!UICONTROL Compositore esperienza visivo].
+Le offerte di reindirizzamento vengono applicate con [[!UICONTROL Compositore esperienza basato su moduli]](/help/main/c-experiences/form-experience-composer.md), un&#39;interfaccia non visiva per la creazione di esperienze e offerte. Il compositore è utile nelle attività **[!UICONTROL Test A/B]**, **[!UICONTROL Targeting esperienza]** (XT), **[!UICONTROL Automated Personalization]** (AP) e **[!UICONTROL Consigli]** quando **[!UICONTROL Compositore esperienza visivo]** non è disponibile o pratico, ad esempio per creare esperienze che utilizzano offerte di reindirizzamento. Al momento non è possibile applicare le offerte di reindirizzamento nel **[!UICONTROL Compositore esperienza visivo]**.
 
-1. Crea o modifica un&#39;attività nel [!UICONTROL Compositore esperienza basato su moduli].
+1. Crea o modifica un&#39;attività nel **[!UICONTROL Compositore esperienza basato su moduli]**.
 
    Per istruzioni dettagliate, consulta [Compositore esperienza basato su moduli](/help/main/c-experiences/form-experience-composer.md).
 
@@ -143,7 +143,7 @@ Le offerte di reindirizzamento vengono applicate con [[!UICONTROL Compositore es
 
    ![Menu Contenuto di una posizione nel Compositore esperienza basato su moduli con Modifica offerta di reindirizzamento evidenziato](assets/offer_redirect_3.png)
 
-1. Seleziona l&#39;offerta di reindirizzamento nella finestra di dialogo **[!UICONTROL Modifica offerta di reindirizzamento]**, quindi fai clic su **[!UICONTROL Aggiungi]**.
+1. Select l&#39;offerta di reindirizzamento nella finestra di dialogo **[!UICONTROL Modifica offerta di reindirizzamento]**, quindi fare clic su **[!UICONTROL Aggiungi]**.
 
    ![Finestra di dialogo Cambia offerta di reindirizzamento con un&#39;offerta di reindirizzamento selezionata e il pulsante Aggiungi](assets/offer_redirect_5.png)
 

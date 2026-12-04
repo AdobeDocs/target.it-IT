@@ -20,7 +20,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '571'
 ht-degree: 12%
@@ -29,11 +29,11 @@ ht-degree: 12%
 
 >[!BEGINSHADEBOX]
 
-**In questa pagina:** Scopri come aggiungere, modificare ed eliminare un consiglio come offerta nelle attività [!UICONTROL Test A/B] e [!UICONTROL Targeting esperienza] (XT).
+**In questa pagina:** Scopri come aggiungere, modificare ed eliminare un consiglio come offerta nelle attività **[!UICONTROL Test A/B]** e **[!UICONTROL Targeting esperienza]** (XT).
 
 >[!ENDSHADEBOX]
 
-Oltre alle attività [!UICONTROL Consigli], i consigli possono essere inclusi nelle attività [!UICONTROL Test A/B] (tra cui [!UICONTROL Allocazione automatica] e [!UICONTROL Targeting automatico]) e [!UICONTROL Targeting esperienza] (XT). Ciò consente di:
+Oltre alle attività **[!UICONTROL Consigli]**, i consigli possono essere inclusi nelle attività **[!UICONTROL Test A/B]** (tra cui **[!UICONTROL Allocazione automatica]** e **[!UICONTROL Targeting automatico]**) e **[!UICONTROL Targeting esperienza]** (XT). Ciò consente di:
 
 * Contenuto relativo e non relativo a consigli di test e targeting all’interno della stessa attività.
 * Prova a inserire i consigli nella pagina, incluso l’ordine di più consigli.
@@ -42,7 +42,7 @@ Oltre alle attività [!UICONTROL Consigli], i consigli possono essere inclusi ne
 
 ## Aggiungere un consiglio come offerta {#add-recs-offer}
 
-Un consiglio viene aggiunto come offerta durante la creazione di un&#39;esperienza con il [!UICONTROL Compositore esperienza visivo] in un&#39;attività [!UICONTROL Test A/B] o XT.
+Un consiglio viene aggiunto come offerta durante la creazione di un&#39;esperienza con il **[!UICONTROL Compositore esperienza visivo]** in un&#39;attività **[!UICONTROL Test A/B]** o XT.
 
 1. Avvia il flusso di lavoro guidato in tre passaggi del Compositore esperienza visivo per creare un&#39;attività [Test A/B](/help/main/c-activities/t-test-ab/t-test-create-ab/test-create-ab.md) o [Targeting esperienza](/help/main/c-activities/t-experience-target/t-xt-create/xt-create.md) (XT).
 
@@ -71,7 +71,7 @@ Un consiglio viene aggiunto come offerta durante la creazione di un&#39;esperien
 
 1. Fai clic su **[!UICONTROL Salva]**.
 
-1. Completa la configurazione dell&#39;attività [!UICONTROL Test A/B] o XT con il flusso di lavoro guidato in tre passaggi.
+1. Completa la configurazione dell&#39;attività **[!UICONTROL Test A/B]** o XT con il flusso di lavoro guidato in tre passaggi.
 
 ## Modificare un’offerta di consigli {#edit-recs-offer}
 
@@ -100,7 +100,7 @@ Fai clic sull&#39;offerta da rimuovere, quindi fai clic sull&#39;icona del racco
 
 ## Visualizzare lo stato di un’offerta di consigli {#status}
 
-Lo stato dell&#39;offerta (algoritmo) di consigli viene visualizzato nella parte inferiore della pagina **[!UICONTROL Panoramica]** per le attività [!UICONTROL Test A/B] e Targeting esperienze che contengono offerte di consigli. Lo stato è uno dei seguenti:
+Lo stato dell&#39;offerta (algoritmo) di consigli viene visualizzato nella parte inferiore della pagina **[!UICONTROL Panoramica]** per le attività **[!UICONTROL Test A/B]** e Targeting esperienze che contengono offerte di consigli. Lo stato è uno dei seguenti:
 
 * **[!UICONTROL Risultati pronti]**
 * **[!UICONTROL Risultati non pronti]**

@@ -37,7 +37,7 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 3cce74b6ae449bda324bab63fe06889b44df3417
+source-git-commit: 60553a251a16f32ddc57cdbfb6d53a5d9e5e06b7
 workflow-type: tm+mt
 source-wordcount: '1868'
 ht-degree: 10%
@@ -69,7 +69,7 @@ Prima di utilizzare [!DNL Customer Journey Analytics] come origine per la genera
 | Requisito | Dettagli |
 |---|---|
 | Accesso | Sia l&#39;utente che la società devono avere accesso a [!DNL Customer Journey Analytics] e a [!DNL Target]. Per ottenere l’accesso a una delle soluzioni, contatta l’amministratore dell’organizzazione o il rappresentante dell’account. |
-| Ruolo [!DNL Target] | Il ruolo **[!UICONTROL Approvatore]** o **[!UICONTROL Editor]** in [!DNL Target] è necessario per creare [!DNL Target] attività con [!DNL Customer Journey Analytics] rapporti. Per un account [Target Standard](/help/main/c-intro/intro.md#section_ACD5EFF17AAB4E979CBEFA0145CCD905), vedere [Specificare ruoli e autorizzazioni](/help/main/administrating-target/c-user-management/c-user-management/user-management.md#roles-permissions). Per un account [Target Premium](/help/main/c-intro/intro.md#premium), vedi [Ruoli e autorizzazioni](/help/main/administrating-target/c-user-management/property-channel/property-channel.md#roles-permissions). |
+| Ruolo [!DNL Target] | Il ruolo **[!UICONTROL Approvatore]** o **[!UICONTROL Editor]** in [!DNL Target] è necessario per creare [!DNL Target] attività con [!DNL Customer Journey Analytics] rapporti. Per un account [Target Standard](/help/main/c-intro/intro.md#section_ACD5EFF17AAB4E979CBEFA0145CCD905), vedere [Specificare ruoli e autorizzazioni](/help/main/administrating-target/c-user-management/c-user-management/user-management.md#roles-permissions). Per un account [Target Premium](/help/main/c-intro/intro.md#premium), vedi [Ruoli e autorizzazioni](/help/main/administrating-target/c-user-management/property-channel/property-channel.md#terms). |
 | Ruolo [!DNL Adobe Experience Platform] | L&#39;utente deve far parte di un ruolo in [!DNL Adobe Experience Platform] per impostare un&#39;attività [!DNL Target] con [!DNL Customer Journey Analytics] come origine per la generazione di rapporti. Per ulteriori informazioni, vedere [Aggiungere un ruolo in [!DNL Adobe Experience Platform]](https://experienceleague.adobe.com/it/docs/platform-learn/getting-started-for-data-architects-and-data-engineers/configure-permissions#add-a-role-in-adobe-experience-platform-requires-a-system-administrator-or-product-admin){target=_blank} |
 | Implementazione | Il metodo di implementazione preferito ha [[!DNL Adobe Experience Platform]](https://experienceleague.adobe.com/it/docs/experience-platform){target=_blank} e [!DNL Target] implementati tramite [[!DNL Adobe Experience Platform Web SDK]](https://experienceleague.adobe.com/it/docs/target-dev/developer/client-side/aep/aep-web-sdk-overview){target=_blank}. |
 
@@ -123,7 +123,7 @@ La creazione di un’attività [!DNL Target] che utilizza [!DNL Customer Journey
    >
    >Impossibile modificare l’origine di reporting quando l’attività [!DNL Target] è già live.
 
-1. Selezionare la sandbox [!DNL Adobe Experience Platform] che corrisponde ai dati utilizzati per il reporting di [!DNL Customer Journey Analytics]. L’elenco a discesa mostra solo le sandbox a cui l’utente ha accesso. Se una o più sandbox accessibili non sono presenti nell’elenco, verifica l’accesso alla sandbox. Se il problema persiste, contatta l&#39;[Assistenza clienti](/help/main/cmp-resources-and-contact-information.md#reference_ACA3391A00EF467B87930A450050077C).
+1. Select la sandbox [!DNL Adobe Experience Platform] che corrisponde ai dati utilizzati per il reporting di [!DNL Customer Journey Analytics]. L’elenco a discesa mostra solo le sandbox a cui l’utente ha accesso. Se una o più sandbox accessibili non sono presenti nell’elenco, verifica l’accesso alla sandbox. Se il problema persiste, contatta l&#39;[Assistenza clienti](/help/main/cmp-resources-and-contact-information.md#reference_ACA3391A00EF467B87930A450050077C).
 
    ![Seleziona opzione sandbox](/help/main/c-integrating-target-with-mac/cja/assets/sandbox.png)
 

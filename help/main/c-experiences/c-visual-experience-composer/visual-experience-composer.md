@@ -20,7 +20,7 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '944'
 ht-degree: 0%
@@ -29,23 +29,23 @@ ht-degree: 0%
 
 >[!BEGINSHADEBOX]
 
-**In questa pagina:** Scopri come aprire il [!UICONTROL Compositore esperienza visivo] (VEC), modificare le esperienze e gestire il caricamento delle pagine.
+**In questa pagina:** Scopri come aprire il **[!UICONTROL Compositore esperienza visivo]** (VEC), modificare le esperienze e gestire il caricamento delle pagine.
 
 >[!ENDSHADEBOX]
 
-Il [!UICONTROL Compositore esperienza visivo] (VEC) in [!DNL Adobe Target] è un editor WYSIWYG per la creazione e il testing di esperienze personalizzate direttamente su siti Web e pagine Web mobili, senza modifica del codice.
+Il **[!UICONTROL Compositore esperienza visivo]** (VEC) in [!DNL Adobe Target] è un editor WYSIWYG per la creazione e il testing di esperienze personalizzate direttamente su siti Web e pagine Web mobili, senza modifica del codice.
 
 Le esperienze e le offerte per le attività [!DNL Target] vengono create trascinando e rilasciando elementi, scambiando contenuti e modificando i layout di pagina. Il compositore fornisce anche opzioni per la modifica di HTML e JavaScript.
 
 ## Requisiti del browser {#browser-requirements}
 
-[!DNL Safari] è supportato per l&#39;interfaccia [!DNL Adobe Target]. Le attività basate su moduli possono essere create in [!DNL Safari] con tutte le funzionalità, ad eccezione del Compositore esperienza visivo e del [!UICONTROL Compositore esperienza avanzato] (EEC). Se il Compositore esperienza visivo viene aperto in [!DNL Safari], viene richiesto di passare a [!DNL Google Chrome] per modificare le esperienze.
+[!DNL Safari] è supportato per l&#39;interfaccia [!DNL Adobe Target]. Le attività basate su moduli possono essere create in [!DNL Safari] con tutte le funzionalità, ad eccezione del Compositore esperienza visivo e del **[!UICONTROL Compositore esperienza avanzato]** (EEC). Se il Compositore esperienza visivo viene aperto in [!DNL Safari], viene richiesto di passare a [!DNL Google Chrome] per modificare le esperienze.
 
 I browser come [!DNL Firefox] potrebbero bloccare la visualizzazione nel Compositore esperienza visivo delle pagine che contengono contenuti misti, ad esempio una pagina non protetta all&#39;interno di un sito protetto. Se una pagina non viene visualizzata, fare clic sull&#39;icona accanto all&#39;URL nella barra degli indirizzi del browser, quindi fare clic su **[!UICONTROL Disattiva protezione in questa pagina]**. Questo problema non influisce sulla modalità di visualizzazione delle pagine per i visitatori del sito.
 
 ## Aprire il Compositore esperienza visivo {#open-the-vec}
 
-Per impostare la pagina che si apre per impostazione predefinita nel Compositore esperienza visivo, immetti un URL predefinito di [!UICONTROL Compositore esperienza visivo] nella scheda [!DNL Target] **[!UICONTROL Amministrazione]** > **[!UICONTROL Compositore esperienza visivo]**. Se non è impostato alcun URL predefinito, il Compositore esperienza visivo si apre con una pagina vuota in cui è possibile specificare un URL.
+Per impostare la pagina che si apre per impostazione predefinita nel Compositore esperienza visivo, immetti un URL predefinito di **[!UICONTROL Compositore esperienza visivo]** nella scheda [!DNL Target] **[!UICONTROL Amministrazione]** > **[!UICONTROL Compositore esperienza visivo]**. Se non è impostato alcun URL predefinito, il Compositore esperienza visivo si apre con una pagina vuota in cui è possibile specificare un URL.
 
 ![Pagina Amministrazione con la scheda Compositore esperienza visivo evidenziata, che mostra le impostazioni URL predefinito, Compositore esperienza avanzato e Carica contenuto misto](/help/main/c-experiences/c-visual-experience-composer/assets/vec-highlight-refresh.png)
 
@@ -105,7 +105,7 @@ L’annullamento del caricamento della pagina nel Compositore esperienza visivo 
 * Correggere un URL di pagina immesso in modo errato
 * Attivare o disattivare JavaScript prima di caricare la pagina nel Compositore esperienza visivo
 * Aggiungi regole di test dei modelli ai criteri **[!UICONTROL Consegna pagine]**
-* Ignora l&#39;interruttore globale [!UICONTROL Compositore esperienza avanzato] durante il caricamento di una pagina tramite il Compositore esperienza avanzato o in modalità solo iframe
+* Ignora l&#39;interruttore globale **[!UICONTROL Compositore esperienza avanzato]** durante il caricamento di una pagina tramite il Compositore esperienza avanzato o in modalità solo iframe
 
 Dopo l’annullamento del caricamento della pagina, è possibile passare da un’esperienza all’altra nell’attività senza attendere che la pagina venga caricata. Fai clic su **[!UICONTROL Ricarica]** per visualizzare nuovamente la pagina nel Compositore esperienza visivo.
 

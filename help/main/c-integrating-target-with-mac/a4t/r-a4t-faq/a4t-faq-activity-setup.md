@@ -20,7 +20,7 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 2f3d902f07135a6cbb9692b234b230ad6ddaafe9
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '641'
 ht-degree: 9%
@@ -47,7 +47,7 @@ Per un elenco completo, consulta “Tipi di attività supportati” in [Adobe An
 
 Non utilizzare lo stesso nome attività per due attività di [aree di lavoro](/help/main/administrating-target/c-user-management/property-channel/property-channel.md) separate che utilizzano la generazione di rapporti A4T.
 
-Anche se questo è supportato quando [!DNL Target] è l&#39;origine per la generazione di rapporti, l&#39;utilizzo dello stesso nome di attività per due attività non è supportato quando [!UICONTROL Analytics for Target] è l&#39;origine per la generazione di rapporti.
+Anche se questo è supportato quando [!DNL Target] è l&#39;origine per la generazione di rapporti, l&#39;utilizzo dello stesso nome di attività per due attività non è supportato quando **[!UICONTROL Analytics for Target]** è l&#39;origine per la generazione di rapporti.
 
 +++
 
@@ -102,7 +102,7 @@ Se le percentuali non vengono modificate nel corso dell’attività intermedia, 
 
 +++ Metrica di analisi binomiale con un segmento come obiettivo di ottimizzazione in un’attività di allocazione automatica
 
-Impossibile utilizzare una metrica [!DNL Analytics] con un segmento applicato come obiettivo di ottimizzazione in un&#39;attività [!UICONTROL Allocazione automatica]. Come soluzione alternativa, definisci un evento personalizzato che raggiunga lo stesso obiettivo e utilizzalo come metrica di obiettivo di ottimizzazione.
+Impossibile utilizzare una metrica [!DNL Analytics] con un segmento applicato come obiettivo di ottimizzazione in un&#39;attività **[!UICONTROL Allocazione automatica]**. Come soluzione alternativa, definisci un evento personalizzato che raggiunga lo stesso obiettivo e utilizzalo come metrica di obiettivo di ottimizzazione.
 
 +++
 

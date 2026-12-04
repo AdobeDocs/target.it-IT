@@ -16,7 +16,7 @@ feature_v2:
 subfeature_v2:
   - id: f0055dd2-93f3-4ac8-9abc-d69d4ed2d977
     internal-label: Automated personalization
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '774'
 ht-degree: 39%
@@ -29,7 +29,7 @@ ht-degree: 39%
 
 >[!ENDSHADEBOX]
 
-Gli URL di anteprima dell&#39;esperienza possono essere generati per le attività [!DNL Target] [!UICONTROL Automated Personalization] per visualizzare il contenuto dell&#39;esperienza direttamente sul sito prima che l&#39;attività venga pubblicata, per scopi di anteprima e controllo qualità. Gli URL di anteprima esperienza ignorano il targeting per forzare la visualizzazione di una particolare esperienza.
+Gli URL di anteprima dell&#39;esperienza possono essere generati per le attività [!DNL Target] **[!UICONTROL Automated Personalization]** per visualizzare il contenuto dell&#39;esperienza direttamente sul sito prima che l&#39;attività venga pubblicata, per scopi di anteprima e controllo qualità. Gli URL di anteprima esperienza ignorano il targeting per forzare la visualizzazione di una particolare esperienza.
 
 >[!NOTE]
 >
@@ -45,8 +45,8 @@ Utilizza gli URL di anteprima dell’esperienza per condividere le esperienze co
 
 1. Rivedi e/o definisci gli URL.
 
-   * Se si utilizza il [!UICONTROL Compositore esperienza visivo], l&#39;URL predefinito specificato per l&#39;attività viene immesso automaticamente e viene generato un collegamento per ogni esperienza dell&#39;attività. Se lo desideri, puoi modificare questo URL e aggiungerne altri.
-   * Se si utilizza il [!UICONTROL Compositore esperienza basato su moduli], non verrà immesso automaticamente alcun URL predefinito. Se non hai creato in precedenza gli URL di anteprima dell&#39;esperienza, fai clic su **Aggiungi nuovo URL**. Devi specificare tutti gli URL che desideri visualizzare in anteprima e un nome per ognuno.
+   * Se si utilizza il **[!UICONTROL Compositore esperienza visivo]**, l&#39;URL predefinito specificato per l&#39;attività viene immesso automaticamente e viene generato un collegamento per ogni esperienza dell&#39;attività. Se lo desideri, puoi modificare questo URL e aggiungerne altri.
+   * Se si utilizza il **[!UICONTROL Compositore esperienza basato su moduli]**, non verrà immesso automaticamente alcun URL predefinito. Se non hai creato in precedenza gli URL di anteprima dell&#39;esperienza, fai clic su **Aggiungi nuovo URL**. Devi specificare tutti gli URL che desideri visualizzare in anteprima e un nome per ognuno.
 
    Puoi aggiungere più URL, tale opzione è utile quando esegui un test a più pagine o un test modello e desideri visualizzare in anteprima l&#39;attività su più di una pagina.
 
@@ -86,7 +86,7 @@ Utilizza gli URL di anteprima dell’esperienza per condividere le esperienze co
 
 * L’anteprima funziona per qualsiasi attività salvata, purché la pagina non sia stata modificata.
 * L’URL di anteprima dell’esperienza è disponibile indipendentemente dal fatto che l’attività sia attiva o inattiva.
-* Impossibile visualizzare in anteprima un&#39;esperienza con stato [!UICONTROL Bozza].
+* Impossibile visualizzare in anteprima un&#39;esperienza con stato **[!UICONTROL Bozza]**.
 * La visualizzazione degli URL di anteprima dell’esperienza non influisce sul reporting.
 
 **Risoluzione dei problemi relativi agli URL di anteprima esperienza**

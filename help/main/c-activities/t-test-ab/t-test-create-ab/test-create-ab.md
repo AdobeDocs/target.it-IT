@@ -27,9 +27,9 @@ topic_v2:
     internal-label: Machine learning
   - id: fd2e3797-f2ea-4b36-a9af-52acf5e90513
     internal-label: Customer profiles
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: c04999d0bbdbac0ce3d84af43bf39c591aa757e4
 workflow-type: tm+mt
-source-wordcount: '1119'
+source-wordcount: '1114'
 ht-degree: 10%
 ---
 # Creare un’attività di test A/B {#create-ab-activity}
@@ -46,7 +46,7 @@ Sfrutta il **[!UICONTROL Compositore esperienza visivo]** (VEC) in [!DNL Adobe T
 >
 >Oltre all&#39;attività **[!UICONTROL Manuale]** (predefinita) **[!UICONTROL Test A/B]** (discussa in questo articolo), [!DNL Target] fornisce due tipi aggiuntivi di attività **[!UICONTROL Test A/B]**: **[!UICONTROL Allocazione automatica]** e **[!UICONTROL Targeting automatico]**.
 >
->Consulta [Tipi di attività test A/B](/help/main/c-activities/t-test-ab/test-ab.md#types) in *Panoramica test A/B*.
+>Consulta [Tipi di attività di test A/B](/help/main/c-activities/t-test-ab/test-ab.md#types).
 
 L’attività segue il flusso di lavoro guidato in tre passaggi nel Compositore esperienza visivo:
 
