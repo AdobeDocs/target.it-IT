@@ -20,7 +20,7 @@ topic_v2:
     internal-label: Troubleshooting
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '1007'
 ht-degree: 49%
@@ -51,11 +51,11 @@ Il targeting degli URL del pubblico cerca una corrispondenza URL esatta. Se l’
 
 Oltre al targeting di pubblico sull’URL, puoi anche specificare valori specifici che possono essere presenti nella query.
 
-Il targeting degli URL del pubblico e il targeting degli URL aggiunti tramite [!UICONTROL Regole modello] vengono valutati come targeting degli URL (vedi il targeting degli URL di seguito).
+Il targeting degli URL del pubblico e il targeting degli URL aggiunti tramite **[!UICONTROL Regole modello]** vengono valutati come targeting degli URL (vedi il targeting degli URL di seguito).
 
 ### Targeting URL {#url-targeting}
 
-Per applicare il targeting degli URL durante la creazione di un pubblico, fai clic su trascina **[!UICONTROL Pagine del sito]** e rilascialo nel riquadro [!UICONTROL Crea pubblico], fai clic su **[!UICONTROL Pagine del sito]**, seleziona un&#39;opzione dal primo elenco a discesa ([!UICONTROL Pagina corrente], [!UICONTROL Pagina precedente] o [!UICONTROL Pagina di destinazione]), seleziona [!UICONTROL URL] dal secondo elenco a discesa, specifica un valutatore, quindi specifica l&#39;URL desiderato.
+Per applicare il targeting degli URL durante la creazione di un pubblico, fai clic su trascina **[!UICONTROL Pagine del sito]** e rilascialo nel riquadro **[!UICONTROL Crea pubblico]**, fai clic su **[!UICONTROL Pagine del sito]**, seleziona un&#39;opzione dal primo elenco a discesa (**[!UICONTROL Pagina corrente]**, **[!UICONTROL Pagina precedente]** o **[!UICONTROL Pagina di destinazione]**), seleziona **[!UICONTROL URL]** dal secondo elenco a discesa, specifica un valutatore, quindi specifica l&#39;URL desiderato.
 
 ![Pagine del sito > Pagina corrente > URL](/help/main/c-target/c-troubleshooting-targets-and-audiences/assets/site-url.png)
 
@@ -92,7 +92,7 @@ Per impostazione predefinita, il traffico viene suddiviso in modo uniforme tra l
 
 ## Quale esperienza viene visualizzata se un utente è idoneo per unʼattività che contiene più esperienze con più di un pubblico ideoneo? {#section_94A60B11212D48FD8AB0803C6C7E7253}
 
-Lʼutente diventa idoneo per la prima esperienza/il primo pubblico che viene visualizzato nella pagina [!UICONTROL Destinazioni] dellʼattività.
+Lʼutente diventa idoneo per la prima esperienza/il primo pubblico che viene visualizzato nella pagina **[!UICONTROL Destinazioni]** dellʼattività.
 
 Si supponga, ad esempio, che in Esperienza/pubblico Windows sia elencato come Esperienza A, iOS come Esperienza B e California come Esperienza C. Un utente della California che utilizza un dispositivo Windows è idoneo sia per l’Esperienza A (pubblico Windows) che per l’Esperienza C (pubblico California). A questo utente verrà presentata lʼesperienza A perché è presente nellʼelenco sopra lʼesperienza C nella pagina Destinazioni.
 
@@ -108,7 +108,7 @@ Alcuni tipi di pubblico di Target sono predefiniti, ad esempio “Nuovi visitato
 
 ## Perché non tutti i parametri di profilo sono visualizzati nell&#39;interfaccia utente [!DNL Target]? {#section_3CD947D15C984EE9AD19550220E0E8BD}
 
-[!DNL Target] ha un limite di 50 attributi di profilo univoci per chiamata mbox. Se devi passare più di 50 attributi di profilo a [!DNL Target], puoi farlo utilizzando il metodo API [!UICONTROL Aggiornamento profilo]. Per ulteriori informazioni, vedi [Aggiornamento profilo](https://developers.adobetarget.com/api/#authentication-tokens) nella documentazione API di Adobe Target.
+[!DNL Target] ha un limite di 50 attributi di profilo univoci per chiamata mbox. Se devi passare più di 50 attributi di profilo a [!DNL Target], puoi farlo utilizzando il metodo API **[!UICONTROL Aggiornamento profilo]**. Per ulteriori informazioni, vedi [Aggiornamento profilo](https://developers.adobetarget.com/api/#authentication-tokens) nella documentazione API di Adobe Target.
 
 ## Perché i visitatori visualizzano esperienze per un&#39;attività di Personalizzazione automatizzata che non dovrebbero vedere? {#section_41CECEAE0881446A8D9F3B016857914B}
 

@@ -18,7 +18,7 @@ topic_v2:
     internal-label: Customer experience
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '2194'
 ht-degree: 22%
@@ -27,11 +27,11 @@ ht-degree: 22%
 
 >[!BEGINSHADEBOX]
 
-**In questa pagina:** Scopri come visualizzare, modificare, eliminare e aggiungere modifiche nel pannello **[!UICONTROL Modifiche]** del [!UICONTROL Compositore esperienza visivo] e come utilizzare il codice personalizzato.
+**In questa pagina:** Scopri come visualizzare, modificare, eliminare e aggiungere modifiche nel pannello **[!UICONTROL Modifiche]** del **[!UICONTROL Compositore esperienza visivo]** e come utilizzare il codice personalizzato.
 
 >[!ENDSHADEBOX]
 
-Il pannello **[!UICONTROL Modifiche]** in [!DNL Adobe Target] mostra tutte le modifiche apportate alla pagina nel [!UICONTROL Compositore esperienza visivo] e consente ulteriori modifiche facendo clic su ogni elemento della pagina e [selezionando un&#39;azione](/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md). Ogni modifica viene visualizzata come un&#39;azione o un elemento separato nell&#39;elenco **[!UICONTROL Modifiche]**. È inoltre possibile aggiungere direttamente modifiche dei seguenti tipi: Selettore CSS, Mbox e Codice personalizzato.
+Il pannello **[!UICONTROL Modifiche]** in [!DNL Adobe Target] mostra tutte le modifiche apportate alla pagina nel **[!UICONTROL Compositore esperienza visivo]** e consente ulteriori modifiche facendo clic su ogni elemento della pagina e [selezionando un&#39;azione](/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md). Ogni modifica viene visualizzata come un&#39;azione o un elemento separato nell&#39;elenco **[!UICONTROL Modifiche]**. È inoltre possibile aggiungere direttamente modifiche dei seguenti tipi: Selettore CSS, Mbox e Codice personalizzato.
 
 ## Panoramica sulle modifiche {#modifications-overview}
 

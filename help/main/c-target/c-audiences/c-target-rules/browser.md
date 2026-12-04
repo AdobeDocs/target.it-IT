@@ -16,7 +16,7 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '1117'
 ht-degree: 34%
@@ -27,12 +27,12 @@ Puoi indirizzare l’attività agli utenti che visitano la pagina utilizzando un
 
 È possibile indirizza l’attività ai seguenti browser:
 
-* [!UICONTROL Chrome]
-* [!UICONTROL Firefox]
-* [!UICONTROL Safari]
-* [!UICONTROL Internet Explorer]
-* [!UICONTROL Microsoft Edge]
-* [!UICONTROL Opera]
+* **[!UICONTROL Chrome]**
+* **[!UICONTROL Firefox]**
+* **[!UICONTROL Safari]**
+* **[!UICONTROL Internet Explorer]**
+* **[!UICONTROL Microsoft Edge]**
+* **[!UICONTROL Opera]**
 * [!DNL iPad]
 * [!DNL iPhone]
 
@@ -85,8 +85,8 @@ Includi o escludi gli utenti che usano un determinato browser.
 
 Seleziona **[!UICONTROL Tipo]**, poi scegli “è uguale a” o “è diverso da”.
 
-* [!UICONTROL È uguale a]: esegui il targeting dei browser selezionati.
-* [!UICONTROL È diverso da]: escludere i browser selezionati.
+* **[!UICONTROL È uguale a]**: esegui il targeting dei browser selezionati.
+* **[!UICONTROL È diverso da]**: escludere i browser selezionati.
 
 Seleziona uno o più browser. Le opzioni multiple sono collegate con l’operatore O.
 
@@ -100,8 +100,8 @@ L’inclusione o l’esclusione in base alla lingua del browser può permetterti
 
 Seleziona **[!UICONTROL Lingua]**, quindi scegli “è uguale a” o “è diverso da”.
 
-* [!UICONTROL È uguale a]: esegui il targeting delle lingue del browser selezionate.
-* [!UICONTROL Non è uguale a]: escludi le lingue del browser selezionate.
+* **[!UICONTROL È uguale a]**: esegui il targeting delle lingue del browser selezionate.
+* **[!UICONTROL Non è uguale a]**: escludi le lingue del browser selezionate.
 
 Seleziona una o più lingue. Le opzioni multiple sono collegate con l’operatore O.
 
@@ -125,12 +125,12 @@ Ad esempio, se la pagina non viene visualizzata correttamente in [!DNL Internet 
 
 Seleziona **[!UICONTROL Versione]**, quindi scegli un operatore:
 
-* [!UICONTROL Uguale a]
-* [!UICONTROL Non è uguale a]
-* [!UICONTROL È maggiore di]
+* **[!UICONTROL Uguale a]**
+* **[!UICONTROL Non è uguale a]**
+* **[!UICONTROL È maggiore di]**
 * È maggiore o uguale a
-* [!UICONTROL È minore di]
-* [!UICONTROL È minore di o uguale a]
+* **[!UICONTROL È minore di]**
+* **[!UICONTROL È minore di o uguale a]**
 
 Digita il numero della versione. In questo campo di testo è possibile immettere solo le versioni principali. La versione specificata include tutte le eventuali versioni secondarie di tale versione principale. Ad esempio, se specifichi la versione 10, sono inclusi anche i visitatori della versione 10.1.
 
@@ -143,7 +143,7 @@ Questo video contiene informazioni sull&#39;utilizzo delle categorie di pubblico
 * Creazione di un pubblico
 * Definizione delle categorie di pubblico
 
->[!VIDEO](https://video.tv.adobe.com/v/3507776?captions=ita)
+>[!VIDEO](https://video.tv.adobe.com/v/17392)
 
 ## Aggiornamenti per [!DNL iPad] e [!DNL iPhone] in [!UICONTROL Browser] attributi pubblico (30 aprile 2024) {#updates}
 
@@ -161,29 +161,29 @@ I tipi di pubblico di JavaScript sono tipi di pubblico legacy che utilizzano esp
 
 In futuro sarà possibile utilizzare le seguenti impostazioni:
 
-* **Per le corrispondenze del browser[!DNL Apple]**: [!UICONTROL Mobile] > [!UICONTROL Device Vendor] [!UICONTROL matches] [!DNL Apple]
+* **Per le corrispondenze del browser[!DNL Apple]**: **[!UICONTROL Mobile]** > **[!UICONTROL Device Vendor]** **[!UICONTROL matches]** [!DNL Apple]
 
   ![Apple](/help/main/r-release-notes/assets/apple.png)
 
-* **Per le corrispondenze del browser con il tablet**: [!UICONTROL Mobile] > [!UICONTROL is Tablet] > [!UICONTROL true]
+* **Per le corrispondenze del browser con il tablet**: **[!UICONTROL Mobile]** > **[!UICONTROL is Tablet]** > **[!UICONTROL true]**
 
   ![Il dispositivo mobile è un tablet](/help/main/r-release-notes/assets/is-tablet.png)
 
-* **Per il browser corrisponde a iPad**: [!UICONTROL Mobile] > [!UICONTROL Device Marketing Name] [!UICONTROL corrisponde] [!DNL iPad] con un contenitore And con [!UICONTROL Mobile] > [!UICONTROL Is Tablet] is [!DNL true]
+* **Per il browser corrisponde a iPad**: **[!UICONTROL Mobile]** > **[!UICONTROL Device Marketing Name]** **[!UICONTROL corrisponde]** [!DNL iPad] con un contenitore And con **[!UICONTROL Mobile]** > **[!UICONTROL Is Tablet]** is [!DNL true]
 
   ![iPad](/help/main/r-release-notes/assets/ipad.png)
 
-* **Per il browser corrisponde a iPhone**: [!UICONTROL Mobile] > [!UICONTROL Device Marketing Name] [!UICONTROL corrisponde] [!DNL iPhone] con un contenitore And con [!UICONTROL Mobile] > [!UICONTROL Is Mobile Phone] is [!DNL true]
+* **Per il browser corrisponde a iPhone**: **[!UICONTROL Mobile]** > **[!UICONTROL Device Marketing Name]** **[!UICONTROL corrisponde]** [!DNL iPhone] con un contenitore And con **[!UICONTROL Mobile]** > **[!UICONTROL Is Mobile Phone]** is [!DNL true]
 
   ![iPhone](/help/main/r-release-notes/assets/iphone.png)
 
 È possibile utilizzare molte altre impostazioni, ad esempio quando le condizioni vengono negate. Di seguito sono riportati alcuni esempi di condizioni negate:
 
-* **Per il browser non corrisponde a iPhone**: [!UICONTROL Mobile] > [!UICONTROL Device Vendor] [!UICONTROL non corrisponde] [!UICONTROL Apple] con un contenitore Or con [!UICONTROL Mobile] > [!UICONTROL Is Mobile Phone] is [!UICONTROL false]
+* **Per il browser non corrisponde a iPhone**: **[!UICONTROL Mobile]** > **[!UICONTROL Device Vendor]** **[!UICONTROL non corrisponde]** **[!UICONTROL Apple]** con un contenitore Or con **[!UICONTROL Mobile]** > **[!UICONTROL Is Mobile Phone]** is **[!UICONTROL false]**
 
   ![Non telefono cellulare](/help/main/r-release-notes/assets/mobile-phone-false.png)
 
-* **Per il browser non corrisponde a iPad**: [!UICONTROL Mobile] > [!UICONTROL Device Vendor] [!UICONTROL non corrisponde] [!UICONTROL Apple] con un contenitore Or con [!UICONTROL Mobile] > [!UICONTROL Is Tablet] è [!UICONTROL false].
+* **Per il browser non corrisponde a iPad**: **[!UICONTROL Mobile]** > **[!UICONTROL Device Vendor]** **[!UICONTROL non corrisponde]** **[!UICONTROL Apple]** con un contenitore Or con **[!UICONTROL Mobile]** > **[!UICONTROL Is Tablet]** è **[!UICONTROL false]**.
 
   ![Non tablet](/help/main/r-release-notes/assets/tablet-false.png)
 

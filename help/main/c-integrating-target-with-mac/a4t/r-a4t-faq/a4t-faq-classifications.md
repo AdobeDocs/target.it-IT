@@ -20,7 +20,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 2f3d902f07135a6cbb9692b234b230ad6ddaafe9
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '343'
 ht-degree: 7%
@@ -33,11 +33,11 @@ ht-degree: 7%
 
 >[!ENDSHADEBOX]
 
-Dopo aver utilizzato la [!UICONTROL funzione di importazione classificazioni] per scaricare le classificazioni, è possibile associare il valore `post_tnt_action` a un nome di attività. Questa pagina spiega come e descrive il formato della stringa TNT.
+Dopo aver utilizzato la **[!UICONTROL funzione di importazione classificazioni]** per scaricare le classificazioni, è possibile associare il valore `post_tnt_action` a un nome di attività. Questa pagina spiega come e descrive il formato della stringa TNT.
 
 ## Scaricare le classificazioni
 
-Le classificazioni per la stringa A4T/TNT possono essere scaricate dagli strumenti di amministrazione [Importazione classificazioni](https://experienceleague.adobe.com/docs/analytics/components/classifications/classifications-importer/c-working-with-saint.html?lang=it). La variabile è denominata &quot;TNT&quot; nell’elenco di esportazione. I dati scaricati includono i nomi descrittivi per attività, esperienze e così via.
+Le classificazioni per la stringa A4T/TNT possono essere scaricate dagli strumenti di amministrazione [Importazione classificazioni](https://experienceleague.adobe.com/docs/analytics/components/classifications/classifications-importer/c-working-with-saint.html). La variabile è denominata &quot;TNT&quot; nell’elenco di esportazione. I dati scaricati includono i nomi descrittivi per attività, esperienze e così via.
 
 Questo file di ricerca è utile per i clienti che ricevono il feed di dati clickstream di [!DNL Adobe]. Il file fornisce nomi descrittivi per le colonne `post_tnt` e `post_tnt_action`.
 
@@ -50,7 +50,7 @@ Il formato della stringa TNT dipende dal tipo di attività.
 | Test **[!UICONTROL A/B standard]** e **[!UICONTROL Targeting esperienza]** (XT) | `activityID:experienceID:targettype\|event` |
 | **[!UICONTROL Allocazione automatica]** e **[!UICONTROL Targeting automatico]** | `activityId:experienceId:targettype:algorithmId\|event` |
 
-I valori `targettype` e `algorithmId` sono identificatori interni utilizzati dalle attività [!UICONTROL Allocazione automatica] e [!UICONTROL Targeting automatico].
+I valori `targettype` e `algorithmId` sono identificatori interni utilizzati dalle attività **[!UICONTROL Allocazione automatica]** e **[!UICONTROL Targeting automatico]**.
 
 Il valore `event` è uno dei seguenti:
 
@@ -65,6 +65,6 @@ Il valore `event` è uno dei seguenti:
 
 ## Importare il file di classificazione
 
-Il file di classificazione può essere importato frequentemente dall&#39;interfaccia utente tramite [importazione browser](https://experienceleague.adobe.com/docs/analytics/components/classifications/classifications-importer/browser-import.html?lang=it) o [importazione FTP](https://experienceleague.adobe.com/docs/analytics/components/classifications/classifications-importer/import-file.html?lang=it). Engineering Services può anche essere coinvolto per ottenere il file come tabella di ricerca insieme a un feed di dati clickstream.
+Il file di classificazione può essere importato frequentemente dall&#39;interfaccia utente tramite [importazione browser](https://experienceleague.adobe.com/docs/analytics/components/classifications/classifications-importer/browser-import.html?lang=en) o [importazione FTP](https://experienceleague.adobe.com/docs/analytics/components/classifications/classifications-importer/import-file.html?lang=en). Engineering Services può anche essere coinvolto per ottenere il file come tabella di ricerca insieme a un feed di dati clickstream.
 
 {{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-a4t-r-a4t-faq-a4t-faq-classifications.md}}

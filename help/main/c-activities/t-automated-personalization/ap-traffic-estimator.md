@@ -2,7 +2,7 @@
 keywords: calcolatore di traffico;personalizzazione automatizzata;ap;stima traffico
 description: Utilizza [!UICONTROL Calcolatore traffico] per valutare se disponi di traffico sufficiente per il completamento di un'attività [!UICONTROL Automated Personalization].
 title: Quanto traffico è necessario per un'attività [!UICONTROL Automated Personalization] riuscita?
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=it#premium newtab=true" tooltip="Scopri cosa è incluso in Target Premium."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Scopri cosa è incluso in Target Premium."
 feature: Automated Personalization
 role: User
 level: Intermediate
@@ -24,7 +24,7 @@ topic_v2:
     internal-label: Data collection
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '802'
 ht-degree: 8%
@@ -51,7 +51,7 @@ Il **[!UICONTROL Calcolatore del traffico]** determina se c&#39;è abbastanza tr
 
 Durante la creazione di un&#39;attività **[!UICONTROL Automated Personalization]**, il **[!UICONTROL Calcolatore traffico]** consente di verificare se il traffico verso la pagina è sufficiente per rendere i modelli personalizzati pronti in tempo. L’esecuzione di questo controllo prima di avviare l’attività ti aiuta a evitare un test che non riesce a raggiungere un numero sufficiente di visitatori per consegnare contenuti personalizzati e mostra come regolare il numero di combinazioni di offerte o la durata dell’attività se il traffico non è sufficiente.
 
-1. Dall&#39;attività **[!UICONTROL Automated Personalization]**, accedi alla pagina **[!UICONTROL Esperienze]** del **[!UICONTROL Compositore esperienza visivo].
+1. Dall&#39;attività **[!UICONTROL Automated Personalization]**, accedi alla pagina **[!UICONTROL Esperienze]** del **[!UICONTROL Compositore esperienza visivo]**.
 
 1. Fai clic sull&#39;icona **[!UICONTROL Traffico]** (![Icona Calcolatore traffico](/help/main/assets/icons/Gauge2.svg)).
 

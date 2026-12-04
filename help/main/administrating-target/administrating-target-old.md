@@ -14,7 +14,7 @@ feature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: fc950ec2e0a310083200c85bfbfa5a8c977b094a
 workflow-type: tm+mt
 source-wordcount: '95'
 ht-degree: 11%
@@ -23,7 +23,7 @@ ht-degree: 11%
 
 Informazioni su come amministrare [!DNL Adobe Target], incluse le impostazioni di configurazione per il Compositore esperienza visivo, il reporting, la configurazione di Scene7, l&#39;implementazione, gli host, gli ambienti, i token di risposta e gli utenti.
 
-Per accedere alle voci di menu [!UICONTROL Amministrazione], fai clic su **[!UICONTROL Amministrazione]** nella barra dei menu superiore, quindi fai clic sulla scheda desiderata lungo il lato sinistro:
+Per accedere alle voci di menu **[!UICONTROL Amministrazione]**, fai clic su **[!UICONTROL Amministrazione]** nella barra dei menu superiore, quindi fai clic sulla scheda desiderata lungo il lato sinistro:
 
 * [Compositore esperienza visivo](/help/main/administrating-target/visual-experience-composer-set-up.md)
 * [Generazione di rapporti](/help/main/administrating-target/reporting.md)
@@ -33,6 +33,6 @@ Per accedere alle voci di menu [!UICONTROL Amministrazione], fai clic su **[!UIC
 * [Host](/help/main/administrating-target/hosts.md)
 * [Ambienti](/help/main/administrating-target/environments.md)
 * [Token di risposta](/help/main/administrating-target/response-tokens.md)
-* [Utenti](/help/main/administrating-target/c-user-management/user-management.md)
+* [Utenti](/help/main/administrating-target/c-user-management/c-user-management/user-management.md)
 
 ![Menu Amministrazione di Adobe Target](/help/main/administrating-target/assets/administration.png)

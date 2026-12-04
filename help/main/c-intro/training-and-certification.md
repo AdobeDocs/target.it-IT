@@ -1,7 +1,7 @@
 ---
 keywords: formazione;certificazione;target;corsi online;corsi;corso;corsi
 description: Trova i corsi e le certificazioni Adobe [!DNL Target] offerti da Adobe Training Services.
-title: Dove posso trovare i corsi di formazione e certificazione?
+title: Formazione e certificazione
 feature: Overview
 role: User
 level: Beginner
@@ -19,20 +19,25 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 5563eeda339546c60472e8edcb3e719f5c51f0b6
 workflow-type: tm+mt
-source-wordcount: '94'
-ht-degree: 89%
+source-wordcount: '109'
+ht-degree: 33%
 ---
-# Formazione e certificazione
+# Formazione e certificazione {#training-and-certification}
 
-Adobe Training Services fornisce corsi e certificazioni per prodotti e soluzioni Adobe, incluso Adobe Target.
+>[!BEGINSHADEBOX]
 
-Per un elenco dei corsi disponibili, con istruttore e online, visita il [sito web di Adobe Customer Training](https://training.adobe.com/training/courses.html#solution=adobeTarget).
+**In questa pagina:** Trovare le classi e le certificazioni offerte da Adobe Training Services per [!DNL Adobe Target] e i contatti per ogni area.
 
-Per ulteriori informazioni, contatta il centro Adobe Training Services per la tua area geografica.
+>[!ENDSHADEBOX]
 
-| USA | [ats@adobe.com](mailto:ats@adobe.com) |
+Adobe Training Services fornisce corsi e certificazioni per prodotti e soluzioni Adobe, incluso [!DNL Adobe Target]. Per un elenco dei corsi disponibili, sia online che con istruttore, visitare il sito Web [Adobe Customer Training](https://training.adobe.com/training/courses.html#solution=adobeTarget).
+
+Per ulteriori informazioni, contatta il centro Adobe Training Services per l’area geografica:
+
+| Area geografica | Contatta |
 |---|---|
+| USA | [ats@adobe.com](mailto:ats@adobe.com) |
 | Europa, Medio Oriente e Africa | [ats_emea@adobe.com](mailto:ats_emea@adobe.com) |
 | Asia-Pacifico | [ats_apac@adobe.com](mailto:ats_apac@adobe.com) |

@@ -2,7 +2,7 @@
 keywords: consigli;consigli;consigli;criteri;algoritmo;recommendations activity;criteria;algorithm
 description: Scopri come selezionare i criteri (regole che determinano quali prodotti o contenuti consigliare) da utilizzare nell’attività Consigli di Adobe [!DNL Target].
 title: Come Posso Selezionare Criteri per Un’Attività Consigli?
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=it#premium newtab=true" tooltip="Scopri cosa è incluso in Target Premium."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Scopri cosa è incluso in Target Premium."
 feature: Recommendations
 role: User
 level: Intermediate
@@ -16,7 +16,7 @@ feature_v2:
 subfeature_v2:
   - id: ed58f4a1-16eb-4c8c-b505-be9da766a9ec
     internal-label: Recommendations
-source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '421'
 ht-degree: 62%
@@ -39,7 +39,7 @@ Se selezioni più criteri, il traffico viene suddiviso in modo uniforme tra i cr
 
 1. Durante la [creazione di un nuovo consiglio](/help/main/c-recommendations/t-create-recs-activity/create-recs-activity.md#create-recs-activity), nella finestra di dialogo **[!UICONTROL Seleziona criteri]** individuare e selezionare uno o più criteri.
 
-   Puoi utilizzare il filtro [!UICONTROL Tipo di settore], il filtro [!UICONTROL Tipo di pagina] e la casella di controllo [!UICONTROL Compatibile] per filtrare l&#39;elenco dei criteri. Queste opzioni consentono di individuare facilmente i criteri desiderati.
+   Puoi utilizzare il filtro **[!UICONTROL Tipo di settore]**, il filtro **[!UICONTROL Tipo di pagina]** e la casella di controllo **[!UICONTROL Compatibile]** per filtrare l&#39;elenco dei criteri. Queste opzioni consentono di individuare facilmente i criteri desiderati.
 
    * **Tipo di settore:** il tipo di settore è utilizzato per aiutare a categorizzare i criteri di [!DNL Recommendations]. Per cambiare il settore verticale predefinito, fai clic su **[!UICONTROL Consigli]** > **[!UICONTROL Impostazioni]** e seleziona il **[!UICONTROL Settore verticale]** predefinito desiderato.
    * **Tipo di pagina:** il tipo di pagina consente di categorizzare i consigli. Sono inoltre disponibili criteri incorporati che è possibile scegliere per ogni tipo di pagina.

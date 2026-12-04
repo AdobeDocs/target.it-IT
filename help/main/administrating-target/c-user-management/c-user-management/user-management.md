@@ -1,7 +1,7 @@
 ---
 keywords: aggiungere utente;gestire utente;autorizzazioni utente
 description: Scopri come utilizzare [!DNL Adobe Admin Console] per gestire gli utenti e le relative autorizzazioni e diritti in [!DNL Adobe Target Standard].
-title: Come posso aggiungere utenti e gestire le autorizzazioni per un account [!DNL Target Standard]?
+title: Gestisci utenti
 feature: Administration & Configuration
 role: Admin
 level: Beginner, Intermediate
@@ -34,112 +34,133 @@ topic_v2:
     internal-label: Troubleshooting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 3c19f1871b617d86c6ba2ce7842db3aa6e03edab
+source-git-commit: fc950ec2e0a310083200c85bfbfa5a8c977b094a
 workflow-type: tm+mt
-source-wordcount: '930'
-ht-degree: 56%
+source-wordcount: '1007'
+ht-degree: 18%
 ---
-# Introduzione agli utenti
+# Gestisci utenti {#manage-users}
 
-Aggiungere utenti e gestirne le autorizzazioni in [!DNL Adobe Admin Console] per un account [!DNL Target Standard].
+>[!BEGINSHADEBOX]
 
->[!NOTE]
->
->La funzionalità [!UICONTROL Proprietà] e [!UICONTROL Autorizzazioni] è disponibile come parte della soluzione [!DNL Target Premium]. Non sono disponibili in [!DNL Target] Standard senza una licenza [!DNL Target] Premium.
->
->Per verificare se la tua organizzazione dispone di una licenza [!UICONTROL Standard] o [!UICONTROL Premium], fai clic sul collegamento [!UICONTROL Amministrazione] nella parte superiore dell&#39;interfaccia utente [!DNL Target].
->
->* **[!DNL Target]&#x200B;[!UICONTROL Standard] Clienti**: se è presente la scheda [!UICONTROL Utenti] ([!UICONTROL Amministrazione > Utenti]) (e non la scheda **[!UICONTROL Proprietà]**), la tua organizzazione dispone di una licenza [!DNL Target] [!UICONTROL Standard]. [!DNL Target] I clienti [!UICONTROL Standard] devono seguire le istruzioni riportate in questo articolo per aggiungere utenti e assegnare autorizzazioni in [!DNL Adobe Admin Console].
->
->* Clienti Premium **[!DNL Target]**: se sono presenti le schede [!UICONTROL Utenti] e [!UICONTROL Proprietà] ([!UICONTROL Amministrazione > Proprietà]), la tua organizzazione dispone di una licenza Premium [!DNL Target]. [!DNL Target] I clienti Premium devono seguire le istruzioni contenute in [Autorizzazioni utente Enterprise](/help/main/administrating-target/c-user-management/property-channel/property-channel.md) e [Configurare le autorizzazioni Enterprise](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md) per aggiungere utenti e assegnare le autorizzazioni in [!DNL Adobe Admin Console].
->
->Per informazioni dettagliate su come gestire utenti e autorizzazioni, consulta [Gestione di prodotti e profili di prodotto](https://helpx.adobe.com/it/enterprise/using/manage-products-and-profiles.html) nella *guida utente di Enterprise &amp; Teams*.
+**In questa pagina:** Scopri come individuare le istruzioni di gestione utente applicabili all&#39;organizzazione e come aggiungere utenti, creare gruppi di utenti e assegnare ruoli e autorizzazioni per [!DNL Target Standard] in [!DNL Adobe Admin Console].
 
-Quando inizi a usare [!DNL Adobe Target], troverai gli ID (che terminano con Adobe.com) pre-popolati nel tuo account [!DNL Adobe Experience Cloud]. Questi ID sono per i membri dei team [!DNL Adobe], in modo che possano aiutarti con il tuo nuovo account e con l’uso di [!DNL Adobe Target], se hai bisogno di assistenza. Per ottenere assistenza, contatta i team Adobe di riferimento con le modalità usuali.
+>[!ENDSHADEBOX]
 
-I nuovi utenti verranno visualizzati nella pagina [!UICONTROL Utenti] solo dopo che avranno effettuato l&#39;accesso con il proprio account [!DNL Adobe Experience Cloud] e quindi avranno effettuato l&#39;accesso a [!DNL Target].
+Gli utenti vengono aggiunti e le relative autorizzazioni gestite in [!DNL Adobe Admin Console]. Le istruzioni dipendono dalla licenza dell&#39;organizzazione: [!DNL Target Standard] gestisce gli utenti, mentre [!DNL Target Premium] gestisce le **[!UICONTROL proprietà]** e le **[!UICONTROL autorizzazioni]** dell&#39;organizzazione.
 
-Per impostazione predefinita, tutti gli utenti [!DNL Target] iniziano con le autorizzazioni [!UICONTROL Osservatore].
-
-Gli utenti amministratori sono identificati nell&#39;elenco [!UICONTROL Utenti]. Se hai bisogno di un diverso livello di accesso, contatta uno degli utenti amministratori di sistema.
-
-## Visualizzazione delle informazioni utente all’interno di [!DNL Target]
-
-Puoi visualizzare un elenco degli utenti correnti nell’interfaccia [!DNL Target], inclusi i ruoli per area di lavoro e gli indirizzi e-mail.
-
-Per visualizzare la pagina [!UICONTROL Utenti], fare clic su **[!UICONTROL Amministrazione]** > **[!UICONTROL Utenti]**.
+{{permissions-update}}
 
 >[!NOTE]
 >
->Per gestire un utente esistente o aggiungere nuovi utenti, è necessario utilizzare [!UICONTROL Adobe Admin Console], come spiegato di seguito.
+>La funzionalità **[!UICONTROL Proprietà]** e **[!UICONTROL Autorizzazioni]** è disponibile come parte della soluzione [!DNL Target Premium]. Non sono disponibili in [!DNL Target Standard] senza una licenza [!DNL Target Premium]. Per ulteriori informazioni sulle funzionalità avanzate di [!DNL Target] Premium, vedere [Target Premium](/help/main/c-intro/intro.md#premium).
+
+## Quali istruzioni sono applicabili {#license}
+
+Per verificare se l&#39;organizzazione dispone di una licenza Standard o Premium, fare clic sul collegamento **[!UICONTROL Amministrazione]** nella parte superiore dell&#39;interfaccia utente di [!DNL Target]:
+
+| Licenza | Schede nell&#39;interfaccia utente [!DNL Target] | Istruzioni |
+|---|---|---|
+| [!DNL Target Standard] | Viene visualizzata la scheda **[!UICONTROL Utenti]** (**[!UICONTROL Amministrazione]** > **[!UICONTROL Utenti]**). La scheda **[!UICONTROL Proprietà]** non viene visualizzata (**[!UICONTROL Amministrazione]** > **[!UICONTROL Proprietà]**). | Segui le istruzioni riportate nelle sezioni seguenti di questa pagina per aggiungere utenti e assegnare autorizzazioni in [!DNL Adobe Admin Console]. |
+| [!DNL Target Premium] | Viene visualizzata la scheda **[!UICONTROL Proprietà]** (**[!UICONTROL Amministrazione]** > **[!UICONTROL Proprietà]**). La scheda **[!UICONTROL Utenti]** non viene visualizzata (**[!UICONTROL Amministrazione]** > **[!UICONTROL Utenti]**). | Segui le istruzioni contenute in [Autorizzazioni per gli utenti Enterprise](/help/main/administrating-target/c-user-management/property-channel/property-channel.md) e [Configurare le autorizzazioni Enterprise](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md) per aggiungere utenti e assegnare le autorizzazioni in [!DNL Adobe Admin Console]. |
+
+La figura seguente mostra la pagina **[!UICONTROL Amministrazione]** per un account [!DNL Target Premium]:
+
+![Scheda Amministrazione](/help/main/administrating-target/assets/premium.png)
+
+## Utenti in [!DNL Target Standard] {#standard-users}
+
+Gli utenti e le autorizzazioni di un account [!DNL Target Standard] sono gestiti in [!DNL Adobe Admin Console]. Nell&#39;interfaccia utente di [!DNL Target] sono elencati gli utenti correnti, ma gli utenti vengono aggiunti e gestiti in Admin Console.
+
+Per informazioni dettagliate sulla gestione di utenti e autorizzazioni, vedere [Gestione di prodotti e profili](https://helpx.adobe.com/it/enterprise/using/manage-products-and-profiles.html).
+
+Quando si inizia con [!DNL Adobe Target], gli ID (che terminano con Adobe.com) vengono precompilati nell&#39;account [!DNL Adobe Experience Cloud]. Questi ID sono per i membri dei team [!DNL Adobe] in modo che possano fornire assistenza con il nuovo account e con l&#39;utilizzo di [!DNL Adobe Target]. Per ottenere assistenza, contatta i team di Adobe nel modo consueto.
+
+Per impostazione predefinita, tutti gli utenti [!DNL Target] iniziano con le autorizzazioni **[!UICONTROL Osservatore]**.
+
+Gli utenti amministratori sono identificati nell&#39;elenco **[!UICONTROL Utenti]**. Per modificare un livello di accesso, contatta uno degli utenti amministratori di sistema.
+
+## Visualizza informazioni utente in [!DNL Target] {#view-users}
+
+Nell&#39;interfaccia utente di [!DNL Target] sono elencati gli utenti correnti, inclusi i ruoli per area di lavoro e gli indirizzi e-mail. Per visualizzare la pagina **[!UICONTROL Utenti]**, fare clic su **[!UICONTROL Amministrazione]** > **[!UICONTROL Utenti]**.
+
+>[!NOTE]
+>
+>Per gestire gli utenti esistenti o aggiungere nuovi utenti, utilizzare **[!UICONTROL Adobe Admin Console]**, come spiegato nelle sezioni seguenti.
 
 ## Accedere a [!DNL Adobe Admin Console] {#access}
 
-Per le attività da eseguire in [!DNL Adobe Admin Console] , accedi alla console seguendo questi passaggi:
+Le attività che gestiscono gli utenti vengono eseguite in [!DNL Adobe Admin Console]. Per accedere alla console:
 
-1. Da [!DNL Target], fare clic su **[!UICONTROL Amministrazione]** > **[!UICONTROL Utenti]** > **[!UICONTROL Gestione utenti]**.
-
-   Oppure
-
-   Vai su [https://adminconsole.adobe.com/enterprise/](https://adminconsole.adobe.com/enterprise/) e, se non hai già effettuato l’accesso, accedi con il tuo Adobe ID.
-
-1. (Facoltativo) Se disponi dell’accesso ad [!DNL Admin Console for Enterprise] per più di un’organizzazione, fai clic sull’avatar utente nell’angolo a destra o sulla barra di navigazione superiore, quindi seleziona l’organizzazione desiderata.
+1. Utilizza uno dei seguenti metodi:
+   * Da [!DNL Target], fare clic su **[!UICONTROL Amministrazione]** > **[!UICONTROL Utenti]** > **[!UICONTROL Gestione utenti]**.
+   * Vai a [https://adminconsole.adobe.com/enterprise/](https://adminconsole.adobe.com/enterprise/), quindi accedi con l&#39;Adobe ID, se non hai già effettuato l&#39;accesso.
+1. Se l&#39;accesso a [!DNL Admin Console for Enterprise] esiste per più di un&#39;organizzazione, fare clic sull&#39;avatar utente nell&#39;angolo destro della barra di navigazione superiore, quindi selezionare l&#39;organizzazione desiderata.
 
 ## Aggiunta di utenti {#add-users}
 
-Tutte le operazioni di gestione dell’utente devono essere eseguite in [!DNL Adobe Admin Console for Enterprise]. Tuttavia, tutti gli utenti esistenti in [!DNL Target] verranno migrati da [!DNL Target] ad [!DNL Admin Console for Enterprise].
+Tutte le operazioni di gestione dell’utente devono essere eseguite in [!DNL Adobe Admin Console for Enterprise]. Tutti gli utenti esistenti in [!DNL Target] verranno migrati da [!DNL Target] a [!DNL Admin Console for Enterprise].
 
-1. [In Admin Console](/help/main/administrating-target/c-user-management/c-user-management/user-management.md#section_79796E0227D048F59BAE0AB02E544EBE), fai clic su **[!UICONTROL Utenti]** > **[!UICONTROL Utenti]** per creare nuovi utenti o modificare quelli esistenti.
-1. Segui le istruzioni contenute in [Gestire utenti e gruppi in Experience Cloud](https://helpx.adobe.com/it/enterprise/using/users.html) nella *guida utente della versione Enterprise*.
+1. [In Admin Console](#access), fai clic su **[!UICONTROL Utenti]** > **[!UICONTROL Utenti]** per creare nuovi utenti o modificare quelli esistenti.
+1. Segui le istruzioni contenute in [Gestire utenti e gruppi in Experience Cloud](https://helpx.adobe.com/it/enterprise/using/users.html).
 
 ## Creazione di gruppi di utenti {#user-groups}
 
-È possibile creare gruppi di utenti, ad esempio sviluppatori, analisti, addetti al marketing, dirigenti e così via, e assegnare privilegi a più prodotti e aree di lavoro di [!DNL Adobe]. Per assegnare a un nuovo membro del team tutti i privilegi appropriati per i diversi prodotti [!DNL Adobe], sarà sufficiente aggiungerlo a un gruppo di utenti specifico.
+È possibile creare gruppi di utenti, ad esempio sviluppatori, analisti, addetti al marketing, dirigenti e così via, e assegnare privilegi a più prodotti [!DNL Adobe] e aree di lavoro. Assegnare a un nuovo membro del team tutti i privilegi appropriati per i diversi prodotti [!DNL Adobe] può essere semplice come aggiungere il membro del team a un gruppo di utenti specifico.
 
-1. [In Admin Console](/help/main/administrating-target/c-user-management/c-user-management/user-management.md#section_79796E0227D048F59BAE0AB02E544EBE), fai clic su **[!UICONTROL Utenti]** > **[!UICONTROL Gruppi di utenti]** per creare nuovi gruppi di utenti o per modificare quelli esistenti.
-1. Segui le istruzioni contenute in [Gestire utenti e gruppi in Experience Cloud](https://helpx.adobe.com/it/enterprise/using/users.html) nella *guida utente della versione Enterprise*.
+1. [In Admin Console](#access), fai clic su **[!UICONTROL Utenti]** > **[!UICONTROL Gruppi di utenti]** per creare nuovi gruppi di utenti o per modificare quelli esistenti.
+1. Segui le istruzioni contenute in [Gestire utenti e gruppi in Experience Cloud](https://helpx.adobe.com/it/enterprise/using/users.html).
 
 ## Specificare ruoli e autorizzazioni {#roles-permissions}
 
-Solo gli amministratori di sistema possono impostare i ruoli utente in [!DNL Target]. Ad esempio, un utente approvatore [!UICONTROL Standard] non può trasformare un osservatore in un approvatore, senza disporre anche dei diritti di amministratore [!DNL Experience Cloud].
+Solo gli amministratori di sistema possono impostare i ruoli utente in [!DNL Target]. Ad esempio, un utente approvatore **[!UICONTROL Standard]** non può trasformare un osservatore in un approvatore senza disporre anche dei diritti di amministratore [!DNL Experience Cloud].
 
 Devono essere gli utenti amministratori di sistema ad aggiungere gli utenti al sistema. Gli utenti non vengono aggiunti automaticamente. Vengono invitati via e-mail da [!DNL Experience Cloud] e dovranno confermare i propri indirizzi prima che i relativi account vengano registrati.
 
 >[!NOTE]
 >
->Per visualizzare le attività in [!DNL Target], gli utenti devono essere assegnati direttamente a un&#39;area di lavoro con almeno il ruolo [!UICONTROL Osservatore]. L’assegnazione tramite i soli gruppi di utenti non è sufficiente. In genere, si consiglia di concedere agli utenti l’accesso all’area di lavoro predefinita.
+>Per visualizzare le attività in [!DNL Target], gli utenti devono essere assegnati direttamente a un&#39;area di lavoro con almeno il ruolo **[!UICONTROL Osservatore]**. L’assegnazione tramite i soli gruppi di utenti non è sufficiente. In genere, si consiglia di concedere agli utenti l’accesso all’area di lavoro predefinita.
 
-1. [In Admin Console](/help/main/administrating-target/c-user-management/c-user-management/user-management.md#section_79796E0227D048F59BAE0AB02E544EBE), fai clic su **[!UICONTROL Prodotti]**, quindi seleziona il nome del prodotto desiderato.
-
+1. [In Admin Console](#access), fare clic su **[!UICONTROL Prodotti]**, quindi selezionare il nome del prodotto desiderato.
 1. Fai clic sull’area di lavoro desiderata, ad esempio Default Workspace (Area di lavoro predefinita).
 
-   Nella scheda [!UICONTROL Utenti] sono visualizzati tutti gli utenti di quell&#39;area di lavoro.
+   Nella scheda **[!UICONTROL Utenti]** sono visualizzati tutti gli utenti di quell&#39;area di lavoro.
 
-1. Selezionare il ruolo di autorizzazioni desiderato ([!UICONTROL Approvatore], [!UICONTROL Editor], [!UICONTROL Osservatore] o [!UICONTROL Editore]) utilizzando l&#39;elenco a discesa per ogni utente nella colonna [!UICONTROL Ruolo prodotto].
+1. Select il ruolo di autorizzazioni desiderato (**[!UICONTROL Approvatore]**, **[!UICONTROL Editor]**, **[!UICONTROL Osservatore]** o **[!UICONTROL Editore]**) utilizzando l&#39;elenco a discesa per ogni utente nella colonna **[!UICONTROL Ruolo prodotto]**.
 
    | Ruolo | Descrizione |
-   |--- |--- |
-   | [!UICONTROL Approvatore] | Può creare, modificare, attivare o interrompere le attività. |
-   | [!UICONTROL Editor] | Può creare e modificare le attività prima che siano in diretta, ma non può approvare l’avvio di un’attività. |
-   | [!UICONTROL Osservatore] | Può visualizzare le attività, ma non può crearle o modificarle. |
-   | [!UICONTROL Editore] | Simile al ruolo [!UICONTROL Osservatore] (può visualizzare le attività, ma non può crearle o modificarle). Tuttavia, il ruolo [!UICONTROL Editore] dispone dell&#39;autorizzazione aggiuntiva per attivare le attività. |
+   |---|---|
+   | **[!UICONTROL Approvatore]** | Può creare, modificare, attivare o interrompere le attività. |
+   | **[!UICONTROL Editor]** | Può creare e modificare le attività prima che siano in diretta, ma non può approvare l’avvio di un’attività. |
+   | **[!UICONTROL Osservatore]** | Può visualizzare le attività, ma non può crearle o modificarle. |
+   | **[!UICONTROL Editore]** | Simile al ruolo **[!UICONTROL Osservatore]** (può visualizzare le attività, ma non può crearle o modificarle). Tuttavia, il ruolo **[!UICONTROL Editore]** dispone dell&#39;autorizzazione aggiuntiva per attivare le attività. |
 
-Per ulteriori informazioni, vedi [Gestione delle autorizzazioni del prodotto in Admin Console](https://helpx.adobe.com/it/enterprise/using/manage-permissions-and-roles.html) nella *guida utente della versione Enterprise*.
+Per ulteriori informazioni, consulta [Gestione delle autorizzazioni del prodotto e dei ruoli in Admin Console](https://helpx.adobe.com/it/enterprise/using/manage-permissions-and-roles.html).
 
-## Video di formazione: configurazione delle aree di lavoro di Adobe Target ![Icona esercitazione](/help/main/assets/tutorial.png)
+## Risolvere i problemi relativi alla gestione degli utenti {#troubleshoot-user-management}
 
-Finalità di apprendimento:
+Questa sezione descrive un problema che può verificarsi durante la gestione degli utenti in [!DNL Target] e il motivo per cui si verifica.
+
+* **Un utente invitato non viene visualizzato nell&#39;elenco Utenti.**
+
+  Un utente invitato a [!DNL Target] non viene visualizzato nell&#39;elenco **[!UICONTROL Utenti]** (**[!UICONTROL Amministrazione]** > **[!UICONTROL Utenti]**) finché l&#39;utente non accede con il proprio account [!DNL Adobe Experience Cloud] e quindi a [!DNL Target Standard] o [!DNL Target Premium].
+
+## Video di formazione {#training-video}
+
++++ Configurare le aree di lavoro di Adobe Target
+
+Sono trattati i seguenti argomenti:
 
 * Accedere ad Admin Console dall’interfaccia di Adobe Target (tre modi)
-* Configurare un’area di lavoro in Adobe Admin Console
+* Configura un’area di lavoro in Adobe Admin Console:
   * Aggiungere utenti alle aree di lavoro
   * Aggiungere proprietà alle aree di lavoro
 * Comprendere le aree di lavoro predefinite
 
->[!NOTE]
->
->L&#39;interfaccia utente del menu [!DNL Target] [!UICONTROL Amministrazione] (in precedenza [!UICONTROL Configurazione]) è stata riprogettata per fornire prestazioni migliori, ridurre il tempo di manutenzione necessario per il rilascio di nuove funzionalità e migliorare l&#39;esperienza utente nel prodotto. Le informazioni contenute nel video seguente sono generalmente corrette; tuttavia, le opzioni potrebbero trovarsi in punti leggermente diversi. I video aggiornati verranno pubblicati a breve.
+L&#39;interfaccia utente del menu [!DNL Target] **[!UICONTROL Amministrazione]** (in precedenza **[!UICONTROL Configurazione]**) è stata riprogettata per fornire prestazioni migliori, ridurre il tempo di manutenzione necessario per il rilascio di nuove funzionalità e migliorare l&#39;esperienza utente nel prodotto. Le informazioni contenute nel video seguente sono generalmente corrette, ma le opzioni potrebbero trovarsi in posizioni leggermente diverse. I video aggiornati verranno pubblicati a breve.
 
->[!VIDEO](https://video.tv.adobe.com/v/3421732?captions=ita)
+>[!VIDEO](https://video.tv.adobe.com/v/19463/)
+
++++
 
 {{$include /help/_includes/do-not-localize/administrating-target/ai-augmented-c-user-management-c-user-management-user-management.md}}

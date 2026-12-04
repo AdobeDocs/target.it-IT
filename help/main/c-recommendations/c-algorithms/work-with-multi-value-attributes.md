@@ -19,9 +19,9 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
+source-git-commit: c04999d0bbdbac0ce3d84af43bf39c591aa757e4
 workflow-type: tm+mt
-source-wordcount: '502'
+source-wordcount: '498'
 ht-degree: 2%
 ---
 # Utilizzo di attributi con più valori {#multi-value-attributes}
@@ -44,7 +44,7 @@ Per gestire i consigli in questi scenari, è possibile passare dati con più val
 
 Per consentire a [!DNL Recommendations] di identificare dati con più valori, è necessario inviarli come array JSON.
 
-Per un parametro con più valori in JavaScript (`targetPageParams`), vedere [Implementazione di attributi con più valori](/help/main/c-recommendations/c-products/custom-entity-attributes.md#section_80FEFE49E8AF415D99B739AA3CBA2A14) in *Attributi di entità personalizzati*.
+Per un parametro con più valori in JavaScript (`targetPageParams`), vedere [Implementazione degli attributi con più valori](/help/main/c-recommendations/c-products/custom-entity-attributes.md#section_80FEFE49E8AF415D99B739AA3CBA2A14).
 
 In un file CSV, un attributo di entità con più valori viene inviato come array JSON nella cella dell’attributo, come nell’esempio seguente.
 

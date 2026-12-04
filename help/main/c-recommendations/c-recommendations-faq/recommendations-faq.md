@@ -2,7 +2,7 @@
 keywords: risoluzione dei problemi;domande frequenti;FAQ;consigli;caratteri speciali;ponderazione degli attributi;somiglianza contenuti
 description: Visualizza un elenco delle domande e risposte più frequenti sulle attività [!DNL Target Recommendations].
 title: Dove posso trovare domande e risposte su [!DNL Recommendations]?
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=it#premium newtab=true" tooltip="Scopri cosa è incluso in Target Premium."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Scopri cosa è incluso in Target Premium."
 feature: Recommendations
 role: User, Developer
 level: Intermediate
@@ -22,7 +22,7 @@ topic_v2:
     internal-label: Customer experience
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '3560'
 ht-degree: 10%
@@ -39,7 +39,7 @@ ht-degree: 10%
 
 +++ Gli oggetti [!DNL Recommendations] creati tramite l&#39;API vengono visualizzati nell&#39;interfaccia utente [!DNL Target]?
 
-Sì. Gli oggetti (**[!UICONTROL Criteri]**, **[!UICONTROL Progettazioni]**, **[!UICONTROL Raccolte]** e **[!UICONTROL Esclusioni]**) di [!UICONTROL Recommendations] creati tramite l&#39;API sono disponibili nell&#39;interfaccia utente e possono essere modificati tramite l&#39;API o l&#39;interfaccia utente [!DNL Target].
+Sì. Gli oggetti (**[!UICONTROL Criteri]**, **[!UICONTROL Progettazioni]**, **[!UICONTROL Raccolte]** e **[!UICONTROL Esclusioni]**) di **[!UICONTROL Recommendations]** creati tramite l&#39;API sono disponibili nell&#39;interfaccia utente e possono essere modificati tramite l&#39;API o l&#39;interfaccia utente [!DNL Target].
 
 +++
 
@@ -158,12 +158,12 @@ Se il visitatore non ha due sessioni attive contemporaneamente, gli elementi vis
 
 I criteri disponibili dipendono dalla categoria corrente. Quando vengono create le offerte di consigli, il selettore di algoritmi visualizza i criteri in base all’ID di categoria. Se la posizione in cui vengono applicati i criteri non contiene l’ID di categoria, alcuni criteri non sono disponibili nel selettore dell’algoritmo. Se nella mbox è utilizzata una posizione in cui l’ID di categoria è presente, il selettore di criteri contiene tutti i criteri applicabili.
 
-[!DNL Target] ha un&#39;impostazione [Filtra criteri incompatibili](https://experienceleague.adobe.com/docs/target-dev/developer/recommendations.html?lang=it){target=_blank} che controlla il filtro intelligente del selettore dell&#39;algoritmo. Per accedere all&#39;impostazione **[!UICONTROL Filtra criteri incompatibili]**, fare clic su **[!UICONTROL Amministrazione]** > **[!UICONTROL Consigli]**.
+[!DNL Target] ha un&#39;impostazione [Filtra criteri incompatibili](https://experienceleague.adobe.com/docs/target-dev/developer/recommendations.html){target=_blank} che controlla il filtro intelligente del selettore dell&#39;algoritmo. Per accedere all&#39;impostazione **[!UICONTROL Filtra criteri incompatibili]**, fare clic su **[!UICONTROL Amministrazione]** > **[!UICONTROL Consigli]**.
 
 ![Pagina Impostazioni consigli con l&#39;opzione Filtra criteri incompatibili evidenziata](assets/recs_settings_filter.png)
 
 * Se l&#39;impostazione **[!UICONTROL Filtra criteri incompatibili]** non è abilitata, [!DNL Target] non filtra gli algoritmi nel selettore degli algoritmi e vengono visualizzati tutti gli algoritmi.
-* Se l&#39;impostazione è abilitata, in [!UICONTROL Attività del Compositore esperienza visivo], [!DNL Target] legge il codice entityId e l&#39;ID di categoria dalla posizione selezionata. Vengono quindi visualizzati gli algoritmi basati su `currentItem|currentCategory`, se i rispettivi valori sono presenti in tale posizione. Di conseguenza, solo gli algoritmi compatibili con la posizione selezionata vengono visualizzati nel selettore degli algoritmi per impostazione predefinita. Gli algoritmi non compatibili possono essere comunque visualizzati deselezionando la casella di controllo **[!UICONTROL Compatibile]** durante la selezione dei criteri.
+* Se l&#39;impostazione è abilitata, in **[!UICONTROL Attività del Compositore esperienza visivo]**, [!DNL Target] legge il codice entityId e l&#39;ID di categoria dalla posizione selezionata. Vengono quindi visualizzati gli algoritmi basati su `currentItem|currentCategory`, se i rispettivi valori sono presenti in tale posizione. Di conseguenza, solo gli algoritmi compatibili con la posizione selezionata vengono visualizzati nel selettore degli algoritmi per impostazione predefinita. Gli algoritmi non compatibili possono essere comunque visualizzati deselezionando la casella di controllo **[!UICONTROL Compatibile]** durante la selezione dei criteri.
 
   ![Schermata Seleziona criteri con la casella di controllo Compatibile evidenziata](assets/compatible_checkbox.png)
 
@@ -176,7 +176,7 @@ I criteri disponibili dipendono dalla categoria corrente. Quando vengono create 
 
 >[!NOTE]
 >
->L&#39;impostazione **[!UICONTROL Filtra criteri incompatibili]** si applica solo alle attività create nel [!UICONTROL Compositore esperienza visivo] (VEC). Questa impostazione non è applicabile alle attività create nel **[!UICONTROL Compositore esperienza basato su moduli]**, perché [!DNL Target] non ha un contesto di posizione.
+>L&#39;impostazione **[!UICONTROL Filtra criteri incompatibili]** si applica solo alle attività create nel **[!UICONTROL Compositore esperienza visivo]** (VEC). Questa impostazione non è applicabile alle attività create nel **[!UICONTROL Compositore esperienza basato su moduli]**, perché [!DNL Target] non ha un contesto di posizione.
 
 +++
 
@@ -351,7 +351,7 @@ Questo errore si verifica in genere quando l’attività ha un set di risultati 
 
 ## Problemi noti {#known-issues}
 
-Di seguito sono riportati i problemi noti relativi alle attività [!UICONTROL Recommendations]:
+Di seguito sono riportati i problemi noti relativi alle attività **[!UICONTROL Recommendations]**:
 
 * Quando [!DNL Target] restituisce un&#39;offerta JSON con `getOffer()`, restituisce un tipo di JSON. Una progettazione JSON [!DNL Recommendations] restituisce tuttavia un tipo di HTML.
 * Le entità scadono correttamente una volta trascorsi 60 giorni senza ricevere aggiornamenti tramite un feed o l’API. Tuttavia, le entità scadute non vengono rimosse dall&#39;indice **[!UICONTROL Ricerca nel catalogo]** dopo la scadenza. Le entità eliminate tramite un feed o l&#39;API non vengono attualmente rimosse dall&#39;indice **[!UICONTROL Ricerca nel catalogo]**. (IRI-857)

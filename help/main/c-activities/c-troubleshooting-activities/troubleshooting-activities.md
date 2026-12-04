@@ -20,7 +20,7 @@ topic_v2:
     internal-label: Troubleshooting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: 60553a251a16f32ddc57cdbfb6d53a5d9e5e06b7
 workflow-type: tm+mt
 source-wordcount: '929'
 ht-degree: 7%
@@ -167,7 +167,7 @@ Come best practice, aggiorna l’attività utilizzando lo stesso metodo (interfa
 Dopo essere stato aggiunto come utente in [!DNL Target], è necessario il ruolo **[!UICONTROL Approvatore]** per creare attività.
 
 * Chiedi all&#39;amministratore del tuo account di renderti un approvatore.
-* Se sei l&#39;amministratore, assegnati il ruolo **[!UICONTROL Approvatore]** da **[!UICONTROL Amministrazione]** > **[!UICONTROL Utenti]** in [!DNL Target]. Consulta [Assegnarsi il ruolo Approvatore](/help/main/administrating-target/start-target.md#task_15CAA437A71444E2932B333D5E66A3C7).
+* Se sei l&#39;amministratore, assegnati il ruolo **[!UICONTROL Approvatore]** da **[!UICONTROL Amministrazione]** > **[!UICONTROL Utenti]** in [!DNL Target]. Consulta [Assegnarsi il ruolo Approvatore](/help/main/administrating-target/start-target.md#assign-approver).
 
 +++
 

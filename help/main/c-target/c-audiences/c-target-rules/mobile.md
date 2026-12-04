@@ -23,7 +23,7 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '829'
 ht-degree: 31%
@@ -32,7 +32,7 @@ ht-degree: 31%
 
 Crea tipi di pubblico in [!DNL Adobe Target] per indirizzare l&#39;attività a dispositivi mobili in base a parametri quali dispositivo mobile, tipo di dispositivo, fornitore, dimensioni dello schermo e altro ancora.
 
-Ad esempio, potrebbe essere utile mostrare contenuti diversi agli utenti che visitano la pagina utilizzando un telefono rispetto a quelli che visualizzano utilizzando un computer. In tal caso, è possibile selezionare il pubblico [!UICONTROL Mobile], quindi selezionare l&#39;opzione **[!UICONTROL Is Mobile Phone]**. Puoi quindi aggiungere qualsiasi dettaglio specifico che ti interessi, ad esempio il tipo di telefono, le dimensioni dello schermo (in pixel) e così via.
+Ad esempio, potrebbe essere utile mostrare contenuti diversi agli utenti che visitano la pagina utilizzando un telefono rispetto a quelli che visualizzano utilizzando un computer. In tal caso, è possibile selezionare il pubblico **[!UICONTROL Mobile]**, quindi selezionare l&#39;opzione **[!UICONTROL Is Mobile Phone]**. Puoi quindi aggiungere qualsiasi dettaglio specifico che ti interessi, ad esempio il tipo di telefono, le dimensioni dello schermo (in pixel) e così via.
 
 Il targeting per i dispositivi mobili è fornito da [DeviceAtlas](https://deviceatlas.com/device-data/user-agent-tester), un servizio di dotMobi. DeviceAtlas è un database completo di dispositivi mobili basato su dati compilati da numerose fonti, inclusi produttori e operatori di rete. Questi dati vengono poi verificati, incrociati e convalidati per generare un database ampio e accurato dei dispositivi mobili.
 
@@ -88,7 +88,7 @@ Quando esegui il targeting di dispositivi mobili, considera le seguenti informaz
 
 ### Targeting di dispositivi con iOS 12.2 o versione successiva
 
-A causa delle nuove modifiche introdotte in iOS 12.2, la creazione di un pubblico con regole definite da [!UICONTROL Nome marketing dispositivo] e [!UICONTROL Modello dispositivo] che specificano modelli iPhone è interessata. [!DNL Target] non può più eseguire il targeting di utenti che dispongono di iPhone con iOS 12.2 (o versione successiva) installato su di essi. Tuttavia, se tali utenti non dispongono di iOS 12.2 (o versioni successive), il targeting del modello iPhone continua a funzionare correttamente.
+A causa delle nuove modifiche introdotte in iOS 12.2, la creazione di un pubblico con regole definite da **[!UICONTROL Nome marketing dispositivo]** e **[!UICONTROL Modello dispositivo]** che specificano modelli iPhone è interessata. [!DNL Target] non può più eseguire il targeting di utenti che dispongono di iPhone con iOS 12.2 (o versione successiva) installato su di essi. Tuttavia, se tali utenti non dispongono di iOS 12.2 (o versioni successive), il targeting del modello iPhone continua a funzionare correttamente.
 
 L’aggiornamento iOS 12.2 (o versioni successive) non influisce sull’identificazione dei seguenti modelli, poiché questi non supportano l’aggiornamento a iOS 12.2: iPhone, iPhone 3G, iPhone 3GS, iPhone 4, iPhone 4s, iPhone 5, iPhone 5c, iPad, iPad 2, display iPad/Retina, iPad Retina (4a generazione), iPod Touch 4 e iPod Touch 5.
 
@@ -111,6 +111,6 @@ Questo video contiene informazioni sull&#39;utilizzo delle categorie di pubblico
 * Creazione di un pubblico
 * Definizione delle categorie di pubblico
 
->[!VIDEO](https://video.tv.adobe.com/v/3507776?captions=ita)
+>[!VIDEO](https://video.tv.adobe.com/v/17392)
 
 {{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-c-target-rules-mobile.md}}

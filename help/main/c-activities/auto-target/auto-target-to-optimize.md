@@ -2,7 +2,7 @@
 keywords: targeting automatico;targeting;allocazione traffico;domande frequenti;faq;risoluzione dei problemi;risoluzione problemi
 description: Scopri in che modo un’attività di [!UICONTROL Targeting automatico] fornisce l’esperienza più personalizzata a ogni visitatore in base ai profili del cliente e al comportamento di visitatori simili.
 title: Cos'è un'attività di [!UICONTROL Targeting automatico]?
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=it#premium newtab=true" tooltip="Scopri cosa è incluso in Target Premium."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Scopri cosa è incluso in Target Premium."
 feature: Auto-Target
 role: User
 level: Intermediate
@@ -38,7 +38,7 @@ topic_v2:
     internal-label: Machine learning
   - id: fd2e3797-f2ea-4b36-a9af-52acf5e90513
     internal-label: Customer profiles
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '2072'
 ht-degree: 12%
@@ -148,7 +148,7 @@ Per regolare la percentuale di **[!UICONTROL controllo]**, fai clic su **[!UICON
 
 Considera **[!UICONTROL Targeting automatico]** invece di **[!UICONTROL Automated Personalization]** quando desideri definire l&#39;intera esperienza, utilizzare il set completo di **[!UICONTROL funzioni del Compositore esperienza visivo]** o apportare modifiche strutturali alla pagina.
 
-| | [!UICONTROL Targeting automatico] | [!UICONTROL Personalizzazione automatizzata] |
+| | **[!UICONTROL Targeting automatico]** | **[!UICONTROL Personalizzazione automatizzata]** |
 |---|---|---|
 | **Definizione esperienza** | Puoi definire l’intera esperienza, che può contenere più modifiche. | Le singole offerte vengono combinate automaticamente per formare un’esperienza. |
 | **[!UICONTROL Funzionalità del Compositore esperienza visivo]** | **[!UICONTROL Il Targeting automatico]** è incorporato nel flusso di lavoro di attività A/B, quindi beneficia di un Compositore esperienza visivo più maturo e completo. Puoi anche utilizzare [collegamenti di controllo qualità](/help/main/c-activities/c-activity-qa/activity-qa.md). | L’editor di codice personalizzato, più tipi di pubblico e altre funzioni non sono supportati. |

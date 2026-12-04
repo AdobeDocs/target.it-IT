@@ -16,14 +16,14 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '539'
 ht-degree: 47%
 ---
 # Crea tipi di pubblico in [!DNL Target]
 
-Crea tipi di pubblico personalizzati e salvali nella libreria [!DNL Adobe Target] [!UICONTROL Tipi di pubblico] per utilizzarli nelle attività. Puoi anche copiare un pubblico esistente da modificare per crearne uno simile e combinare più tipi di pubblico.
+Crea tipi di pubblico personalizzati e salvali nella libreria [!DNL Adobe Target] **[!UICONTROL Tipi di pubblico]** per utilizzarli nelle attività. Puoi anche copiare un pubblico esistente da modificare per crearne uno simile e combinare più tipi di pubblico.
 
 ## Panoramica sul pubblico
 
@@ -49,11 +49,11 @@ Ad esempio, la regola seguente è destinata ai visitatori che utilizzano [!DNL C
 
    ![immagine dell&#39;elenco dei tipi di pubblico](assets/audiences_list.png)
 
-1. Nell&#39;elenco [!UICONTROL Tipi di pubblico] fare clic su **[!UICONTROL Crea pubblico]**.
+1. Nell&#39;elenco **[!UICONTROL Tipi di pubblico]** fare clic su **[!UICONTROL Crea pubblico]**.
 
    Oppure
 
-   Per copiare un pubblico esistente, dall&#39;elenco [!UICONTROL Tipi di pubblico] fare clic sull&#39;icona **[!UICONTROL Altre azioni]** ( ![Altre azioni](/help/main/assets/icons/MoreSmallListVert.svg) ) per il pubblico da copiare, quindi fare clic su **[!UICONTROL Duplica]**. Ora puoi modificare il pubblico per crearne uno simile.
+   Per copiare un pubblico esistente, dall&#39;elenco **[!UICONTROL Tipi di pubblico]** fare clic sull&#39;icona **[!UICONTROL Altre azioni]** ( ![Altre azioni](/help/main/assets/icons/MoreSmallListVert.svg) ) per il pubblico da copiare, quindi fare clic su **[!UICONTROL Duplica]**. Ora puoi modificare il pubblico per crearne uno simile.
 
 1. Digita un nome descrittivo e univoco per il pubblico e una descrizione facoltativa.
 
@@ -92,6 +92,6 @@ Questo video include informazioni su come creare i tipi di pubblico.
 * Creazione di un pubblico
 * Definizione delle categorie di pubblico
 
->[!VIDEO](https://video.tv.adobe.com/v/3507776?captions=ita)
+>[!VIDEO](https://video.tv.adobe.com/v/17392)
 
 {{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-create-audience.md}}

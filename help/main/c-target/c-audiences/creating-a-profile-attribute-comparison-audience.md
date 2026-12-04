@@ -20,7 +20,7 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '444'
 ht-degree: 55%
@@ -35,7 +35,7 @@ Definisci un pubblico in [!DNL Adobe Target] per confrontare due attributi di pr
 
 ## Panoramica {#section_303CBC78194D49A2A004945D425441E1}
 
-I tipi di pubblico sono definiti da regole che determinano chi è incluso o escluso da un&#39;attività di [!DNL Target]. Una definizione di pubblico può includere più regole e ogni regola può includere più parametri. Se una delle regole incluse utilizza la categoria [!UICONTROL Profilo visitatore], puoi definire una regola in base al valore specifico di un attributo del profilo visitatore o confrontare il valore di tale attributo con un altro attributo del profilo visitatore.
+I tipi di pubblico sono definiti da regole che determinano chi è incluso o escluso da un&#39;attività di [!DNL Target]. Una definizione di pubblico può includere più regole e ogni regola può includere più parametri. Se una delle regole incluse utilizza la categoria **[!UICONTROL Profilo visitatore]**, puoi definire una regola in base al valore specifico di un attributo del profilo visitatore o confrontare il valore di tale attributo con un altro attributo del profilo visitatore.
 
 Ad esempio, supponiamo che tu lavori per una società di mobili e abbia caricato due punteggi di tendenza del cliente in [!DNL Target]:
 
@@ -79,6 +79,6 @@ Per ulteriori informazioni, consulta [Metodi per ottenere dati in Target](https:
 
 Per ulteriori informazioni e uno scenario in cui potresti utilizzare questa funzione, guarda il seguente video:
 
->[!VIDEO](https://video.tv.adobe.com/v/329907?captions=ita)
+>[!VIDEO](https://video.tv.adobe.com/v/23218/)
 
 {{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-creating-a-profile-attribute-comparison-audience.md}}

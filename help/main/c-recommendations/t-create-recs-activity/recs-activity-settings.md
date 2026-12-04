@@ -2,7 +2,7 @@
 keywords: Consigli;Impostazioni;nome;finalità;priorità;durata;impostazioni di generazione rapporti;altri metadati
 description: Scopri come configurare le impostazioni utilizzate per descrivere e controllare un’attività Consigli in Adobe Target.
 title: Come Si Configurano Le Impostazioni Delle Attività Consigli?
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=it#premium newtab=true" tooltip="Scopri cosa è incluso in Target Premium."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Scopri cosa è incluso in Target Premium."
 feature: Recommendations
 role: User
 level: Intermediate
@@ -26,7 +26,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '488'
 ht-degree: 13%
@@ -47,7 +47,7 @@ Fai clic sull&#39;icona Altre azioni ( ![Icona Altre azioni](/help/main/assets/i
 
 I seguenti caratteri non sono consentiti nel nome di un&#39;attività: `/`, `?`, `#`, `:`, `=`, `+`, `-` e `@`.
 
-Se il nome di un&#39;attività [!DNL Recommendations] esiste già per un&#39;altra attività in [!UICONTROL Recommendations Classic], la nuova attività verrà risincronizzata con un nuovo nome. Il nuovo nome è il nome originale con una marca temporale aggiunta, per renderlo univoco. Viene visualizzato in [!DNL Target Standard/Premium] e [!UICONTROL Recommendations Classic].
+Se il nome di un&#39;attività [!DNL Recommendations] esiste già per un&#39;altra attività in **[!UICONTROL Recommendations Classic]**, la nuova attività verrà risincronizzata con un nuovo nome. Il nuovo nome è il nome originale con una marca temporale aggiunta, per renderlo univoco. Viene visualizzato in [!DNL Target Standard/Premium] e **[!UICONTROL Recommendations Classic]**.
 
 ## Finalità
 
@@ -97,6 +97,6 @@ Questo video illustra le seguenti impostazioni per le attività:
 * Aggiungi dei tipi di pubblico per i rapporti per creare filtri per i rapporti.
 * Immetti le note per l&#39;attività.
 
->[!VIDEO](https://video.tv.adobe.com/v/3507949?captions=ita)
+>[!VIDEO](https://video.tv.adobe.com/v/17381)
 
 {{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-t-create-recs-activity-recs-activity-settings.md}}

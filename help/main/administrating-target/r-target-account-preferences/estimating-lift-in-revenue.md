@@ -1,7 +1,7 @@
 ---
 keywords: incremento ricavi;ricavi;stima incremento ricavi;calcolo ricavi;valore stimato
-description: Stimare l’incremento che potresti raggiungere se ogni visitatore vede l’esperienza vincente, se le tendenze continuano come hanno fatto durante il test.
-title: Cosa posso stimare l’incremento dei ricavi?
+description: Stimare l’incremento che potrebbe essere raggiunto se ogni visitatore vede l’esperienza vincente, se le tendenze continuano come hanno fatto durante il test.
+title: Stimare l’Incremento dei ricavi
 feature: Administration & Configuration
 role: Admin
 level: Intermediate
@@ -23,45 +23,54 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 3c19f1871b617d86c6ba2ce7842db3aa6e03edab
+source-git-commit: 60553a251a16f32ddc57cdbfb6d53a5d9e5e06b7
 workflow-type: tm+mt
-source-wordcount: '536'
-ht-degree: 84%
+source-wordcount: '510'
+ht-degree: 11%
 ---
-# Stimare l’Incremento dei ricavi
+# Stimare l’Incremento dei ricavi {#estimating-lift}
 
-Utilizza [!DNL Adobe Target] per stimare l&#39;incremento dei ricavi potenziali se tutti gli utenti visualizzassero l&#39;esperienza vincente.
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** scopri come [!DNL Target] stima l&#39;incremento dei ricavi se tutti i visitatori visualizzano l&#39;esperienza vincente e quando la stima non viene visualizzata.
+
+>[!ENDSHADEBOX]
 
 >[!NOTE]
 >
->L&#39;incremento stimato non è al momento disponibile per le attività [!UICONTROL Targeting esperienza] (XT).
+>L&#39;incremento stimato non è al momento disponibile per le attività **[!UICONTROL Targeting esperienza]** (XT).
 
-La funzione per la stima dell’incremento è disattivata per impostazione predefinita. Può essere attivata nelle preferenze dell’account. Solo gli utenti amministratore di Experience Cloud possono abilitare o disabilitare questa funzione. Se la stima dell’incremento è disattivata, i campi corrispondenti non vengono visualizzati nell’interfaccia. La disattivazione della funzione non si traduce in una perdita di dati, compresi i dati utilizzati per le stime. Le stime si basano sui dati raccolti indipendentemente dallo stato di attivazione della funzione.
+[!DNL Adobe Target] può stimare l&#39;incremento dei ricavi che si otterrebbe se tutti i visitatori visualizzassero l&#39;esperienza vincente e le tendenze continuassero come durante il test. La stima si basa sull’incremento ottenuto dall’esperienza vincente e sul numero totale di visitatori nell’arco della durata dell’attività.
 
 >[!IMPORTANT]
 >
->L’incremento stimato è solo una stima. La sua precisione dipende da una serie di fattori, inclusi i dati previsionali basati sulla continuità delle tendenze correnti. Si tratta di stime basate sulle prestazioni passate e non devono essere utilizzate a scopo di orientamento finanziario. I risultati futuri possono variare.
+>L’incremento stimato è solo una stima. La sua precisione dipende da una serie di fattori, inclusi i dati previsionali basati sulla continuità delle tendenze correnti. I valori si basano sulle prestazioni passate e non devono essere utilizzati a scopo di orientamento finanziario. I risultati futuri possono variare.
 
-La funzione di stima calcola la quantità di incremento conseguito dall’esperienza vincente e il numero totale di visitatori per tutta la durata dell’attività, e fornisce l’incremento potenzialmente realizzabile se ogni visitatore visualizza l’esperienza vincente, in caso di tendenze uguali a quelle presenti durante il test.
+La funzione per la stima dell’incremento è disattivata per impostazione predefinita. Solo gli utenti amministratori [!DNL Experience Cloud] possono abilitarla o disabilitarla nelle preferenze dell&#39;account. Per ulteriori informazioni, vedere [Configurare la generazione di rapporti](/help/main/administrating-target/reporting.md). Quando la funzione è disattivata, i campi corrispondenti non vengono visualizzati nell’interfaccia. La disattivazione di questa funzione non si traduce in una perdita di dati, inclusi i dati utilizzati per le stime, perché tali dati vengono raccolti indipendentemente dal fatto che la funzione sia abilitata o meno.
 
-La stima dell’incremento dei ricavo è calcolata in base al ricavo per visitatore (Revenue per Visit, RPV) ottenuto dalla metrica dell’obiettivo primario.
+## Modalità di calcolo della stima
 
-L’incremento stimato viene calcolato utilizzando la seguente formula: (&lt;RPV esperienza vincente> - &lt;RPV esperienza di controllo&lt;)&#42;&lt;numero totale di visitatori nell’attività>
+L&#39;incremento stimato dei ricavi si basa sul Ricavo per visita (RPV) della metrica **[!UICONTROL Obiettivo primario]**, utilizzando la formula seguente:
 
-Se nella forma condensata è presente solo una cifra prima del decimale, il risultato viene arrotondato al massimo a una cifra decimale. Ad esempio: $ 1,6 M, $ 60 K, $ 900, $ 8,5 K, $ 205 K.
+`(<winning experience RPV> - <control experience RPV>) * <total number of visitors in the activity>`
 
-Ad esempio, se l’esperienza vincente mostra un incremento di $ 0,59 e quella di controllo un incremento di $ 0,15, la stima calcola un incremento di $ 0,44 per visitatore. Considerando 75.000 visitatori, se tutti visualizzano l’esperienza vincente e le tendenze correnti non subiscono modifiche, l’incremento dei ricavi sarà di $ 33.000.
+Il risultato viene condensato e arrotondato al massimo a una cifra decimale quando la forma condensata ha solo una cifra prima del decimale. Ad esempio: $ 1,6 M, $ 60 K, $ 900, $ 8,5 K, $ 205 K.
 
-Analogamente, se l’esperienza vincente mostra un incremento di $ 0,17 rispetto all’esperienza di controllo e durante il test ci sono stati 192.000 visitatori, se le tendenze attuali restano stabili puoi aspettarti un incremento dei ricavi di $ 32.640.
+Prendi in considerazione gli esempi seguenti:
 
-Il campo della stima dell’incremento dei ricavi è visualizzato come “---” nelle seguenti circostanze:
+* L’esperienza vincente mostra un incremento di $ 0,59 e l’esperienza di controllo mostra un incremento di $ 0,15, una differenza di $ 0,44 per visitatore. Con 75.000 visitatori, l’aumento dei ricavi è di $ 33.000 se tutti i visitatori vedono l’esperienza vincente e le tendenze correnti continuano.
+* L’esperienza vincente mostra un incremento di 0,17 $ rispetto all’esperienza di controllo e il test ha avuto 192.000 visitatori. L&#39;aumento dei ricavi previsto è di $ 32.640 se le tendenze correnti continuano.
 
-* Se il numero di visitatori non è sufficiente a calcolare una stima ragionevole.
-* Se il valore stimato della metrica non è stato fornito sulla relativa pagina di configurazione.
-* Se l’esperienza migliore risulta essere quella di controllo.
+I ricavi stimati se il 100% dei visitatori visualizza l&#39;esperienza vincente vengono visualizzati nella parte superiore dei rapporti [!DNL Target].
 
-Quando si impostano gli obiettivi di un’attività, il campo Valore stimato fornisce un valore per l’obiettivo. Questo valore consente a Target di calcolare un incremento stimato dei ricavi. Questo campo è facoltativo; tuttavia, i ricavi incrementali per eventuali metriche non collegate ai ricavi non possono essere calcolate senza di esso. Il tipo di dati è valuta. Questo campo viene visualizzato progressivamente dopo che l’utente indica l’azione intrapresa per soddisfare l’obiettivo.
+## Valore stimato di un obiettivo
 
-Le entrate stimate nel caso in cui il 100% dei visitatori visualizzi l’esperienza vincente, sono riportate nella parte superiore dei rapporti di Target.
+Quando si impostano gli obiettivi di un&#39;attività, il campo **[!UICONTROL Valore stimato]** fornisce un valore monetario per l&#39;obiettivo. Questo valore consente a [!DNL Target] di calcolare l&#39;incremento stimato dei ricavi. Il campo è facoltativo, ma i ricavi incrementali di qualsiasi metrica non relativa ai ricavi non possono essere calcolati senza di esso. Il tipo di dati è valuta e il campo viene visualizzato progressivamente dopo che l’utente indica l’azione intrapresa per soddisfare l’obiettivo.
+
+L’incremento stimato nel campo delle entrate mostra &quot;—&quot; nelle seguenti circostanze:
+
+* Non ci sono stati abbastanza visitatori per calcolare una stima ragionevole.
+* Nella pagina di impostazione della metrica non è stato fornito alcun valore stimato per la metrica.
+* L’esperienza con le prestazioni migliori è il controllo.
 
 {{$include /help/_includes/do-not-localize/administrating-target/ai-augmented-r-target-account-preferences-estimating-lift-in-revenue.md}}

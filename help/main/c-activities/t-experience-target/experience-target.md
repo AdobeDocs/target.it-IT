@@ -27,7 +27,7 @@ topic_v2:
     internal-label: Customer experience
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '416'
 ht-degree: 2%
@@ -40,23 +40,23 @@ ht-degree: 2%
 
 >[!ENDSHADEBOX]
 
-[!UICONTROL La funzione Targeting esperienza] (XT) fornisce contenuti a un pubblico specifico in base a una serie di regole e criteri definiti dall&#39;addetto al marketing. È utile per definire regole, tra cui [geotargeting](/help/main/c-target/c-audiences/c-target-rules/geo.md), che rivolgono un&#39;esperienza o un contenuto specifico a un determinato pubblico. È possibile definire diverse regole in una singola attività per fornire diverse varianti di contenuto a tipi di pubblico diversi.
+**[!UICONTROL La funzione Targeting esperienza]** (XT) fornisce contenuti a un pubblico specifico in base a una serie di regole e criteri definiti dall&#39;addetto al marketing. È utile per definire regole, tra cui [geotargeting](/help/main/c-target/c-audiences/c-target-rules/geo.md), che rivolgono un&#39;esperienza o un contenuto specifico a un determinato pubblico. È possibile definire diverse regole in una singola attività per fornire diverse varianti di contenuto a tipi di pubblico diversi.
 
-Quando i visitatori visualizzano il tuo sito, [!UICONTROL Targeting esperienza] valuta tali visitatori per determinare se soddisfano i criteri impostati. Se soddisfano i criteri, vengono inclusi nell’attività e viene visualizzata l’esperienza progettata per il pubblico idoneo.
+Quando i visitatori visualizzano il tuo sito, **[!UICONTROL Targeting esperienza]** valuta tali visitatori per determinare se soddisfano i criteri impostati. Se soddisfano i criteri, vengono inclusi nell’attività e viene visualizzata l’esperienza progettata per il pubblico idoneo.
 
-[!UICONTROL Targeting esperienza] è un primo passo nel mondo della personalizzazione e spesso inizia con test A/B. Un addetto al marketing esegue un test A/B e, utilizzando i tipi di pubblico di reporting, rileva che diverse esperienze risuonano con tipi di pubblico diversi. [!UICONTROL Targeting esperienza] consente all&#39;addetto al marketing di utilizzare tale individuazione e di passare al targeting a lungo termine del contenuto per questi diversi segmenti di pubblico.
+**[!UICONTROL Targeting esperienza]** è un primo passo nel mondo della personalizzazione e spesso inizia con test A/B. Un addetto al marketing esegue un test A/B e, utilizzando i tipi di pubblico di reporting, rileva che diverse esperienze risuonano con tipi di pubblico diversi. **[!UICONTROL Targeting esperienza]** consente all&#39;addetto al marketing di utilizzare tale individuazione e di passare al targeting a lungo termine del contenuto per questi diversi segmenti di pubblico.
 
 ## Scenario: da test A/B a Targeting esperienza {#xt-scenario}
 
 Supponiamo che il tuo sito web sia dotato di attrezzature per esterni. I rapporti per il test A/B indicano che tre esperienze risuonano con tipi di pubblico diversi. Per applicare questa scoperta, vuoi visualizzare un’immagine protagonista diversa sulla pagina home per attrarre ogni pubblico, a seconda della posizione o degli hobby dei visitatori. Vuoi mostrare un’immagine di trekking ai visitatori del New Jersey, una di surf ai visitatori delle Hawaii e una terza immagine a un pubblico che ama andare in bicicletta.
 
-Un&#39;attività [!UICONTROL Targeting esperienza] ti consente di indirizzare questi tre tipi di pubblico con un&#39;immagine protagonista diversa per ciascuno di essi. Nel video seguente viene descritto come portare il test A/B al livello successivo con [!UICONTROL Targeting esperienza]. Viene illustrato come:
+Un&#39;attività **[!UICONTROL Targeting esperienza]** ti consente di indirizzare questi tre tipi di pubblico con un&#39;immagine protagonista diversa per ciascuno di essi. Nel video seguente viene descritto come portare il test A/B al livello successivo con **[!UICONTROL Targeting esperienza]**. Viene illustrato come:
 
-* Configura un&#39;attività [!UICONTROL Targeting esperienza] utilizzando il flusso di lavoro guidato in tre passaggi.
+* Configura un&#39;attività **[!UICONTROL Targeting esperienza]** utilizzando il flusso di lavoro guidato in tre passaggi.
 * Distribuisci contenuti specifici per la posizione a tipi di pubblico in diverse aree geografiche, creando esperienze mirate per entrambi gli stati e una terza esperienza per gli appassionati di ciclismo.
 * Riordina le tre esperienze in modo che il contenuto giusto venga distribuito al pubblico giusto.
 
->[!VIDEO](https://video.tv.adobe.com/v/41140?captions=ita)
+>[!VIDEO](https://video.tv.adobe.com/v/22418/)
 
 Dopo aver guardato il video, continua con [Creare un&#39;attività Targeting esperienze](/help/main/c-activities/t-experience-target/t-xt-create/xt-create.md).
 

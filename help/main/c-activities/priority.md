@@ -20,7 +20,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '1043'
 ht-degree: 19%
@@ -64,7 +64,7 @@ Se l’azienda utilizza esclusivamente il Compositore esperienza visivo, è poss
 
 ## [!UICONTROL Compositore esperienza basato su moduli] e Compositore esperienza visivo {#section_4620253E1CE942DD830724C7822B175F}
 
-Se l&#39;azienda utilizza il [!UICONTROL Compositore esperienza basato su moduli] *e* il Compositore esperienza visivo, è possibile distribuire il contenuto di più [!UICONTROL attività del Compositore esperienza basato su moduli] e del Compositore esperienza visivo. In precedenza, era possibile eseguire una sola attività dal flusso di lavoro basato su moduli. Non esiste più un limite al numero di attività basate su moduli che possono essere consegnate.
+Se l&#39;azienda utilizza il **[!UICONTROL Compositore esperienza basato su moduli]** *e* il Compositore esperienza visivo, è possibile distribuire il contenuto di più **[!UICONTROL attività del Compositore esperienza basato su moduli]** e del Compositore esperienza visivo. In precedenza, era possibile eseguire una sola attività dal flusso di lavoro basato su moduli. Non esiste più un limite al numero di attività basate su moduli che possono essere consegnate.
 
 Le attività vengono consegnate in base al seguente flusso decisionale:
 
@@ -74,7 +74,7 @@ Le attività vengono consegnate in base al seguente flusso decisionale:
 
    {{visitor-matching}}
 
-1. [!DNL Target] controlla quali delle attività corrispondenti hanno la priorità più alta e se tale attività è stata creata nel [!UICONTROL Compositore esperienza basato su moduli] o nel Compositore esperienza visivo.
+1. [!DNL Target] controlla quali delle attività corrispondenti hanno la priorità più alta e se tale attività è stata creata nel **[!UICONTROL Compositore esperienza basato su moduli]** o nel Compositore esperienza visivo.
 1. Se un’attività basata su modulo ha la priorità più elevata, il suo contenuto viene restituito insieme a quello di tutte le attività del Compositore esperienza visivo corrispondenti.
 1. Se un’attività del Compositore esperienza visivo ha la priorità più alta, viene restituito il contenuto di tutte le attività del Compositore esperienza visivo corrispondenti, ma non viene restituito alcun contenuto di attività basato su moduli.
 1. I risultati di tutte le attività eseguite sulla pagina vengono conteggiati e si riflettono nei rapporti.
@@ -128,6 +128,6 @@ Questo video include informazioni sulle impostazioni delle attività.
 * Aggiungere tipi di pubblico da usare come filtri nella generazione di rapporti
 * Inserire delle note per le attività
 
->[!VIDEO](https://video.tv.adobe.com/v/3507949?captions=ita)
+>[!VIDEO](https://video.tv.adobe.com/v/17381)
 
 {{$include /help/_includes/do-not-localize/c-activities/ai-augmented-priority.md}}

@@ -23,7 +23,7 @@ topic_v2:
     internal-label: Customer experience
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '569'
 ht-degree: 17%
@@ -32,7 +32,7 @@ ht-degree: 17%
 
 >[!BEGINSHADEBOX]
 
-**In questa pagina:** scopri come utilizzare le regole di consegna pagine nel [!UICONTROL Compositore esperienza visivo] per includere la stessa esperienza in pagine con una struttura simile.
+**In questa pagina:** scopri come utilizzare le regole di consegna pagine nel **[!UICONTROL Compositore esperienza visivo]** per includere la stessa esperienza in pagine con una struttura simile.
 
 >[!ENDSHADEBOX]
 
@@ -57,7 +57,7 @@ Le pagine in cui viene visualizzata un’esperienza vengono specificate con le r
 
 1. Crea o modifica un&#39;attività come descritto in [Attività](/help/main/c-activities/activities.md).
 
-1. Nel [!UICONTROL Compositore esperienza visivo] (VEC), fai clic sull&#39;icona **[!UICONTROL Configura]** ( ![icona Configura](/help/main/assets/icons/Setting.svg) ), quindi seleziona **[!UICONTROL Consegna pagine]**.
+1. Nel **[!UICONTROL Compositore esperienza visivo]** (VEC), fai clic sull&#39;icona **[!UICONTROL Configura]** ( ![icona Configura](/help/main/assets/icons/Setting.svg) ), quindi seleziona **[!UICONTROL Consegna pagine]**.
 
    ![Attività](assets/vec_edit_1.png)
 
@@ -99,7 +99,7 @@ Le regole di modello possono eseguire il rendering della stessa attività in tut
 
 1. Crea o modifica un&#39;attività come descritto in [Attività](/help/main/c-activities/activities.md).
 
-1. Per specificare il dominio in cui viene visualizzata l&#39;esperienza, nel [!UICONTROL Compositore esperienza visivo] fai clic sull&#39;icona **[!UICONTROL Configura]** ( ![icona Configura](/help/main/assets/icons/Setting.svg) ), quindi seleziona **[!UICONTROL Consegna pagine]**.
+1. Per specificare il dominio in cui viene visualizzata l&#39;esperienza, nel **[!UICONTROL Compositore esperienza visivo]** fai clic sull&#39;icona **[!UICONTROL Configura]** ( ![icona Configura](/help/main/assets/icons/Setting.svg) ), quindi seleziona **[!UICONTROL Consegna pagine]**.
 
 1. Fai clic su **[!UICONTROL Aggiungi regola]** > **[!UICONTROL Dominio]**.
 

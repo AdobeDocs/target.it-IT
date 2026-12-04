@@ -2,7 +2,7 @@
 keywords: consigli;algoritmi consigli;attività consigli;recommendations classic
 description: Rivedi le informazioni per comprendere le differenze tra le precedenti attività di Recommendations Classic e le attività Consigli in [!DNL Target] Premium.
 title: Qual è la differenza tra Recommendations Classic e la funzione Consigli in [!DNL Target] Premium?
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=it#premium newtab=true" tooltip="Scopri cosa è incluso in Target Premium."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Scopri cosa è incluso in Target Premium."
 feature: Recommendations
 role: User
 level: Intermediate
@@ -30,7 +30,7 @@ topic_v2:
     internal-label: Customer experience
   - id: d3cdead0-685a-4489-9250-4bb709942f66
     internal-label: Data collection
-source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '629'
 ht-degree: 19%
@@ -57,7 +57,7 @@ L&#39;attività [!DNL Recommendations] in [!DNL Target] migliora [!DNL Recommend
 
 ## Consigli come offerta {#recs-as-offer}
 
-I consigli possono essere inclusi nelle attività [!UICONTROL Test A/B] (tra cui [!UICONTROL Allocazione automatica] e [!UICONTROL Targeting automatico]) e [!UICONTROL Targeting esperienza] (XT). Questo consente, tra l’altro, di testare e indirizzare contenuti di consigli e non di consigli all’interno della stessa attività. Per ulteriori informazioni, consulta [Consigli come offerta](/help/main/c-recommendations/recommendations-as-an-offer.md).
+I consigli possono essere inclusi nelle attività **[!UICONTROL Test A/B]** (tra cui **[!UICONTROL Allocazione automatica]** e **[!UICONTROL Targeting automatico]**) e **[!UICONTROL Targeting esperienza]** (XT). Questo consente, tra l’altro, di testare e indirizzare contenuti di consigli e non di consigli all’interno della stessa attività. Per ulteriori informazioni, consulta [Consigli come offerta](/help/main/c-recommendations/recommendations-as-an-offer.md).
 
 ## Criteri {#criteria-comparison}
 

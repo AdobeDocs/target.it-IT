@@ -18,37 +18,51 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 9e4196027195539cbd7ececa1ebc02f463636c4f
+source-git-commit: e60373ec2883d526376bbe8d9acf8488c5cb95fa
 workflow-type: tm+mt
-source-wordcount: '285'
-ht-degree: 35%
+source-wordcount: '370'
+ht-degree: 10%
 ---
-# [!UICONTROL Rapporto Contributo Posizione] (MVT)
+# [!UICONTROL Rapporto Contributo Posizione] (MVT) {#location-contribution-report}
 
-Il rapporto [!UICONTROL Contributo posizione] mostra le prestazioni di ogni elemento e di ogni offerta.
+>[!BEGINSHADEBOX]
 
-La parte superiore del rapporto mostra la metrica, le date di inizio e di fine e il pubblico utilizzato nel rapporto. Puoi modificare ciascuno di questi fattori.
+**In questa pagina:** Scopri come leggere il report **[!UICONTROL Contributo posizione]** di un test multivariato, inclusa la tabella degli elementi e la tabella delle offerte.
 
->[!NOTE]
->
->Tieni presente le seguenti informazioni mentre lavori con il rapporto [!UICONTROL Contributo posizione]:
->
->* I selettori di pubblico e metriche sono disponibili solo se [!DNL Analytics] è utilizzato come origine per la generazione di rapporti (A4T).
->
->* I dati per il report [!UICONTROL Contributo posizione] vengono recuperati dal backend [!DNL Target] anche se l&#39;attività è configurata per utilizzare [!UICONTROL Analytics come origine per la generazione di rapporti] (A4T).
->
->* I dati per il report [!UICONTROL Contributo posizione] vengono recuperati per l&#39;ambiente &quot;Produzione&quot; anche se a livello di account [!DNL Target] è definito un ambiente predefinito diverso.
+>[!ENDSHADEBOX]
 
-Il report [!UICONTROL Contributo posizione] include due tabelle.
+Il report **[!UICONTROL Contributo posizione]** mostra le prestazioni di ogni elemento e di ogni offerta di un&#39;attività Test multivariato (MVT). La parte superiore del rapporto mostra la metrica, le date di inizio e di fine e il pubblico utilizzato nel rapporto. Puoi modificare ciascuno di questi fattori.
 
-La prima tabella mostra l’influenza relativa di ogni elemento. Questa tabella mostra quali degli elementi in cui sono state aggiunte le offerte generano il maggior numero di conversioni.
+Per visualizzare il report, fai clic sull&#39;icona **[!UICONTROL Contributo posizione]** ( ![Icona Contributo posizione](/help/main/assets/icons/LocationContribution.svg) ) nella scheda **[!UICONTROL Rapporti]** dell&#39;attività. Per altre visualizzazioni e report, vedere [Visualizzazione di un report](/help/main/c-reports/reports.md#section_C4591A32F6D04C95A1AD5A377C27C28B).
 
-La seconda tabella fornisce un rapporto a livello di offerta. Mostra tasso di conversione, incremento e affidabilità per ogni offerta in ogni elemento. Questa tabella consente di determinare quali offerte sono più efficaci. La seconda colonna mostra i valori per la metrica selezionata (tasso di conversione, ricavo per visita, valore medio dell’ordine, ordini o metriche di coinvolgimento) dell’offerta e di una standardizzazione.
+## Considerazioni
+
+Tieni presente le seguenti informazioni mentre lavori con il rapporto **[!UICONTROL Contributo posizione]**:
+
+* I selettori di pubblico e metriche sono disponibili solo se [!DNL Analytics] è utilizzato come origine per la generazione di rapporti (A4T).
+* I dati per il report vengono recuperati dal backend [!DNL Target], anche se l&#39;attività è configurata per utilizzare **[!UICONTROL Analytics come origine per la generazione di rapporti]** (A4T).
+* I dati per il report vengono recuperati per l&#39;ambiente &quot;Produzione&quot;, anche se a livello di account [!DNL Target] è definito un ambiente predefinito diverso.
+
+## Tabelle dei rapporti
+
+Il report **[!UICONTROL Contributo posizione]** include due tabelle.
+
+### Tabella degli elementi
+
+La prima tabella mostra l’influenza relativa di ogni elemento. Mostra quali degli elementi in cui hai aggiunto le offerte generano il maggior numero di conversioni.
+
+![Rapporto Contributo posizione con il grafico di influenza e la tabella degli elementi](/help/main/c-reports/assets/locationcontributiontop.png)
+
+### Tabella delle offerte
+
+La seconda tabella fornisce un rapporto a livello di offerta. Mostra il tasso di conversione, l’incremento e l’affidabilità di ogni offerta in ogni elemento. Questa tabella consente di determinare quali offerte sono più efficaci. La seconda colonna mostra i valori della metrica selezionata (tasso di conversione, RPV, AOV, ordini o metriche di coinvolgimento) per l’offerta e una standardizzazione.
+
+![Rapporto Contributo posizione con tabella delle offerte](/help/main/c-reports/assets/locationcontributionbottom.png)
 
 ## Video di formazione: Creare un test MVT
 
-Questo video illustra come creare un test multivariato utilizzando il flusso di lavoro guidato in tre passaggi di [!DNL Target]. Il rapporto Contributo posizione è descritto a partire dal minuto 8:45.
+Questo video illustra come creare un test multivariato utilizzando il flusso di lavoro guidato in tre passaggi di [!DNL Target]. Il report **[!UICONTROL Contributo posizione]** è descritto a partire dalle 8:45.
 
->[!VIDEO](https://video.tv.adobe.com/v/36329?captions=ita)
+>[!VIDEO](https://video.tv.adobe.com/v/17395)
 
 {{$include /help/_includes/do-not-localize/c-reports/ai-augmented-multivariate-test-reports-location-contribution-report.md}}

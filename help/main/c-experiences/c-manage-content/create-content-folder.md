@@ -19,7 +19,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: c5ad6ba3da0333592c2fe703780c543ba01aaf84
+source-git-commit: 60553a251a16f32ddc57cdbfb6d53a5d9e5e06b7
 workflow-type: tm+mt
 source-wordcount: '321'
 ht-degree: 4%
@@ -28,17 +28,17 @@ ht-degree: 4%
 
 >[!BEGINSHADEBOX]
 
-**In questa pagina:** Scopri come creare cartelle nella libreria [!UICONTROL Offerte] di [!DNL Adobe Target] per organizzare offerte di codice, offerte di immagini e altre cartelle.
+**In questa pagina:** Scopri come creare cartelle nella libreria **[!UICONTROL Offerte]** di [!DNL Adobe Target] per organizzare offerte di codice, offerte di immagini e altre cartelle.
 
 >[!ENDSHADEBOX]
 
-Le cartelle nella libreria [!UICONTROL Offerte] contengono offerte di codice e offerte di immagini. Una cartella può contenere anche altre cartelle, che creano una struttura di sottocartelle.
+Le cartelle nella libreria **[!UICONTROL Offerte]** contengono offerte di codice e offerte di immagini. Una cartella può contenere anche altre cartelle, che creano una struttura di sottocartelle.
 
 Le offerte basate su codice e le offerte di immagini utilizzano passaggi leggermente diversi, descritti nelle sezioni seguenti.
 
 ## [!UICONTROL Cartelle offerta codice]
 
-Le cartelle delle offerte codice organizzano le offerte codice della scheda [!UICONTROL Offerte codice]. Per crearne uno:
+Le cartelle delle offerte codice organizzano le offerte codice della scheda **[!UICONTROL Offerte codice]**. Per crearne uno:
 
 1. Fai clic su **[!UICONTROL Offerte]** > **[!UICONTROL Offerte codice]**.
 1. Fare clic su **[!UICONTROL Crea cartella]**.
@@ -46,14 +46,14 @@ Le cartelle delle offerte codice organizzano le offerte codice della scheda [!UI
    ![Pagina Offerte](assets/offers-1.png)
 
 1. Immettere un nome che descriva la cartella.
-1. (Condizionale) Quando l&#39;account è [Target Premium](/help/main/c-intro/intro.md#premium) e utilizza [aree di lavoro](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md#section_B82EB409B67C4D9D9D20CE30E48DB1DC), selezionare l&#39;area di lavoro della cartella.
+1. (Condizionale) Quando l&#39;account è [Target Premium](/help/main/c-intro/intro.md#premium) e utilizza [aree di lavoro](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md#create-workspace), selezionare l&#39;area di lavoro della cartella.
 1. Fai clic su **[!UICONTROL Crea]**.
 
 Per le attività disponibili nelle offerte e nelle cartelle, vedere [Operazioni con il contenuto della raccolta](/help/main/c-experiences/c-manage-content/assets-working.md).
 
 ## [!UICONTROL Cartelle offerte immagini]
 
-Le cartelle delle offerte di immagini organizzano le offerte di immagini della scheda [!UICONTROL Offerte di immagini]. Per crearne uno:
+Le cartelle delle offerte di immagini organizzano le offerte di immagini della scheda **[!UICONTROL Offerte di immagini]**. Per crearne uno:
 
 1. Fai clic su **[!UICONTROL Offerte]** > **[!UICONTROL Offerte immagine]**.
 1. Fai clic su **[!UICONTROL Crea]** > **[!UICONTROL Cartella]**.
@@ -63,7 +63,7 @@ Le cartelle delle offerte di immagini organizzano le offerte di immagini della s
 
 1. (Facoltativo) Immetti un **[!UICONTROL Nome]** per la cartella.
 1. (Facoltativo) Seleziona **[!UICONTROL Privato]** per rendere la cartella e il suo contenuto visibili solo al suo creatore.
-1. (Facoltativo) Seleziona **[!UICONTROL Riordinabile in Vista a elenco]** per consentire all&#39;autore e ad altri di modificare la posizione della cartella nella [!UICONTROL Vista a elenco].
+1. (Facoltativo) Seleziona **[!UICONTROL Riordinabile in Vista a elenco]** per consentire all&#39;autore e ad altri di modificare la posizione della cartella nella **[!UICONTROL Vista a elenco]**.
 1. Fai clic su **[!UICONTROL Crea]**.
 
 >[!NOTE]

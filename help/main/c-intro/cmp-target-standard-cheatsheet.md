@@ -1,7 +1,7 @@
 ---
 keywords: Target Standard;faq;domande frequenti;guida di riferimento rapido;riferimento rapido
-description: Esplora un elenco di domande frequenti sull'utilizzo delle funzionalità di [!DNL Target], oltre a informazioni e collegamenti per ulteriori informazioni.
-title: Dove posso trovare le risposte alle mie domande su ottimizzazione e personalizzazione?
+description: Esplora le domande frequenti sull'utilizzo delle funzionalità di Adobe [!DNL Target], con collegamenti a ulteriori informazioni.
+title: Domande frequenti sull’ottimizzazione e la personalizzazione di Target
 feature: Overview
 role: User
 level: Beginner, Intermediate
@@ -47,457 +47,375 @@ topic_v2:
     internal-label: Insights
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: b87dcc30a1877e967df00cd358f7964be0956429
+source-git-commit: 60553a251a16f32ddc57cdbfb6d53a5d9e5e06b7
 workflow-type: tm+mt
-source-wordcount: '2918'
-ht-degree: 47%
+source-wordcount: '2434'
+ht-degree: 23%
 ---
-# Domande frequenti sull’ottimizzazione e la personalizzazione di Target
+# Domande frequenti sull’ottimizzazione e la personalizzazione di Target {#target-faq}
 
-Risposte alle domande frequenti sull&#39;utilizzo delle funzionalità di [!DNL Adobe Target]. Scopri come ottimizzare i tuoi esperimenti, personalizzare le esperienze e accedere a risorse utili con collegamenti diretti per approfondimenti.
+>[!BEGINSHADEBOX]
 
-## Informazioni generali {#section_CE5713B5AAC341C9A75586C107797FA3}
+**In questa pagina:** Trova le risposte alle domande frequenti sulle caratteristiche di [!DNL Adobe Target], con collegamenti a ulteriori informazioni.
 
-**Dove si trovano informazioni sull&#39;interfaccia utente [!DNL Target] aggiornata e sul [!UICONTROL Compositore esperienza visivo]?**
+>[!ENDSHADEBOX]
 
-+++Vedi i dettagli
+Queste domande frequenti rispondono alle domande comuni sull&#39;ottimizzazione degli esperimenti, la personalizzazione delle esperienze e la ricerca di risorse utili in [!DNL Adobe Target]. Ogni risposta contiene collegamenti ad argomenti che forniscono informazioni più approfondite.
 
-L’interfaccia utente è strutturata in un formato logico e intuitivo per trarre il massimo da [!DNL Target]. La seguente breve panoramica consente di acquisire familiarità con [!DNL Target] e il Compositore esperienza visivo e fornisce collegamenti per ottenere informazioni più approfondite e istruzioni dettagliate.
+## Informazioni generali {#general}
 
-Per ulteriori informazioni, consulta [Comprendere l&#39;interfaccia utente [!DNL Target] &#x200B;](/help/main/c-intro/understand-the-target-ui.md).
++++ Dove posso trovare informazioni sull&#39;interfaccia utente di [!DNL Target] e sul Compositore esperienza visivo aggiornati?
 
-+++
+L&#39;interfaccia utente è strutturata in un formato logico e intuitivo per trarre il massimo da [!DNL Target]. La seguente breve panoramica introduce [!DNL Target] e il Compositore esperienza visivo e fornisce collegamenti per ottenere informazioni più approfondite e istruzioni dettagliate.
 
-**Come posso vedere come altri clienti hanno sfruttato [!DNL Target] per ottenere risultati migliori?**
-
-+++Vedi i dettagli
-Esplora le [storie di successo dei clienti](https://www.adobe.com/it/marketing-cloud/target/resources.html#x) reali per scoprire come le organizzazioni utilizzano [!DNL Target] per ottimizzare, personalizzare le esperienze e raggiungere risultati aziendali misurabili.
+Per ulteriori informazioni, vedere [Comprendere l&#39;interfaccia utente [!DNL Target] UI](/help/main/c-intro/understand-the-target-ui.md).
 
 +++
 
-**Dove posso scoprire le ultime funzionalità di [!DNL Target]?**
++++ Come posso vedere come altri clienti hanno sfruttato [!DNL Target] per ottenere risultati migliori?
 
-+++Vedi i dettagli
-Rimani aggiornato con [!DNL Target] versioni.
-
-* **Ultima versione**: consulta le [[!DNL Target] note sulla versione (corrente)](/help/main/r-release-notes/release-notes.md) per informazioni dettagliate su nuove funzioni, miglioramenti e correzioni di bug.
-* **Prossime versioni**: visita le [[!DNL Target] note sulla versione (prerelease)](/help/main/r-release-notes/target-release-notes.md) per visualizzare un&#39;anteprima delle prossime versioni.
-* **Versioni precedenti**: sfoglia le [note sulla versione per le versioni precedenti](/help/main/r-release-notes/release-notes-for-previous-releases.md) per gli aggiornamenti e le modifiche storiche.
+Esplora le [storie di successo dei clienti](https://www.adobe.com/it/marketing-cloud/target/resources.html#x) reali per scoprire come le organizzazioni utilizzano [!DNL Target] per ottimizzare, personalizzare le esperienze e raggiungere risultati di business misurabili.
 
 +++
 
-**[!DNL Adobe] dispone di una community o un forum in cui è possibile trovare risposte e ulteriori informazioni su [!DNL Target]?**
++++ Dove posso scoprire le ultime funzionalità di [!DNL Target]?
 
-+++Vedi i dettagli
-Connettiti con altri professionisti di [!DNL Target] nel [Forum della community di Target](https://experienceleaguecommunities.adobe.com/t5/adobe-target/ct-p/adobe-target-community?profile.language=it){target=_blank}. Condividi le tue competenze, fai domande e collabora con altri utenti che utilizzano [!DNL Target] per promuovere la personalizzazione e la sperimentazione. Una comunità fiorente dipende dalla partecipazione attiva. Le tue conoscenze ed esperienze possono aiutare gli altri a raggiungere il successo. Entra, contribuisci e trova le risposte che ti servono.
+Le seguenti note sulla versione riguardano le versioni [!DNL Target]:
 
-+++
-
-**Quali browser sono supportati da [!DNL Target]?**
-
-+++Vedi i dettagli
-Per maggiori dettagli, consulta la nostra griglia dei [browser supportati](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/supported-browsers.html?lang=it){target=_blank}. Si noti che esistono due aspetti: il supporto dell&#39;interfaccia [!DNL Target Standard/Premium] e il supporto del browser per l&#39;utente finale su desktop/dispositivi.
-
-[!DNL Safari] è supportato per l&#39;interfaccia [!DNL Target]. È possibile creare attività basate su moduli in [!DNL Safari] e utilizzare tutte le funzionalità, ad eccezione del [!UICONTROL Compositore esperienza visivo] e del [!UICONTROL Compositore esperienza avanzato], che non sono supportati in [!DNL Safari]. Per modificare le esperienze nel Compositore esperienza visivo o Compositore esperienza avanzato, utilizza [!DNL Google Chrome].
+* **Note sulla versione più recente:** [[!DNL Target] note sulla versione (corrente)](/help/main/r-release-notes/release-notes.md) descrivono nuove funzioni, miglioramenti e correzioni di bug.
+* **Prossime versioni:** [[!DNL Target] note sulla versione (prerelease)](/help/main/r-release-notes/target-release-notes.md) visualizza l&#39;anteprima delle prossime versioni.
+* **Versioni precedenti:** [Note sulla versione per le versioni precedenti](/help/main/r-release-notes/release-notes-for-previous-releases.md) elenca aggiornamenti e modifiche cronologiche.
 
 +++
 
-## Attività {#section_CB95B3BF9934445DB98E8A7E22FC2CF6}
++++ [!DNL Adobe] dispone di una community o un forum dove è possibile trovare risposte e ulteriori informazioni su [!DNL Target]?
 
-**È possibile eseguire un&#39;attività statisticamente impegnativa per trovare un&#39;esperienza vincente e perdente mentre si utilizza un&#39;esperienza di controllo?**
+Il [Forum della community di Target](https://experienceleaguecommunities.adobe.com/t5/adobe-target/ct-p/adobe-target-community){target=_blank} collega [!DNL Target] professionisti. I membri condividono competenze, pongono domande e collaborano con altri utenti che utilizzano [!DNL Target] per promuovere la personalizzazione e la sperimentazione. Una community prospera dipende dalla partecipazione attiva, quindi contribuire con insight ed esperienze aiuta gli altri a avere successo.
 
-+++Vedi i dettagli
++++
+
++++ Quali browser supporta [!DNL Target]?
+
+La matrice [Browser supportati](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/supported-browsers.html){target=_blank} contiene ulteriori dettagli. Il supporto ha due aspetti: l&#39;interfaccia [!DNL Target Standard] e [!DNL Target Premium] e il supporto del browser per l&#39;utente finale su desktop e dispositivi.
+
+[!DNL Safari] è supportato per l&#39;interfaccia [!DNL Target]. Le attività basate su moduli possono essere create in [!DNL Safari] con tutte le funzionalità ad eccezione del **[!UICONTROL Compositore esperienza visivo]** (VEC) e del **[!UICONTROL Compositore esperienza avanzato]** (EEC), che non sono supportati in [!DNL Safari]. Per modificare le esperienze nel Compositore esperienza visivo o Compositore esperienza avanzato, utilizza [!DNL Google Chrome].
+
++++
+
+## Attività {#activities}
+
++++ È possibile eseguire un&#39;attività statisticamente impegnativa per trovare un&#39;esperienza vincente e perdente mentre si utilizza un&#39;esperienza di controllo?
+
 Utilizza [Test A/B](/help/main/c-activities/t-test-ab/test-ab.md#test-ab) (opzione di targeting manuale) insieme al [calcolatore delle dimensioni del campione](/help/main/c-activities/t-test-ab/sample-size-determination.md#section_6B8725BD704C4AFE939EF2A6B6E834E6) per ottenere risultati migliori.
 
 +++
 
-**Come faccio a sapere quando interrompere un&#39;attività?**
++++ Come faccio a sapere quando interrompere un&#39;attività?
 
-+++Vedi i dettagli
-L’interruzione prematura delle attività può portare a conclusioni sbagliate. Tieni presente le [insidie comuni e come evitarle](/help/main/c-activities/t-test-ab/common-ab-testing-pitfalls.md#section_DF01A97275E44CA5859D825E0DE2F49F). Vedi anche: [Per quanto tempo si deve eseguire un test A/B](/help/main/c-activities/t-test-ab/sample-size-determination.md)?
+Arrestare le attività prematuramente può portare a conclusioni sbagliate. Per ulteriori informazioni, consulta [insidie comuni e come evitarle](/help/main/c-activities/t-test-ab/common-ab-testing-pitfalls.md#section_DF01A97275E44CA5859D825E0DE2F49F) e [Per quanto tempo si deve eseguire un test A/B?](/help/main/c-activities/t-test-ab/sample-size-determination.md)
 
 +++
 
-**Come posso eseguire un&#39;attività se la finestra temporale è piccola e posso ottimizzare per il mio obiettivo durante il test?**
++++ Come posso eseguire un&#39;attività se la finestra temporale è piccola e posso ottimizzare per il mio obiettivo durante il test?
 
-+++Vedi i dettagli
 Consulta [i rapporti per determinare l&#39;esperienza vincente](/help/main/c-activities/automated-traffic-allocation/determine-winner.md#interpret-auto-allocate-reports).
 
 +++
 
-**È possibile eseguire un&#39;attività con un livello di personalizzazione come parte integrante dell&#39;attività?**
++++ È possibile eseguire un&#39;attività con un livello di personalizzazione come parte integrante dell&#39;attività?
 
-+++Vedi i dettagli
-Consulta il tipo di attività [Targeting automatico](/help/main/c-activities/auto-target/auto-target-to-optimize.md).
-
-+++
-
-**Come posso sapere quale tipo di attività si adatta meglio alle mie esigenze?**
-
-+++Vedi i dettagli
-Leggi la [Guida alle attività di Target](/help/main/c-activities/target-activities-guide.md) per scoprire gli scenari adatti per ciascuna delle opzioni fornite da [!DNL Target].
-
-Accertati inoltre di prendere in considerazione le [attività Consigli](/help/main/c-recommendations/recommendations.md).
+Il tipo di attività [Targeting automatico](/help/main/c-activities/auto-target/auto-target-to-optimize.md) fornisce questo livello di personalizzazione.
 
 +++
 
-**Come faccio a scoprire quali combinazioni di elementi sulla mia pagina contribuiscono al suo successo e il livello di contribuzione di ogni elemento?**
++++ Come posso sapere quale tipo di attività si adatta meglio alle mie esigenze?
 
-+++Vedi i dettagli
-Consulta [Attività fattoriali complete multivariate (MVT)](/help/main/c-activities/c-multivariate-testing/multivariate-testing.md#get-started-mvt) con analisi del contributo degli elementi per vedere se soddisfa le tue esigenze.
-
-Tieni presente che il fabbisogno di traffico aumenta con le attività MVT.
+La [Guida alle attività di Target](/help/main/c-activities/target-activities-guide.md) illustra gli scenari in cui si può utilizzare ciascuna delle opzioni fornite da [!DNL Target]. Considera anche [attività Consigli](/help/main/c-recommendations/recommendations.md).
 
 +++
 
-**È possibile eseguire un&#39;attività che si estende su più pagine in cui la struttura della pagina è diversa? È possibile applicare offerte in posizioni diverse (ad esempio, funnel di pagamento)?**
++++ Come faccio a scoprire quali combinazioni di elementi sulla mia pagina contribuiscono al suo successo e il livello di contribuzione di ogni elemento?
 
-+++Vedi i dettagli
-Prova la [funzionalità per attività multipagina](/help/main/c-experiences/c-visual-experience-composer/multipage-activity.md#multipage-activity) che consente di utilizzare più pagine all&#39;interno di esperienze.
-
-+++
-
-**Come posso essere sicuro che, una volta raggiunto un obiettivo (primario o secondario), un utente non entri più nell&#39;attività e veda invece un&#39;attività diversa?**
-
-+++Vedi i dettagli
-Questo è possibile utilizzando l&#39;opzione [Impostazioni avanzate](/help/main/c-activities/t-test-ab/t-test-create-ab/ab-goals-and-settings.md#section_E2FE441AFB324E498793ABB025ED9974) disponibile per ogni obiettivo. Sono disponibili opzioni per decidere cosa accade dopo che l&#39;utente ha raggiunto l&#39;obiettivo e come si desidera che il conteggio venga incrementato.
-
-Quindi, in questo caso, è possibile scegliere “Incrementa il conteggio, rilascia l&#39;utente e impedisci nuovo accesso” insieme a “Predefinito/Altri contenuti attività” per raggiungere la finalità. Consulta anche le altre opzioni.
+[Le attività fattoriali complete multivariate (MVT)](/help/main/c-activities/c-multivariate-testing/multivariate-testing.md#get-started-mvt) con l&#39;analisi del contributo degli elementi mostrano quali combinazioni di elementi contribuiscono al successo. Tieni presente che il fabbisogno di traffico aumenta con le attività MVT.
 
 +++
 
-**Ho creato più obiettivi nella mia attività. Posso creare una catena di obiettivi come funnel per scopi di reporting e analisi? Si supponga, ad esempio, di voler considerare l&#39;obiettivo B quando l&#39;utente ha raggiunto l&#39;obiettivo A in modo che sia possibile tenere traccia dei numeri per un determinato funnel.**
++++ È possibile eseguire un&#39;attività che si estende su più pagine in cui la struttura della pagina è diversa? Posso applicare offerte in luoghi diversi (ad esempio, funnel di checkout)?
 
-+++Vedi i dettagli
-[!DNL Target] dispone di un metodo affidabile per ottenere questo risultato con la funzionalità [!UICONTROL Dipendenza metrica]. È sufficiente [aggiungere dipendenze su altre metriche di successo](/help/main/c-activities/r-success-metrics/success-metrics.md#section_7CE95A2FA8F5438E936C365A6D43BC5B). Sono disponibili opzioni quali “Raggiunto” e “Non raggiunto”, insieme alla capacità di combinare metriche in più modi per creare qualsiasi combinazione desiderata.
-
-+++
-
-**Come posso essere chiaro su come impostare un&#39;attività per raggiungere le mie finalità?**
-
-+++Vedi i dettagli
-Qui è dove entrano in gioco gli [obiettivi](/help/main/c-activities/t-test-ab/t-test-create-ab/ab-goals-and-settings.md).
-
-Per iniziare è importante sapere cosa si desidera ottimizzare. È [!UICONTROL Ricavo], [!UICONTROL Conversione] o [!UICONTROL Coinvolgimento]? Ognuna di queste opzioni è disponibile nella sezione obiettivi. Per ogni obiettivo, è possibile definire l&#39;azione intrapresa dall&#39;utente sul tuo sito per il raggiungimento dell&#39;obiettivo.
-
-Ciò è reso possibile dall&#39;impostazione [!UICONTROL Obiettivo primario] nel passaggio 3 del flusso di lavoro guidato in tre parti. Puoi anche aggiungere altri obiettivi, che possono aiutarti a migliorare la generazione di rapporti.
+La [funzionalità per attività multipagina](/help/main/c-experiences/c-visual-experience-composer/multipage-activity.md#multipage-activity) consente di utilizzare più pagine all&#39;interno di esperienze.
 
 +++
 
-**È possibile programmare l&#39;inizio e la fine di un&#39;attività a un orario fisso?**
++++ Come posso essere sicuro che, una volta raggiunto un obiettivo (primario o secondario), un utente non entri più nell&#39;attività e veda invece un&#39;attività diversa?
 
-+++Vedi i dettagli
+L&#39;opzione [Impostazioni avanzate](/help/main/c-activities/t-test-ab/t-test-create-ab/ab-goals-and-settings.md#section_E2FE441AFB324E498793ABB025ED9974) disponibile con ogni obiettivo rende possibile questo. Le opzioni decidono cosa accade dopo che un utente ha raggiunto l’obiettivo e come viene incrementato il conteggio.
+
+Per questo caso, scegli &quot;Incrementa il conteggio, rilascia l’utente e impedisci nuovo accesso&quot; insieme a &quot;Predefinito/Altro contenuto attività&quot;. Anche le altre opzioni meritano di essere verificate.
+
++++
+
++++ Posso creare una catena di obiettivi come funnel per il reporting e l’analisi? Ad esempio, l’obiettivo B può essere conteggiato solo quando l’utente ha raggiunto l’obiettivo A?
+
+La funzionalità **[!UICONTROL Dipendenza metriche]** fornisce questo valore. Per configurarlo, [aggiungi dipendenze da altre metriche di successo](/help/main/c-activities/r-success-metrics/success-metrics.md#section_7CE95A2FA8F5438E936C365A6D43BC5B). Opzioni come &quot;Raggiunto&quot; e &quot;Non raggiunto&quot; possono essere combinate in più modi per creare qualsiasi combinazione necessaria.
+
++++
+
++++ Come posso essere chiaro su come impostare un&#39;attività per raggiungere le mie finalità?
+
+[Gli obiettivi](/help/main/c-activities/t-test-ab/t-test-create-ab/ab-goals-and-settings.md) definiscono il modo in cui un&#39;attività viene impostata per raggiungere i suoi obiettivi.
+
+Inizia identificando l&#39;elemento da ottimizzare il: **[!UICONTROL Ricavi]**, **[!UICONTROL Conversione]** o **[!UICONTROL Coinvolgimento]**. Ognuna di queste opzioni è disponibile nella sezione obiettivi. Per ciascuno di essi, definisci l’azione che un utente svolge sul sito per verificare che l’obiettivo sia stato raggiunto.
+
+Questa operazione viene eseguita con l&#39;impostazione **[!UICONTROL Obiettivo principale]** nel passaggio 3 del flusso di lavoro guidato in tre parti. È possibile aggiungere altri obiettivi per migliorare la generazione di rapporti.
+
++++
+
++++ È possibile programmare l&#39;inizio e la fine di un&#39;attività a un orario fisso?
+
 Utilizza la funzione di [pianificazione nel passaggio [!UICONTROL Obiettivi e impostazioni]](/help/main/c-activities/t-test-ab/t-test-create-ab/ab-goals-and-settings.md#section_DCBDC354261F420EBD4B43EA34947BAC) del flusso di lavoro di attività in tre parti specificando le date di inizio e di fine.
 
-Ricordati di attivare l’attività. Solo le attività live aderiscono alla pianificazione specificata. Una volta raggiunta la data di fine, l&#39;attività passa allo stato [!UICONTROL Terminato].
+Ricordati di attivare l’attività, perché solo le attività live aderiscono alla pianificazione specificata. Una volta raggiunta la data di fine, l&#39;attività passa allo stato **[!UICONTROL Terminato]**.
 
 +++
 
-**Posso apportare una modifica solo al passaggio [!UICONTROL Targeting] e non passare attraverso l&#39;intero flusso di lavoro guidato in tre passaggi per la modifica?**
++++ È possibile apportare una modifica solo al passaggio di destinazione e non passare attraverso l&#39;intero flusso di lavoro guidato in tre passaggi per l&#39;editing?
 
-+++Vedi i dettagli
-Puoi farlo semplicemente [inserendo direttamente il passaggio desiderato dalla pagina [!UICONTROL Panoramica attività]](/help/main/c-activities/edit-activity.md#section_176180DAD17E40CEA441903F39E0AA1C) e uscendo da tale passaggio utilizzando l&#39;opzione [!UICONTROL Salva e chiudi].
-
-+++
-
-**Posso rimanere in un particolare passaggio, continuare a modificare l&#39;attività (offerta di testo o codice personalizzato, per esempio), e quindi eseguire il QA in un&#39;altra scheda?**
-
-+++Vedi i dettagli
-Questo è possibile. È sufficiente [utilizzare l&#39;opzione [!UICONTROL Salva] per apportare modifiche incrementali senza uscire dal passaggio](/help/main/c-activities/edit-activity.md#section_29EE2ECA6B88473A8F9AC5600FFBB174).
+[Immettere il passaggio desiderato direttamente dalla pagina [!UICONTROL Panoramica attività]](/help/main/c-activities/edit-activity.md#section_176180DAD17E40CEA441903F39E0AA1C), quindi uscire dal passaggio con l&#39;opzione **[!UICONTROL Salva e chiudi]**.
 
 +++
 
-**Come posso visualizzare in anteprima ed effettuare il QA di un&#39;attività appena creata?**
++++ Posso rimanere in un particolare passaggio, continuare a modificare l&#39;attività (offerta di testo o codice personalizzato, per esempio), e quindi eseguire il QA in un&#39;altra scheda?
 
-+++Vedi i dettagli
-Utilizza la nostra [potente funzione di modalità di controllo qualità](/help/main/c-activities/c-activity-qa/activity-qa.md) per eseguire le attività di QA. Puoi condividere i collegamenti con il tuo team Controllo qualità e testare l&#39;attività end-to-end, compresi i rapporti, per essere sicuri che una volta pubblicata l’attività funzioni come previsto e come testato.
-
-+++
-
-**Come posso utilizzare il potere decisionale di [!DNL Target] per ricevere un&#39;esperienza/offerta che può essere utilizzata nelle applicazioni a pagina singola (SPA) o nelle integrazioni lato server?**
-
-+++Vedi i dettagli
-Sfrutta l’efficacia delle [attività basate su moduli](/help/main/c-experiences/form-experience-composer.md#form-experience-composer) con [offerte JSON](/help/main/c-experiences/c-manage-content/create-json-offer.md#create-json-offers) per raggiungere l’obiettivo.
+Sì. [Utilizza l&#39;opzione [!UICONTROL Salva] per apportare modifiche incrementali senza uscire dal passaggio](/help/main/c-activities/edit-activity.md#section_29EE2ECA6B88473A8F9AC5600FFBB174).
 
 +++
 
-**Posso impostare l&#39;ordine prioritario di alcune attività?**
++++ Come posso visualizzare in anteprima ed effettuare il QA di un&#39;attività appena creata?
 
-+++Vedi i dettagli
-Utilizza l&#39;impostazione [!UICONTROL Priorità] disponibile nel passaggio 3 del flusso di lavoro guidato in tre parti di [!DNL Target] (pagina Obiettivi e impostazioni) per [definire la priorità delle attività](/help/main/c-activities/t-test-ab/t-test-create-ab/ab-goals-and-settings.md#section_DCBDC354261F420EBD4B43EA34947BAC).
+Utilizza la funzionalità [Modalità Controllo qualità](/help/main/c-activities/c-activity-qa/activity-qa.md) per eseguire il controllo qualità. Puoi condividere i collegamenti con il team di controllo qualità e testare l’attività end-to-end, compresi i rapporti, per essere certo che funzioni come previsto e come testato dopo la pubblicazione.
+
++++
+
++++ Come posso utilizzare il potere decisionale di [!DNL Target] per ricevere un&#39;esperienza o un&#39;offerta per applicazioni a pagina singola (SPA) o integrazioni lato server?
+
+Utilizza [attività basate su moduli](/help/main/c-experiences/form-experience-composer.md#form-experience-composer) con [offerte JSON](/help/main/c-experiences/c-manage-content/create-json-offer.md#create-json-offers).
+
++++
+
++++ Posso impostare l&#39;ordine prioritario di alcune attività?
+
+Utilizza l&#39;impostazione **[!UICONTROL Priorità]** nel passaggio 3 del flusso di lavoro guidato in tre parti di [!DNL Target] (pagina **[!UICONTROL Obiettivi e impostazioni]**) per [definire la priorità delle attività](/help/main/c-activities/t-test-ab/t-test-create-ab/ab-goals-and-settings.md#section_DCBDC354261F420EBD4B43EA34947BAC).
 
 Sono disponibili due opzioni:
 
-* Predefinita, con tre livelli (Bassa/Media/Alta)
-* Personalizzata, da 0 a 999. Per Personalizzato, abilita la funzionalità [!UICONTROL Priorità precise] ([!UICONTROL Amministrazione] > [!UICONTROL Compositore esperienza visivo]).
+* Predefinito, con tre livelli (Basso, Medium, Alto)
+* Personalizzata, da 0 a 999. Per Personalizzato, abilita la funzionalità **[!UICONTROL Priorità precise]** (**[!UICONTROL Amministrazione]** > **[!UICONTROL Compositore esperienza visivo]**).
 
 +++
 
-## Tipi di pubblico {#section_FA6314777ABC46D8B198D6F388051460}
+## Tipi di pubblico {#audiences}
 
-**È possibile creare un segmento di un pubblico in un&#39;attività specifica dell&#39;attività? Non credo che un tale pubblico debba essere creato nella [!UICONTROL Libreria tipi di pubblico] perché non esiste un fattore di riutilizzo.**
++++ È possibile creare un segmento di un pubblico in un&#39;attività specifica dell&#39;attività? Un pubblico di questo tipo non deve essere creato nella Libreria tipi di pubblico perché non viene riutilizzato.
 
-+++Vedi i dettagli
-Inizia utilizzando la [funzionalità “pubblico per sola attività”](/help/main/c-target/creating-activity-only-audience.md#concept_A6BADCF530ED4AE1852E677FEBE68483) per definire i tipi di pubblico per una specifica attività.
-
-+++
-
-**Come posso indirizzare gli utenti in base alle loro posizioni?**
-
-+++Vedi i dettagli
-Prova la funzione di [geotargeting](/help/main/c-target/c-audiences/c-target-rules/geo.md#concept_5B4D99DE685348FB877929EE0F942670). Scopri i livelli di accuratezza di questa funzione.
+La funzionalità [Pubblico per sola attività](/help/main/c-target/creating-activity-only-audience.md#concept_A6BADCF530ED4AE1852E677FEBE68483) definisce i tipi di pubblico locali per l&#39;attività.
 
 +++
 
-**È possibile indirizzare gli utenti sulla base di alcuni degli attributi della pagina nella sessione?**
++++ Come posso indirizzare gli utenti in base alle loro posizioni?
 
-+++Vedi i dettagli
-Il modo migliore è utilizzare mbox e [tipi di pubblico personalizzati](/help/main/c-target/c-audiences/c-target-rules/custom-parameters.md#concept_C4C6E00D7C5A4BE9B72D471DB2E3027B) per fornire l’esperienza giusta.
-
-+++
-
-**Posso fornire esperienze basate sugli attributi dei visitatori in più visite? Posso dividere il traffico in modo casuale in due bucket?**
-
-+++Vedi i dettagli
-Prova la [funzione Script di profilo](/help/main/c-target/c-visitor-profile/profile-parameters.md#concept_8C07AEAB0A144FECA8B4FEB091AED4D2). È un modo potente per personalizzare le esperienze; anche se, richiede di scrivere codice.
+[I tipi di pubblico geografici](/help/main/c-target/c-audiences/c-target-rules/geo.md#concept_5B4D99DE685348FB877929EE0F942670) eseguono il targeting degli utenti in base alla posizione. La pagina descrive anche i livelli di precisione di questa funzione.
 
 +++
 
-**Posso iniziare un&#39;attività con un minor numero di visitatori?**
++++ È possibile indirizzare gli utenti sulla base di alcuni degli attributi della pagina nella sessione?
 
-+++Vedi i dettagli
-Utilizza i controlli di allocazione della percentuale disponibili nel [passaggio 2 del flusso di lavoro guidato in tre parti (pagina di targeting)](/help/main/c-activities/t-test-ab/t-test-create-ab/ab-audience.md#select-audience) per decidere in che modo impostare l&#39;attività.
-
-+++
-
-**Ho anche [!DNL Adobe Analytics] e voglio sfruttarlo con [!DNL Target]. Quali funzionalità chiave ottengo integrando le due soluzioni?**
-
-+++ Vedi i dettagli
-Dai un&#39;occhiata alle seguenti funzioni del prodotto:
-
-* [Analytics for Target (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md#get-started-a4t)
-* [Attributi del cliente](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/customer-attributes.html?lang=it)
-* [Tipi di pubblico](/help/main/c-integrating-target-with-mac/mmp.md)
+Il modo migliore è utilizzare mbox e [tipi di pubblico personalizzati](/help/main/c-target/c-audiences/c-target-rules/custom-parameters.md#concept_C4C6E00D7C5A4BE9B72D471DB2E3027B) per fornire l&#39;esperienza giusta.
 
 +++
 
-## Esperienze {#section_5959536B8D6A4BEA8FAA1273338F3451}
++++ È possibile fornire esperienze basate sugli attributi dei visitatori in più visite? Posso dividere il traffico in modo casuale in due blocchi?
 
-**È possibile eseguire un&#39;attività su più pagine in cui la struttura della pagina è comune?**
-
-+++Vedi i dettagli
-Consulta [Regole modello](/help/main/c-experiences/c-visual-experience-composer/temtest.md#similar-pages) per includere molte pagine strutturate simili per l’attività, durante la creazione di esperienza sul singolo URL fornito.
+La funzionalità [Script di profilo](/help/main/c-target/c-visitor-profile/profile-parameters.md#concept_8C07AEAB0A144FECA8B4FEB091AED4D2) è un modo potente per personalizzare le esperienze, anche se richiede la scrittura di codice.
 
 +++
 
-**Sono stanco del messaggio &quot;Consenti al browser di caricare script&quot; quando si tenta di caricare la pagina nel [!UICONTROL Compositore esperienza visivo]. Come posso evitarlo?**
++++ Posso iniziare un&#39;attività con un numero inferiore di visitatori?
 
-+++Vedi i dettagli
-Questo perché il tuo sito ha contenuti misti, è un sito che recupera sia risorse HTTP che HTTPS. Richiedi che il tuo team IT si muova completamente su HTTPS.
-
-In questo caso, seguire le istruzioni riportate in [Abilitazione dei contenuti misti nel browser](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/mixed-content.md#mixed-content) per consentire al browser di caricare contenuti misti. Questa è una caratteristica di sicurezza della maggior parte dei browser moderni.
+Utilizza i controlli di allocazione della percentuale nel [passaggio 2 del flusso di lavoro guidato in tre parti (pagina di targeting)](/help/main/c-activities/t-test-ab/t-test-create-ab/ab-audience.md#select-audience) per decidere come impostare l&#39;attività.
 
 +++
 
-**Posso provare il [!UICONTROL Compositore esperienza visivo] sul mio sito anche se la libreria at.js [!DNL Target] non è ancora stata distribuita?**
+## Esperienze {#experiences}
 
-+++Vedi i dettagli
++++ È possibile eseguire un&#39;attività su più pagine in cui la struttura della pagina è comune?
+
+[Le regole modello](/help/main/c-experiences/c-visual-experience-composer/temtest.md#similar-pages) includono molte pagine con struttura simile nell&#39;attività, mentre l&#39;esperienza viene ancora creata sul singolo URL fornito.
+
++++
+
++++ Come posso evitare il messaggio &quot;Consenti al browser di caricare script&quot; quando carico la pagina nel Compositore esperienza visivo?
+
+Il messaggio viene visualizzato perché il sito ha contenuti misti, il che significa che recupera sia le risorse HTTP che HTTPS. Richiedi che il team IT passi completamente a HTTPS.
+
+Fino ad allora, segui le istruzioni riportate in [Abilitazione di contenuti misti nel browser](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/mixed-content.md#mixed-content) per consentire al browser di caricare contenuti misti. Il messaggio è una caratteristica di sicurezza della maggior parte dei browser moderni.
+
++++
+
++++ Posso provare il Compositore esperienza visivo sul mio sito anche se la libreria at.js [!DNL Target] non è ancora stata distribuita?
+
 Prova a caricare la pagina con il [Compositore esperienza avanzato](/help/main/c-experiences/c-visual-experience-composer/experience-composer-best-practices.md#enable-eec).
 
 +++
 
-**Perché il mio sito non viene caricato nel [!UICONTROL Compositore esperienza visivo]?**
++++ Perché il mio sito non viene caricato nel Compositore esperienza visivo?
 
-+++Vedi i dettagli
-Prova le informazioni sulla [risoluzione dei problemi](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/troubleshoot-composer.md#troubleshoot-composer) descritte nella nostra pagina di aiuto. Contatta il [Supporto Adobe](/help/main/cmp-resources-and-contact-information.md#reference_ACA3391A00EF467B87930A450050077C) se non funziona nessuno di questi metodi.
+Prova le [informazioni sulla risoluzione dei problemi](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/troubleshoot-composer.md#troubleshoot-composer). Se nessuno di questi approcci funziona, contatta il [Supporto Adobe](/help/main/cmp-resources-and-contact-information.md#reference_ACA3391A00EF467B87930A450050077C).
 
-È anche disponibile un [approccio basato su modulo](/help/main/c-experiences/form-experience-composer.md#form-experience-composer) che può essere d’aiuto.
-
-Leggi inoltre le informazioni su quando e perché il [Compositore esperienza avanzato](/help/main/c-experiences/c-visual-experience-composer/experience-composer-best-practices.md#enable-eec) può essere utile. Potrebbe essere necessario contattare il reparto IT per [inserire nell&#39;elenco Consentiti anche i server proxy di Adobe](/help/main/c-experiences/c-visual-experience-composer/experience-composer-best-practices.md#vec-best-practices).
+Anche l&#39;approccio basato su [modulo](/help/main/c-experiences/form-experience-composer.md#form-experience-composer) può sbloccare il lavoro. Anche il [Compositore esperienza avanzato](/help/main/c-experiences/c-visual-experience-composer/experience-composer-best-practices.md#enable-eec) può essere utile e il reparto IT potrebbe dover [inserire nell&#39;elenco Consentiti i server proxy di Adobe](/help/main/c-experiences/c-visual-experience-composer/experience-composer-best-practices.md#vec-best-practices).
 
 +++
 
-**Ho un sito reattivo. Durante la creazione di un&#39;attività, come posso essere sicuro che sto prendendo in considerazione i dispositivi chiave?**
++++ Ho un sito reattivo. Durante la creazione di un&#39;attività, come posso essere sicuro che sto prendendo in considerazione i dispositivi chiave?
 
-+++Vedi i dettagli
-Prova la funzione dei [riquadri di visualizzazione per dispositivi mobili](/help/main/c-experiences/c-visual-experience-composer/mobile-viewports.md#mobile-viewports). Si noti che funziona solo quando [!UICONTROL Compositore esperienza avanzato] è abilitato.
-
-+++
-
-**Ho più domini. Uno dei domini richiede che [!UICONTROL Compositore esperienza avanzato] sia abilitato, mentre altri richiedono che sia disabilitato. Come posso fare?**
-
-+++Vedi i dettagli
-È sempre possibile utilizzare l&#39;opzione [Compositore esperienza avanzato a livello di attività](/help/main/c-experiences/c-visual-experience-composer/experience-composer-best-practices.md#enable-eec) per ignorare l&#39;impostazione predefinita ([!UICONTROL Amministrazione] > [!UICONTROL Compositore esperienza visivo]).
+Utilizza la funzionalità [Riquadri di visualizzazione mobili](/help/main/c-experiences/c-visual-experience-composer/mobile-viewports.md#mobile-viewports). Si noti che funziona solo quando **[!UICONTROL Compositore esperienza avanzato]** è abilitato.
 
 +++
 
-**Perché non vedo un&#39;opzione per scambiare le immagini?**
++++ Ho più domini. Per un dominio è necessario abilitare il Compositore esperienza avanzato, mentre per gli altri è necessario disabilitarlo. Come posso fare?
 
-+++Vedi i dettagli
-Rivolgiti ad Adobe per [assicurarti di avere l’account configurato per Scene7](/help/main/administrating-target/scene7-settings.md#task_37AD0768EFBA4E588955FE3D5DD670A5). Una volta impostato, sarai in grado di scambiare un&#39;immagine con un&#39;altra immagine in tutta facilità.
-
-+++
-
-**Voglio testare due esperienze diverse, per esempio sconto forfettario e sconto percentuale, ma voglio indirizzare le esperienze correttamente (mostrare diverso testo in una specifica lingua o con una specifica valuta alle persone provenienti da vari paesi). Come posso fare?**
-
-+++Vedi i dettagli
-Puoi farlo semplicemente con la [funzionalità Più versioni di esperienza](/help/main/c-activities/t-test-ab/t-test-create-ab/target-experience-to-multiple-audiences.md#use-case). In questi test, noterai le sfumature relative alla consegna.
+Utilizza l&#39;opzione [Compositore esperienza avanzato a livello di attività](/help/main/c-experiences/c-visual-experience-composer/experience-composer-best-practices.md#enable-eec) per ignorare l&#39;impostazione predefinita (**[!UICONTROL Amministrazione]** > **[!UICONTROL Compositore esperienza visivo]**).
 
 +++
 
-**Come posso vedere quali modifiche ho apportato in [!UICONTROL Compositore esperienza visivo]?**
++++ Perché non vedo un&#39;opzione per scambiare le immagini?
 
-+++Vedi i dettagli
-Le modifiche sono sempre visibili nell’[Editor di codice](/help/main/c-experiences/c-visual-experience-composer/c-vec-code-editor/vec-code-editor.md#vec-code-editor). La scheda [!UICONTROL Modifiche] mostra il selettore CSS o la mbox applicata all&#39;offerta.
-
-Il selettore CSS è un selettore sizzle. È possibile utilizzare questa sezione per apportare piccole modifiche o eliminare rapidamente alcune offerte.
+Contatta Adobe per [verificare che l&#39;account sia configurato per Scene7](/help/main/administrating-target/scene7-settings.md#configure-scene7). Una volta eseguito il provisioning dell’account, le immagini possono essere scambiate con altre immagini.
 
 +++
 
-**Voglio consegnare JavaScript come parte dell&#39;esperimento/attività per apportare modifiche rapide ad alcuni elementi dinamici o semplicemente per inviare una chiamata a una soluzione di terze parti. Come posso fare?**
++++ Voglio testare due esperienze diverse, per esempio sconto forfettario e sconto percentuale, e targetizzarle correttamente (testo locale o valuta diversi per le persone provenienti da paesi diversi). Come posso fare?
 
-+++Vedi i dettagli
-Un metodo consiste nell’usare l’[Editor di codice personalizzato](/help/main/c-experiences/c-visual-experience-composer/c-vec-code-editor/vec-code-editor.md#vec-code-editor). Devi semplicemente inserire il tuo JavaScript nella sezione e questo verrà consegnato. Hai la possibilità di consegnarlo nella sezione head nella parte superiore della sezione body, a seconda delle tue esigenze.
+Utilizza la funzionalità [Più versioni di esperienza](/help/main/c-activities/t-test-ab/t-test-create-ab/target-experience-to-multiple-audiences.md#use-case). In questi test, noterai le sfumature relative alla consegna.
 
 +++
 
-**Perché non posso andare oltre la pagina di accesso nel [!UICONTROL Compositore esperienza visivo] o a una pagina nascosta per la quale non ho un URL specifico?**
++++ Come posso vedere quali modifiche ho apportato nel Compositore esperienza visivo?
 
-+++Vedi i dettagli
-Utilizza le funzioni [!UICONTROL Componi] e [!UICONTROL Sfoglia] per passare alla pagina scelta e iniziare a creare la tua esperienza.
+L&#39;[editor di codice](/help/main/c-experiences/c-visual-experience-composer/c-vec-code-editor/vec-code-editor.md#vec-code-editor) mostra sempre le modifiche. La scheda **[!UICONTROL Modifiche]** mostra il selettore CSS o la mbox applicata all&#39;offerta.
+
+Il selettore CSS è un selettore ridimensionamento. Questa sezione può essere utilizzata per apportare modifiche minori o per eliminare rapidamente alcune offerte.
+
++++
+
++++ Voglio consegnare JavaScript come parte dell’esperimento o dell’attività, per modificare al volo gli elementi dinamici o per inviare una chiamata a una soluzione di terze parti. Come posso fare?
+
+Un metodo consiste nell&#39;utilizzare l&#39;[Editor di codice personalizzato](/help/main/c-experiences/c-visual-experience-composer/c-vec-code-editor/vec-code-editor.md#vec-code-editor). Il JavaScript inserito nell’editor viene fornito con l’esperienza, nella testa o nella parte superiore del corpo, a seconda delle esigenze.
+
++++
+
++++ Perché non posso andare oltre la pagina di accesso nel Compositore esperienza visivo o raggiungere una pagina nascosta all’interno del sito per la quale non ho un URL specifico?
+
+Utilizza le funzionalità **[!UICONTROL Componi]** e **[!UICONTROL Sfoglia]** per passare alla pagina scelta e iniziare a creare l&#39;esperienza.
 
 ![Attiva/disattiva progettazione e navigazione](/help/main/c-experiences/c-visual-experience-composer/assets/design-browse-mode.png)
 
 +++
 
-**Sono un ex utente [!DNL Target Classic]. Posso sfruttare le mie mbox per alcuni casi di utilizzo?**
++++ Sono un ex utente [!DNL Target Classic]. Posso sfruttare le mie mbox per alcuni casi di utilizzo?
 
-+++Vedi i dettagli
-Utilizza l’[approccio basato su moduli](/help/main/c-experiences/form-experience-composer.md#form-experience-composer) per creare attività.
-
-+++
-
-**Perché non vedo l&#39;offerta/esperienza desiderata e vedo invece altre attività?**
-
-+++Vedi i dettagli
-Utilizza il nostro [debugger](/help/main/c-activities/c-troubleshooting-activities/content-trouble.md#debugging-tools) e verifica la presenza di [conflitti tra attività](/help/main/c-experiences/c-visual-experience-composer/activity-collisions.md#activity-collisions).
+Utilizza l&#39;approccio [basato su modulo](/help/main/c-experiences/form-experience-composer.md#form-experience-composer) per creare attività.
 
 +++
 
-## Offerte {#section_A547B1EAD0B34FD38D3B87AAF62E3963}
+## Offerte {#offers}
 
-**Non voglio provare piccole modifiche, ma desidero testare una pagina nuova, completamente diversa. Voglio indirizzare gli utenti a una pagina di destinazione, per esempio, un nuovo lancio. Come posso fare?**
++++ Voglio testare una pagina nuova, completamente diversa invece di modifiche minori, ad esempio indirizzando gli utenti a una pagina di destinazione per un nuovo lancio. Come posso fare?
 
-
-+++Vedi i dettagli
-È disponibile [la funzione URL di reindirizzamento](/help/main/c-experiences/c-manage-content/offer-redirect.md#create-redirect-offers) che consente di reindirizzare gli utenti alla pagina scelta (con o senza i parametri di query correnti).
+La funzionalità [URL di reindirizzamento](/help/main/c-experiences/c-manage-content/offer-redirect.md#create-redirect-offers) reindirizza gli utenti alla pagina scelta, con o senza i parametri di query correnti.
 
 +++
 
-**Perché la consegna dei contenuti non avviene nel mio processo QA?**
++++ Perché la consegna dei contenuti non avviene nel mio processo QA?
 
-+++Vedi i dettagli
-È possibile che nel sito siano presenti ID dinamici, ID duplicati o classi dinamiche di elementi. Potrebbe essere necessario valutare le opzioni di preferenza del sito a livello di account (o a livello di attività se il problema è specifico a un dominio o a una pagina). Consulta [Selettori CSS](/help/main/administrating-target/visual-experience-composer-set-up.md#css).
-
-+++
-
-**Perché non vedo l&#39;offerta/esperienza desiderata e vedo invece altre attività?**
-
-+++Vedi i dettagli
-Utilizza il nostro [debugger](/help/main/c-activities/c-troubleshooting-activities/content-trouble.md#debugging-tools) e verifica la presenza di [conflitti tra attività](/help/main/c-experiences/c-visual-experience-composer/activity-collisions.md#activity-collisions).
+È possibile che nel sito siano presenti ID dinamici, ID duplicati o classi dinamiche di elementi. In tal caso, valuta le opzioni di preferenza del sito a livello di account o a livello di attività, se il problema è specifico per un dominio o una pagina. Per ulteriori informazioni, consulta [Selettori CSS](/help/main/administrating-target/visual-experience-composer-set-up.md#css).
 
 +++
 
-**Posso utilizzare il potere decisionale di [!UICONTROL Target] per ricevere un&#39;esperienza/offerta che può essere utilizzata nelle applicazioni a pagina singola (SPA) o nelle integrazioni lato server?**
+## Rapporti {#reports}
 
-+++Vedi i dettagli
-Sfrutta l’efficacia delle [attività basate su moduli](/help/main/c-experiences/form-experience-composer.md#form-experience-composer) con [offerte JSON](/help/main/c-experiences/c-manage-content/create-json-offer.md#create-json-offers) per raggiungere l’obiettivo.
++++ Ho anche [!DNL Adobe Analytics] e voglio sfruttarlo con [!DNL Target]. Quali funzionalità chiave fornisce l’integrazione delle due soluzioni?
 
-+++
-
-## Rapporti (incluso Analytics for Target — A4T) {#section_8AECC69BEEB7422E894E7EC44A50BA0A}
-
-**Ho anche [!DNL Adobe Analytics] e voglio sfruttarlo con [!DNL Target]. Quali funzionalità chiave ottengo integrando le due soluzioni?**
-
-+++Vedi i dettagli
-Dai un&#39;occhiata alle seguenti funzioni del prodotto:
+I seguenti aspetti dell’integrazione forniscono funzionalità chiave:
 
 * [Analytics for Target (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md#get-started-a4t)
-* [Attributi del cliente](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/customer-attributes.html?lang=it)
+* [Attributi del cliente](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/customer-attributes.html)
 * [Tipi di pubblico](/help/main/c-integrating-target-with-mac/mmp.md)
 
 +++
 
-**Posso suddividere il reporting per più segmenti di utenti?**
++++ Posso suddividere il reporting per più segmenti di utenti?
 
-+++Vedi i dettagli
-Qui entra in gioco la funzione [Tipi di pubblico per i rapporti](/help/main/c-activities/t-test-ab/t-test-create-ab/ab-goals-and-settings.md#section_13119392051044FBA6387D9B3B1C43CF) disponibile nella pagina [!UICONTROL Obiettivi e impostazioni] nel passaggio 3 del flusso di lavoro guidato in tre parti.
+La funzionalità [Tipi di pubblico per i rapporti](/help/main/c-activities/t-test-ab/t-test-create-ab/ab-goals-and-settings.md#section_13119392051044FBA6387D9B3B1C43CF) nella pagina **[!UICONTROL Obiettivi e impostazioni]** nel passaggio 3 del flusso di lavoro guidato in tre parti fornisce questo risultato. È possibile aggiungere fino a 50 segmenti di questo tipo, insieme al punto di applicazione (**[!UICONTROL Voce attività]** o una metrica specifica), per suddividerli e tagliarli a cubetti in modo efficace.
 
-È possibile aggiungere 50 segmenti e il punto di applicazione ([!UICONTROL Voce attività] o una metrica specifica) per poter suddividere i segmenti in base alle proprie esigenze.
-
-Tieni presente che [!DNL Target] raccoglie i dati in questo ambito dal momento in cui aggiungi questi tipi di pubblico, quindi se non aggiungi i segmenti prima di eseguire il test, non sei fortunato.
+[!DNL Target] raccoglie i dati per questi tipi di pubblico solo dal momento in cui vengono aggiunti, pertanto i segmenti devono essere aggiunti prima dell&#39;esecuzione del test.
 
 +++
 
-**Non posso definire i tipi di pubblico prima di eseguire l’attività. Trovo restrittivo questo aspetto di reporting per i tipi di pubblico nelle attività di [!DNL Target]. Cosa posso fare per semplificare questo processo?**
++++ Non posso definire i tipi di pubblico prima di eseguire l&#39;attività. Come posso rendere meno restrittivi i tipi di pubblico per reportistica nelle attività di [!DNL Target]?
 
-+++Vedi i dettagli
-[Analytics for Target (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md#get-started-a4t) è molto comodo a tale scopo. Se hai [!DNL Adobe Analytics], scegli semplicemente l&#39;origine come [!DNL Analytics], eliminando questa restrizione. Ora puoi eseguire analisi su qualsiasi pubblico in qualsiasi momento e non è necessario definire i tipi di pubblico di reporting iniziali.
-
-+++
-
-**È possibile eseguire calcoli di reporting offline?**
-
-+++Vedi i dettagli
-Utilizza [Esporta rapporti in formato CSV e Scarica i dettagli dell&#39;ordine in formato CSV](/help/main/c-reports/c-report-settings/downloading-data-in-csv-file.md) nella pagina [!UICONTROL Rapporti] per scaricare i dati di reporting desiderati.
+[Analytics for Target (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md#get-started-a4t) rimuove questa restrizione. Con [!DNL Adobe Analytics], scegli [!DNL Analytics] come origine. L’analisi può quindi essere eseguita su qualsiasi pubblico in qualsiasi momento e non è necessario definire preliminarmente i tipi di pubblico di reporting.
 
 +++
 
-**Posso cambiare l&#39;esperienza di controllo per valutare i rapporti o cambiare la metodologia di conteggio da [!UICONTROL Visitatori] a [!UICONTROL Visite]?**
++++ È possibile eseguire calcoli di reporting offline?
 
-+++Vedi i dettagli
-Apporta queste modifiche utilizzando l&#39;ingranaggio delle [impostazioni nella pagina dei report](/help/main/c-reports/c-report-settings/report-settings.md#concept_4BB6A7FDAB6F4806A632F9CD989B8BFA). Scopri di più su queste impostazioni per capire come variano i calcoli.
-
-+++
-
-**Come devo interpretare i rapporti?**
-
-+++Vedi i dettagli
-Il team [!DNL Target] ha tentato di rendere i rapporti il più intuitivi possibile con funzionalità quali [barre di intervallo di affidabilità, limiti di incremento, significatività/affidabilità e selezioni di più metriche, visualizzazioni di tabelle e grafici, medie correnti e altro ancora](/help/main/c-reports/c-report-settings/report-settings.md#concept_4BB6A7FDAB6F4806A632F9CD989B8BFA) per consentire un&#39;analisi dei rapporti potente, ma facile. Puoi esaminare [!DNL Analytics] se utilizzi [le attività di Analytics for Target (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md#get-started-a4t) per ulteriori analisi sui tipi di pubblico.
+Utilizza [Esporta rapporti in formato CSV e Scarica i dettagli dell&#39;ordine in formato CSV](/help/main/c-reports/c-report-settings/downloading-data-in-csv-file.md) nella pagina **[!UICONTROL Rapporti]** per scaricare i dati di reporting desiderati.
 
 +++
 
-## Token di risposta {#section_C2A7118B4B62482A9D630C2212112A3D}
++++ Posso cambiare l&#39;esperienza di controllo per valutare i rapporti o cambiare la metodologia di conteggio da visitatori a visite?
 
-**È possibile eseguire un&#39;integrazione con un sistema di terze parti, ad esempio [!DNL Google Analytics] o [!DNL ClickTal]e, per passare le informazioni sull&#39;attività consegnate a un utente finale per l&#39;analisi?**
-
-+++Vedi i dettagli
-Abbiamo una soluzione anche per questo grazie alla [funzionalità Token di risposta](/help/main/administrating-target/response-tokens.md#concept_2B21B222F6A344D68CA5929817E836C4).
+Apporta queste modifiche con l&#39;ingranaggio [Impostazioni nella pagina dei report](/help/main/c-reports/c-report-settings/report-settings.md#section_D99CE462107D45CABE0960F820E1E972). La descrizione delle impostazioni spiega come variano i calcoli.
 
 +++
 
-## Risoluzione dei problemi relativi al {#section_6B8B4DC62AE34066A8C55915E9EC6C19}
++++ Come devo interpretare i rapporti?
 
-**Come posso conoscere lo stato di disponibilità di [!DNL Target]?**
-
-+++Vedi i dettagli
-Utilizzare la [pagina Stato del sistema di Adobe](/help/main/r-release-notes/system-status-updates.md#concept_5CBDF506BEFA40E483CC7DE0DA915EAD) per visualizzare lo stato di [!DNL Adobe] prodotti e [!DNL Experience Cloud] soluzioni, incluso [!DNL Target]. Questa pagina è utile per determinare se eventuali problemi riscontrati sono dovuti a un aggiornamento del sistema o a un intervento di manutenzione ordinaria.
+I report [!DNL Target] sono progettati per essere il più intuitivi possibile, con caratteristiche quali [barre di intervallo di affidabilità, limiti di incremento, significatività e affidabilità, selezioni di più metriche, visualizzazioni di tabelle e grafici, medie correnti e altro ancora](/help/main/c-reports/c-report-settings/report-settings.md#section_D99CE462107D45CABE0960F820E1E972) che consentono un&#39;analisi dei report potente, ma facile. Per le attività [Analytics for Target (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md#get-started-a4t), [!DNL Analytics] consente ulteriori analisi sui tipi di pubblico.
 
 +++
 
-**Avete una guida alla risoluzione dei problemi?**
+## Integrazioni e API {#integrations-apis}
 
-+++Vedi i dettagli
-Siamo spiacenti di sapere che stai avendo dei problemi. Consulta [Risoluzione dei problemi di Target](/help/main/r-troubleshooting-target/troubleshooting-target.md#reference_A9DB82675D044BD8861F6752A4EE6839) per i collegamenti a molti argomenti relativi alla risoluzione dei problemi.
++++ È possibile eseguire l&#39;integrazione con un sistema di terze parti, ad esempio [!DNL Google Analytics] o [!DNL ClickTale], per passare le informazioni sull&#39;attività consegnate a un utente finale per l&#39;analisi?
+
+La funzionalità [Token di risposta](/help/main/administrating-target/response-tokens.md#response-tokens) fornisce questo valore.
 
 +++
 
-## API di [!DNL Target] {#section_714E85EFF6E3400389EF2E40D538E1DA}
++++ Dove posso trovare ulteriori informazioni sulle API di [!DNL Target]?
 
-**Dove posso trovare ulteriori informazioni sulle API [!DNL Target]?**
+[Documentazione di API di consegna, SDK di NodeJS e API Consigli](https://experienceleague.adobe.com/docs/target-dev/developer/server-side/server-side-overview.html?lang=it){target=_blank} fornisce una documentazione completa sulle API.
 
-+++Vedi i dettagli
-È disponibile una documentazione completa sulle API. Consulta [Documentazione di API di distribuzione, SDK di NodeJS e API Consigli](https://experienceleague.adobe.com/docs/target-dev/developer/server-side/server-side-overview.html?lang=it){target=_blank}.
++++
+
+## Risoluzione dei problemi relativi al {#troubleshooting}
+
++++ Come posso conoscere lo stato di disponibilità di [!DNL Target]?
+
+La [pagina Stato sistema di Adobe](/help/main/r-release-notes/system-status-updates.md#concept_5CBDF506BEFA40E483CC7DE0DA915EAD) mostra lo stato di [!DNL Adobe] prodotti e [!DNL Experience Cloud] soluzioni, incluso [!DNL Target]. La pagina consente di determinare se un problema è dovuto ad aggiornamenti del sistema o a manutenzione ordinaria.
+
++++
+
++++ Avete una guida alla risoluzione dei problemi?
+
+[Risoluzione dei problemi di Target](/help/main/r-troubleshooting-target/troubleshooting-target.md#troubleshoot-target) contiene collegamenti a molti argomenti relativi alla risoluzione dei problemi.
+
++++
+
++++ Perché non vedo l&#39;offerta o l&#39;esperienza desiderata e vedo invece altre attività?
+
+Utilizza il [debugger](/help/main/c-activities/c-troubleshooting-activities/content-trouble.md#debugging-tools) e verifica la presenza di [conflitti tra attività](/help/main/c-experiences/c-visual-experience-composer/activity-collisions.md#activity-collisions).
 
 +++
 

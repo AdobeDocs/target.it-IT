@@ -18,7 +18,7 @@ topic_v2:
     internal-label: Customer experience
   - id: c18d9e03-ac7d-4811-9c92-3e92ddc70ade
     internal-label: Mobile experience
-source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '374'
 ht-degree: 13%
@@ -59,6 +59,6 @@ Ogni pagina aggiunta all’attività può avere una propria progettazione dell�
 
    Fai clic su **[!UICONTROL Aggiungi pagina]** ( ![Aggiungi icona](/help/main/assets/icons/Add.svg) ) per aggiungere una pagina, specifica il nome e l&#39;URL della pagina, quindi fai clic su **[!UICONTROL Salva]**.
 
-1. Utilizza il [!UICONTROL Compositore esperienza visivo] per progettare l&#39;aspetto dell&#39;offerta in ogni pagina.
+1. Utilizza il **[!UICONTROL Compositore esperienza visivo]** per progettare l&#39;aspetto dell&#39;offerta in ogni pagina.
 
 {{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-visual-experience-composer-multipage-activity.md}}

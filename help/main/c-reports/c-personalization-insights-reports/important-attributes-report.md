@@ -2,7 +2,7 @@
 keywords: Targeting;rapporto AP;rapporti di personalizzazione automatizzata;targeting automatico;auto targeting;rapporto di targeting automatico;report di targeting automatico;personalizzazione;approfondimenti;FAQ;domande frequenti;attributi importanti
 description: Scopri come utilizzare il rapporto [!UICONTROL Attributi importanti] che mostra gli attributi principali che hanno influenzato il modello di personalizzazione e la loro importanza relativa.
 title: Cos’è il rapporto Attributi importanti?
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=it#premium newtab=true" tooltip="Scopri cosa è incluso in Target Premium."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Scopri cosa è incluso in Target Premium."
 feature: Reports
 role: User
 level: Intermediate
@@ -35,145 +35,56 @@ topic_v2:
     internal-label: Insights
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: 9e4196027195539cbd7ececa1ebc02f463636c4f
+source-git-commit: 5c7f22c154f78902d88cd2b752aa615487a2dc55
 workflow-type: tm+mt
-source-wordcount: '1949'
-ht-degree: 55%
+source-wordcount: '659'
+ht-degree: 7%
 ---
-# Rapporto Attributi importanti
+# [!UICONTROL Rapporto Attributi importanti] {#important-attributes-report}
 
-Informazioni sul report [!UICONTROL Attributi importanti], uno dei due report specializzati disponibili per gli utenti di [!UICONTROL attività di Automated Personalization] (AP) e [!UICONTROL Targeting automatico] (AT).
+>[!BEGINSHADEBOX]
 
->[!NOTE]
->
->Quando si utilizzano i report [!UICONTROL Personalization Insights], considera quanto segue:
->
->* Le attività di AP e AT sono disponibili come parte della soluzione [!DNL Target Premium]. Non sono disponibili in [!DNL Target Standard] senza una licenza di [!DNL Target Premium].
->
->* I report [!UICONTROL Personalization Insights] sono disponibili solo per le attività di AP e AT che utilizzano un obiettivo di ottimizzazione della conversione. Anche le attività in cui l&#39;obiettivo di ottimizzazione è stato modificato in conversione da ricavi dopo che l&#39;attività era già attiva non sono supportate.
->
->* I report [!UICONTROL Personalization Insights] sono disponibili solo se l&#39;obiettivo principale  è selezionato dall&#39;elenco a discesa [!UICONTROL Metrica report].
->
->* I rapporti di [!UICONTROL Personalization Insights] sono supportati solo nell&#39;[ambiente predefinito](/help/main/administrating-target/hosts.md).
->
->* I report [!UICONTROL Personalization Insights] vengono generati solo per le attività che si trovano nello stato [!UICONTROL Live] e che sono state attivate e ricevono traffico per almeno 15 giorni.
+**In questa pagina:** Scopri come accedere e interpretare il rapporto **[!UICONTROL Attributi importanti]**, che mostra gli attributi che hanno maggiormente influenzato il modello di personalizzazione di un&#39;attività di Personalizzazione automatizzata (AP) o Targeting automatico (AT).
 
-Nelle varie attività, i vari attributi possono essere più o meno importanti per il modo in cui il modello decide di personalizzare. Questo rapporto mostra gli attributi principali che hanno influenzato il modello e la loro importanza relativa.
+>[!ENDSHADEBOX]
 
-## Accedi al report [!UICONTROL Attributi importanti] {#section_8E8F997AAAF44A1B9EE06EB6FB652801}
+Il report **[!UICONTROL Attributi importanti]** è uno dei due report **[!UICONTROL Personalization Insights]** disponibili per gli utenti di **[!UICONTROL Automated Personalization]** (AP) e **[!UICONTROL Targeting automatico]** (AT) attività. Nelle diverse attività, i diversi attributi sono più o meno importanti per il modo in cui il modello decide di personalizzare e questo rapporto mostra i principali attributi che hanno influenzato il modello e la loro importanza relativa.
 
-1. Fai clic su **[!UICONTROL Attività]**, quindi sull&#39;attività [Automated Personalization](/help/main/c-activities/t-automated-personalization/automated-personalization.md#automated-personalization-overview) o [Targeting automatico](/help/main/c-activities/auto-target/auto-target-to-optimize.md) desiderata tra quelle elencate.
+Per informazioni sui requisiti che un&#39;attività deve soddisfare per visualizzare il report, vedere [Considerazioni](/help/main/c-reports/c-personalization-insights-reports/personalization-insights-reports.md#considerations).
 
-   Se hai numerose attività, fai clic sull&#39;icona Filtro ( ![icona Filtro](/help/main/assets/icons/Filter.svg) ) per filtrare l&#39;elenco selezionando le opzioni dagli elenchi a discesa [!UICONTROL Tipo], [!UICONTROL Stato], [!UICONTROL Source per la generazione di rapporti], [!UICONTROL Compositore esperienza], [!UICONTROL Tipo di metrica] e [!UICONTROL Source attività].
+## Accedere al rapporto {#section_8E8F997AAAF44A1B9EE06EB6FB652801}
 
-1. Fai clic su **[!UICONTROL Report]**.
+Per accedere al report, seguire i passaggi descritti in [Accedere ai report](/help/main/c-reports/c-personalization-insights-reports/personalization-insights-reports.md#access-the-reports) e fare clic sull&#39;icona **[!UICONTROL Attributi importanti]** ( ![Icona Attributi importanti](/help/main/assets/icons/ViewList.svg) ). Il rapporto non è disponibile per almeno 15 giorni dopo l’attivazione dell’attività.
 
-   Viene visualizzato il report [Riepilogo Automated Personalization](/help/main/c-reports/personalization-reports/reports-ap.md) o [Riepilogo Targeting automatico](/help/main/c-reports/personalization-reports/auto-target-summary-report.md), che fornisce informazioni sulle prestazioni delle attività, rappresentate dall&#39;icona della prima schermata. Le due icone aggiuntive rappresentano i due rapporti [!UICONTROL Personalization Insights]: **[!UICONTROL Segmenti automatizzati]** ( ![Rapporto Segmenti automatizzati](/help/main/assets/icons/AutomatedSegment.svg) ) e **[!UICONTROL Attributi importanti]** ( ![Icona Attributi importanti](/help/main/assets/icons/ViewList.svg) ).
+![Icona Attributi importanti](../assets/attributes_report.png)
 
+Gli intervalli di date disponibili sono 15, 30 e 60 giorni. Quando scarichi il rapporto in formato CSV, il download include l’elenco completo dei primi 100 attributi, mentre il rapporto nell’interfaccia utente include solo i primi 10. Se un attributo che stai cercando non è nel rapporto, ciò non significa che l’attributo non abbia influenzato l’attività. Significa solo che l’attributo non è incluso nell’elenco dei primi 100 attributi.
 
-   [!UICONTROL Targeting automatico] ha un&#39;ulteriore icona di grafico per la visualizzazione grafica del report [!UICONTROL Riepilogo].
-
-   >[!IMPORTANT]
-   >
-   >Il report [!UICONTROL Attributi importanti] non sarà disponibile per almeno 15 giorni dopo l&#39;attivazione dell&#39;attività. Durante questo periodo iniziale, non potrai accedere a questo report o fare clic sull&#39;icona [!UICONTROL Attributi importanti]. Trascorsi 15 giorni, supponendo che la tua attività abbia un traffico personalizzato sufficiente, il rapporto [!UICONTROL Attributi importanti] è disponibile.
-
-1. A 15 giorni dall&#39;attivazione dell&#39;attività, fai clic sull&#39;icona **[!UICONTROL Attributi importanti]** ( ![Icona Attributi importanti](/help/main/assets/icons/ViewList.svg) ).
-
-1. Seleziona l&#39;intervallo di date desiderato.
-
-   A differenza del rapporto [!UICONTROL Riepilogo] (rapporto sulle prestazioni), [!UICONTROL Personalization Insights], incluso [!UICONTROL Attributi importanti], è disponibile solo per intervalli di date fissi: 15 giorni, 30 giorni e 60 giorni.
-
-   Questi intervalli di date fissi consentono a [!UICONTROL Registri di personalizzazione] di utilizzare una gamma di dati abbastanza ampia da ridurre la probabilità di trarre informazioni da un modello di breve durata all&#39;interno dell&#39;attività. Le due decisioni che puoi prendere per l&#39;intervallo di date sono “Data di fine” e “Durata”. Noterai che &quot;Start&quot; è inattivo. La data di inizio cambia automaticamente in base alla data di fine e alla durata selezionate.
-
-   Puoi accedere agli intervalli di date fissi disponibili dall&#39;elenco a discesa [!UICONTROL Intervallo date predefinito].
-
-1. Esamina i dati del rapporto [!UICONTROL Attributi importanti].
-
-1. (Facoltativo) Fai clic sull&#39;icona Scarica ( ![icona Scarica](/help/main/assets/icons/Download.svg) ) per [scaricare il rapporto in formato CSV](/help/main/c-reports/c-report-settings/report-settings.md#section_77E65C50BAAF4AB79242DB3A8778ADEF) per l&#39;analisi in Excel e altri strumenti.
-
-   >[!NOTE]
-   >
-   >Il rapporto dell’interfaccia utente di Registri di personalizzazione contiene informazioni selezionate. Il CSV scaricabile per il rapporto Attributi importanti contiene ulteriori dettagli. Il download del rapporto Attributi importanti include l&#39;elenco completo dei 100 attributi principali, mentre il rapporto dell&#39;interfaccia utente include soltanto i primi 10. Se cerchi un attributo specifico nel rapporto ma questo non è presente, ciò non significa che l’attributo non abbia influenzato l’attività, ma semplicemente che non è rientrato nell’elenco dei primi 100 attributi.
-
-## Interpretare il rapporto Attributi importanti
+## Interpretare il rapporto
 
 La tabella seguente spiega come interpretare il rapporto e ne descrive gli elementi:
 
 | Elemento | Dettagli |
 |--- |--- |
-| Grafico a barre | Il grafico a barre multicolore nella parte superiore dello schermo consente di visualizzare questi punteggi e mappe di importanza relativa con il colore del punto accanto a ciascun attributo nella tabella. Puoi anche passare il puntatore su un colore specifico nel grafico a barre per visualizzare l’attributo che rappresenta.  I punteggi di importanza dei 100 attributi principali totalizzano il 100%. Per ulteriori informazioni su come aggiungere altri attributi utilizzabili dai modelli di personalizzazione di Target, vedere [Caricamento di dati per gli algoritmi di Personalization di Target](/help/main/c-activities/t-automated-personalization/uploading-data-for-the-target-personalization-algorithms.md). |
-| Grafico Ranking attributi del modello | Ranking attributi del modello include i 10 attributi principali, ovvero i più importanti nel criterio con cui il modello di personalizzazione di Target ha presentato un determinato contenuto a ciascun visitatore. Il punteggio di importanza mostra, relativamente ai 100 attributi principali, quanto è stato importante un determinato attributo per i modelli di personalizzazione di Target in questa attività. |
+| Grafico a barre | Il grafico a barre multicolore nella parte superiore dello schermo consente di visualizzare i punteggi di importanza relativa. Ogni colore è mappato al punto accanto al rispettivo attributo nella tabella. Puoi anche passare il cursore su un colore specifico nel grafico a barre per visualizzare l’attributo che rappresenta. I punteggi di importanza dei 100 attributi principali totalizzano fino al 100%. Per ulteriori informazioni su come aggiungere attributi utilizzabili dai modelli di personalizzazione [!DNL Target], vedere [Caricamento di dati per gli algoritmi Personalization di destinazione](/help/main/c-activities/t-automated-personalization/uploading-data-for-the-target-personalization-algorithms.md). |
+| Grafico Ranking attributi del modello | Il grafico **Classifica attributi modello** include i primi 10 attributi più importanti per il modo in cui il modello di personalizzazione [!DNL Target] ha deciso il contenuto da mostrare a ogni visitatore. Il punteggio di importanza mostra l’importanza di un attributo specifico per i modelli di personalizzazione in questa attività, rispetto ai primi 100 attributi. |
 
-## Domande frequenti sugli attributi importanti {#section_740910A52FA646B4AC9452F98C2F5719}
+## Domande frequenti {#section_740910A52FA646B4AC9452F98C2F5719}
 
-Consulta le seguenti domande frequenti per le risposte alle domande più frequenti sull&#39;utilizzo del report [!UICONTROL Attributi importanti].
+Le seguenti domande si applicano al report **[!UICONTROL Attributi importanti]**. Per le domande applicabili a entrambi i report **[!UICONTROL Personalization Insights]**, vedi [Domande frequenti](/help/main/c-reports/c-personalization-insights-reports/personalization-insights-reports.md#frequently-asked-questions).
 
-### I rapporti Approfondimenti Personalization non sono ancora disponibili per la mia attività. Perché?
++++ Qual è il punteggio di importanza dell&#39;attributo nel rapporto Attributi importanti?
 
-Ci sono diversi motivi per cui i rapporti di [!UICONTROL Personalization Insights] potrebbero non essere ancora disponibili per la tua attività:
+Il punteggio di importanza nella parte **Classifica di importanza attributi** del rapporto mostra le variabili considerate più importanti dall&#39;algoritmo quando ha determinato come dividere tutti i visitatori nei segmenti identificati. A ciascuno dei primi 100 attributi utilizzati dal modello viene assegnato un punteggio percentuale.
 
-* non sono trascorsi 15 giorni dall&#39;attivazione dell&#39;attività. I rapporti di Segmenti automatizzati e Attributi importanti non saranno disponibili per almeno 15 giorni dopo l’avvio dell’attività. Durante questo periodo iniziale, non potrai accedere a questi rapporti o fare clic sulle icone Segmenti automatizzati e Attributi importanti.
-* L&#39;attività non ha avuto traffico a sufficienza durante l’arco temporale specificato. Trascorsi 15 giorni, supponendo che la tua attività abbia un [traffico personalizzato sufficiente](/help/main/c-activities/auto-target/auto-target-to-optimize.md#section_BA4D83BE40F14A96BE7CBC7C7CF2A8FB), saranno disponibili i rapporti Segmenti automatizzati e Attributi importanti.
-* L&#39;attività ha un obiettivo di ottimizzazione dei profitti. Attualmente, [!UICONTROL Registri di personalizzazione] è disponibile solo per le attività con obiettivo di ottimizzazione della conversione. Il supporto per le attività di ottimizzazione dei profitti verrà aggiunto in una versione futura.
++++
 
-### Che cos’è un attributo?
++++ È possibile rimuovere un attributo che non si desidera utilizzare per l’apprendimento del modello?
 
-Un attributo è un&#39;informazione su un visitatore o sulla sua visita specifica che gli algoritmi di personalizzazione utilizzano per imparare a personalizzare il traffico. Gli attributi possono essere, ad esempio, il tipo di browser, la posizione, l&#39;orario della visita e così via.
+Sì. L&#39;API **[!UICONTROL Models]**, denominata anche API di Inserisce nell&#39;elenco Bloccati di Automated Personalization, consente agli utenti di visualizzare e gestire l&#39;elenco di attributi (o funzionalità) utilizzati nei modelli di apprendimento automatico per le attività **** (AP) e **[!UICONTROL Targeting automatico]** (AT). Per escludere uno o più attributi dall’utilizzo da parte dei modelli, utilizza Models API per aggiungere tali attributi al inserisco nell&#39;elenco Bloccati di.
 
-Per ulteriori informazioni sugli attributi utilizzati da [!DNL Target] nei modelli di personalizzazione, consulta [Raccolta di dati per gli algoritmi di personalizzazione di Target](/help/main/c-activities/t-automated-personalization/ap-data.md). Per ulteriori informazioni su come caricare in Target nuovi attributi da utilizzare nei modelli di personalizzazione di Target, vedi [Metodi per immettere i dati in Target](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/methods-to-get-data-into-target.html?lang=it){target=_blank}.
+Per informazioni dettagliate, consulta [Panoramica di Models API](https://experienceleague.adobe.com/docs/target-dev/developer/api/models-api/models-api.html){target=_blank}. Per utilizzare l&#39;API per bloccare gli attributi, vedere [Models API](https://experienceleague.adobe.com/docs/target-dev/developer/api/models-api/models-api-overview.html){target=_blank}.
 
-### Vedo uno o più attributi che non voglio che il modello utilizzi per la formazione. Posso rimuovere questi attributi dal modello di formazione? {#models-api}
-
-L&#39;API [!UICONTROL Models], denominata anche API di Inserisce nell&#39;elenco Bloccati di Automated Personalization, consente agli utenti di visualizzare e gestire l&#39;elenco di attributi (o funzionalità) utilizzati nei modelli di apprendimento automatico per le attività  (AP) e [!UICONTROL Targeting automatico] (AT). Se vuoi escludere uno o più attributi dall&#39;utilizzo da parte dei modelli per attività di AP o AT, puoi utilizzare l&#39;API dei modelli per aggiungere tali attributi al &quot;inserisco nell&#39;elenco Bloccati di&quot;.
-
-Per informazioni dettagliate, consulta [Panoramica di Models API](https://experienceleague.adobe.com/docs/target-dev/developer/api/models-api/models-api.html?lang=it){target=_blank} nella *Guida per gli sviluppatori di Adobe Target*. Per utilizzare l&#39;API per bloccare gli attributi, vedere [Models API](https://experienceleague.adobe.com/docs/target-dev/developer/api/models-api/models-api-overview.html?lang=it){target=_blank}.
-
-### Le informazioni nei rapporti [!UICONTROL Segmenti automatizzati] e [!UICONTROL Attributi importanti] sono le stesse del file CSV scaricabile?
-
-No, il rapporto dell&#39;interfaccia utente contiene specifiche informazioni. Il file CSV scaricabile contiene ulteriori dettagli. Il download del rapporto di Registri di segmento automatizzato comprende altri Segmenti automatizzati oltre ai segmenti principali inclusi nell&#39;interfaccia utente, così come le prestazioni di quei segmenti rispetto alle offerte o esperienze. Il rapporto di Attributi importanti include i principali 100 attributi dei visitatori e l&#39;importanza relativa, mentre l&#39;interfaccia utente include solo i 10 attributi principali.
-
-### Posso visualizzare Personalization Insights per un intervallo di date personalizzato?
-
-Il report di Registri di personalizzazione (sia per [!UICONTROL Segmenti automatizzati] sia per [!UICONTROL Attributi importanti]) è disponibile solo per intervalli di date fissi: 15 giorni, 30 giorni, 45 giorni, 60 giorni e 90 giorni. Questi intervalli di date fissi consentono a [!UICONTROL Registri di personalizzazione] di utilizzare una gamma di dati abbastanza ampia da ridurre la probabilità di trarre informazioni da un modello di breve durata all&#39;interno dell&#39;attività. Puoi selezionare queste durate per qualsiasi data di fine (laddove vi siano dati a sufficienza per soddisfare la durata).
-
-### Come viene creato [!UICONTROL Personalization Insights]?
-
-[!UICONTROL Registri di personalizzazione viene creato tramite una tecnica di Adobe in attesa di licenza denominata MAGIX (Model Agnostic Globally Interpretable Explanations).] Per ulteriori informazioni su MAGIX, consulta il documento pubblicato del team di ricerca Adobe sul [arXiv.org sito Web](https://arxiv.org/abs/1706.07160).
-
-### Sono disponibili [!UICONTROL Personalization Insights] per obiettivi di modeling/obiettivi primari basati sui ricavi?
-
-Attualmente, [!UICONTROL Registri di personalizzazione] è disponibile solo per le attività con obiettivo di ottimizzazione della conversione. Il supporto per le attività di ottimizzazione dei profitti verrà aggiunto in una versione futura.
-
-### Qual è il punteggio di importanza dell&#39;attributo nel rapporto Attributi importanti?
-
-Il punteggio di importanza nella sezione “Ranking di Importanza degli attributi” del rapporto fornisce input sulle variabili, utilizzate dall&#39;algoritmo per apprendere, che sono state più importanti nel determinare la suddivisione di tutti i visitatori nei segmenti che identificava. Ha assegnato un punteggio percentuale ai 100 attributi principali utilizzati dal modello.
-
-### Perché alcune offerte/esperienze con un tasso di conversione inferiore ricevono una maggiore quantità di traffico rispetto ad altre per un determinato segmento automatizzato?
-
-Vi sono vari motivi per cui potresti vedere più visite per un’offerta o esperienza a basso tasso di conversione in un segmento automatizzato, tra cui:
-
-* Un basso numero di visualizzazioni per alcune o tutte le offerte/esperienze per un determinato segmento automatizzato.
-* Attività dal volume ridotto con alcune offerte o esperienze prive di modelli.
-* Attività dal volume ridotto in cui i modelli sono stati creati prima per alcune offerte o esperienze rispetto ad altre. Questo si verifica, ad esempio, se un modello aggiuntivo è stato creato il giorno 22 e si esaminano i dati relativi ai giorni 10-24.
-* Regole di targeting di una particolare offerta in base alle quali alcuni visitatori non possono visualizzare una determinata offerta o esperienza.
-* Assenza di intervalli di affidabilità nella generazione dei rapporti Approfondimenti. Tuttavia, se i tassi di conversione sono abbastanza vicini, il modello potrebbe distribuire il traffico in modo che sia più alto nella quantità di punti, ma non sono numeri &quot;statisticamente diversi&quot;.
-
-È utile sapere come funziona il modello in base al quale viene distribuito il traffico. Ogni persona riceve i contenuti in base al suo profilo totale. Tuttavia, i rapporti Approfondimenti generalizzano questo comportamento per facilitarne l’interpretazione. Di conseguenza, i segmenti non si escludono a vicenda. Di conseguenza questo tipo di comportamento può interessare singoli segmenti perché una stessa persona può essere inclusa in più segmenti.
-
-### Quali sono i diversi modi in cui posso sfruttare le informazioni in Personalization Insights?
-
-* Scopri nuovi tipi di pubblico: se vedi un segmento automatizzato dalle prestazioni particolarmente buone, puoi creare un pubblico per riutilizzare tale segmento in altri rapporti.
-* Verifica le tue ipotesi sui tipi di visitatori che risponderanno a determinate esperienze.
-* Scopri i contenuti che hanno funzionato per determinati tipi di visitatori: le offerte che hanno avuto maggiore riscontro.
-* Individua il contenuto con le prestazioni più basse.
-* Scopri gli attributi cruciali per l&#39;apprendimento del modello.
-* Scopri gli attributi utilizzati nei modelli di personalizzazione e la loro importanza.
-* Individua le opportunità per ulteriori punti di dati da trasmettere a Target per informare ulteriormente la tua personalizzazione.
-
-## Problemi noti
-
-Il seguente problema è attualmente in fase di analisi da parte del team di progettazione [!DNL Target].
-
-* I nomi dei segmenti [!DNL Adobe Experience Platform] non vengono visualizzati nel report [!UICONTROL Attributi importanti] per le attività [!UICONTROL Automated Personalization] (AP) e [!UICONTROL Targeting automatico] (AT). (TOP-3813)
++++
 
 {{$include /help/_includes/do-not-localize/c-reports/ai-augmented-c-personalization-insights-reports-important-attributes-report.md}}

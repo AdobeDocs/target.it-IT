@@ -16,13 +16,21 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 2f3d902f07135a6cbb9692b234b230ad6ddaafe9
+source-git-commit: e60373ec2883d526376bbe8d9acf8488c5cb95fa
 workflow-type: tm+mt
-source-wordcount: '86'
-ht-degree: 65%
+source-wordcount: '102'
+ht-degree: 14%
 ---
-# Generazione rapporti di Analytics for Adobe Target (A4T)
+# Generazione rapporti di Analytics for Adobe Target (A4T) {#analytics-for-target-reporting}
 
-Utilizzando Analytics come origine per la generazione di rapporti per Target (A4T), puoi accedere ai rapporti di Analytics per le attività di Target.
+>[!BEGINSHADEBOX]
 
-Per ulteriori informazioni sui rapporti per A4T, consulta [Generazione di rapporti per A4T](/help/main/c-integrating-target-with-mac/a4t/reporting.md#a4t-reporting) nella sezione [Adobe Analytics come origine per la generazione di rapporti per Adobe Target (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md#get-started-a4t).
+**In questa pagina:** scopri come i report di Analytics ti consentono di accedere ai dati delle tue attività di [!DNL Target] quando Analytics è l&#39;origine per la generazione di rapporti.
+
+>[!ENDSHADEBOX]
+
+Quando [!DNL Adobe Analytics] è l&#39;origine per la generazione di rapporti per [!DNL Target] (A4T), puoi accedere ai rapporti [!DNL Analytics] per le attività [!DNL Target].
+
+➡️ Ulteriori informazioni sui [report A4T](/help/main/c-integrating-target-with-mac/a4t/reporting.md#a4t-reporting)
+
+➡️ Ulteriori informazioni sull&#39;utilizzo di [Adobe Analytics come origine per la generazione di rapporti per Adobe Target (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md#get-started-a4t)

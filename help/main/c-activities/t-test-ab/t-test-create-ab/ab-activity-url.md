@@ -20,7 +20,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '403'
 ht-degree: 25%
@@ -33,7 +33,7 @@ ht-degree: 25%
 
 >[!ENDSHADEBOX]
 
-L&#39;[!UICONTROL URL attività] determina la pagina utilizzata nell&#39;attività. Questa è la pagina che si apre nel [!UICONTROL Compositore esperienza visivo] o nel [!UICONTROL Compositore esperienza basato su moduli] quando l&#39;attività è progettata in [!DNL Adobe Target].
+L&#39;**[!UICONTROL URL attività]** determina la pagina utilizzata nell&#39;attività. Questa è la pagina che si apre nel **[!UICONTROL Compositore esperienza visivo]** o nel **[!UICONTROL Compositore esperienza basato su moduli]** quando l&#39;attività è progettata in [!DNL Adobe Target].
 
 ## Specifica l’URL dell’attività {#specify-url}
 
@@ -41,9 +41,9 @@ Quando viene richiesto durante la creazione dell’attività, specifica l’URL 
 
 >[!NOTE]
 >
->[!DNL Target] non distingue tra protocolli URL ([!DNL https] e [!DNL http]). Di conseguenza, [!DNL `http://www.adobe.com/it`] e [!DNL `https://www.adobe.com/it`] corrispondono entrambi.
+>[!DNL Target] non distingue tra protocolli URL ([!DNL https] e [!DNL http]). Di conseguenza, [!DNL `http://www.adobe.com`] e [!DNL `https://www.adobe.com`] corrispondono entrambi.
 
-Se si specifica un URL per un sito che non include la libreria JavaScript di [!DNL Target] [at.js o  [!DNL Adobe Experience Platform Web SDK]](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/overview.html?lang=it){target=_blank}, non è possibile selezionare elementi di pagina.
+Se si specifica un URL per un sito che non include la libreria JavaScript di [!DNL Target] [at.js o  [!DNL Adobe Experience Platform Web SDK]](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/overview.html){target=_blank}, non è possibile selezionare elementi di pagina.
 
 ## Visualizza una pagina diversa {#different-page}
 

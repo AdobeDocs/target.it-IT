@@ -1,7 +1,7 @@
 ---
 keywords: token di risposta;token;plugins;plug-in;at.js;response;platform web sdk;google analytics
-description: Scopri come utilizzare i token di risposta in [!DNL Adobe Target] per ottenere informazioni specifiche per il debug e l'integrazione con strumenti di terze parti.
-title: Cosa sono i token di risposta e come si utilizzano?
+description: Scopri come utilizzare i token di risposta in Adobe [!DNL Target] per generare informazioni specifiche per il debug e l'integrazione con strumenti di terze parti.
+title: Token di risposta
 feature: Administration & Configuration
 role: Admin
 level: Intermediate, Experienced
@@ -44,60 +44,68 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 3c19f1871b617d86c6ba2ce7842db3aa6e03edab
+source-git-commit: 60553a251a16f32ddc57cdbfb6d53a5d9e5e06b7
 workflow-type: tm+mt
-source-wordcount: '1768'
-ht-degree: 22%
+source-wordcount: '1693'
+ht-degree: 9%
 ---
-# Token di risposta
+# Token di risposta {#response-tokens}
 
-I token di risposta consentono di inviare automaticamente informazioni specifiche di [!DNL Adobe Target] alla pagina Web del tuo marchio. Queste informazioni possono includere dettagli sull’attività, l’offerta, l’esperienza, il profilo utente, le informazioni geografiche e altro ancora. Questi dettagli forniscono dati di risposta aggiuntivi da condividere con strumenti interni o di terze parti o da utilizzare per il debug.
+>[!BEGINSHADEBOX]
 
-I token di risposta consentono di scegliere le variabili (in coppie di valori chiave) da utilizzare e quindi di abilitarne l&#39;invio come parte di una risposta [!DNL Target]. Abilitare una variabile utilizzando il parametro e la variabile viene inviata con [!DNL Target] risposte, che possono essere convalidate in chiamate di rete. I token di risposta funzionano anche in modalità [!UICONTROL Anteprima].
+**In questa pagina:** scopri come i token di risposta restituiscono informazioni [!DNL Target] alla pagina, come attivarli e leggerne i valori, come inviare i dati a Google Analytics e come eseguire il debug.
 
-Una differenza chiave tra plug-in e token di risposta è che i plug-in forniscono JavaScript alla pagina che viene eseguita al momento della consegna. I token di risposta, tuttavia, forniscono un oggetto che può quindi essere letto e seguito utilizzando i listener di eventi. L’approccio del token di risposta è più sicuro e consente di sviluppare e mantenere più facilmente le integrazioni di terze parti.
+>[!ENDSHADEBOX]
+
+I token di risposta inviano automaticamente informazioni specifiche di [!DNL Adobe Target] alla pagina Web di un brand. Queste informazioni possono includere dettagli sull’attività, l’offerta, l’esperienza, il profilo utente, le informazioni geografiche e altro ancora. Questi dettagli forniscono dati di risposta aggiuntivi da condividere con strumenti interni o di terze parti o da utilizzare per il debug.
+
+I token di risposta consentono di scegliere quali variabili (in coppie chiave-valore) inviare come parte di una risposta [!DNL Target]. Una variabile è abilitata con un parametro e viene quindi inviata con [!DNL Target] risposte, dove può essere convalidata in chiamate di rete. I token di risposta funzionano anche in modalità **[!UICONTROL Anteprima]**.
+
+Una differenza chiave tra plug-in e token di risposta è che i plug-in forniscono JavaScript alla pagina che viene eseguita al momento della consegna, mentre i token di risposta forniscono un oggetto che può quindi essere letto e seguito con i listener di eventi. L’approccio del token di risposta è più sicuro e consente di sviluppare e mantenere più facilmente le integrazioni di terze parti.
 
 {{permissions-update}}
 
->[!NOTE]
->
->I token di risposta sono disponibili con at.js versione 1.1 o successiva.
+## Requisiti {#requirements}
+
+I token di risposta sono disponibili con [!DNL Platform Web SDK] versione 2.6.0 o successiva e con at.js versione 1.1 o successiva.
 
 | SDK di destinazione | Azioni suggerite |
-|--- |--- |
-| [Adobe Experience Platform Web SDK](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/aep-web-sdk.html?lang=it){target=_blank} | Assicurati di utilizzare Platform Web SDK versione 2.6.0 o successiva. Per informazioni sul download della versione più recente di Platform Web SDK, vedere [Installare SDK](https://experienceleague.adobe.com/docs/experience-platform/edge/fundamentals/installing-the-sdk.html?lang=it){target=_blank} nella *Panoramica di Platform Web SDK*. Per informazioni sulle nuove funzionalità in ogni versione di Platform Web SDK, consulta le [note sulla versione](https://experienceleague.adobe.com/docs/experience-platform/edge/release-notes.html?lang=it) nella *panoramica di Platform Web SDK*. |
-| [at.js](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/at-js/how-atjs-works.html?lang=it){target=_blank} | Assicurati di utilizzare at.js nella versione 1.1 o successiva. Per informazioni su come scaricare l’ultima versione di at.js, consulta [Scaricare at.js](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/deploy-at-js/implement-target-without-a-tag-manager.html?lang=en){target=_blank}. Per informazioni sulle nuove funzionalità in ogni versione di at.js, consulta [Dettagli sulla versione di at.js](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/target-atjs-versions.html?lang=it){target=_blank}.<br>I clienti che utilizzano at.js sono invitati a utilizzare i token di risposta e ad abbandonare i plug-in. Alcuni plug-in che si basano su metodi interni esistenti in mbox.js (ora obsoleto), ma non in at.js, vengono consegnati ma non hanno esito positivo. |
+|---|---|
+| [Adobe Experience Platform Web SDK](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/aep-web-sdk.html?lang=it){target=_blank} | Utilizzare [!DNL Platform Web SDK] versione 2.6.0 o successiva. Per informazioni sul download della versione più recente, vedere [Installare SDK](https://experienceleague.adobe.com/docs/experience-platform/edge/fundamentals/installing-the-sdk.html){target=_blank}. Per informazioni sulle nuove funzionalità in ogni versione, consulta [Note sulla versione](https://experienceleague.adobe.com/docs/experience-platform/edge/release-notes.html?lang=it). |
+| [at.js](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/at-js/how-atjs-works.html){target=_blank} | Utilizza at.js versione 1.1 o successiva. Per informazioni sul download della versione più recente, consulta [Scarica at.js](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/deploy-at-js/implement-target-without-a-tag-manager.html?lang=en){target=_blank}. Per informazioni sulle nuove funzionalità in ogni versione, consulta [Dettagli sulla versione di at.js](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/target-atjs-versions.html?lang=it){target=_blank}.<br>I clienti che utilizzano at.js sono invitati a utilizzare i token di risposta e ad abbandonare i plug-in. Alcuni plug-in che si basano su metodi interni esistenti in mbox.js (ora obsoleto), ma non in at.js, vengono consegnati ma non hanno esito positivo. |
 
-## Utilizzo dei token di risposta {#section_A9E141DDCBA84308926E68D05FD2AC62}
+## Utilizzare i token di risposta {#using-response-tokens}
 
-1. Assicurati di utilizzare Platform Web SDK versione 2.6.0 (o successiva) o at.js versione 1.1 (o successiva).
+Un token di risposta viene inviato con le risposte [!DNL Target] solo dopo che è stato attivato, in modo che il relativo valore possa essere convalidato nelle chiamate di rete e utilizzato da strumenti interni o di terze parti.
 
-   Per ulteriori informazioni:
-
-   * **Platform Web SDK**: vedere [Installare SDK](https://experienceleague.adobe.com/docs/experience-platform/edge/fundamentals/installing-the-sdk.html?lang=it) nella *Panoramica di Platform Web SDK*.
-   * **at.js**: vedi [Scarica at.js](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/deploy-at-js/implement-target-without-a-tag-manager.html){target=_blank}.
+1. Verificare che i requisiti siano soddisfatti: [!DNL Platform Web SDK] versione 2.6.0 (o successiva) o at.js versione 1.1 (o successiva).
 
 1. In [!DNL Target], fare clic su **[!UICONTROL Amministrazione]** > **[!UICONTROL Token di risposta]**.
+
+   s![Sezione Impostazioni generali](assets/response_token_create.png)
 
 1. Attiva i token di risposta desiderati, ad esempio `activity.id` e `offer.id`.
 
    Per impostazione predefinita sono disponibili i seguenti parametri:
 
-   | Tipo | Parametro | Note |
-   |--- |--- |--- |
-   | Profili incorporati | `profile.activeActivities` | Restituisce un array dei codici `activityIds` per i quali il visitatore si qualifica. Viene incrementato man mano che gli utenti si qualificano. Ad esempio, in una pagina con due richieste [!DNL Target] che distribuiscono due attività diverse, la seconda richiesta include entrambe le attività. |
-   |  | `profile.isFirstSession` | Restituisce “vero” o “falso”. |
-   |  | `profile.isNewSession` | Restituisce “vero” o “falso”. |
-   |  | `profile.daysSinceLastVisit` | Restituisce il numero di giorni dall’ultima visita del visitatore. |
-   |  | `profile.tntId` | Restituisce il codice tntID del visitatore. |
-   |  | `profile.marketingCloudVisitorId` | Restituisce l’ID visitatore di Experience Cloud per il visitatore in oggetto. |
-   |  | `profile.thirdPartyId` | Restituisce l’ID di terze parti del visitatore. |
-   |  | `profile.categoryAffinity` | Restituisce la categoria preferita del visitatore. |
-   |  | `profile.categoryAffinities` | Restituisce un array delle 5 categorie principali del visitatore, sotto forma di stringhe. |
-   | Attività | `activity.name`<br>`activity.id`<br>`experience.name`<br>`experience.id`<br>`offer.name`<br>`offer.id` | Dettagli dell&#39;attività corrente.<br> I valori dei parametri dell’offerta vengono valutati a livello di esperienza. |
-   | Geo | `geo.country`<br>`geo.countryCode`<br>`geo.state`<br>`geo.city`<br>`geo.zip`<br>`geo.dma`<br>`geo.domainName`<br>`geo.ispName`<br>`geo.connectionSpeed`<br>`geo.mobileCarrier` | Consulta [Geo](/help/main/c-target/c-audiences/c-target-rules/geo.md) per ulteriori informazioni sull’utilizzo del geotargeting nelle attività. |
-   | Metodo di allocazione traffico<br>(si applica solo alle attività [!UICONTROL Targeting automatico] e [!UICONTROL Automated Personalization].) | `experience.trafficAllocationId` | Restituisce 0 se un visitatore ha ricevuto un’esperienza dal traffico &quot;di controllo&quot; e 1 se un visitatore ha ricevuto un’esperienza dalla distribuzione del traffico &quot;mirata&quot;. |
-   |  | `experience.trafficAllocationType` | Restituire &quot;di controllo&quot; o &quot;mirato&quot;. |
+   <table>
+   <thead><tr><th>Tipo</th><th>Parametro</th><th>Note</th></tr></thead>
+   <tbody>
+   <tr><td rowspan="9">Profili incorporati</td><td><code>profile.activeActivities</code></td><td>Restituisce una matrice di <code>activityIds</code> per cui il visitatore è qualificato. Viene incrementato man mano che gli utenti si qualificano. Ad esempio, in una pagina con due richieste [!DNL Target] che distribuiscono due attività diverse, la seconda richiesta include entrambe le attività.</td></tr>
+   <tr><td><code>profile.isFirstSession</code></td><td>Restituisce “vero” o “falso”.</td></tr>
+   <tr><td><code>profile.isNewSession</code></td><td>Restituisce “vero” o “falso”.</td></tr>
+   <tr><td><code>profile.daysSinceLastVisit</code></td><td>Restituisce il numero di giorni dall’ultima visita del visitatore.</td></tr>
+   <tr><td><code>profile.tntId</code></td><td>Restituisce il tntID del visitatore.</td></tr>
+   <tr><td><code>profile.marketingCloudVisitorId</code></td><td>Restituisce l'ID visitatore di Experience Cloud del visitatore.</td></tr>
+   <tr><td><code>profile.thirdPartyId</code></td><td>Restituisce l’ID di terze parti del visitatore.</td></tr>
+   <tr><td><code>profile.categoryAffinity</code></td><td>Restituisce la categoria preferita del visitatore.</td></tr>
+   <tr><td><code>profile.categoryAffinities</code></td><td>Restituisce una matrice delle prime 5 categorie del visitatore come stringhe.</td></tr>
+   <tr><td>Attività</td><td><code>activity.name</code><br><code>activity.id</code><br><code>experience.name</code><br><code>experience.id</code><br><code>offer.name</code><br><code>offer.id</code></td><td>Dettagli dell’attività corrente.<br>I valori dei parametri delle offerte vengono valutati a livello di esperienza.</td></tr>
+   <tr><td>Geo</td><td><code>geo.country</code><br><code>geo.countryCode</code><br><code>geo.state</code><br><code>geo.city</code><br><code>geo.zip</code><br><code>geo.dma</code><br><code>geo.domainName</code><br><code>geo.ispName</code><br><code>geo.connectionSpeed</code><br><code>geo.mobileCarrier</code></td><td>Consulta <a href="/help/main/c-target/c-audiences/c-target-rules/geo.md">Geo</a> per ulteriori informazioni sull’utilizzo del geotargeting nelle attività.</td></tr>
+   <tr><td rowspan="2">Metodo di allocazione traffico<br>(si applica solo alle attività <b>[!UICONTROL Targeting automatico]</b> e <b>[!UICONTROL Automated Personalization]</b>.)</td><td><code>experience.trafficAllocationId</code></td><td>Restituisce 0 se un visitatore ha ricevuto un’esperienza dal traffico "di controllo" e 1 se un visitatore ha ricevuto un’esperienza dalla distribuzione del traffico "mirata".</td></tr>
+   <tr><td><code>experience.trafficAllocationType</code></td><td>Restituisce "control" o "targeting".</td></tr>
+   </tbody>
+   </table>
 
    Nell’elenco vengono visualizzati anche gli attributi del profilo utente e gli attributi del cliente.
 
@@ -105,24 +113,21 @@ Una differenza chiave tra plug-in e token di risposta è che i plug-in forniscon
    >
    >I parametri con caratteri speciali non vengono visualizzati nell’elenco. Sono supportati solo caratteri alfanumerici e il trattino basso.
 
-1. (Condizionale) Per utilizzare un parametro di profilo come token di risposta, ma il parametro non è stato passato tramite una richiesta [!DNL Target] e, pertanto, non è stato caricato nell&#39;interfaccia utente [!DNL Target], è possibile utilizzare il pulsante [!UICONTROL Aggiungi token di risposta] per aggiungere il profilo all&#39;interfaccia utente.
-
-   Fai clic su **[!UICONTROL Aggiungi token di risposta]**, fornisci il nome del token, quindi fai clic su **[!UICONTROL Attiva]**.
-
+1. Se necessario, aggiungere un parametro di profilo che non è stato passato tramite una richiesta [!DNL Target] e quindi non è stato caricato nell&#39;interfaccia utente [!DNL Target], per utilizzarlo come token di risposta. Fare clic su **[!UICONTROL Aggiungi token di risposta]**, specificare il nome del token, quindi fare clic su **[!UICONTROL Attiva]**.
 1. Crea un’attività.
 
-## Ascoltare le risposte e leggere i token di risposta
+## Ascoltare le risposte e leggere i token di risposta {#listen}
 
-Il processo utilizzato per ascoltare le risposte [!DNL Target] e leggere i token di risposta varia a seconda che si disponga di un&#39;implementazione di [!DNL Platform Web SDK] o at.js.
+Il processo di ascolto delle risposte [!DNL Target] e di lettura dei token di risposta varia a seconda che l&#39;implementazione utilizzi [!DNL Platform Web SDK] o at.js.
 
 ### ![Badge Adobe Experience Platform Web SDK](/help/main/assets/platform.png) [!DNL Platform Web SDK] utilizzando la classe di oggetti Handle {#platform-web-sdk}
 
-Utilizzare la classe Handle object, che dispone di un oggetto metadati e un oggetto dati per ascoltare le risposte [!DNL Target] e leggere i token di risposta.
+Utilizzare la classe Handle object, che contiene un oggetto metadati e un oggetto dati, per ascoltare le risposte [!DNL Target] e leggere i token di risposta.
 
-Nell&#39;esempio di risposta seguente viene aggiunto un gestore eventi personalizzato [!DNL Platform Web SDK] direttamente alla pagina HTML (la tabella spiega gli oggetti utilizzati nel codice):
+Nell&#39;esempio di risposta seguente viene aggiunto un gestore eventi personalizzato [!DNL Platform Web SDK] direttamente alla pagina HTML. Nella tabella vengono illustrati gli oggetti utilizzati nel codice.
 
 | Oggetto | Informazioni |
-| --- | --- |
+|---|---|
 | Tipo: Personalization.decision | Se la decisione è stata presa dal provider [!DNL Target] o Offer Decisioning. |
 | DecisionProvider - TGT | TGT-[!DNL Target]. [!DNL Target] fornisce alla pagina i metadati e i valori del token di risposta. |
 | Meta | Metadati passati alla pagina. |
@@ -182,7 +187,7 @@ Nell&#39;esempio di risposta seguente viene aggiunto un gestore eventi personali
 </html>
 ```
 
-### ![Badge at.js](/help/main/assets/atjs.png) at.js utilizzando eventi personalizzati
+### ![Badge at.js](/help/main/assets/atjs.png) at.js utilizzando eventi personalizzati {#atjs-custom-events}
 
 Utilizza [eventi personalizzati at.js](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/functions-overview/atjs-custom-events.html?lang=en){target=_blank} per ascoltare la risposta [!DNL Target] e leggere i token di risposta.
 
@@ -205,63 +210,83 @@ Il codice di esempio seguente aggiunge un gestore di eventi personalizzati di [!
 </html>
 ```
 
-## Domande frequenti sui token di risposta {#section_3DD5F32C668246289CDF9B4CDE1F536D}
+## Domande frequenti sui token di risposta {#response-token-faqs}
 
-**Quale ruolo è autorizzato ad attivare o disattivare i token di risposta?**
++++ Quale ruolo è necessario per attivare o disattivare i token di risposta?
 
-I token di risposta possono essere attivati o disattivati solo dagli utenti con il ruolo [!DNL Target] [!UICONTROL Amministratore].
+I token di risposta possono essere attivati o disattivati solo dagli utenti con il ruolo [!DNL Target] **[!UICONTROL Amministratore]**.
 
-**Cosa succede se eseguo [!DNL Platform Web SDK] 2.6.0 (o versione precedente)?**
++++
 
-Non hai accesso ai token di risposta.
++++ Cosa succede se eseguo [!DNL Platform Web SDK] 2.6.0 (o versione precedente)?
 
-**Cosa succede se eseguo at.js 1.0 (o versione precedente)?**
+Non è possibile accedere ai token di risposta.
 
-Puoi visualizzare i token di risposta, ma at.js non può utilizzarli.
++++
 
-**È possibile attivare contemporaneamente [!DNL Target Classic] plug-in e token di risposta?**
++++ Cosa succede se eseguo at.js 1.0 (o versione precedente)?
 
-Plug-in e token di risposta sono disponibili in parallelo; tuttavia, i plug-in diventeranno obsoleti in futuro.
+I token di risposta sono visibili, ma at.js non può utilizzarli.
 
-**I token di risposta vengono consegnati tramite tutte le [!DNL Target] risposte o solo tramite le [!DNL Target] risposte che distribuiscono un&#39;attività?**
++++
+
++++ Posso avere [!DNL Target Classic] plug-in e token di risposta attivi contemporaneamente?
+
+Plug-in e token di risposta sono disponibili in parallelo. Tuttavia, i plug-in diventeranno obsoleti in futuro.
+
++++
+
++++ I token di risposta vengono consegnati tramite tutte le risposte [!DNL Target] o solo tramite le risposte [!DNL Target] che distribuiscono un&#39;attività?
 
 I token di risposta vengono consegnati solo tramite [!DNL Target] risposte che forniscono un&#39;attività.
 
-**Il mio plug-in [!DNL Target Classic] include JavaScript. Come posso riprodurne la funzionalità utilizzando i token di risposta?**
++++
 
-Durante la migrazione ai token di risposta, questo tipo di JavaScript deve essere mantenuto nella base di codice o nella soluzione di gestione dei tag. Puoi attivare questo codice utilizzando [!DNL Platform Web SDK] o [!DNL at.js] eventi personalizzati e trasmettere i valori del token di risposta alle funzioni JavaScript.
++++ Il mio plug-in [!DNL Target Classic] include JavaScript. Come posso replicarne la funzionalità utilizzando i token di risposta?
 
-**Perché il mio parametro profilo/attributi del cliente non viene visualizzato nell’elenco dei token di risposta?**
+Durante la migrazione ai token di risposta, questo tipo di JavaScript deve essere mantenuto nella soluzione di base di codice o di gestione dei tag. Il codice può essere attivato con [!DNL Platform Web SDK] o [!DNL at.js] eventi personalizzati, trasmettendo i valori del token di risposta alle funzioni JavaScript.
 
-[!DNL Target] aggiorna normalmente i parametri ogni 15 minuti. Questo aggiornamento dipende dall’azione dell’utente e i dati vengono aggiornati solo quando viene visualizzata la pagina dei token di risposta. Se i parametri non vengono visualizzati nell&#39;elenco dei token di risposta, [!DNL Target] non ha ancora aggiornato i dati.
++++
 
-Inoltre, se il parametro contiene solo caratteri non alfanumerici o simboli diversi dai caratteri di sottolineatura, il parametro non viene visualizzato nell&#39;elenco. Attualmente sono supportati solo caratteri alfanumerici e il trattino basso.
++++ Perché il mio profilo o il parametro Attributi del cliente non viene visualizzato nell’elenco dei token di risposta?
 
-**Il token di risposta fornisce comunque contenuto se utilizza uno script di profilo eliminato o un parametro di profilo?**
+[!DNL Target] aggiorna normalmente i parametri ogni 15 minuti. L’aggiornamento dipende dall’azione dell’utente e i dati vengono aggiornati solo quando viene visualizzata la pagina dei token di risposta. Quando i parametri non vengono visualizzati nell&#39;elenco dei token di risposta, [!DNL Target] non ha ancora aggiornato i dati.
 
-I token di risposta estraggono informazioni dai profili utente e quindi recapitano tali informazioni. Se elimini uno script o un parametro di profilo, le informazioni non vengono necessariamente rimosse dai profili utente. I profili utente dispongono ancora di dati corrispondenti allo script del profilo. Il token di risposta continua a distribuire il contenuto. Per gli utenti che non hanno tali informazioni salvate nei loro profili o per i nuovi visitatori, tale token non viene consegnato perché i dati non sono presenti nei loro profili.
+Un parametro, inoltre, non viene visualizzato nell’elenco se contiene caratteri diversi dai caratteri alfanumerici e dai caratteri di sottolineatura. Attualmente sono supportati solo caratteri alfanumerici e il trattino basso.
 
-[!DNL Target] non disattiva automaticamente il token. Se elimini uno script di profilo e non desideri più che il token venga consegnato, devi disattivare il token manualmente.
++++
 
-**Ho rinominato il mio script di profilo, ma il token che utilizza lo script è ancora attivo con il vecchio nome. Perché?**
++++ Il token di risposta fornisce ancora contenuto se utilizza uno script di profilo eliminato o un parametro di profilo?
 
-Come accennato in precedenza, i token di risposta funzionano sulle informazioni del profilo salvate per gli utenti. Anche se hai rinominato lo script di profilo, gli utenti che hanno visitato il tuo sito web hanno il valore dello script di profilo precedente salvato nei loro profili. Il token continua a raccogliere il vecchio valore già salvato nei profili utente. Se ora desideri consegnare il contenuto del nuovo nome, devi disattivare il token precedente e attivare quello nuovo.
+I token di risposta estraggono informazioni dai profili utente e quindi recapitano tali informazioni. L’eliminazione di uno script o di un parametro di profilo non rimuove le informazioni dai profili utente, che presentano ancora i dati corrispondenti allo script di profilo. Il token di risposta continua a distribuire il contenuto. Per gli utenti che non hanno tali informazioni salvate nei loro profili o per i nuovi visitatori, il token non viene consegnato perché i dati non sono presenti nei loro profili.
 
-**Se gli attributi sono stati modificati, quando verranno rimossi dall&#39;elenco?**
+[!DNL Target] non disattiva automaticamente il token. Quando uno script di profilo viene eliminato e il token non deve più essere consegnato, disattiva il token.
 
-[!DNL Target] esegue un aggiornamento degli attributi a intervalli regolari. Qualsiasi attributo non attivato viene rimosso durante il successivo aggiornamento. Tuttavia, se l&#39;attributo è stato attivato e rimosso, lo script non viene rimosso dall&#39;elenco degli attributi fino a quando non viene disattivato. Ad esempio, hai rimosso uno script di profilo utilizzato come token. [!DNL Target] rimuove dall&#39;elenco solo gli attributi attivati quando vengono eliminati o rinominati.
++++
 
-## Inviare dati a Google Analytics
++++ Ho rinominato lo script del mio profilo. Perché il token che utilizza tale script è ancora attivo con il vecchio nome?
+
+Come spiegato nella risposta precedente, i token di risposta funzionano sulle informazioni di profilo salvate per gli utenti. Anche quando uno script di profilo viene rinominato, gli utenti che hanno visitato il sito web hanno il valore dello script di profilo precedente salvato nei loro profili e il token continua a raccogliere tale valore precedente. Per distribuire il contenuto con il nuovo nome, disattiva il token precedente e attiva il nuovo token.
+
++++
+
++++ Quando vengono rimossi dall&#39;elenco gli attributi modificati?
+
+[!DNL Target] aggiorna gli attributi a intervalli regolari e qualsiasi attributo non attivato viene rimosso durante il successivo aggiornamento. Tuttavia, un attributo che era stato attivato e poi rimosso rimane nell&#39;elenco degli attributi fino a quando non viene disattivato. Ad esempio, uno script di profilo utilizzato come token e quindi rimosso rimane nell’elenco fino a quando il token non viene disattivato. [!DNL Target] rimuove dall&#39;elenco solo gli attributi attivati quando vengono eliminati o rinominati.
+
++++
+
+## Inviare dati a Google Analytics {#google-analytics}
 
 Nelle sezioni seguenti viene descritto come inviare dati [!DNL Target] a Google Analytics 4. I dati inviati dai token di risposta possono essere inviati anche ad altre integrazioni di terze parti.
 
-### ![Badge AEP](/help/main/assets/platform.png) invio di dati a Google Analytics tramite Platform Web SDK
+### ![Badge AEP](/help/main/assets/platform.png) invio di dati a Google Analytics tramite Platform Web SDK {#ga-platform-web-sdk}
 
-Google Analytics può essere inviato dati tramite Platform Web SDK versione 2.6.0 (o successiva) aggiungendo il seguente codice nella pagina HTML.
+I dati possono essere inviati a Google Analytics tramite [!DNL Platform Web SDK] versione 2.6.0 (o successiva) aggiungendo il seguente codice alla pagina HTML.
 
 >[!NOTE]
 >
->Verificare che la coppia di valori chiave del token di risposta si trovi nell&#39;oggetto `alloy("sendEvent"`.
+>Verificare che la coppia chiave-valore del token di risposta si trovi nell&#39;oggetto `alloy("sendEvent"`.
 
 ```javascript
 <script async src="https://www.googletagmanager.com/gtag/js?id=TAG_ID"></script>
@@ -293,9 +318,9 @@ Google Analytics può essere inviato dati tramite Platform Web SDK versione 2.6.
 </script>
 ```
 
-### ![Badge at.js](/help/main/assets/atjs.png) Invio di dati a Google Analytics tramite at.js {#section_04AA830826D94D4EBEC741B7C4F86156}
+### ![Badge at.js](/help/main/assets/atjs.png) Invio di dati a Google Analytics tramite at.js {#ga-atjs}
 
-Puoi inviare dati a Google Analytics tramite at.js aggiungendo il seguente codice alla pagina HTML:
+I dati possono essere inviati a Google Analytics tramite at.js aggiungendo il seguente codice alla pagina HTML:
 
 ```javascript
 <script async src="https://www.googletagmanager.com/gtag/js?id=TAG_ID"></script>
@@ -345,65 +370,11 @@ Puoi inviare dati a Google Analytics tramite at.js aggiungendo il seguente codic
 </script>
 ```
 
-## Eseguire il debug
+## Eseguire il debug {#debugging}
 
-Le sezioni seguenti forniscono informazioni sul debug dei token di risposta:
+È possibile eseguire il debug dei token di risposta con Google Analytics utilizzando il codice in [Invio di dati a Google Analytics tramite at.js](#ga-atjs).
 
-### ![Badge at.js](/help/main/assets/atjs.png) Google Analytics e debug
-
-Il codice seguente consente di eseguire il debug utilizzando Google Analytics:
-
-```javascript
-<script async src="https://www.googletagmanager.com/gtag/js?id=TAG_ID"></script>
-  
-<script type="text/javascript">
-    document.addEventListener(adobe.target.event.REQUEST_SUCCEEDED, function(e) {
-      var tokens = e.detail.responseTokens;
-  
-      if (isEmpty(tokens)) {
-        return;
-      }
-  
-      var activityNames = [];
-      var experienceNames = [];
-      var uniqueTokens = distinct(tokens);
-  
-      uniqueTokens.forEach(function(token) {
-        activityNames.push(token["activity.name"]);
-        experienceNames.push(token["experience.name"]);
-      });
-  
-      gtag('config', 'TAG_ID');
-      gtag('event', 'action_name', {'eventCategory': 'target',
-          'eventAction': experienceNames, 'eventLabel': activityNames
-      });
-    });
-  
-    function isEmpty(val) {
-      return (val === undefined || val == null || val.length <= 0) ? true : false;
-    }
-  
-    function key(obj) {
-       return Object.keys(obj)
-      .map(function(k) { return k + "" + obj[k]; })
-      .join("");
-    }
-  
-    function distinct(arr) {
-      var result = arr.reduce(function(acc, e) {
-        acc[key(e)] = e;
-        return acc;
-      }, {});
-  
-      return Object.keys(result)
-      .map(function(k) { return result[k]; });
-    }
-</script>
-```
-
-### Debug con l’equivalente del plug-in ttMeta
-
-L’equivalente del plug-in ttMeta per scopi di debug può essere creato aggiungendo il seguente codice alla pagina HTML:
+L’equivalente del plug-in ttMeta a scopo di debug può essere creato aggiungendo il seguente codice alla pagina HTML:
 
 ```javascript
 <script type="text/javascript" > 
@@ -453,16 +424,16 @@ L’equivalente del plug-in ttMeta per scopi di debug può essere creato aggiung
 </script>
 ```
 
-## Video di formazione su ![at.js](/help/main/assets/atjs.png): token di risposta ed eventi personalizzati at.js {#section_3AA0A6C8DBD94A528337A2525E3E05D5}
+## Video di formazione {#training-video}
+
++++ Token di risposta ed eventi personalizzati at. js
 
 Nel video seguente viene illustrato come utilizzare i token di risposta e gli eventi personalizzati at.js per condividere le informazioni del profilo da [!DNL Target] a sistemi di terze parti.
 
->[!NOTE]
->
->L&#39;interfaccia utente del menu [!DNL Target] [!UICONTROL Amministrazione] (in precedenza [!UICONTROL Configurazione]) è stata riprogettata per fornire prestazioni migliori, ridurre il tempo di manutenzione necessario per il rilascio di nuove funzionalità e migliorare l&#39;esperienza utente nel prodotto. Le informazioni contenute nel video seguente sono corrette; tuttavia, le opzioni si trovano in posizioni leggermente diverse.
->
->Nel video vengono menzionati `option.name` e `option.id`, che sono stati sostituiti rispettivamente con `offer.name` e `offer.id`.
+L&#39;interfaccia utente del menu [!DNL Target] **[!UICONTROL Amministrazione]** (in precedenza **[!UICONTROL Configurazione]**) è stata riprogettata per fornire prestazioni migliori, ridurre il tempo di manutenzione necessario per il rilascio di nuove funzionalità e migliorare l&#39;esperienza utente nel prodotto. Le informazioni contenute nel video sono corrette, ma le opzioni si trovano in posizioni leggermente diverse. Nel video vengono menzionati `option.name` e `option.id`, che sono stati sostituiti rispettivamente con `offer.name` e `offer.id`.
 
->[!VIDEO](https://video.tv.adobe.com/v/326685?captions=ita)
+>[!VIDEO](https://video.tv.adobe.com/v/23253/)
+
++++
 
 {{$include /help/_includes/do-not-localize/administrating-target/ai-augmented-response-tokens.md}}

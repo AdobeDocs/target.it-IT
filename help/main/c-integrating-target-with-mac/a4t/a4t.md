@@ -35,7 +35,7 @@ topic_v2:
     internal-label: Data collection
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: b87dcc30a1877e967df00cd358f7964be0956429
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '1113'
 ht-degree: 17%
@@ -91,7 +91,7 @@ Nella tabella seguente sono elencati i tipi di attività che supportano A4T con 
 | [Attività A/B con allocazione automatica](/help/main/c-activities/automated-traffic-allocation/automated-traffic-allocation.md) | Sì | Consulta [Supporto A4T per attività di allocazione automatica e targeting automatico](/help/main/c-integrating-target-with-mac/a4t/a4t-at-aa.md). |
 | [Attività A/B con targeting automatico](/help/main/c-activities/auto-target/auto-target-to-optimize.md) | Sì | Il supporto A4T per le attività di Targeting automatico è disponibile per [!DNL Platform Web SDK] e at.js. |
 | [Targeting delle esperienze (XT)](/help/main/c-activities/t-experience-target/experience-target.md) | Sì |  |
-| [Test multivariato (MVT)](/help/main/c-activities/c-multivariate-testing/multivariate-testing.md) | Sì | Il report [!UICONTROL Contribution] elemento richiede una metrica obiettivo basata su mbox. Il report [!UICONTROL Contributo elemento] non supporta attualmente le metriche [!DNL Analytics]. |
+| [Test multivariato (MVT)](/help/main/c-activities/c-multivariate-testing/multivariate-testing.md) | Sì | Il report **[!UICONTROL Contribution]** elemento richiede una metrica obiettivo basata su mbox. Il report **[!UICONTROL Contributo elemento]** non supporta attualmente le metriche [!DNL Analytics]. |
 | [Attività di Automated Personalization (AP)](/help/main/c-activities/t-automated-personalization/automated-personalization.md) | No |  |
 | [Attività di Consigli](/help/main/c-recommendations/recommendations.md) | Sì |  |
 | [Qualsiasi attività con un’offerta di reindirizzamento](/help/main/c-integrating-target-with-mac/a4t/r-a4t-faq/a4t-faq-redirect-offers.md) | Sì |  |
@@ -110,11 +110,11 @@ Per visualizzare i report A4T in [!DNL Target], fai clic su **[!UICONTROL Attivi
 
 Per passare dalla **[!UICONTROL Vista tabella]** alla **[!UICONTROL Vista grafico]** del report, fai clic sull&#39;icona corrispondente in alto a destra del report.
 
-La figura seguente mostra la [!UICONTROL Vista grafico] di un report A4T, con l&#39;elenco a discesa [!UICONTROL Metrica rapporto] contenente le metriche obiettivo [!DNL Analytics] disponibili:
+La figura seguente mostra la **[!UICONTROL Vista grafico]** di un report A4T, con l&#39;elenco a discesa **[!UICONTROL Metrica rapporto]** contenente le metriche obiettivo [!DNL Analytics] disponibili:
 
 ![Visualizzazione grafico di un report A4T con l&#39;elenco a discesa Metrica rapporto aperto nell&#39;elenco delle metriche obiettivo di Analytics](assets/a4t_report_graph2.png)
 
-La figura seguente illustra la [!UICONTROL Vista tabella] di un rapporto A4T:
+La figura seguente illustra la **[!UICONTROL Vista tabella]** di un rapporto A4T:
 
 ![Vista tabella di un rapporto A4T con le colonne Visitatori univoci, Tasso di conversione, Incremento e Affidabilità per ogni esperienza](assets/a4t_report_graph1.png)
 
@@ -136,7 +136,7 @@ Questo video spiega come utilizzare [!DNL Analytics] come origine per la generaz
 * Come funziona A4T
 * Prerequisiti di A4T
 
->[!VIDEO](https://video.tv.adobe.com/v/3421726?captions=ita)
+>[!VIDEO](https://video.tv.adobe.com/v/17384)
 
 ### Integrazione di Analytics e Adobe Target (A4T) (40:33) ![Icona esercitazione](/help/main/assets/tutorial.png)
 
@@ -151,7 +151,7 @@ Questo video è una registrazione di &quot;[Office Hours](/help/main/cmp-resourc
 
 >[!MORELIKETHIS]
 >
->* [Implementazione di Analytics for  [!DNL Target] &#x200B;](/help/main/c-integrating-target-with-mac/a4t/a4timplementation.md): contiene informazioni sull’implementazione per at.js e Platform Web SDK.
+>* [Implementazione di Analytics for  [!DNL Target] ](/help/main/c-integrating-target-with-mac/a4t/a4timplementation.md): contiene informazioni sull’implementazione per at.js e Platform Web SDK.
 >* [Offerte di reindirizzamento: domande frequenti su A4T](/help/main/c-integrating-target-with-mac/a4t/r-a4t-faq/a4t-faq-redirect-offers.md)
 >* [Cos’è Adobe Experience Platform Web SDK](https://experienceleague.adobe.com/docs/experience-platform/edge/home.html?lang=it): contiene informazioni generali su Platform Web SDK.
 >* [Panoramica di Target](https://experienceleague.adobe.com/docs/experience-platform/edge/personalization/adobe-target/target-overview.html?lang=it): contiene informazioni specifiche di [!DNL Target] e [!DNL Platform Web SDK].

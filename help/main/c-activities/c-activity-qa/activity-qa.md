@@ -31,7 +31,7 @@ topic_v2:
     internal-label: Measurement
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '1868'
 ht-degree: 12%
@@ -156,7 +156,7 @@ Se hai specificato un URL durante la creazione dell&#39;attività nei [perfezion
 
 +++ Browser che bloccano i cookie di terze parti (at.js 1.*x*)
 
-Se hai at.js 1.*x*, la modalità **[!UICONTROL Controllo qualità attività]** non persiste su più pagine se utilizzi Safari o un altro browser che blocca i cookie di terze parti. In questi casi, devi aggiungere i parametri di anteprima a ogni URL a cui vai. Lo stesso vale se hai implementato [CNAME](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/implement-cname-support-in-target.html?lang=it){target=_blank}.
+Se hai at.js 1.*x*, la modalità **[!UICONTROL Controllo qualità attività]** non persiste su più pagine se utilizzi Safari o un altro browser che blocca i cookie di terze parti. In questi casi, devi aggiungere i parametri di anteprima a ogni URL a cui vai. Lo stesso vale se hai implementato [CNAME](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/implement-cname-support-in-target.html){target=_blank}.
 
 +++
 
@@ -198,7 +198,7 @@ Nella tabella seguente sono elencati i parametri che possono essere inseriti nel
 | `at_preview_evaluate_as_true_audience_ids` | Stringa | Vuoto | L&#39;elenco degli ID del segmento separati da underscore (&quot;_&quot;) deve sempre (a livello di targeting e di reporting) essere valutato come &quot;true&quot; nell&#39;ambito della richiesta [!DNL Target]. |
 | `_AT_Debug` | Stringa | Finestra o console | Log della console o nuova finestra. |
 | `adobe_mc_ref` |  |  | Passa l&#39;URL di riferimento della pagina predefinita alla nuova pagina. Se utilizzato con `AppMeasurement.js` versione 2.1 (o successiva), [!DNL Adobe Analytics] utilizza questo valore di parametro come URL di riferimento nella nuova pagina. |
-| `adobe_mc_sdid` |  |  | Passa [!DNL Supplemental Data Id] (SDID) e [!DNL Experience Cloud Org Id] dalla pagina predefinita alla nuova pagina. Il passaggio di questi ID consente a [!UICONTROL Analytics for Target] (A4T) di &quot;unire&quot; la richiesta [!DNL Target] nella pagina predefinita con la richiesta [!DNL Analytics] nella nuova pagina. |
+| `adobe_mc_sdid` |  |  | Passa [!DNL Supplemental Data Id] (SDID) e [!DNL Experience Cloud Org Id] dalla pagina predefinita alla nuova pagina. Il passaggio di questi ID consente a **[!UICONTROL Analytics for Target]** (A4T) di &quot;unire&quot; la richiesta [!DNL Target] nella pagina predefinita con la richiesta [!DNL Analytics] nella nuova pagina. |
 
 +++
 
@@ -206,20 +206,20 @@ Nella tabella seguente sono elencati i parametri che possono essere inseriti nel
 
 [!DNL Target] supporta le seguenti librerie JavaScript:
 
-* [at.js 1.x](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/at-js/how-atjs-works.html?lang=it)
-* [at.js 2.x](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/at-js/how-atjs-works.html?lang=it)
+* [at.js 1.x](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/at-js/how-atjs-works.html)
+* [at.js 2.x](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/at-js/how-atjs-works.html)
 * [Adobe Experience Platform Web SDK](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/aep-web-sdk.html?lang=it)
 
 Nella tabella seguente sono elencati i vari tipi di attività e viene indicato se la modalità di controllo qualità **[!UICONTROL Attività]** è supportata per ogni libreria:
 
 | Tipo di attività | at.js 1.x | at.js 2.x | Platform Web SDK |
 | --- | --- | --- | --- |
-| [!UICONTROL Test A/B] | Sì | Sì | Sì |
-| [!UICONTROL Allocazione automatica] | Sì | Sì | Sì |
-| [!UICONTROL Targeting automatico] | Sì | Sì | Sì |
-| [!UICONTROL Automated Personalization] (AP) | Sì | Sì | Sì |
-| [!UICONTROL Targeting dell’esperienza] (XT) | Sì | Sì | Sì |
-| [!UICONTROL Test multivariato] (MVT) | Sì | Sì | Sì |
-| [!UICONTROL Funzione Consigli] | Sì | Sì | Sì |
+| **[!UICONTROL Test A/B]** | Sì | Sì | Sì |
+| **[!UICONTROL Allocazione automatica]** | Sì | Sì | Sì |
+| **[!UICONTROL Targeting automatico]** | Sì | Sì | Sì |
+| **[!UICONTROL Automated Personalization]** (AP) | Sì | Sì | Sì |
+| **[!UICONTROL Targeting dell’esperienza]** (XT) | Sì | Sì | Sì |
+| **[!UICONTROL Test multivariato]** (MVT) | Sì | Sì | Sì |
+| **[!UICONTROL Funzione Consigli]** | Sì | Sì | Sì |
 
 {{$include /help/_includes/do-not-localize/c-activities/ai-augmented-c-activity-qa-activity-qa.md}}

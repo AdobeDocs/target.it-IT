@@ -27,10 +27,10 @@ topic_v2:
     internal-label: Customer experience
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 2f3d902f07135a6cbb9692b234b230ad6ddaafe9
+source-git-commit: c04999d0bbdbac0ce3d84af43bf39c591aa757e4
 workflow-type: tm+mt
-source-wordcount: '1016'
-ht-degree: 24%
+source-wordcount: '1011'
+ht-degree: 23%
 ---
 # Risoluzione dei problemi relativi all’integrazione di Analytics e [!DNL Target] (A4T) {#troubleshoot-a4t}
 
@@ -67,13 +67,13 @@ Se la riga con dicitura &quot;non specificata&quot; è suddivisa per la dimensio
 
 **Previsto con metriche non specifiche di [!DNL Target].**
 
-Una riga di eventi &quot;[!UICONTROL Non specificato]&quot; può essere visualizzata in un report, a seconda della metrica utilizzata per visualizzare i dati.
+Una riga di eventi **[!UICONTROL Non specificato]** può essere visualizzata in un report, a seconda della metrica utilizzata per visualizzare i dati.
 
-In genere, questa riga viene visualizzata quando nel rapporto viene scelta una metrica comune non specifica di [!DNL Target] (ad esempio, **[!UICONTROL Visualizzazioni pagina]**, **[!UICONTROL Visite]** o **[!UICONTROL Visitatori univoci]**). In questo caso, la riga &quot;[!UICONTROL Non specificato]&quot; include tutte le visualizzazioni di pagina, le visite e i visitatori univoci non associati alle attività [!DNL Target].
+In genere, questa riga viene visualizzata quando nel rapporto viene scelta una metrica comune non specifica di [!DNL Target] (ad esempio, **[!UICONTROL Visualizzazioni pagina]**, **[!UICONTROL Visite]** o **[!UICONTROL Visitatori univoci]**). In questo caso, la riga **[!UICONTROL Non specificato]** include tutte le visualizzazioni di pagina, le visite e i visitatori univoci non associati alle attività [!DNL Target].
 
-La riga non contiene informazioni associate a [!DNL Target] (ad esempio, nessun visitatore, visita o impression). Per ulteriori informazioni, consulta [“Non specificato”, “Nessuno,” “Altro,” e “Sconosciuto” nel reporting](https://experienceleague.adobe.com/docs/analytics/technotes/unspecified.html?lang=it) nelle *Note tecniche di Analytics*.
+La riga non contiene informazioni associate a [!DNL Target] (ad esempio, nessun visitatore, visita o impression). Per ulteriori informazioni, vedere [&quot;Unspecified&quot;, &quot;None&quot;, &quot;Other&quot;, and &quot;Unknown&quot; in reporting](https://experienceleague.adobe.com/docs/analytics/technotes/unspecified.html?lang=it).
 
-Quando si sceglie una metrica specifica di [!DNL Target] nel report, la riga &quot;[!UICONTROL Non specificato]&quot; non viene visualizzata. L&#39;unico modo per evitare del tutto la riga nel report è impostare una chiamata [!DNL Target] su ogni richiesta inviata da quella pagina, che non è comune o necessaria.
+Quando si sceglie una metrica specifica di [!DNL Target] nel report, la riga **[!UICONTROL Non specificato]** non viene visualizzata. L&#39;unico modo per evitare del tutto la riga nel report è impostare una chiamata [!DNL Target] su ogni richiesta inviata da quella pagina, che non è comune o necessaria.
 
 +++
 

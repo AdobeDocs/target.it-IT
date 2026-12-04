@@ -16,33 +16,47 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 9e4196027195539cbd7ececa1ebc02f463636c4f
+source-git-commit: e60373ec2883d526376bbe8d9acf8488c5cb95fa
 workflow-type: tm+mt
-source-wordcount: '336'
-ht-degree: 53%
+source-wordcount: '376'
+ht-degree: 3%
 ---
-# Escludere i valori estremi
+# Escludere i valori estremi {#exclude-extreme-values}
 
-È possibile escludere i valori estremi dai rapporti in [!DNL Adobe Target] in modo che alcuni ordini insoliti non influiscano sui risultati dell&#39;attività. Un esempio di un ordine insolito potrebbe essere un allenatore che acquista le maglie per tutta la squadra, rispetto a singoli acquirenti che acquistano una sola maglia ciascuno.
+>[!BEGINSHADEBOX]
+
+**In questa pagina:** Scopri come i valori degli ordini estremi vengono contrassegnati nei report [!DNL Adobe Target] e come escluderli dai dati del report.
+
+>[!ENDSHADEBOX]
+
+L&#39;esclusione dei valori estremi impedisce che alcuni ordini insoliti influiscano sui risultati di un&#39;attività nei report [!DNL Adobe Target]. Un esempio di ordine insolito è un allenatore che compra uniformi per un&#39;intera squadra, al contrario dei singoli acquirenti che acquistano uniformi individuali.
 
 >[!NOTE]
 >
->Il flag [!UICONTROL Escludi valori estremi] si applica solo alle attività con [!UICONTROL Ricavi] e [!UICONTROL Coinvolgimento] tipi di metrica.
+>Il flag **[!UICONTROL Escludi valori estremi]** è disponibile solo per le attività con i tipi di metrica **[!UICONTROL Ricavi]** e **[!UICONTROL Coinvolgimento]**.
 
-I valori estremi vengono contrassegnati automaticamente in base alle regole descritte di seguito. Puoi alternare la visualizzazione e l&#39;esclusione dei valori estremi dai rapporti. I estremi di un&#39;attività verranno esclusi, dopo per un&#39;ora di operatività o dopo 15 ordini, se tale condizione si verifica prima.
+## Come vengono contrassegnati i valori estremi
 
-Un valore è considerato estremo se è superiore a +/-3 deviazioni standard dal valore medio dell&#39;ordine in base all&#39;ultimo mese di dati (fino al momento in cui è stato effettuato il calcolo).
+[!DNL Target] contrassegna automaticamente i valori estremi in base alle regole seguenti. Puoi passare dalla visualizzazione all’esclusione dei valori contrassegnati nei rapporti, e viceversa.
 
-Ad esempio, il filtro di valore estremo è spesso utile quando si utilizza RPV. RPV combina il tasso di conversione e il valore medio dell&#39;ordine e spesso espone la volatilità di tali metriche. Se si utilizza il ricavo per visitatore e si stabilisce che gli ordini non vengono distribuiti normalmente, è possibile che vengano visualizzati risultati più normali applicando il filtro degli ordini estremi.
+* I valori estremi di un’attività vengono esclusi se l’attività è stata eseguita per un’ora o ha ricevuto 15 ordini, a seconda di quale dei due eventi si verifica per primo.
+* Un valore è estremo quando è superiore o inferiore a 3 deviazioni standard rispetto al valore medio dell’ordine. Il calcolo utilizza l’ultimo mese di dati, fino al momento in cui viene effettuato.
+* Il valore dell’ordine di un ordine contrassegnato viene sostituito con il valore medio dell’ordine dell’esperienza dell’ultimo mese, esclusi gli estremi. L&#39;ordine è inoltre contrassegnato come estremo nel rapporto **[!UICONTROL Dettagli ordine]** e nel file CSV scaricabile per i risultati giornalieri.
 
-Quando un valore è contrassegnato come estremo, il valore dell&#39;ordine viene sostituito con il valore medio dell&#39;ordine dell&#39;esperienza per l&#39;ultimo mese, esclusi gli estremi. L&#39;ordine è inoltre contrassegnato come estremo nel rapporto [!UICONTROL Dettagli ordine] e nel file CSV scaricabile per i risultati giornalieri.
+## Quando utilizzare il filtro
 
-**Per escludere i valori estremi dai rapporti:**
+Il filtro è particolarmente utile con RPV. RPV combina tasso di conversione e valore medio dell’ordine, il che spesso espone la volatilità di entrambe le metriche. Se si utilizza il ricavo per visitatore e gli ordini non sembrano distribuiti normalmente, l&#39;applicazione del filtro degli ordini estremi può produrre risultati più normali.
 
-1. Apri un&#39;attività che include i tipi di metrica [!UICONTROL Ricavi] o [!UICONTROL Coinvolgimento], quindi fai clic sulla scheda **[!UICONTROL Rapporti]**.
-1. Fare clic sull&#39;icona Impostazioni report ( ![icona Impostazioni report](/help/main/assets/icons/Setting.svg) ) per visualizzare la finestra di dialogo **[!UICONTROL Impostazioni]**.
+## Escludere i valori estremi dai rapporti
 
-1. Far scorrere l&#39;opzione **[!UICONTROL Escludi valori estremi]** fino a quando non è attivata o disattivata, come desiderato.
+Attiva l&#39;opzione **[!UICONTROL Escludi valori estremi]** nelle impostazioni del rapporto dell&#39;attività.
+
+1. Apri un&#39;attività con il tipo di metrica **[!UICONTROL Ricavi]** o **[!UICONTROL Coinvolgimento]** e fai clic sulla scheda **[!UICONTROL Rapporti]**.
+1. Fai clic sull&#39;icona **[!UICONTROL Impostazioni report]** ( ![Icona Impostazioni report](/help/main/assets/icons/Setting.svg) ) per aprire la finestra di dialogo **[!UICONTROL Impostazioni]**.
+
+   ![Finestra di dialogo Impostazioni con l&#39;opzione Escludi valori estremi](/help/main/c-reports/c-report-settings/assets/exclude_extreme_values.png)
+
+1. Imposta l&#39;opzione **[!UICONTROL Escludi valori estremi]** su Attiva o Disattiva, a seconda delle esigenze.
 1. Fai clic su **[!UICONTROL Salva]**.
 
 {{$include /help/_includes/do-not-localize/c-reports/ai-augmented-c-report-settings-excluding-extreme-orders.md}}

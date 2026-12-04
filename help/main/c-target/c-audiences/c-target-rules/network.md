@@ -16,7 +16,7 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '508'
 ht-degree: 69%
@@ -64,7 +64,7 @@ ht-degree: 69%
 1. (Facoltativo) Imposta regole aggiuntive per il pubblico.
 1. Fai clic su **[!UICONTROL Fine]**.
 
-La figura seguente mostra un pubblico che include i visitatori con una connessione AT&amp;T e velocità di connessione di [!UICONTROL Mobile].
+La figura seguente mostra un pubblico che include i visitatori con una connessione AT&amp;T e velocità di connessione di **[!UICONTROL Mobile]**.
 
 ![Targeting della rete](assets/target_network.png)
 
@@ -75,6 +75,6 @@ Questo video contiene informazioni sull&#39;utilizzo delle categorie di pubblico
 * Creazione di un pubblico
 * Definizione delle categorie di pubblico
 
->[!VIDEO](https://video.tv.adobe.com/v/3507776?captions=ita)
+>[!VIDEO](https://video.tv.adobe.com/v/17392)
 
 {{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-c-target-rules-network.md}}

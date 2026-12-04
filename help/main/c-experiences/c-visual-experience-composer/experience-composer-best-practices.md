@@ -29,9 +29,9 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
+source-git-commit: c04999d0bbdbac0ce3d84af43bf39c591aa757e4
 workflow-type: tm+mt
-source-wordcount: '2420'
+source-wordcount: '2411'
 ht-degree: 8%
 ---
 # [!UICONTROL Best practice e limitazioni del Compositore esperienza visivo] {#vec-best-practices}
@@ -65,7 +65,7 @@ Se viene utilizzato anche il **[!UICONTROL servizio API visitatore]**, inserisci
 
 +++ Inserire nell&#39;elenco Consentiti indirizzi IP se [!UICONTROL Compositore esperienza avanzato] non viene caricato su pagine protette del sito.
 
-La Inserire nell&#39;elenco Consentiti degli indirizzi IP dei server [!DNL Adobe] utilizzati per il proxy **[!UICONTROL Compositore esperienza avanzato]** risolve i problemi di caricamento. Questi indirizzi IP sono necessari solo per la modifica delle attività. I visitatori del sito non hanno bisogno che vengano inseriti nell&#39;elenco Consentiti. Gli indirizzi IP sono elencati in [Il Compositore esperienza avanzato non caricherà un URL di controllo qualità interno che non sia accessibile sull&#39;IP pubblico](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/troubleshooting-issues-related-to-the-enhanced-experience-composer-eec.md#eec-ip-addresses) in *Risoluzione dei problemi relativi al Compositore esperienza avanzato*.
+La Inserire nell&#39;elenco Consentiti degli indirizzi IP dei server [!DNL Adobe] utilizzati per il proxy **[!UICONTROL Compositore esperienza avanzato]** risolve i problemi di caricamento. Questi indirizzi IP sono necessari solo per la modifica delle attività. I visitatori del sito non hanno bisogno che vengano inseriti nell&#39;elenco Consentiti. Gli indirizzi IP sono elencati in [Il Compositore esperienza avanzato non caricherà un URL di controllo qualità interno che non sia accessibile sull&#39;IP pubblico](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/troubleshooting-issues-related-to-the-enhanced-experience-composer-eec.md#eec-ip-addresses).
 
 +++
 
