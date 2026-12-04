@@ -108,7 +108,7 @@ Per informazioni più approfondite su quando e come utilizzare ciascuna funziona
 
 ### Lato client
 
-Con un&#39;implementazione lato client, [!DNL Target] distribuisce le esperienze associate a un&#39;attività direttamente al browser client. Il browser determina quale esperienza visualizzare e la visualizza. Le esperienze possono essere create con un editor di WYSIWYG, il **[!UICONTROL Compositore esperienza visivo]** o un&#39;interfaccia non visiva, il **[!UICONTROL Compositore esperienza basato su moduli]**. [Per saperne di più](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/at-js/how-atjs-works.html){target=_blank}.
+Con un&#39;implementazione lato client, [!DNL Target] distribuisce le esperienze associate a un&#39;attività direttamente al browser client. Il browser determina quale esperienza visualizzare e la visualizza. Le esperienze possono essere create con un editor di WYSIWYG, il **[!UICONTROL Compositore esperienza visivo]** o un&#39;interfaccia non visiva, il **[!UICONTROL Compositore esperienza basato su moduli]**. [Per saperne di più](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/at-js/how-atjs-works.html?lang=it){target=_blank}.
 
 ### Lato server
 

@@ -2,7 +2,7 @@
 keywords: consigli;implementare consigli;codice client;token di autenticazione;settore verticale;filtrare modalità incompatibile;gruppo host predefinito;base miniature;generare token di autenticazione;token di autenticazione;
 description: Scopri come configurare le impostazioni per Adobe Target Recommendations.
 title: Configurare le impostazioni per la funzione Consigli
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Scopri cosa è incluso in Target Premium."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=it#premium newtab=true" tooltip="Scopri cosa è incluso in Target Premium."
 feature: Administration & Configuration
 role: Admin
 level: Intermediate
@@ -57,4 +57,4 @@ Per accedere alle impostazioni di [!DNL Recommendations], aprire [!DNL Target] i
 * URL base miniature
 * Chiavi attributo personalizzate
 
-Per informazioni dettagliate, consulta [Pianificare e implementare Recommendations](https://experienceleague.adobe.com/en/docs/target-dev/developer/recommendations){target=_blank}.
+Per informazioni dettagliate, consulta [Pianificare e implementare Recommendations](https://experienceleague.adobe.com/it/docs/target-dev/developer/recommendations){target=_blank}.

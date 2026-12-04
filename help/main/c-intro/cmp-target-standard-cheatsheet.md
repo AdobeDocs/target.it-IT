@@ -90,13 +90,13 @@ Le seguenti note sulla versione riguardano le versioni [!DNL Target]:
 
 +++ [!DNL Adobe] dispone di una community o un forum dove è possibile trovare risposte e ulteriori informazioni su [!DNL Target]?
 
-Il [Forum della community di Target](https://experienceleaguecommunities.adobe.com/t5/adobe-target/ct-p/adobe-target-community){target=_blank} collega [!DNL Target] professionisti. I membri condividono competenze, pongono domande e collaborano con altri utenti che utilizzano [!DNL Target] per promuovere la personalizzazione e la sperimentazione. Una community prospera dipende dalla partecipazione attiva, quindi contribuire con insight ed esperienze aiuta gli altri a avere successo.
+Il [Forum della community di Target](https://experienceleaguecommunities.adobe.com/t5/adobe-target/ct-p/adobe-target-community?profile.language=it){target=_blank} collega [!DNL Target] professionisti. I membri condividono competenze, pongono domande e collaborano con altri utenti che utilizzano [!DNL Target] per promuovere la personalizzazione e la sperimentazione. Una community prospera dipende dalla partecipazione attiva, quindi contribuire con insight ed esperienze aiuta gli altri a avere successo.
 
 +++
 
 +++ Quali browser supporta [!DNL Target]?
 
-La matrice [Browser supportati](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/supported-browsers.html){target=_blank} contiene ulteriori dettagli. Il supporto ha due aspetti: l&#39;interfaccia [!DNL Target Standard] e [!DNL Target Premium] e il supporto del browser per l&#39;utente finale su desktop e dispositivi.
+La matrice [Browser supportati](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/supported-browsers.html?lang=it){target=_blank} contiene ulteriori dettagli. Il supporto ha due aspetti: l&#39;interfaccia [!DNL Target Standard] e [!DNL Target Premium] e il supporto del browser per l&#39;utente finale su desktop e dispositivi.
 
 [!DNL Safari] è supportato per l&#39;interfaccia [!DNL Target]. Le attività basate su moduli possono essere create in [!DNL Safari] con tutte le funzionalità ad eccezione del **[!UICONTROL Compositore esperienza visivo]** (VEC) e del **[!UICONTROL Compositore esperienza avanzato]** (EEC), che non sono supportati in [!DNL Safari]. Per modificare le esperienze nel Compositore esperienza visivo o Compositore esperienza avanzato, utilizza [!DNL Google Chrome].
 
@@ -348,7 +348,7 @@ La funzionalità [URL di reindirizzamento](/help/main/c-experiences/c-manage-con
 I seguenti aspetti dell’integrazione forniscono funzionalità chiave:
 
 * [Analytics for Target (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md#get-started-a4t)
-* [Attributi del cliente](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/customer-attributes.html)
+* [Attributi del cliente](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/customer-attributes.html?lang=it)
 * [Tipi di pubblico](/help/main/c-integrating-target-with-mac/mmp.md)
 
 +++

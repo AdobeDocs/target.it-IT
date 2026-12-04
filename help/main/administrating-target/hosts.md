@@ -105,7 +105,7 @@ Per impostazione predefinita, qualsiasi host che contiene una richiesta [!DNL Ta
 
 >[!IMPORTANT]
 >
->**Best practice per la sicurezza:** Quando si utilizza la funzionalità ubox di [!DNL Target], questo elenco Consentiti controlla anche l&#39;elenco di domini a cui possono accedere i [redirector](https://experienceleague.adobe.com/docs/target-dev/developer/implement-email/working-with-redirectors.html){target=_blank}. Aggiungi tutti i domini a cui si desidera reindirizzare quando la ubox fa parte dell&#39;implementazione. Se il inserisco nell&#39;elenco Consentiti di viene lasciato non specificato, [!DNL Adobe] non è in grado di verificare gli URL di reindirizzamento e di proteggersi da potenziali reindirizzamenti dannosi.
+>**Best practice per la sicurezza:** Quando si utilizza la funzionalità ubox di [!DNL Target], questo elenco Consentiti controlla anche l&#39;elenco di domini a cui possono accedere i [redirector](https://experienceleague.adobe.com/docs/target-dev/developer/implement-email/working-with-redirectors.html?lang=it){target=_blank}. Aggiungi tutti i domini a cui si desidera reindirizzare quando la ubox fa parte dell&#39;implementazione. Se il inserisco nell&#39;elenco Consentiti di viene lasciato non specificato, [!DNL Adobe] non è in grado di verificare gli URL di reindirizzamento e di proteggersi da potenziali reindirizzamenti dannosi.
 >
 >Il inserisco nell&#39;elenco Consentiti di ha la precedenza sugli ambienti. Deselezionare tutti gli host prima di utilizzare la funzione di inserisce nell&#39;elenco Consentiti di, in modo che nell&#39;elenco degli host vengano visualizzati solo gli host consentiti dal inserisco nell&#39;elenco Consentiti di selezione. Gli host possono quindi essere spostati nell’ambiente desiderato.
 

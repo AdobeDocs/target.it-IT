@@ -56,7 +56,7 @@ Il pre-hiding del contenuto è disattivato per l’istanza fino a quando non vie
 
 1. Se necessario, aggiorna **[!UICONTROL Timeout per nascondere anticipatamente]** in secondi.
 1. Fai clic su **[!UICONTROL Salva]** per applicare le impostazioni di gestione della visualizzazione momentanea di altri contenuti all&#39;istanza.
-1. Fare clic su **[!UICONTROL Scarica]**, quindi aggiungere il file alla pagina `<head>` in modo che venga caricato prima di [!DNL at.js] o di [!DNL Web SDK]. Per istruzioni complete sull&#39;implementazione, vedere [Contenuto che nasconde preventivamente SDK](https://experienceleague.adobe.com/en/docs/target-dev/developer/client-side/prehide-sdk).
+1. Fare clic su **[!UICONTROL Scarica]**, quindi aggiungere il file alla pagina `<head>` in modo che venga caricato prima di [!DNL at.js] o di [!DNL Web SDK]. Per istruzioni complete sull&#39;implementazione, vedere [Contenuto che nasconde preventivamente SDK](https://experienceleague.adobe.com/it/docs/target-dev/developer/client-side/prehide-sdk).
 
    ![](assets/content-pre-hiding-2.png)
 

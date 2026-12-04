@@ -44,7 +44,7 @@ Quando si è pronti a configurare i valori predefiniti dell&#39;account, vedere 
 
 Un amministratore di sistema in [!DNL Adobe Admin Console] deve aggiungere l&#39;amministratore come utente in [!DNL Target] invitandolo a partecipare. L’amministratore di sistema deve anche aggiungerli a uno o più profili di prodotto (gruppi di utenti) specifici per il ruolo. Entrambe le attività vengono eseguite in [Adobe Admin Console](https://adminconsole.adobe.com).
 
-Per istruzioni dettagliate, consulta [Scopri come gestire utenti e profili di prodotto](https://helpx.adobe.com/enterprise/using/users.html) nella documentazione di Adobe Enterprise.
+Per istruzioni dettagliate, consulta [Scopri come gestire utenti e profili di prodotto](https://helpx.adobe.com/it/enterprise/using/users.html) nella documentazione di Adobe Enterprise.
 
 Al termine di questa procedura, l’amministratore di sistema invia un messaggio e-mail di invito.
 

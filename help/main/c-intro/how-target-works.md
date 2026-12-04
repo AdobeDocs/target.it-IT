@@ -68,14 +68,14 @@ Il funzionamento di [!DNL Adobe Target] facilita l&#39;implementazione, la scelt
 
 [!DNL Target] si integra con i siti Web tramite [!DNL Experience Platform Web SDK] o at.js:
 
-* **[Adobe Experience Platform Web SDK](https://experienceleague.adobe.com/en/docs/target-dev/developer/client-side/aep/aep-web-sdk-overview){target=_blank}:** Questa libreria JavaScript lato client consente a [!DNL Adobe Experience Cloud] clienti di interagire con vari servizi tramite [!DNL Experience Platform Edge Network]. [!DNL Adobe] consiglia ai nuovi clienti [!DNL Target] di implementare [!DNL Experience Platform Web SDK].
+* **[Adobe Experience Platform Web SDK](https://experienceleague.adobe.com/it/docs/target-dev/developer/client-side/aep/aep-web-sdk-overview){target=_blank}:** Questa libreria JavaScript lato client consente a [!DNL Adobe Experience Cloud] clienti di interagire con vari servizi tramite [!DNL Experience Platform Edge Network]. [!DNL Adobe] consiglia ai nuovi clienti [!DNL Target] di implementare [!DNL Experience Platform Web SDK].
 * **[at.js](https://experienceleague.adobe.com/en/docs/target-dev/developer/client-side/at-js-implementation/deploy-at-js/how-to-deployatjs){target=_blank}:** Questa libreria di implementazione per [!DNL Target] migliora i tempi di caricamento delle pagine per le implementazioni web e offre opzioni migliori per le applicazioni a pagina singola. La libreria viene spesso aggiornata con nuove funzionalità, quindi [!DNL Adobe] consiglia a tutti gli utenti at.js [di eseguire l&#39;aggiornamento alla versione più recente](https://experienceleague-review.corp.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/target-atjs-versions.html){target=_blank}.
 
 >[!NOTE]
 >
 >La libreria mbox.js è un&#39;implementazione legacy per [!DNL Target] e non è più supportata dopo il 31 marzo 2021. Esegui l&#39;aggiornamento a **[!UICONTROL Experience Platform Web SDK]** (preferito) o alla versione più recente di at.js.
 
-Fai riferimento a **[!UICONTROL Experience Platform Web SDK]** o at.js in ogni pagina del sito, ad esempio nell&#39;intestazione globale. In alternativa, utilizzare [tag in Adobe Experience Platform](https://experienceleague.adobe.com/en/docs/experience-platform/tags/home){target=_blank} per implementare [!DNL Target].
+Fai riferimento a **[!UICONTROL Experience Platform Web SDK]** o at.js in ogni pagina del sito, ad esempio nell&#39;intestazione globale. In alternativa, utilizzare [tag in Adobe Experience Platform](https://experienceleague.adobe.com/it/docs/experience-platform/tags/home){target=_blank} per implementare [!DNL Target].
 
 Le risorse seguenti contengono informazioni dettagliate sull&#39;implementazione di [!DNL Experience Platform Web SDK] o at.js:
 
@@ -172,7 +172,7 @@ Il servizio [!DNL Target Recommendations] è ospitato in un data center [!DNL Ad
 >
 >A [!DNL Target] manca attualmente un cluster Edge in Cina, il che limita le prestazioni dei visitatori per [!DNL Target] clienti nella regione. Il firewall e l’assenza di cluster Edge possono influire sulle esperienze del sito, rallentando i tempi di rendering e caricamento delle pagine. Gli addetti al marketing possono inoltre riscontrare una latenza durante l&#39;utilizzo dell&#39;interfaccia utente di creazione di [!DNL Target].
 
-Se lo desideri, è possibile inserire nell&#39;elenco Consentiti [!DNL Target] cluster Edge. Per ulteriori informazioni, consulta [elenco Consentiti nodi edge di Target](https://experienceleague.adobe.com/en/docs/target-dev/developer/implementation/privacy/allowlist-edges){target=_blank}.
+Se lo desideri, è possibile inserire nell&#39;elenco Consentiti [!DNL Target] cluster Edge. Per ulteriori informazioni, consulta [elenco Consentiti nodi edge di Target](https://experienceleague.adobe.com/it/docs/target-dev/developer/implementation/privacy/allowlist-edges){target=_blank}.
 
 ## Esperienza utente protetta {#protected-user-experience}
 
@@ -197,7 +197,7 @@ Le funzionalità di test di [!DNL Adobe Target] sono conformi alle linee guida d
 
 * **Usa rel=&quot;canonical&quot;:** A volte un test A/B richiede URL diversi per le varianti. In questi casi, tutte le varianti devono includere un tag rel=&quot;canonical&quot; che fa riferimento all’URL originale (di controllo). Ad esempio, se [!DNL Adobe] verifica la propria home page con URL diversi per ogni variante, il seguente tag canonical per la home page deve essere inserito nel tag `<head>` di ogni variante:
 
-  `<link rel="canonical" href="https://www.adobe.com" />`
+  `<link rel="canonical" href="https://www.adobe.com/it" />`
 
 * **Usa reindirizzamenti 302 (temporanei):** Quando vengono utilizzati URL separati per le pagine delle varianti in un test, [!DNL Google] consiglia di indirizzare il traffico alle varianti del test mediante un reindirizzamento 302. Il reindirizzamento 302 informa i motori di ricerca che il reindirizzamento è temporaneo e attivo solo durante l’esecuzione del test.
 

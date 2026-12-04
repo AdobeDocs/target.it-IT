@@ -72,6 +72,6 @@ Sono disponibili molte risorse per ulteriori informazioni su test, personalizzaz
 
 * **Home page di Adobe Target:** funzionalità di [!DNL Adobe Target] e ultime storie di successo. Per ulteriori informazioni, vedere [Adobe Target](https://www.adobe.com/it/marketing/target.html).
 * **Blog Adobe Target:** ultime notizie, suggerimenti e storie di successo. Per ulteriori informazioni, consulta il [blog di Target](https://blog.adobe.com/en/topics/target).
-* **Experience League:** guide, eventi e corsi di formazione per avviare un&#39;attività incentrata sulle esperienze, oltre all&#39;accesso alla community [!DNL Target] per trovare le risposte. Per ulteriori informazioni, consulta la [home page di Adobe Experience League](https://experienceleague.adobe.com/?lang=it#home).
+* **Experience League:** guide, eventi e corsi di formazione per avviare un&#39;attività incentrata sulle esperienze, oltre all&#39;accesso alla community [!DNL Target] per trovare le risposte. Per ulteriori informazioni, consulta la [home page di Adobe Experience League](https://experienceleague.adobe.com/it?lang=it#home).
 
 {{$include /help/_includes/do-not-localize/c-intro/ai-augmented-target-welcome-kit-9.md}}

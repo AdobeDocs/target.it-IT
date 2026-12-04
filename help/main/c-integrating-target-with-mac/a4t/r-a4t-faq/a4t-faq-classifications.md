@@ -37,7 +37,7 @@ Dopo aver utilizzato la **[!UICONTROL funzione di importazione classificazioni]*
 
 ## Scaricare le classificazioni
 
-Le classificazioni per la stringa A4T/TNT possono essere scaricate dagli strumenti di amministrazione [Importazione classificazioni](https://experienceleague.adobe.com/docs/analytics/components/classifications/classifications-importer/c-working-with-saint.html). La variabile è denominata &quot;TNT&quot; nell’elenco di esportazione. I dati scaricati includono i nomi descrittivi per attività, esperienze e così via.
+Le classificazioni per la stringa A4T/TNT possono essere scaricate dagli strumenti di amministrazione [Importazione classificazioni](https://experienceleague.adobe.com/docs/analytics/components/classifications/classifications-importer/c-working-with-saint.html?lang=it). La variabile è denominata &quot;TNT&quot; nell’elenco di esportazione. I dati scaricati includono i nomi descrittivi per attività, esperienze e così via.
 
 Questo file di ricerca è utile per i clienti che ricevono il feed di dati clickstream di [!DNL Adobe]. Il file fornisce nomi descrittivi per le colonne `post_tnt` e `post_tnt_action`.
 
@@ -65,6 +65,6 @@ Il valore `event` è uno dei seguenti:
 
 ## Importare il file di classificazione
 
-Il file di classificazione può essere importato frequentemente dall&#39;interfaccia utente tramite [importazione browser](https://experienceleague.adobe.com/docs/analytics/components/classifications/classifications-importer/browser-import.html?lang=en) o [importazione FTP](https://experienceleague.adobe.com/docs/analytics/components/classifications/classifications-importer/import-file.html?lang=en). Engineering Services può anche essere coinvolto per ottenere il file come tabella di ricerca insieme a un feed di dati clickstream.
+Il file di classificazione può essere importato frequentemente dall&#39;interfaccia utente tramite [importazione browser](https://experienceleague.adobe.com/docs/analytics/components/classifications/classifications-importer/browser-import.html?lang=it) o [importazione FTP](https://experienceleague.adobe.com/docs/analytics/components/classifications/classifications-importer/import-file.html?lang=it). Engineering Services può anche essere coinvolto per ottenere il file come tabella di ricerca insieme a un feed di dati clickstream.
 
 {{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-a4t-r-a4t-faq-a4t-faq-classifications.md}}

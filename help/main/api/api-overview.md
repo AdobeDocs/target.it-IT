@@ -50,4 +50,4 @@ La [Guida per gli sviluppatori di Adobe Target](https://experienceleague.adobe.c
 * API di reporting
 * API per consigli
 
-Per ulteriori informazioni, vedere [Panoramica API di Target](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/before-implement/considerations-before-you-implement-target.html){target=_blank}.
+Per ulteriori informazioni, vedere [Panoramica API di Target](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/before-implement/considerations-before-you-implement-target.html?lang=it){target=_blank}.

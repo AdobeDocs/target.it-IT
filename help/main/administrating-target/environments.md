@@ -99,7 +99,7 @@ Per impostare l&#39;ambiente predefinito per il reporting, dall&#39;elenco **[!U
 >
 >Se gli host passano ad altri gruppi host, gli utenti che usano la funzionalità [!DNL Recommendations] devono rigenerare il database dei comportamenti e quello dei prodotti.
 >
->Quando un ambiente predefinito [è specificato in un  [!DNL Adobe Experience Platform] flusso di dati](https://experienceleague.adobe.com/docs/experience-platform/datastreams/configure.html?lang=en#target){target=_blank}, questa impostazione ha la precedenza su quella in [!DNL Target].
+>Quando un ambiente predefinito [è specificato in un  [!DNL Adobe Experience Platform] flusso di dati](https://experienceleague.adobe.com/docs/experience-platform/datastreams/configure.html?lang=it#target){target=_blank}, questa impostazione ha la precedenza su quella in [!DNL Target].
 
 ## [!BADGE Premium]{type=Positive url="/help/main/c-intro/intro.md#premium newtab=true" tooltip="Scopri cosa è incluso in Target Premium."} Recommendations: filtrare raccolte ed esclusioni per ambiente (gruppo di host) {#recs-environment}
 
