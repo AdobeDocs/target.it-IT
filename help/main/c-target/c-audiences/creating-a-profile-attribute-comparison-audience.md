@@ -89,7 +89,7 @@ Crea il pubblico per confrontare dinamicamente due attributi del profilo visitat
 
 Per ulteriori informazioni e uno scenario in cui può essere utilizzata questa funzione, guarda il video seguente:
 
->[!VIDEO](https://video.tv.adobe.com/v/23218/)
+>[!VIDEO](https://video.tv.adobe.com/v/329907?captions=ita)
 
 +++
 

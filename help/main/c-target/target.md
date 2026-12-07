@@ -53,7 +53,7 @@ Questo video include informazioni sulla configurazione del targeting e dei tipi 
 * Select il metodo di allocazione del traffico
 * Allocare il traffico tra diverse esperienze
 
->[!VIDEO](https://video.tv.adobe.com/v/17385)
+>[!VIDEO](https://video.tv.adobe.com/v/3507595?captions=ita)
 
 +++
 
