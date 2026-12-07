@@ -24,7 +24,7 @@ topic_v2:
     internal-label: Personalization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 60553a251a16f32ddc57cdbfb6d53a5d9e5e06b7
+source-git-commit: fcc3eaa6fcd6182dba6efeb475fff9b44375b3fd
 workflow-type: tm+mt
 source-wordcount: '1932'
 ht-degree: 14%
@@ -103,7 +103,7 @@ La barra degli strumenti del rapporto consente di scegliere cosa visualizzare il
 | 1 | **[!UICONTROL Predefiniti]** | Select un predefinito salvato dall’elenco a discesa. Consulta [Creare e gestire i predefiniti](#create-and-manage-presets). |
 | 2 | **[!UICONTROL Altre opzioni]** ( ![Icona altre opzioni](/help/main/assets/icons/MoreSmallListVert.svg) ) | Accedi alle opzioni **[!UICONTROL Salva come nuovo]** e **[!UICONTROL Elimina]**. |
 | 3 | **[!UICONTROL Metrica report]** | Select: [metrica di successo](/help/main/c-activities/r-success-metrics/success-metrics.md#overview) diversa o più metriche da visualizzare nel grafico. Per impostazione predefinita, la metrica principale è quella determinata nella configurazione delle metriche di successo al momento della creazione dell’attività. Se modifichi la configurazione e salvi nuovamente l’attività, viene aggiornata la metrica principale per i rapporti. Per ulteriori informazioni sulla selezione di più metriche, vedere [Visualizzare più metriche in un report](/help/main/c-reports/c-report-settings/view-multiple-metrics.md#view-multiple-metrics). |
-| 4 | **[!UICONTROL Pubblico]** | Modifica il pubblico visualizzato nel rapporto. Per ulteriori informazioni, consulta [Tipi di pubblico](/help/main/c-target/target.md#concept_A782F8481A5041EBA75103CB26376522). |
+| 4 | **[!UICONTROL Pubblico]** | Modifica il pubblico visualizzato nel rapporto. Per ulteriori informazioni, consulta [Tipi di pubblico](/help/main/c-target/target.md#get-started-audiences). |
 | 5 | **[!UICONTROL Intervallo date predefinito]** | Scegli un intervallo di date predefinito. Vedi [Intervallo date](#date-range). |
 | 6 | **[!UICONTROL Data inizio]** | Visualizza la data di inizio dell&#39;intervallo di date corrente del rapporto. |
 | 7 | **[!UICONTROL Data di fine]** | Visualizza la data di fine dell&#39;intervallo di date corrente del rapporto. Fai clic sull&#39;icona **[!UICONTROL Calendario]** ( ![Icona Calendario](/help/main/assets/icons/Calendar.svg) ) per selezionare le nuove date **[!UICONTROL Inizio]** e **[!UICONTROL Fine]**. |
@@ -139,7 +139,7 @@ Le opzioni disponibili variano a seconda del tipo di attività selezionato. Per 
 
    Considera le seguenti avvertenze:
 
-   * Per le attività [**[!UICONTROL Targeting automatico &#x200B;]**](/help/main/c-activities/auto-target/auto-target-to-optimize.md), non è possibile selezionare&#x200B;**[!UICONTROL &#x200B; Visitatori &#x200B;]**&#x200B;come metodologia di conteggio.**[!UICONTROL &#x200B; Targeting automatico &#x200B;]**&#x200B;è l&#39;unico tipo di attività che non è possibile tracciare dai visitatori.
+   * Per le attività [**[!UICONTROL Targeting automatico ]**](/help/main/c-activities/auto-target/auto-target-to-optimize.md), non è possibile selezionare**[!UICONTROL  Visitatori ]**come metodologia di conteggio.**[!UICONTROL  Targeting automatico ]**è l&#39;unico tipo di attività che non è possibile tracciare dai visitatori.
    * Per le attività che utilizzano [Analytics come origine per la generazione di rapporti (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md), non è possibile tracciare cumulativamente visitatori, visite o impression.
 
    +++
@@ -154,7 +154,7 @@ Le opzioni disponibili variano a seconda del tipo di attività selezionato. Per 
 
    Seleziona l’ambiente (gruppo host) da utilizzare per il rapporto. Per ulteriori informazioni, consulta [Host](/help/main/administrating-target/hosts.md#hosts).
 
-   Se l&#39;organizzazione utilizza [Adobe Experience Platform](https://experienceleague.adobe.com/docs/experience-platform/landing/home.html?lang=it){target=_blank} (AEP) per inviare i dati delle metriche a [!DNL Target], l&#39;ambiente nello stream di dati di AEP deve corrispondere all&#39;ambiente nelle impostazioni del report [!DNL Target].
+   Se l&#39;organizzazione utilizza [Adobe Experience Platform](https://experienceleague.adobe.com/docs/experience-platform/landing/home.html){target=_blank} (AEP) per inviare i dati delle metriche a [!DNL Target], l&#39;ambiente nello stream di dati di AEP deve corrispondere all&#39;ambiente nelle impostazioni del report [!DNL Target].
 
    +++
 

@@ -21,7 +21,7 @@ topic_v2:
     internal-label: Customer experience
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 5563eeda339546c60472e8edcb3e719f5c51f0b6
+source-git-commit: 696be0b630b9d9519623ea6198ca15b98ccfba0f
 workflow-type: tm+mt
 source-wordcount: '230'
 ht-degree: 10%
@@ -53,3 +53,5 @@ Quando si comunicano i risultati, è utile considerare il compito come narrazion
 Il kit di benvenuto include un [modello Risultati di riepilogo esecutivo](/help/main/assets/executive-summary.zip) in Microsoft PowerPoint. Aggiorna il modello con la combinazione di colori e il logo dell’organizzazione e utilizzalo per presentare i risultati di una prima attività di test o personalizzazione. Come Activity Planner, il modello viene incluso nel kit di benvenuto come file autonomo. L’immagine seguente mostra il modello, con un esempio del tipo di informazioni da includere in ogni area.
 
 ![Rapporto di sintesi esecutiva](/help/main/c-intro/assets/executive-summary-report.png)
+
+{{$include /help/_includes/do-not-localize/c-intro/ai-augmented-target-welcome-kit-8.md}}

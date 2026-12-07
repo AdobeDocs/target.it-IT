@@ -47,7 +47,7 @@ topic_v2:
     internal-label: Insights
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 60553a251a16f32ddc57cdbfb6d53a5d9e5e06b7
+source-git-commit: 8f73984fe921e25296d5b7d30f186936c127a3ea
 workflow-type: tm+mt
 source-wordcount: '2434'
 ht-degree: 23%
@@ -90,13 +90,13 @@ Le seguenti note sulla versione riguardano le versioni [!DNL Target]:
 
 +++ [!DNL Adobe] dispone di una community o un forum dove è possibile trovare risposte e ulteriori informazioni su [!DNL Target]?
 
-Il [Forum della community di Target](https://experienceleaguecommunities.adobe.com/t5/adobe-target/ct-p/adobe-target-community?profile.language=it){target=_blank} collega [!DNL Target] professionisti. I membri condividono competenze, pongono domande e collaborano con altri utenti che utilizzano [!DNL Target] per promuovere la personalizzazione e la sperimentazione. Una community prospera dipende dalla partecipazione attiva, quindi contribuire con insight ed esperienze aiuta gli altri a avere successo.
+Il [Forum della community di Target](https://experienceleaguecommunities.adobe.com/t5/adobe-target/ct-p/adobe-target-community){target=_blank} collega [!DNL Target] professionisti. I membri condividono competenze, pongono domande e collaborano con altri utenti che utilizzano [!DNL Target] per promuovere la personalizzazione e la sperimentazione. Una community prospera dipende dalla partecipazione attiva, quindi contribuire con insight ed esperienze aiuta gli altri a avere successo.
 
 +++
 
 +++ Quali browser supporta [!DNL Target]?
 
-La matrice [Browser supportati](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/supported-browsers.html?lang=it){target=_blank} contiene ulteriori dettagli. Il supporto ha due aspetti: l&#39;interfaccia [!DNL Target Standard] e [!DNL Target Premium] e il supporto del browser per l&#39;utente finale su desktop e dispositivi.
+La matrice [Browser supportati](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/supported-browsers.html){target=_blank} contiene ulteriori dettagli. Il supporto ha due aspetti: l&#39;interfaccia [!DNL Target Standard] e [!DNL Target Premium] e il supporto del browser per l&#39;utente finale su desktop e dispositivi.
 
 [!DNL Safari] è supportato per l&#39;interfaccia [!DNL Target]. Le attività basate su moduli possono essere create in [!DNL Safari] con tutte le funzionalità ad eccezione del **[!UICONTROL Compositore esperienza visivo]** (VEC) e del **[!UICONTROL Compositore esperienza avanzato]** (EEC), che non sono supportati in [!DNL Safari]. Per modificare le esperienze nel Compositore esperienza visivo o Compositore esperienza avanzato, utilizza [!DNL Google Chrome].
 
@@ -217,25 +217,25 @@ Sono disponibili due opzioni:
 
 +++ È possibile creare un segmento di un pubblico in un&#39;attività specifica dell&#39;attività? Un pubblico di questo tipo non deve essere creato nella Libreria tipi di pubblico perché non viene riutilizzato.
 
-La funzionalità [Pubblico per sola attività](/help/main/c-target/creating-activity-only-audience.md#concept_A6BADCF530ED4AE1852E677FEBE68483) definisce i tipi di pubblico locali per l&#39;attività.
+La funzionalità [Pubblico per sola attività](/help/main/c-target/creating-activity-only-audience.md#activity-only-audience) definisce i tipi di pubblico locali per l&#39;attività.
 
 +++
 
 +++ Come posso indirizzare gli utenti in base alle loro posizioni?
 
-[I tipi di pubblico geografici](/help/main/c-target/c-audiences/c-target-rules/geo.md#concept_5B4D99DE685348FB877929EE0F942670) eseguono il targeting degli utenti in base alla posizione. La pagina descrive anche i livelli di precisione di questa funzione.
+[I tipi di pubblico geografici](/help/main/c-target/c-audiences/c-target-rules/geo.md#geo) eseguono il targeting degli utenti in base alla posizione. La pagina descrive anche i livelli di precisione di questa funzione.
 
 +++
 
 +++ È possibile indirizzare gli utenti sulla base di alcuni degli attributi della pagina nella sessione?
 
-Il modo migliore è utilizzare mbox e [tipi di pubblico personalizzati](/help/main/c-target/c-audiences/c-target-rules/custom-parameters.md#concept_C4C6E00D7C5A4BE9B72D471DB2E3027B) per fornire l&#39;esperienza giusta.
+Il modo migliore è utilizzare mbox e [tipi di pubblico personalizzati](/help/main/c-target/c-audiences/c-target-rules/custom-parameters.md#custom-parameters) per fornire l&#39;esperienza giusta.
 
 +++
 
 +++ È possibile fornire esperienze basate sugli attributi dei visitatori in più visite? Posso dividere il traffico in modo casuale in due blocchi?
 
-La funzionalità [Script di profilo](/help/main/c-target/c-visitor-profile/profile-parameters.md#concept_8C07AEAB0A144FECA8B4FEB091AED4D2) è un modo potente per personalizzare le esperienze, anche se richiede la scrittura di codice.
+La funzionalità [Script di profilo](/help/main/c-target/c-visitor-profile/profile-parameters.md#profile-scripts) è un modo potente per personalizzare le esperienze, anche se richiede la scrittura di codice.
 
 +++
 
@@ -348,7 +348,7 @@ La funzionalità [URL di reindirizzamento](/help/main/c-experiences/c-manage-con
 I seguenti aspetti dell’integrazione forniscono funzionalità chiave:
 
 * [Analytics for Target (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md#get-started-a4t)
-* [Attributi del cliente](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/customer-attributes.html?lang=it)
+* [Attributi del cliente](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/customer-attributes.html)
 * [Tipi di pubblico](/help/main/c-integrating-target-with-mac/mmp.md)
 
 +++
@@ -403,7 +403,7 @@ La funzionalità [Token di risposta](/help/main/administrating-target/response-t
 
 +++ Come posso conoscere lo stato di disponibilità di [!DNL Target]?
 
-La [pagina Stato sistema di Adobe](/help/main/r-release-notes/system-status-updates.md#concept_5CBDF506BEFA40E483CC7DE0DA915EAD) mostra lo stato di [!DNL Adobe] prodotti e [!DNL Experience Cloud] soluzioni, incluso [!DNL Target]. La pagina consente di determinare se un problema è dovuto ad aggiornamenti del sistema o a manutenzione ordinaria.
+La [pagina Stato sistema di Adobe](/help/main/r-release-notes/system-status-updates.md) mostra lo stato di [!DNL Adobe] prodotti e [!DNL Experience Cloud] soluzioni, incluso [!DNL Target]. La pagina consente di determinare se un problema è dovuto ad aggiornamenti del sistema o a manutenzione ordinaria.
 
 +++
 

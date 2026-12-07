@@ -2,7 +2,7 @@
 keywords: creare consigli;attività consigli;nuovi consigli;panoramica consigli
 description: Scopri come utilizzare il [!DNL Target] [!UICONTROL Compositore esperienza visivo] (VEC) per creare un'attività [!DNL Recommendations].
 title: Crea un'attività [!DNL Recommendations]
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=it#premium newtab=true" tooltip="Scopri cosa è incluso in Target Premium."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Scopri cosa è incluso in Target Premium."
 feature: Recommendations
 role: User
 level: Intermediate
@@ -24,7 +24,7 @@ topic_v2:
     internal-label: Customer experience
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
+source-git-commit: 640fcacb1a78002325b19664d5c104b15f8f9028
 workflow-type: tm+mt
 source-wordcount: '1169'
 ht-degree: 3%
@@ -55,7 +55,7 @@ L’URL attività e la posizione definiscono la pagina e l’area della pagina i
 
 1. Specifica l&#39;URL attività, quindi fai clic su **[!UICONTROL Crea]**.
 
-   L’URL attività è la pagina in cui vengono visualizzati i consigli. [!DNL Target] non distingue tra protocolli URL ([!DNL https] e [!DNL http]), quindi `http://www.adobe.com/it` e `https://www.adobe.com/it` corrispondono entrambi.
+   L’URL attività è la pagina in cui vengono visualizzati i consigli. [!DNL Target] non distingue tra protocolli URL ([!DNL https] e [!DNL http]), quindi `http://www.adobe.com` e `https://www.adobe.com` corrispondono entrambi.
 
    Viene aperto il Compositore esperienza visivo e viene visualizzata la pagina.
 
@@ -103,7 +103,7 @@ I criteri determinano quali articoli sono consigliati e come vengono scelti per 
 
    >[!NOTE]
    >
-   >Non tutti i criteri vengono eseguiti correttamente su ogni pagina. Affinché i consigli per l&#39;elemento corrente o la categoria corrente siano compatibili, la pagina o la mbox deve passare in `entity.id` o `entity.categoryId`. È consigliabile mostrare solo i criteri compatibili. Per rendere disponibili criteri incompatibili per l&#39;attività, deselezionare la casella di controllo **[!UICONTROL Compatibile]**. Questa casella di controllo potrebbe non essere visualizzata, a seconda dell&#39;impostazione **[!UICONTROL Amministrazione]** > **[!UICONTROL Consigli]** > **[!UICONTROL Filtra criteri incompatibili]**. Per ulteriori informazioni, consulta [Impostazioni](https://experienceleague.adobe.com/docs/target-dev/developer/recommendations.html?lang=it){target=_blank}.
+   >Non tutti i criteri vengono eseguiti correttamente su ogni pagina. Affinché i consigli per l&#39;elemento corrente o la categoria corrente siano compatibili, la pagina o la mbox deve passare in `entity.id` o `entity.categoryId`. È consigliabile mostrare solo i criteri compatibili. Per rendere disponibili criteri incompatibili per l&#39;attività, deselezionare la casella di controllo **[!UICONTROL Compatibile]**. Questa casella di controllo potrebbe non essere visualizzata, a seconda dell&#39;impostazione **[!UICONTROL Amministrazione]** > **[!UICONTROL Consigli]** > **[!UICONTROL Filtra criteri incompatibili]**. Per ulteriori informazioni, consulta [Impostazioni](https://experienceleague.adobe.com/docs/target-dev/developer/recommendations.html){target=_blank}.
 
 1. Se necessario, individua o crea i criteri:
 
@@ -152,7 +152,7 @@ Rivedere i consigli e il flusso di attività prima di salvarlo consente di confe
 
    Il diagramma di flusso descrive il pubblico per l’attività, le esperienze e le metriche di successo. Dal diagramma è possibile apportare le seguenti modifiche:
 
-   * **Pubblico**: per impostazione predefinita, tutti i visitatori visualizzano i consigli, ma è possibile selezionare un pubblico esistente. In alternativa alla creazione di un nuovo pubblico, è possibile creare un pubblico [per sola attività](/help/main/c-target/creating-activity-only-audience.md#concept_A6BADCF530ED4AE1852E677FEBE68483) oppure [per più tipi di pubblico](/help/main/c-target/combining-multiple-audiences.md#section_2F1CE9434CC04174B4BA2BFC89B85D77) per creare un pubblico ad hoc.
+   * **Pubblico**: per impostazione predefinita, tutti i visitatori visualizzano i consigli, ma è possibile selezionare un pubblico esistente. In alternativa alla creazione di un nuovo pubblico, è possibile creare un pubblico [per sola attività](/help/main/c-target/creating-activity-only-audience.md#activity-only-audience) oppure [per più tipi di pubblico](/help/main/c-target/combining-multiple-audiences.md#combine) per creare un pubblico ad hoc.
    * **Criteri**: visualizzare i criteri o modificare la raccolta (accanto all&#39;etichetta **[!UICONTROL Criteri]**).
    * **Gruppo di controllo**: modifica la percentuale di partecipanti che visualizzano l&#39;esperienza di controllo. In un&#39;attività [!DNL Recommendations], il gruppo di controllo visualizza la pagina senza alcun consiglio.
    * **Progettazione**: visualizza il codice di progettazione oppure modifica o rimuovi la progettazione.
@@ -178,6 +178,6 @@ Sono disponibili due pagine aggiuntive dall’attività:
 
 ## Video di formazione: Creare un’attività Consigli (7:15) ![Icona esercitazione](/help/main/assets/tutorial.png)
 
->[!VIDEO](https://video.tv.adobe.com/v/328598?captions=ita)
+>[!VIDEO](https://video.tv.adobe.com/v/27688)
 
 {{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-t-create-recs-activity-create-recs-activity.md}}

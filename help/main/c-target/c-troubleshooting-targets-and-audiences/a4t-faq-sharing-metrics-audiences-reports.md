@@ -24,10 +24,10 @@ topic_v2:
     internal-label: Troubleshooting
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 2f3d902f07135a6cbb9692b234b230ad6ddaafe9
+source-git-commit: 0c265c27dbce4051d3973fd5cfc9125523a523e5
 workflow-type: tm+mt
-source-wordcount: '249'
-ht-degree: 8%
+source-wordcount: '254'
+ht-degree: 7%
 ---
 # Condividere metriche, pubblico e rapporti - Domande frequenti su A4T {#a4t-faq-sharing-metrics-audiences-reports}
 
@@ -37,13 +37,13 @@ ht-degree: 8%
 
 >[!ENDSHADEBOX]
 
-Questa pagina risponde alle domande frequenti sulla condivisione di metriche, tipi di pubblico e rapporti quando [!DNL Adobe Analytics] viene utilizzato come origine per la generazione di rapporti per [!DNL Adobe Target] (A4T).
+Analytics for [!DNL Target] (A4T) abilita il reporting [!DNL Adobe Analytics] per le attività [!DNL Adobe Target]. Le risposte seguenti spiegano come condividere metriche, tipi di pubblico (segmenti) e rapporti di tali attività con altri utenti.
 
 +++ Cura di un rapporto per diversi gruppi di utenti
 
 Spesso viene creata una visualizzazione di un test per diversi gruppi di utenti per consentire loro di esaminare più facilmente i risultati del test. In [!DNL Analytics] è possibile creare un segnalibro per salvare la visualizzazione corrente di un report, inclusi metriche, intervalli di date, segmenti e altri dati.
 
-Per ulteriori informazioni, vedere [Gestione segnalibri](https://experienceleague.adobe.com/docs/analytics/analyze/reports-analytics/bookmarks.html?lang=it).
+Per ulteriori informazioni, vedere [Gestione segnalibri](https://experienceleague.adobe.com/docs/analytics/analyze/reports-analytics/bookmarks.html).
 
 +++
 
@@ -51,6 +51,8 @@ Per ulteriori informazioni, vedere [Gestione segnalibri](https://experienceleagu
 
 Quando con un test vengono utilizzati segmenti e metriche speciali, puoi creare un gruppo di utenti per il team di ottimizzazione. Condividi tali metriche e segmenti con il gruppo anziché con i singoli membri, per assicurarti che tutti i membri abbiano accesso ai segmenti e alle metriche. Solo gli amministratori possono condividere con i gruppi.
 
-Per ulteriori informazioni, vedere [Condivisione di segmenti](https://experienceleague.adobe.com/docs/analytics/components/segmentation/segmentation-workflow/t-seg-share.html?lang=it) e [Condivisione di metriche calcolate](https://experienceleague.adobe.com/docs/analytics/components/calculated-metrics/calcmetric-workflow/cm-sharing.html?lang=it).
+Per ulteriori informazioni, vedere [Condivisione di segmenti](https://experienceleague.adobe.com/docs/analytics/components/segmentation/segmentation-workflow/t-seg-share.html) e [Condivisione di metriche calcolate](https://experienceleague.adobe.com/docs/analytics/components/calculated-metrics/calcmetric-workflow/cm-sharing.html).
 
 +++
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-troubleshooting-targets-and-audiences-a4t-faq-sharing-metrics-audiences-reports.md}}

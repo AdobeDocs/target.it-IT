@@ -23,57 +23,52 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
+source-git-commit: 640fcacb1a78002325b19664d5c104b15f8f9028
 workflow-type: tm+mt
-source-wordcount: '407'
-ht-degree: 40%
+source-wordcount: '415'
+ht-degree: 3%
 ---
-# Applicare un pubblico di reportistica a una metrica di successo
+# Applicare un pubblico di reportistica a una metrica di successo {#apply-reporting-audience}
 
-Scegliere una metrica di successo che qualifichi l&#39;utente per il pubblico di reportistica in [!DNL Adobe Target].
+>[!BEGINSHADEBOX]
 
-Per tutte le attività, l’elenco a discesa **[!UICONTROL Applicato a]** consente di applicare un pubblico a una metrica di successo in modo da poter visualizzare i numeri per i rapporti una volta conseguita tale metrica e per le azioni successive.
+**In questa pagina:** scopri come applicare un pubblico di reportistica a una metrica di successo, in modo che il reporting mostri i dati per quel pubblico dal punto scelto dell&#39;attività in poi.
+
+>[!ENDSHADEBOX]
+
+Per tutte le attività, l&#39;elenco a discesa **[!UICONTROL Applicato alle]** applica un pubblico a una metrica di successo, in modo che i numeri di reporting possano essere visualizzati dopo che la metrica è stata raggiunta e per le azioni successive. Ad esempio, un’attività esegue il targeting di tutti i visitatori che entrano dalla pagina Home e raggiungono la pagina di conversione. Per approfondire i visitatori che hanno aggiunto più di 50 $ al carrello prima della conversione, applica il pubblico alla metrica di successo raggiunta a quel punto.
 
 ![immagine di successo](assets/success_metric.png)
 
-Ad esempio, supponi di aver creato un’attività per tutti i visitatori che accedono all’attività dalla pagina principale e arrivano alla pagina di conversione; inoltre, desideri approfondire l’analisi per i visitatori che hanno aggiunto al carrello articoli per un valore superiore ai 50 $ prima della conversione.
+## Scegli dove applicare il pubblico {#applied-at}
 
-L&#39;elenco a discesa **[!UICONTROL Applicato alle]** fornisce potenzialmente tre categorie:
+L&#39;elenco a discesa **[!UICONTROL Applicato alle]** fornisce potenzialmente tre categorie. Ogni categoria corrisponde a una mbox che il visitatore deve aver raggiunto.
 
-* Qualsiasi visitatore dell’attività
-* Solo i visitatori che raggiungono un determinato passaggio nell’attività
-* Solo i visitatori che raggiungono la conversione
-
-Oppure, per formularlo in altro modo, è possibile specificare che un visitatore deve aver raggiunto una mbox sulla pagina di accesso all’attività, una mbox che definisce un certo punto nel mezzo dell’attività o la mbox di conversione alla fine dell’attività.
+| Categoria | Il visitatore deve aver raggiunto |
+| --- | --- |
+| Qualsiasi visitatore dell’attività | Una mbox nella pagina di ingresso dell’attività |
+| Solo i visitatori che raggiungono un determinato passaggio nell’attività | Una mbox che definisce un punto al centro dell’attività |
+| Solo i visitatori che raggiungono la conversione | Mbox di conversione alla fine dell’attività |
 
 >[!NOTE]
 >
->[Le metriche di successo](/help/main/c-activities/r-success-metrics/success-metrics.md#overview) sono disponibili solo se sono state configurate per l’attività. Se non hai definito le metriche di successo, visualizzerai solo due opzioni dall&#39;elenco a discesa: **[!UICONTROL Voce campagna]** e **[!UICONTROL Conversione]**.
+>[Le metriche di successo](/help/main/c-activities/r-success-metrics/success-metrics.md#overview) sono disponibili solo se sono configurate per l&#39;attività. Se non sono definite metriche di successo, nell&#39;elenco a discesa vengono visualizzate solo due opzioni: **[!UICONTROL Voce campagna]** e **[!UICONTROL Conversione]**.
 
+## In che modo il pubblico filtra i dati {#how-it-filters}
 
-## Considerazioni
+Le metriche vengono considerate nel loro ordine nella definizione dell&#39;attività, con l&#39;obiettivo **[!UICONTROL principale]** che è l&#39;ultimo. Solo le metriche di successo che iniziano da quella a cui è applicato il pubblico mostrano dati di reporting segmentati dal pubblico. Le metriche di successo che lo precedono non vengono segmentate dal pubblico e mostrano tutti i dati dei visitatori.
 
-Considera le seguenti informazioni quando applichi un pubblico per la reportistica a una metrica di successo:
+Ad esempio, considera un’attività con Metrica di successo1, Metrica di successo2, Metrica di successo3 e Obiettivo principale. Reporting Audience1 è impostato su &quot;Entry&quot; e reporting Audience2 è impostato su Success Metric2. I tipi di pubblico filtrano i dati di reporting come segue:
 
-* Solo le metriche di successo che iniziano da quella a cui viene applicato il pubblico mostreranno i dati di reporting segmentati dal pubblico
-* Le metriche di successo che precedono quelle a cui è applicato il pubblico non verranno segmentate dal pubblico e mostreranno tutti i dati dei visitatori
-* Le metriche vengono considerate in base al loro ordine nella definizione dell&#39;attività, con l&#39;**[!UICONTROL Obiettivo primario]** che è l&#39;ultimo.
+|  | Visitatori | Metrica di successo1 | Metrica di successo 2 | Metrica di successo3 | Obiettivo principale |
+|---|---|---|---|---|---|
+| Pubblico1 | Applicato | Applicato | Applicato | Applicato | Applicato |
+| Pubblico2 | Non applicato | Non applicato | Applicato | Applicato | Applicato |
 
-## Visualizzare la segmentazione nel reporting
+## Visualizzare la segmentazione nel reporting {#view-segmentation}
 
 Per visualizzare la segmentazione nel reporting, seleziona il pubblico desiderato dall&#39;elenco a discesa **[!UICONTROL Pubblico]** nel rapporto dell&#39;attività.
 
 ![immagine a discesa reporting_audience](assets/reporting_audience_dropdown.png)
-
-## Esempio
-
-Prendi in considerazione un’attività con Metrica di successo1, Metrica di successo2, Metrica di successo3 e Obiettivo principale.
-
-Supponiamo di avere il Pubblico di reportistica1 impostato su &quot;Entrata&quot; e il Pubblico di reportistica2 impostato su Metrica di successo2. I tipi di pubblico filtrano i dati di reporting come segue:
-
-|  | Visitatori | Metrica di successo1 | Metrica di successo 2 | Metrica di successo3 | Obiettivo principale |
-| --- | --- | --- | --- | --- | --- |
-| Pubblico1 | Applicato | Applicato | Applicato | Applicato | Applicato |
-| Pubblico2 | Non applicato | Non applicato | Applicato | Applicato | Applicato |
 
 {{$include /help/_includes/do-not-localize/c-target/ai-augmented-apply-reporting-audience-success-metric.md}}

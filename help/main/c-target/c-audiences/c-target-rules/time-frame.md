@@ -16,62 +16,80 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
+source-git-commit: 640fcacb1a78002325b19664d5c104b15f8f9028
 workflow-type: tm+mt
-source-wordcount: '456'
-ht-degree: 26%
+source-wordcount: '520'
+ht-degree: 9%
 ---
-# [!UICONTROL Arco temporale]
+# [!UICONTROL Arco temporale] {#time-frame}
 
-Puoi aggiungere date e ore di inizio e fine in [!DNL Adobe Target] per eseguire il targeting degli utenti che visitano il tuo sito durante un intervallo di tempo specifico. Puoi anche impostare le opzioni Ripartizione settimanale e giornaliera per creare pattern ricorrenti per il targeting del pubblico.
+>[!BEGINSHADEBOX]
 
-Ad esempio, utilizzando la [funzione tipi di pubblico combinati ad hoc](/help/main/c-target/combining-multiple-audiences.md#concept_A7386F1EA4394BD2AB72399C225981E5), puoi indirizzare gli utenti che spendono meno su contenuti specifici nei tre giorni precedenti al Black Friday e su altri contenuti dopo il Black Friday.
+**In questa pagina:** scopri come eseguire il targeting dei visitatori che accedono a un sito durante un intervallo di tempo specifico e come impostare pattern ricorrenti con la suddivisione settimanale e giornaliera.
+
+>[!ENDSHADEBOX]
+
+La categoria [!UICONTROL Intervallo di tempo] del generatore di tipi di pubblico aggiunge date e ore di inizio e fine in [!DNL Adobe Target] per eseguire il targeting degli utenti che visitano un sito durante un intervallo di tempo specifico. Le opzioni di ripartizione per settimana e per giorno creano pattern ricorrenti per il targeting di pubblico.
+
+## Creare un pubblico per un intervallo di tempo {#create}
+
+Crea il pubblico per mostrare il contenuto solo durante un periodo specifico o in giorni specifici della settimana e ore del giorno.
 
 1. Nell&#39;interfaccia [!DNL Target], fare clic su **[!UICONTROL Tipi di pubblico]** > **[!UICONTROL Crea pubblico]**.
+
 1. Assegna un nome al pubblico e aggiungi una descrizione facoltativa.
+
 1. Trascina e rilascia **[!UICONTROL Intervallo di tempo]** nel riquadro generatore di pubblico.
 
    ![immagine target_timeframe_dialog](assets/target_timeframe_dialog.png)
 
 1. Specifica le date e le ore **[!UICONTROL Inizio]** e **[!UICONTROL Fine]** per il pubblico.
 
-   Lascia la data di inizio vuota per avviare il targeting in base alla pianificazione dellʼattività. Lascia la data di fine vuota per continuare il targeting fino alla data e allʼora di fine dellʼattività.
+   Lascia vuota la data di inizio per iniziare il targeting in base alla pianificazione dell’attività. Lascia vuota la data di fine per continuare a eseguire il targeting fino alla data e all’ora di fine dell’attività.
 
-   Puoi anche lasciare vuote entrambe le date di inizio o di fine. Questa funzionalità consente di utilizzare lo stesso pubblico in più attività (senza creare una copia del pubblico) controllando le date di inizio e di fine a livello di attività.
+   Anche le date di inizio e di fine possono essere lasciate vuote. Questa funzionalità consente di utilizzare lo stesso pubblico in più attività (senza creare una copia del pubblico) controllando le date di inizio e di fine a livello di attività.
 
    >[!NOTE]
    >
    >Considera i seguenti aspetti:
    >
-   >* Il fuso orario per le date di inizio/fine viene visualizzato come GMT +/- NN:NN, dove NN:NN è lo scostamento da GMT e riflette il fuso orario a livello di account anziché quello del visitatore. Ad esempio, il fuso orario della California verrebbe visualizzato come GMT -08:00.
+   >* Il fuso orario per le date di inizio e fine viene visualizzato come GMT +/- NN:NN, dove NN:NN è lo scostamento da GMT e riflette il fuso orario a livello di account anziché quello del visitatore. Ad esempio, il fuso orario della California viene visualizzato come GMT -08:00.
    >
-   >* [!DNL Target] tipi di pubblico non prendono in considerazione le modifiche dell&#39;ora legale (DST). È necessario salvare nuovamente manualmente i tipi di pubblico per tenere conto delle modifiche dell’ora legale.
+   >* [!DNL Target] tipi di pubblico non prendono in considerazione le modifiche dell&#39;ora legale (DST). I tipi di pubblico devono essere salvati nuovamente manualmente per tenere conto delle modifiche dell’ora legale.
 
 1. (Condizionale) Fai clic su **[!UICONTROL Imposta frequenza]** per impostare pattern ricorrenti, inclusi giorni della settimana e ore.
 
    ![Ripartizione settimanale e giornaliera](assets/week_and_day_parting.png)
 
-   Puoi usare le opzioni **[!UICONTROL Frequenza]**, ad esempio, per visualizzare un&#39;opzione &quot;Chat ora&quot; ai visitatori solo nei giorni e nelle ore in cui il call center dispone di personale.
+   Le opzioni **[!UICONTROL Frequenza]** possono essere utilizzate, ad esempio, per visualizzare un&#39;opzione &quot;Chat ora&quot; ai visitatori solo durante i giorni e le ore in cui un call center dispone di personale.
 
-   Seleziona uno o più giorni della settimana, quindi imposta gli orari di inizio e fine. Fare clic su **[!UICONTROL Aggiungi frequenza]** per specificare altri pattern, come desiderato.
+   Seleziona uno o più giorni della settimana, quindi imposta gli orari di inizio e fine. Fai clic su **[!UICONTROL Aggiungi frequenza]** per specificare altri pattern.
 
    >[!NOTE]
    >
-   >Il fuso orario per **[!UICONTROL Ripartizione settimanale e giornaliera]** viene visualizzato come GMT +/- NN:NN, dove NN:NN è lo scostamento da GMT e riflette il fuso orario a livello di account anziché quello del visitatore. Ad esempio, il fuso orario della California per ora legale del Pacifico verrà visualizzato come GMT -07:00.
+   >Il fuso orario per **[!UICONTROL Ripartizione settimanale e giornaliera]** viene visualizzato come GMT +/- NN:NN, dove NN:NN è lo scostamento da GMT e riflette il fuso orario a livello di account anziché quello del visitatore. Ad esempio, il fuso orario di California per Ora legale Pacifico viene visualizzato come GMT -07:00.
 
 1. (Facoltativo) Imposta regole aggiuntive per il pubblico.
 
-   Se necessario, puoi ripetere il passaggio 5 per ogni regola.
+   Il passaggio 5 può essere ripetuto per ogni regola.
 
 1. Fai clic su **[!UICONTROL Fine]**.
 
-## Video di formazione: Creazione di tipi di pubblico ![Icona panoramica](/help/main/assets/overview.png)
+## Esempio {#example}
 
-Questo video contiene informazioni sull&#39;utilizzo delle categorie di pubblico.
+Utilizzando la funzionalità [tipi di pubblico combinati ad hoc](/help/main/c-target/combining-multiple-audiences.md#combine-audiences), è possibile indirizzare gli utenti che spendono meno su contenuti specifici nei tre giorni precedenti al Black Friday e su altri contenuti dopo il Black Friday.
+
+## Video di formazione {#training-video}
+
++++ Creazione di un pubblico
+
+Questo video include informazioni sull’utilizzo delle categorie di pubblico:
 
 * Creazione di un pubblico
 * Definizione delle categorie di pubblico
 
->[!VIDEO](https://video.tv.adobe.com/v/3507776?captions=ita)
+>[!VIDEO](https://video.tv.adobe.com/v/17392)
+
++++
 
 {{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-c-target-rules-time-frame.md}}

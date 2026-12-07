@@ -3,9 +3,9 @@ user-guide-title: Guida di Adobe Target per professionisti aziendali
 breadcrumb-title: Guida di Target
 user-guide-description: Scopri come personalizzare le esperienze dei clienti su siti web, app e canali social per incrementare le entrate.
 feature-set: Target
-source-git-commit: fc950ec2e0a310083200c85bfbfa5a8c977b094a
+source-git-commit: 640fcacb1a78002325b19664d5c104b15f8f9028
 workflow-type: tm+mt
-source-wordcount: '1324'
+source-wordcount: '1321'
 ht-degree: 70%
 ---
 
@@ -189,7 +189,7 @@ ht-degree: 70%
 + Tipi di pubblico {#audiences}
   + [Introduzione ai tipi di pubblico](c-target/target.md)
   + Creazione di un pubblico {#create-audiences}
-    + [Introduzione alla creazione di tipi di pubblico](c-target/c-audiences/audiences.md)
+    + [Introduzione all’elenco Tipi di pubblico](c-target/c-audiences/audiences.md)
     + [Creare tipi di pubblico in Target](c-target/c-audiences/create-audience.md)
     + Categorie di pubblico {#categories-audiences}
       + [Introduzione alle categorie di pubblico](c-target/c-audiences/c-target-rules/target-rules.md)
@@ -218,8 +218,7 @@ ht-degree: 70%
     + [Attributi del cliente](c-target/c-visitor-profile/working-with-customer-attributes.md)
     + [Sincronizzazione dei profili in tempo reale per mbox3rdPartyId](c-target/c-visitor-profile/3rd-party-id.md)
     + [Glossario di profili e variabili](c-target/c-visitor-profile/variables-profiles-parameters-methods.md)
-  + Domande frequenti su destinazioni e pubblico {#faq-audiences}
-    + [Domande frequenti su destinazioni e pubblico](c-target/c-troubleshooting-targets-and-audiences/troubleshooting-targets-and-audiences.md)
+  + [Domande frequenti su destinazioni e pubblico](c-target/c-troubleshooting-targets-and-audiences/troubleshooting-targets-and-audiences.md)
 + Esperienze e offerte {#experiences}
   + [Introduzione a esperienze e offerte](c-experiences/experiences.md)
   + Compositore esperienza visivo {#vec}
@@ -332,4 +331,4 @@ ht-degree: 70%
   + [Limiti](r-troubleshooting-target/target-limits.md)
 + API di Target {#apis}
   + [Introduzione agli SDK e alle API di Adobe Target](/help/main/api/api-overview.md)
-+ [Risorse e informazioni di contatto &#x200B;](cmp-resources-and-contact-information.md)
++ [Risorse e informazioni di contatto ](cmp-resources-and-contact-information.md)
