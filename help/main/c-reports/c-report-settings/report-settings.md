@@ -24,7 +24,7 @@ topic_v2:
     internal-label: Personalization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 60553a251a16f32ddc57cdbfb6d53a5d9e5e06b7
+source-git-commit: fcc3eaa6fcd6182dba6efeb475fff9b44375b3fd
 workflow-type: tm+mt
 source-wordcount: '1932'
 ht-degree: 14%
@@ -103,7 +103,7 @@ La barra degli strumenti del rapporto consente di scegliere cosa visualizzare il
 | 1 | **[!UICONTROL Predefiniti]** | Select un predefinito salvato dall’elenco a discesa. Consulta [Creare e gestire i predefiniti](#create-and-manage-presets). |
 | 2 | **[!UICONTROL Altre opzioni]** ( ![Icona altre opzioni](/help/main/assets/icons/MoreSmallListVert.svg) ) | Accedi alle opzioni **[!UICONTROL Salva come nuovo]** e **[!UICONTROL Elimina]**. |
 | 3 | **[!UICONTROL Metrica report]** | Select: [metrica di successo](/help/main/c-activities/r-success-metrics/success-metrics.md#overview) diversa o più metriche da visualizzare nel grafico. Per impostazione predefinita, la metrica principale è quella determinata nella configurazione delle metriche di successo al momento della creazione dell’attività. Se modifichi la configurazione e salvi nuovamente l’attività, viene aggiornata la metrica principale per i rapporti. Per ulteriori informazioni sulla selezione di più metriche, vedere [Visualizzare più metriche in un report](/help/main/c-reports/c-report-settings/view-multiple-metrics.md#view-multiple-metrics). |
-| 4 | **[!UICONTROL Pubblico]** | Modifica il pubblico visualizzato nel rapporto. Per ulteriori informazioni, consulta [Tipi di pubblico](/help/main/c-target/target.md#concept_A782F8481A5041EBA75103CB26376522). |
+| 4 | **[!UICONTROL Pubblico]** | Modifica il pubblico visualizzato nel rapporto. Per ulteriori informazioni, consulta [Tipi di pubblico](/help/main/c-target/target.md#get-started-audiences). |
 | 5 | **[!UICONTROL Intervallo date predefinito]** | Scegli un intervallo di date predefinito. Vedi [Intervallo date](#date-range). |
 | 6 | **[!UICONTROL Data inizio]** | Visualizza la data di inizio dell&#39;intervallo di date corrente del rapporto. |
 | 7 | **[!UICONTROL Data di fine]** | Visualizza la data di fine dell&#39;intervallo di date corrente del rapporto. Fai clic sull&#39;icona **[!UICONTROL Calendario]** ( ![Icona Calendario](/help/main/assets/icons/Calendar.svg) ) per selezionare le nuove date **[!UICONTROL Inizio]** e **[!UICONTROL Fine]**. |

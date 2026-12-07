@@ -16,62 +16,72 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
+source-git-commit: 640fcacb1a78002325b19664d5c104b15f8f9028
 workflow-type: tm+mt
-source-wordcount: '709'
-ht-degree: 74%
+source-wordcount: '750'
+ht-degree: 23%
 ---
-# Utilizzare gli script di profilo per testare attività reciprocamente esclusive
+# Utilizzare gli script di profilo per testare attività reciprocamente esclusive {#mutually-exclusive-activities}
 
-È possibile utilizzare gli attributi del profilo in [!DNL Adobe Target] per impostare test che confrontino due o più attività ma non consentano la partecipazione degli stessi visitatori a ciascuna attività.
+>[!BEGINSHADEBOX]
 
-La verifica delle attività reciprocamente esclusive impedisce al visitatore di un’attività di influenzare i risultati del test per le altre attività. Quando un visitatore partecipa a più attività, può essere difficile determinare se l’incremento positivo o negativo deriva dall’esperienza del visitatore con una sola attività o se le interazioni tra più attività ne hanno influenzato i risultati.
+**In questa pagina:** Scopri come utilizzare gli attributi del profilo in [!DNL Adobe Target] per impostare test che confrontino due o più attività senza consentire agli stessi visitatori di partecipare a ogni attività.
 
-Ad esempio, puoi testare due aree del tuo sistema di e-commerce. Puoi provare a rendere il pulsante &quot;Aggiungi al carrello&quot; rosso invece che blu. Oppure, potresti voler testare un nuovo processo di pagamento che prevede solo due passaggi, invece degli attuali cinque passaggi. Se entrambe le attività hanno lo stesso evento di successo (un acquisto completato), può essere difficile determinare se il pulsante rosso migliora le conversioni o se le stesse conversioni sono state aumentate a causa del miglioramento del processo di pagamento. Separando i test in attività reciprocamente esclusive, è possibile testare ogni modifica in modo indipendente.
+>[!ENDSHADEBOX]
 
-Quando utilizzi uno degli script di profilo seguenti, considera quanto segue:
+La verifica delle attività reciprocamente esclusive impedisce al visitatore di un’attività di influenzare i risultati del test per le altre attività. Quando un visitatore partecipa a più attività, può essere difficile determinare se un incremento positivo o negativo è derivato dall’esperienza del visitatore con una attività o se le interazioni tra più attività hanno influenzato i risultati di una o più attività.
+
+Ad esempio, è possibile testare due aree di un sistema di e-commerce: rendendo il pulsante &quot;Aggiungi al carrello&quot; rosso invece di blu e un nuovo processo di pagamento che riduce il numero di passaggi da cinque a due. Se entrambe le attività hanno lo stesso evento di successo (un acquisto completato), può essere difficile determinare se il pulsante rosso migliora le conversioni o se le stesse conversioni sono state aumentate a causa del miglioramento del processo di pagamento. Separando i test in attività che si escludono a vicenda, ogni modifica può essere testata in modo indipendente.
+
+## Prima di iniziare {#before-you-begin}
+
+Quando utilizzi questi script di profilo, tieni presenti le seguenti informazioni:
 
 * Lo script di profilo deve essere eseguito prima dell’avvio dell’attività e deve rimanere invariato per tutta la durata dell’attività.
-* Questa tecnica riduce la quantità di traffico nell’attività, il che potrebbe richiedere un’esecuzione più lunga. Tieni conto di questo fatto quando stimi la durata dell’attività.
+* Questa tecnica riduce la quantità di traffico nell’attività, il che potrebbe richiedere un’esecuzione più lunga. Tenere conto di questo fatto nella stima della durata dell’attività.
 
-## Impostazione di due attività
+## Configurare due attività {#two-activities}
 
-Per suddividere i visitatori in gruppi che vedono rispettivamente attività diverse devi creare un attributo di profilo. Un attributo di profilo può indirizzare un visitatore verso uno di due o più gruppi. Per impostare un attributo di profilo denominato “twogroups”, crea lo script seguente:
+Imposta due attività che vedano ciascuna un gruppo diverso di visitatori, in modo che nessun visitatore partecipi a entrambe le attività.
 
-```javascript
-if (!user.get('twogroups')) { 
-    var ran_number = Math.floor(Math.random() * 100); 
-    if (ran_number <= 49) { 
-        return 'GroupA'; 
-    } else { 
-        return 'GroupB'; 
-    } 
-}
-```
+1. Per ordinare i visitatori in gruppi che vedono ciascuno una diversa attività, crea un attributo di profilo. Un attributo di profilo può indirizzare un visitatore verso uno di due o più gruppi. Per impostare un attributo di profilo denominato “twogroups”, crea lo script seguente:
 
-* `if (!user.get('twogroups'))` determina se l’attributo di profilo *twogroups* è impostato per il visitatore corrente. In caso affermativo, non è necessaria alcuna ulteriore azione.
+   ```javascript
+   if (!user.get('twogroups')) { 
+       var ran_number = Math.floor(Math.random() * 100); 
+       if (ran_number <= 49) { 
+           return 'GroupA'; 
+       } else { 
+           return 'GroupB'; 
+       } 
+   }
+   ```
 
-* `var ran_number=Math.floor(Math.random() *100)` dichiara una nuova variabile chiamata ran_number, imposta il suo valore su un decimale casuale tra 0 e 1, poi lo moltiplica per 100 e lo arrotonda verso il basso per creare un intervallo di 100 (0-100), utile per specificare una percentuale di visitatori che vedono l’attività.
+   Le seguenti righe dello script determinano il gruppo del visitatore:
 
-* `if (ran_number <= 49)` inizia una routine che determina il gruppo a cui appartiene il visitatore. Se il numero restituito è 0-49, il visitatore viene assegnato a GroupA. Se il numero è 50-100, il visitatore viene assegnato a GroupB. Il gruppo determina l’attività che verrà visualizzata dal visitatore.
+   | LINE | Funzionamento |
+   | --- | --- |
+   | `if (!user.get('twogroups'))` | Determina se l&#39;attributo di profilo *twogroups* è impostato per il visitatore corrente. Se l’attributo è già impostato, non è necessaria alcuna ulteriore azione. |
+   | `var ran_number=Math.floor(Math.random() *100)` | Dichiara una nuova variabile chiamata ran_number, imposta il suo valore su un decimale casuale tra 0 e 1, quindi lo moltiplica per 100 e lo arrotonda verso il basso per creare un intervallo di 100 (0-100). Questo intervallo è utile per specificare una percentuale di visitatori che visualizzano l’attività. |
+   | `if (ran_number <= 49)` | Inizia una routine che determina il gruppo a cui appartiene il visitatore. Se il numero restituito è 0-49, il visitatore viene assegnato a GroupA. Se il numero è 50-100, il visitatore viene assegnato a GroupB. Il gruppo determina l’attività che verrà visualizzata dal visitatore. |
 
-Dopo aver creato l&#39;attributo profile, impostare la prima attività per eseguire il targeting della popolazione desiderata richiedendo che il parametro del profilo utente `user.twogroups` corrisponda al valore specificato per GroupA.
+1. Dopo aver creato l&#39;attributo profile, impostare la prima attività per eseguire il targeting della popolazione desiderata richiedendo che il parametro del profilo utente `user.twogroups` corrisponda al valore specificato per GroupA.
 
->[!NOTE]
->
->Scegli una mbox all’inizio della pagina. Questo codice determina se un visitatore riceve l’attività. Se il browser incontra subito una mbox, questa può essere utilizzata per impostare questo valore.
+   >[!NOTE]
+   >
+   >Scegli una mbox all’inizio della pagina. Questo codice determina se un visitatore riceve l’attività. Se il browser incontra subito una mbox, questa può essere utilizzata per impostare questo valore.
 
-Imposta la seconda campagna in modo che il parametro `user.twogroups` del profilo utente corrisponda al valore specificato per GroupB.
+1. Impostare la seconda attività in modo che il parametro del profilo utente `user.twogroups` corrisponda al valore specificato per GroupB.
 
-## Impostazione di tre o più attività
+## Impostare tre o più attività {#three-or-more}
 
-L’impostazione di tre o più attività mutuamente esclusive è simile alla configurazione di due, ma devi modificare il JavaScript dell’attributo del profilo per creare un gruppo separato per ogni attività e determinare chi le vede. La generazione di numeri casuali è diversa a seconda che si crei un numero di gruppi pari o dispari.
+L’impostazione di tre o più attività reciprocamente esclusive è simile all’impostazione di due, ma è necessario modificare l’attributo di profilo JavaScript per creare un gruppo separato per ogni attività e determinare chi visualizzerà ciascuna. La generazione di numeri casuali è diversa, a seconda che venga creato un numero di gruppi pari o dispari.
 
 Ad esempio, per creare quattro gruppi, utilizza il seguente JavaScript:
 
 ```javascript
 if (!user.get('fourgroups')) { 
-    var ran_number = Math.floor​(Math.random() * 100); 
+    var ran_number = Math.floor(Math.random() * 100); 
     if (ran_number <= 24) { 
         return 'GroupA'; 
     } else if (ran_number <= 49) { 
@@ -86,13 +96,14 @@ if (!user.get('fourgroups')) {
 
 In questo esempio, la matematica utilizzata per generare il numero casuale che assegna un visitatore a un gruppo è identica a quella con solo due gruppi. Si genera un decimale casuale, che viene quindi arrotondato per creare un numero intero.
 
-Se crei un numero dispari di gruppi o un numero che non è divisore di 100, non devi arrotondare il decimale a un intero. Il mancato arrotondamento del decimale consente di specificare intervalli non interi. A tale scopo, modifica questa riga:
+### Usa un numero dispari di gruppi {#odd-groups}
 
-`var ran_number=Math.floor(Math.random()*100);`
+Se viene creato un numero dispari di gruppi o un numero qualsiasi in cui 100 non viene diviso in modo uniforme, non arrotondare il decimale per difetto a un numero intero. Se non si arrotonda il decimale, è possibile specificare intervalli non interi. A questo scopo, modifica la seguente riga:
 
-in:
-
-`var ran_number=Math.random()*100;`
+| | LINE |
+| --- | --- |
+| Sostituisci | `var ran_number=Math.floor(Math.random()*100);` |
+| Con | `var ran_number=Math.random()*100;` |
 
 Ad esempio, per suddividere i visitatori in tre gruppi uguali, utilizza il codice seguente:
 

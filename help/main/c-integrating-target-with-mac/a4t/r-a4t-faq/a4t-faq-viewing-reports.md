@@ -25,7 +25,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
+source-git-commit: 640fcacb1a78002325b19664d5c104b15f8f9028
 workflow-type: tm+mt
 source-wordcount: '2627'
 ht-degree: 14%
@@ -140,7 +140,7 @@ Il tempo di persistenza della variabile [!DNL Target] può essere ridotto a una 
 Lo stesso visitatore può essere conteggiato in più esperienze in [!DNL Analytics] per i seguenti motivi:
 
 * Il profilo [!DNL Target] è scaduto ma il cookie [!DNL Analytics] è ancora presente. In questa situazione, [!DNL Target] rivaluta l&#39;utente ma [!DNL Analytics] considera il visitatore come la stessa persona.
-* Se il visitatore utilizza `mbox3rdPartyId`, quando il visitatore anonimo viene unito al profilo ID di terze parti, [!DNL Target] potrebbe porre il visitatore in un&#39;esperienza diversa per farlo corrispondere all&#39;ID di terze parti. Per ulteriori informazioni, consulta [Sincronizzazione dei profili in tempo reale per mbox3rdPartyID](/help/main/c-target/c-visitor-profile/3rd-party-id.md#concept_BF4113593F614987B1D3E359AE1C5732).
+* Se il visitatore utilizza `mbox3rdPartyId`, quando il visitatore anonimo viene unito al profilo ID di terze parti, [!DNL Target] potrebbe porre il visitatore in un&#39;esperienza diversa per farlo corrispondere all&#39;ID di terze parti. Per ulteriori informazioni, consulta [Sincronizzazione dei profili in tempo reale per mbox3rdPartyID](/help/main/c-target/c-visitor-profile/3rd-party-id.md#real-time-profile-syncing).
 * [!DNL Analytics] potrebbe tenere traccia di dispositivi diversi come lo stesso visitatore in un modo diverso da [!DNL Target] tiene traccia di tali dispositivi: la configurazione dell&#39;ID di terze parti in [!DNL Target] è diversa da quella in [!DNL Analytics].
 
 +++

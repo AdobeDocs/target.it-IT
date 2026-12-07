@@ -24,7 +24,7 @@ topic_v2:
     internal-label: Customer experience
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
+source-git-commit: 640fcacb1a78002325b19664d5c104b15f8f9028
 workflow-type: tm+mt
 source-wordcount: '1169'
 ht-degree: 3%
@@ -152,7 +152,7 @@ Rivedere i consigli e il flusso di attività prima di salvarlo consente di confe
 
    Il diagramma di flusso descrive il pubblico per l’attività, le esperienze e le metriche di successo. Dal diagramma è possibile apportare le seguenti modifiche:
 
-   * **Pubblico**: per impostazione predefinita, tutti i visitatori visualizzano i consigli, ma è possibile selezionare un pubblico esistente. In alternativa alla creazione di un nuovo pubblico, è possibile creare un pubblico [per sola attività](/help/main/c-target/creating-activity-only-audience.md#concept_A6BADCF530ED4AE1852E677FEBE68483) oppure [per più tipi di pubblico](/help/main/c-target/combining-multiple-audiences.md#section_2F1CE9434CC04174B4BA2BFC89B85D77) per creare un pubblico ad hoc.
+   * **Pubblico**: per impostazione predefinita, tutti i visitatori visualizzano i consigli, ma è possibile selezionare un pubblico esistente. In alternativa alla creazione di un nuovo pubblico, è possibile creare un pubblico [per sola attività](/help/main/c-target/creating-activity-only-audience.md#activity-only-audience) oppure [per più tipi di pubblico](/help/main/c-target/combining-multiple-audiences.md#combine) per creare un pubblico ad hoc.
    * **Criteri**: visualizzare i criteri o modificare la raccolta (accanto all&#39;etichetta **[!UICONTROL Criteri]**).
    * **Gruppo di controllo**: modifica la percentuale di partecipanti che visualizzano l&#39;esperienza di controllo. In un&#39;attività [!DNL Recommendations], il gruppo di controllo visualizza la pagina senza alcun consiglio.
    * **Progettazione**: visualizza il codice di progettazione oppure modifica o rimuovi la progettazione.

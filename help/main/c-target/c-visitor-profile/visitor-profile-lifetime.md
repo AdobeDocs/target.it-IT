@@ -1,7 +1,7 @@
 ---
 keywords: Panoramica e riferimento
-description: Ulteriori informazioni sulla scadenza di un profilo visitatore tra [!DNL Adobe Target].
-title: Qual è la durata del profilo del visitatore e posso estenderlo?
+description: Scopri quando scade un profilo visitatore in Adobe Target e come estenderne la durata.
+title: Durata del profilo del visitatore
 feature: Audiences
 role: Admin
 level: Beginner
@@ -16,17 +16,25 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: fcc3eaa6fcd6182dba6efeb475fff9b44375b3fd
 workflow-type: tm+mt
-source-wordcount: '147'
-ht-degree: 62%
+source-wordcount: '150'
+ht-degree: 35%
 ---
-# Durata del profilo del visitatore
+# Durata del profilo del visitatore {#visitor-profile-lifetime}
 
-Per impostazione predefinita, un profilo visitatore in [!DNL Adobe Target] scade dopo 14 giorni di inattività del visitatore. La durata del profilo può essere estesa.
+>[!BEGINSHADEBOX]
 
-[Contatta l’Assistenza clienti o il consulente Adobe](/help/main/cmp-resources-and-contact-information.md#reference_ACA3391A00EF467B87930A450050077C) di riferimento per estendere la durata del profilo senza costi aggiuntivi. La durata può essere impostata fino a un massimo 90 giorni.
+**In questa pagina:** scopri quando scade un profilo visitatore tra [!DNL Adobe Target] e come estendere la durata del profilo.
 
-Non è necessario scaricare un nuovo file [!DNL Platform Web SDK] o at.js se il profilo è stato esteso oltre il valore predefinito.
+>[!ENDSHADEBOX]
 
-La data di scadenza non viene reimpostata per i profili esistenti. Se un visitatore precedente non torna per 15 giorni, il suo profilo scade. Se un visitatore precedente torna prima della scadenza originale del profilo, il profilo viene reimpostato sulla durata estesa. Tutti i nuovi profili dei visitatori sono impostati sulla durata di profilo estesa.
+Per impostazione predefinita, un profilo visitatore in [!DNL Adobe Target] scade dopo 14 giorni di inattività del visitatore. La durata del profilo può essere estesa fino a un massimo di 90 giorni senza costi aggiuntivi. Per estenderla, [contatta l&#39;Assistenza clienti o il consulente Adobe](/help/main/cmp-resources-and-contact-information.md#reference_ACA3391A00EF467B87930A450050077C).
+
+L&#39;estensione della durata del profilo non richiede il download di un nuovo file [!DNL Platform Web SDK] o di un nuovo file at.js.
+
+La data di scadenza non viene reimpostata per i profili esistenti:
+
+* Se un visitatore precedente non torna per 15 giorni, il suo profilo scade.
+* Se un visitatore precedente torna prima della scadenza originale del profilo, il profilo viene reimpostato sulla durata estesa.
+* Tutti i nuovi profili dei visitatori sono impostati sulla durata di profilo estesa.

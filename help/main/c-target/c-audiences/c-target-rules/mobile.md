@@ -23,43 +23,34 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
+source-git-commit: 640fcacb1a78002325b19664d5c104b15f8f9028
 workflow-type: tm+mt
-source-wordcount: '829'
-ht-degree: 31%
+source-wordcount: '873'
+ht-degree: 23%
 ---
-# Dispositivi mobili
+# Dispositivi mobili {#mobile}
 
-Crea tipi di pubblico in [!DNL Adobe Target] per indirizzare l&#39;attività a dispositivi mobili in base a parametri quali dispositivo mobile, tipo di dispositivo, fornitore, dimensioni dello schermo e altro ancora.
+>[!BEGINSHADEBOX]
 
-Ad esempio, potrebbe essere utile mostrare contenuti diversi agli utenti che visitano la pagina utilizzando un telefono rispetto a quelli che visualizzano utilizzando un computer. In tal caso, è possibile selezionare il pubblico **[!UICONTROL Mobile]**, quindi selezionare l&#39;opzione **[!UICONTROL Is Mobile Phone]**. Puoi quindi aggiungere qualsiasi dettaglio specifico che ti interessi, ad esempio il tipo di telefono, le dimensioni dello schermo (in pixel) e così via.
+**In questa pagina:** scopri come eseguire il targeting di dispositivi mobili in un pubblico, come funziona il targeting di dispositivi mobili e cosa considerare quando si esegue il targeting di dispositivi specifici.
 
-Il targeting per i dispositivi mobili è fornito da [DeviceAtlas](https://deviceatlas.com/device-data/user-agent-tester), un servizio di dotMobi. DeviceAtlas è un database completo di dispositivi mobili basato su dati compilati da numerose fonti, inclusi produttori e operatori di rete. Questi dati vengono poi verificati, incrociati e convalidati per generare un database ampio e accurato dei dispositivi mobili.
+>[!ENDSHADEBOX]
 
-Il rilevamento del dispositivo viene eseguito analizzando le stringhe Utente-Agente. Alcuni produttori di dispositivi, come ad esempio Apple, disabilitano questa funzionalità (non forniscono informazioni sufficienti nel documentazione per gli utenti).
+La categoria [!UICONTROL Mobile] del generatore di pubblico esegue il targeting dei dispositivi mobili in base a parametri quali dispositivo mobile, tipo di dispositivo, fornitore del dispositivo, dimensioni dello schermo e altro ancora.
 
-Ad esempio, i dispositivi Apple non condividono token specifici del modello di dispositivo nell’UA. Il risultato è che non è possibile rilevare i modelli di iPhone (come iPhone 12 Pro, iPhone 12, iPhone 11 Pro Max e così via) utilizzando un semplice metodo basato su parole chiave.
+Ad esempio, per mostrare contenuti diversi agli utenti che visitano una pagina utilizzando un telefono rispetto agli utenti che visitano utilizzando un computer, seleziona il pubblico **[!UICONTROL Mobile]**, quindi seleziona l&#39;opzione **[!UICONTROL Is Mobile Phone]**. È quindi possibile aggiungere dettagli specifici importanti per l’attività, ad esempio il tipo di telefono e le dimensioni dello schermo (in pixel).
 
-Per risolvere questo problema, [!DNL Target] raccoglie dati aggiuntivi per rilevare con precisione iPhone e altri dispositivi Apple utilizzando i seguenti parametri:
+## Creare un pubblico che esegue il targeting di dispositivi mobili {#create}
 
-| Parametro | Tipo | Descrizione |
-|--- |--- |--- |
-| devicePixelRatio | Stringa | Rapporto tra pixel fisici e pixel indipendenti dalla periferica (dips) nel browser. Ad esempio, &quot;1,5&quot; o &quot;2&quot; |
-| screenOrientation | Stringa | Il motore JavaScript del dispositivo e del browser supportano l&#39;Orientamento del Dispositivo. Può essere orizzontale o verticale. |
-| webGLRenderer | Stringa | Rendering del browser del driver grafico. |
-
->[!NOTE]
->
->I clienti che utilizzano Mobile SDK non devono eseguire alcuna operazione per applicare questa funzionalità. I clienti che utilizzano at.js devono [eseguire l’aggiornamento alla versione 1.5.0 di at.js](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/target-atjs-versions.html?lang=it){target=_blank} (o successiva).
-
-È possibile scegliere più di una proprietà per i dispositivi mobili. Le selezioni multiple sono collegate da un operatore OR.
-
-I clienti che utilizzano un&#39;integrazione personalizzata (non con at.js o l&#39;SDK mobile) possono raccogliere questi parametri e trasmetterli come parametri mbox.
+Crea il pubblico per mostrare contenuti diversi ai visitatori in base al dispositivo utilizzato.
 
 1. Nell&#39;interfaccia [!DNL Target], fare clic su **[!UICONTROL Tipi di pubblico]** > **[!UICONTROL Crea pubblico]**.
+
 1. Assegna un nome al pubblico e aggiungi una descrizione facoltativa.
+
 1. Trascina e rilascia **[!UICONTROL Mobile]** nel riquadro generatore di pubblico.
-1. Fai clic su **[!UICONTROL Seleziona]**, quindi scegli una delle seguenti opzioni:
+
+1. Fai clic su **[!UICONTROL Select]**, quindi seleziona una delle seguenti opzioni. È possibile scegliere più proprietà di un dispositivo mobile e più selezioni sono unite con un operatore OR.
 
    * Nome marketing del dispositivo
    * Modello dispositivo
@@ -73,18 +64,41 @@ I clienti che utilizzano un&#39;integrazione personalizzata (non con at.js o l&#
 
    >[!NOTE]
    >
-   >Puoi eseguire il targeting per gestore di telefonia mobile utilizzando le [impostazioni Geo](/help/main/c-target/c-audiences/c-target-rules/geo.md#concept_5B4D99DE685348FB877929EE0F942670).
+   >Il targeting per gestore di dispositivi mobili è disponibile nelle [impostazioni Geo](/help/main/c-target/c-audiences/c-target-rules/geo.md#geo).
 
 1. (Facoltativo) Imposta regole aggiuntive per il pubblico.
+
 1. Fai clic su **[!UICONTROL Fine]**.
 
 L’illustrazione seguente mostra un pubblico che include i visitatori che utilizzano dispositivi mobili prodotti da Google.
 
 ![Targeting di dispositivi mobili](assets/target_mobile.png)
 
-## Considerazioni
+## Come funziona il targeting per dispositivi mobili {#how-it-works}
 
-Quando esegui il targeting di dispositivi mobili, considera le seguenti informazioni:
+Il targeting per i dispositivi mobili è fornito da [DeviceAtlas](https://deviceatlas.com/device-data/user-agent-tester), un servizio di dotMobi. DeviceAtlas è un database completo di dispositivi mobili basato su dati compilati da numerose fonti, inclusi produttori e operatori di rete. Questi dati vengono quindi verificati, confrontati e convalidati per creare un database accurato e di grandi dimensioni per i dispositivi mobili.
+
+Il rilevamento del dispositivo viene eseguito analizzando le stringhe Utente-Agente. Alcuni produttori di dispositivi, come ad esempio Apple, disabilitano questa funzionalità (non forniscono informazioni sufficienti nel documentazione per gli utenti). Ad esempio, i dispositivi Apple non condividono token specifici del modello di dispositivo nell’UA. Di conseguenza, non è possibile rilevare i modelli di iPhone (come iPhone 12 Pro, iPhone 12 e iPhone 11 Pro Max) utilizzando un semplice metodo basato su parole chiave.
+
+### Parametri raccolti per dispositivi Apple {#apple-parameters}
+
+Per rilevare con precisione iPhone e altri dispositivi Apple, [!DNL Target] raccoglie dati aggiuntivi utilizzando i seguenti parametri:
+
+| Parametro | Tipo | Descrizione |
+|--- |--- |--- |
+| devicePixelRatio | Stringa | Rapporto tra pixel fisici e pixel indipendenti dalla periferica (dips) nel browser. Ad esempio, &quot;1,5&quot; o &quot;2&quot; |
+| screenOrientation | Stringa | Il motore JavaScript del dispositivo e del browser supportano l&#39;Orientamento del Dispositivo. Può essere orizzontale o verticale. |
+| webGLRenderer | Stringa | Rendering del browser del driver grafico. |
+
+>[!NOTE]
+>
+>I clienti che utilizzano Mobile SDK non devono eseguire alcuna operazione per applicare questa funzionalità. I clienti che utilizzano at.js devono [eseguire l’aggiornamento alla versione 1.5.0 di at.js](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/target-atjs-versions.html?lang=it){target=_blank} (o successiva).
+
+I clienti che utilizzano un&#39;integrazione personalizzata (non con at.js o l&#39;SDK mobile) possono raccogliere questi parametri e trasmetterli come parametri mbox.
+
+## Considerazioni {#considerations}
+
+Quando esegui il targeting di dispositivi mobili, considera le seguenti informazioni.
 
 ### Targeting di dispositivi con iOS 12.2 o versione successiva
 
@@ -98,19 +112,23 @@ Quando si utilizzano le regole per dispositivi mobili per eseguire il targeting 
 
 ### Script personalizzati che sovrascrivono l’agente utente {#custom-scripts-overwrite-user-agent}
 
-Poiché il targeting dei dispositivi mobili si basa sulla stringa dell&#39;agente utente, qualsiasi script personalizzato nella pagina che modifica `navigator.userAgent` prima che [!DNL Target] legga può causare un errore nel targeting dei dispositivi.
+Il targeting del dispositivo mobile si basa sulla stringa dell&#39;agente utente, pertanto qualsiasi script personalizzato nella pagina che modifica `navigator.userAgent` prima che [!DNL Target] lo legga può causare un errore nel targeting del dispositivo.
 
-Se il sito Web dispone di uno script personalizzato che ascolta tutti gli eventi anziché l&#39;evento specifico necessario, potrebbe intercettare involontariamente un evento [!DNL Web SDK] e sovrascrivere `navigator.userAgent`. Di conseguenza, [!DNL Target] riceve informazioni errate sul dispositivo invece del dispositivo effettivo del visitatore e l&#39;esperienza prevista non viene distribuita.
+Se un sito Web dispone di uno script personalizzato che ascolta tutti gli eventi anziché l&#39;evento specifico necessario, lo script potrebbe intercettare involontariamente un evento [!DNL Web SDK] e sovrascrivere `navigator.userAgent`. Di conseguenza, [!DNL Target] riceve informazioni errate sul dispositivo invece del dispositivo effettivo del visitatore e l&#39;esperienza prevista non viene distribuita.
 
-Se il targeting del dispositivo mobile non si comporta come previsto, verificare se eventuali script personalizzati o listener di eventi nella pagina modificano `navigator.userAgent` e definiscono l&#39;ambito di tali listener nel modo più ristretto possibile in modo che non intercettino involontariamente [!DNL Target] o eventi Web SDK.
+Se il targeting del dispositivo mobile non si comporta come previsto, verificare se eventuali script personalizzati o listener di eventi nella pagina modificano `navigator.userAgent` e definiscono l&#39;ambito di tali listener nel modo più restrittivo possibile in modo che non intercettino involontariamente [!DNL Target] o eventi Web SDK.
 
-## Video di formazione: Creazione di tipi di pubblico
+## Video di formazione {#training-video}
 
-Questo video contiene informazioni sull&#39;utilizzo delle categorie di pubblico.
++++ Creazione di un pubblico
+
+Questo video include informazioni sull’utilizzo delle categorie di pubblico:
 
 * Creazione di un pubblico
 * Definizione delle categorie di pubblico
 
 >[!VIDEO](https://video.tv.adobe.com/v/3507776?captions=ita)
+
++++
 
 {{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-c-target-rules-mobile.md}}
