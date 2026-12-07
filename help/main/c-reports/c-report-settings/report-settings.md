@@ -139,7 +139,7 @@ Le opzioni disponibili variano a seconda del tipo di attività selezionato. Per 
 
    Considera le seguenti avvertenze:
 
-   * Per le attività [**[!UICONTROL Targeting automatico ]**](/help/main/c-activities/auto-target/auto-target-to-optimize.md), non è possibile selezionare**[!UICONTROL  Visitatori ]**come metodologia di conteggio.**[!UICONTROL  Targeting automatico ]**è l&#39;unico tipo di attività che non è possibile tracciare dai visitatori.
+   * Per le attività [**[!UICONTROL Targeting automatico &#x200B;]**](/help/main/c-activities/auto-target/auto-target-to-optimize.md), non è possibile selezionare&#x200B;**[!UICONTROL &#x200B; Visitatori &#x200B;]**&#x200B;come metodologia di conteggio.**[!UICONTROL &#x200B; Targeting automatico &#x200B;]**&#x200B;è l&#39;unico tipo di attività che non è possibile tracciare dai visitatori.
    * Per le attività che utilizzano [Analytics come origine per la generazione di rapporti (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md), non è possibile tracciare cumulativamente visitatori, visite o impression.
 
    +++

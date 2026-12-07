@@ -29,7 +29,7 @@ ht-degree: 18%
 
 >[!ENDSHADEBOX]
 
-I tipi di pubblico personalizzati salvati nella libreria [!DNL Adobe Target] **[!UICONTROL Tipi di pubblico]** possono essere riutilizzati in qualsiasi attività. È inoltre possibile copiare e modificare un pubblico esistente per crearne uno simile e combinare più tipi di pubblico [](/help/main/c-target/combining-multiple-audiences.md).
+I tipi di pubblico personalizzati salvati nella libreria [!DNL Adobe Target] **[!UICONTROL Tipi di pubblico]** possono essere riutilizzati in qualsiasi attività. È inoltre possibile copiare e modificare un pubblico esistente per crearne uno simile e combinare più tipi di pubblico [&#128279;](/help/main/c-target/combining-multiple-audiences.md).
 
 ## Funzionamento delle regole del pubblico {#audience-rules}
 

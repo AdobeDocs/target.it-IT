@@ -124,7 +124,7 @@ La scheda **[!UICONTROL Utilizzo script]** mostra i tipi di pubblico e le attivi
 
 [!DNL Target] disabilita automaticamente gli script di profilo in determinate situazioni, ad esempio se richiedono troppo tempo o hanno troppe istruzioni.
 
-Quando uno script di profilo è disabilitato, accanto allo script di profilo nell&#39;interfaccia utente di Target viene visualizzata un&#39;icona di avviso gialla ![immagine {profile_script_invalid](assets/profile_script_invalid.png), come illustrato di seguito:
+Quando uno script di profilo è disabilitato, accanto allo script di profilo nell&#39;interfaccia utente di Target viene visualizzata un&#39;icona di avviso gialla ![immagine &lbrace;profile_script_invalid](assets/profile_script_invalid.png), come illustrato di seguito:
 
 Al passaggio del mouse puoi visualizzare dettagli sugli errori, come illustrato di seguito:
 
