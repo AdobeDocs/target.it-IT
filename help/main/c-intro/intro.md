@@ -198,6 +198,6 @@ Il seguente video spiega i tipi di attività disponibili in [!DNL Target Standar
 * Seleziona il tipo di attività appropriato per raggiungere gli obiettivi.
 * Descrivi il flusso di lavoro guidato in tre passaggi applicabile a tutti i tipi di attività.
 
->[!VIDEO](https://video.tv.adobe.com/v/36365?captions=ita)
+>[!VIDEO](https://video.tv.adobe.com/v/17386)
 
 {{$include /help/_includes/do-not-localize/c-intro/ai-augmented-intro.md}}
