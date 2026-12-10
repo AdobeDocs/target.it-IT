@@ -3,7 +3,7 @@ user-guide-title: Guida di Adobe Target per professionisti aziendali
 breadcrumb-title: Guida di Target
 user-guide-description: Scopri come personalizzare le esperienze dei clienti su siti web, app e canali social per incrementare le entrate.
 feature-set: Target
-source-git-commit: ca9a0f01ffff5c8a32c2a9d8d36c18042587c3fa
+source-git-commit: 2f17b1fc725015754ad1b9eb07e5b9afc98c1fbe
 workflow-type: tm+mt
 source-wordcount: '1328'
 ht-degree: 69%
@@ -291,7 +291,7 @@ ht-degree: 69%
     + [Attributi di entità personalizzati](c-recommendations/c-products/custom-entity-attributes.md)
     + Feed {#feeds}
       + [Creare feed](c-recommendations/c-products/feeds.md)
-      + {hide-from-toc}[Stati di feed ed errori di caricamento](c-recommendations/c-products/feed-statuses.md)
+      + [Stati dei feed ed errori di caricamento](c-recommendations/c-products/feed-statuses.md)
     + [Ricerca nel catalogo](c-recommendations/c-products/catalog-search.md)
     + [Raccolte](c-recommendations/c-products/collections.md)
     + [Esclusioni](c-recommendations/c-products/exclusions.md)
