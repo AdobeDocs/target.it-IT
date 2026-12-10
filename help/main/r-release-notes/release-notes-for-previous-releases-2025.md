@@ -4,7 +4,7 @@ description: Visualizza un elenco di funzioni, miglioramenti e correzioni inclus
 title: Quali funzioni sono incluse nelle versioni precedenti del 2025?
 feature: Release Notes
 TQID: 'https://experienceleague.adobe.com/cjheajZKokzwCNspfQckh6PHh5ecetdj7vZrrq9IqXw'
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 1473fbcce7782f67fadaf6190ad39cfbce3e60d7
 workflow-type: tm+mt
 source-wordcount: '25402'
 ht-degree: 5%
@@ -1053,7 +1053,7 @@ A causa dei problemi recenti identificati, principalmente correlati a complesse 
 
 +++Vedi i dettagli
 
-* È stato aggiunto un nuovo feed [!DNL Recommendations] [status](/help/main/c-recommendations/c-products/feeds.md#status): [!UICONTROL Importazione parziale non riuscita]. (KB-2215)
+* È stato aggiunto un nuovo feed [!DNL Recommendations] [status](/help/main/c-recommendations/c-products/feed-statuses.md#status): [!UICONTROL Importazione parziale non riuscita]. (KB-2215)
 * È stato risolto un problema che interessava il flusso di lavoro di creazione attività durante l&#39;aggiunta di [!DNL Recommendations] con [!UICONTROL promozioni]. Quando gli utenti hanno selezionato &quot;[!UICONTROL Promuovi per attributo]&quot; e aggiunto una regola di filtro (ad esempio, [!UICONTROL Corrispondenza parametro]), il tipo di regola e i valori dell&#39;operando selezionati non sono stati mantenuti dopo il salvataggio e la modifica dell&#39;attività. Alla riapertura, il tipo di regola di filtro cambiava in modo imprevisto e mancavano i valori dell’operando. (TGT-53059)
 * È stato risolto un problema nell&#39;interfaccia utente [!DNL Recommendations] a causa del quale qualsiasi promozione creata con una singola regola veniva erroneamente interpretata e visualizzata come un tipo di promozione &quot;Elenco di elementi&quot;, indipendentemente dalla logica della regola. (TGT-53063)
 * È stato risolto un problema che si verificava durante l&#39;utilizzo dell&#39;interfaccia utente [!UICONTROL Panoramica]aggiornata. Il pulsante &quot;[!UICONTROL Scarica dati consigli]&quot; era mancante per le attività [!UICONTROL Targeting esperienza] (XT) che includono [!DNL Recommendations]. (TGT-52730 e TGT-52756)

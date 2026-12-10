@@ -24,16 +24,16 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 60553a251a16f32ddc57cdbfb6d53a5d9e5e06b7
+source-git-commit: 54b57ef19de22df37ca3c04c0c07bca25e097e98
 workflow-type: tm+mt
-source-wordcount: '2805'
-ht-degree: 25%
+source-wordcount: '1996'
+ht-degree: 24%
 ---
 # Feed {#feeds}
 
 >[!BEGINSHADEBOX]
 
-**In questa pagina:** Scopri come i feed importano le entità in [!DNL Adobe Target Recommendations], quali tipi di origine sono disponibili e come creare e monitorare un feed.
+**In questa pagina:** Scopri come i feed importano le entità in [!DNL Adobe Target Recommendations], quali tipi di origine sono disponibili e come creare e testare un feed.
 
 >[!ENDSHADEBOX]
 
@@ -69,7 +69,7 @@ L&#39;elenco dei **[!UICONTROL feed]** (**[!UICONTROL Consigli]** > **[!UICONTRO
 | Colonna | Descrizione |
 |---|---|
 | **Nome** | Nome del feed specificato durante la creazione. Per modificare il nome di un feed, dovrai modificare il feed stesso. Quando salvi il feed con il nuovo nome, il feed viene aggiornato. |
-| **Stato** | Il [stato](/help/main/c-recommendations/c-products/feeds.md#concept_E475986720D1400999868B3DFD14A7A0) corrente del feed. |
+| **Stato** | Stato corrente del feed. I feed con un problema visualizzano **[!UICONTROL Caricamento non riuscito]** o **[!UICONTROL Importazione parziale]**. Select il feed per aprire la relativa finestra di dialogo dei dettagli. <!--Links to restore when feed-statuses.md is visible: [status](/help/main/c-recommendations/c-products/feed-statuses.md) and [Find out why a feed failed](/help/main/c-recommendations/c-products/feed-statuses.md#upload-errors).--> |
 | **Tipo** | I tipi includono [Classificazioni CSV](/help/main/c-recommendations/c-products/feeds.md#section_65CC1148C7DD448FB213FDF499D35FCA), [[!DNL Google Product Feed]](/help/main/c-recommendations/c-products/feeds.md#section_8EFA98B5BC064140B3F74534AA93AFFF) e [Analytics](/help/main/c-recommendations/c-products/feeds.md#section_79E430D2C75443BEBC9AA0916A337E0A). |
 | **Elementi** | Visualizza il numero di elementi nel feed. |
 | **Pianificazione** | Visualizza la pianificazione di aggiornamento per il feed: **[!UICONTROL Giornaliero]**, **[!UICONTROL Settimanale]**, **[!DNL Every 2 Weeks]** o **[!UICONTROL Mai]**. |
@@ -77,7 +77,7 @@ L&#39;elenco dei **[!UICONTROL feed]** (**[!UICONTROL Consigli]** > **[!UICONTRO
 
 * Fai clic sull&#39;icona **[!UICONTROL Personalizza tabella]** ( ![Personalizza tabella icona](/help/main/assets/icons/ColumnSetting.svg) ) per selezionare o deselezionare le colonne da visualizzare.
 * Fai clic sull&#39;icona **[!UICONTROL Informazioni]** ( ![Icona Informazioni](/help/main/assets/icons/InfoOutline.svg) ) per visualizzare una scheda con la data dell&#39;ultimo caricamento e l&#39;URL del feed.
-* Fai clic sull&#39;icona **[!UICONTROL Altre azioni]** ( ![Icona Altre azioni](/help/main/assets/icons/MoreSmallList.svg) ) per accedere alle azioni seguenti: **[!UICONTROL Disattiva]**, **[!DNL Edit]**, **[!UICONTROL Copia]** e **[!UICONTROL Elimina]**.
+* Fai clic sull&#39;icona **[!UICONTROL Altre azioni]** ( ![Icona Altre azioni](/help/main/assets/icons/MoreSmallList.svg) ) per accedere alle azioni seguenti: **[!UICONTROL Disattiva]**, **[!DNL Edit]**, **[!UICONTROL Visualizza cronologia di caricamento]**, **[!UICONTROL Copia]** e **[!UICONTROL Elimina]**.
 
 ## Tipi di Source {#source-types}
 
@@ -256,7 +256,7 @@ L&#39;origine determina dove [!DNL Recommendations] recupera i dati dell&#39;ent
 
 1. Specifica un nome descrittivo per il feed.
 
-1. Selezionare un tipo di **[!UICONTROL Source]**.
+1. Select a **[!UICONTROL Tipo Source]**.
 
    * **[!UICONTROL CSV]**
    * **[!UICONTROL Feed prodotto Google]**
@@ -297,6 +297,14 @@ L&#39;origine determina dove [!DNL Recommendations] recupera i dati dell&#39;ent
 
 1. (Condizionale) Se hai selezionato **[!UICONTROL Classificazioni Analytics]**, scegli la suite di rapporti dal relativo elenco a discesa.
 
+<!--
+1. Before you save the feed, you can click **[!UICONTROL Test Connection]** to check that [!DNL Target] can reach your feed over URL, FTP, or SFTP. 
+
+    Note that the test does not save the feed, so you can find and fix problems with the URL or the credentials before the feed starts to fail.
+
+    ![Create Feed page](../assets/feeds_9.png)
+-->
+
 1. Fai clic sulla freccia **[!UICONTROL Avanti]** per visualizzare le opzioni **[!UICONTROL Pianifica]** e seleziona un&#39;opzione di aggiornamento:
 
    * **[!UICONTROL Giornaliero]**
@@ -320,74 +328,13 @@ L&#39;origine determina dove [!DNL Recommendations] recupera i dati dell&#39;ent
 
 1. Fai clic su **[!UICONTROL Salva]**.
 
-Dopo aver creato o modificato un feed, questo viene eseguito immediatamente e quindi aggiornato in base alle impostazioni. Il feed deve essere sincronizzato, elaborato e indicizzato prima che i relativi dati siano disponibili. L&#39;elaborazione continua anche se chiudi [!DNL Target] e puoi seguire lo stato di avanzamento nell&#39;elenco **[!UICONTROL Feed]** con [stato feed](/help/main/c-recommendations/c-products/feeds.md#status).
+<!--
+After you create or edit a feed, it runs immediately, then updates according to your settings. The feed must sync, process, and index before its data is available. Processing continues even if you close [!DNL Target], and you can follow the progress in the **[!UICONTROL Feeds]** list with the [feed status](/help/main/c-recommendations/c-products/feed-statuses.md#status).
+-->
 
 Durante l’indicizzazione, i prodotti e le intestazioni dei feed vengono visualizzati prima dei singoli valori, per cui puoi già cercare i prodotti e creare raccolte, esclusioni, progettazioni e attività.
 
 Lo stato &quot;Completato&quot; indica che il file è stato trovato e analizzato correttamente. I dati sono disponibili solo dopo l’indicizzazione, che richiede più tempo per i file di grandi dimensioni. Un errore può essere dovuto a un URL o a informazioni FTP errati, a un file mancante o a un errore di analisi.
-
-## Stati e indicatori dei feed {#concept_E475986720D1400999868B3DFD14A7A0}
-
-Questa sezione descrive i possibili stati dei feed e i relativi indicatori.
-
-### Stati dei feed {#status}
-
-Di seguito sono riportati gli stati possibili per un feed:
-
-| Stato | Descrizione |
-|--- |--- |
-| **[!UICONTROL Sincronizzazione]** | I dettagli di configurazione dei feed vengono salvati in [!DNL Target]. |
-| **[!UICONTROL Sincronizzazione non riuscita]** | Impossibile salvare i dettagli di configurazione dei feed in [!DNL Target]. Riprova. |
-| **[!UICONTROL Nessuna esecuzione di feed]** | Hai creato un feed che non è stato pianificato (la frequenza è impostata su Mai). |
-| Pianificato per *data e ora* | Il feed non è stato eseguito, ma è pianificato per essere eseguito alla data e all’ora specificate. |
-| **[!UICONTROL In attesa di download]** | [!DNL Target] si sta preparando a scaricare il file di feed. |
-| **[!UICONTROL Download del file di feed]** | [!DNL Target] sta scaricando il file di feed. |
-| **[!UICONTROL Importazione elementi]** | [!DNL Target] sta importando elementi dal file di feed. |
-| Feed importato correttamente alle *ora* | [!DNL Target] ha importato il file di feed nel proprio sistema di distribuzione dei contenuti. Le modifiche apportate agli attributi degli elementi sono state inserite nel sistema di distribuzione dei contenuti e presto saranno applicate ai consigli consegnati. Se le modifiche previste non vengono visualizzate, riprovare e aggiornare la pagina contenente i consigli.<br>Note:<ul><li>Se le modifiche apportate agli attributi di un elemento ne determinano l’esclusione dai consigli, tale esclusione viene applicata immediatamente. Se un elemento è stato aggiunto di recente, oppure se a causa delle modifiche apportate agli attributi un elemento non viene più *escluso* dai consigli, questo verrà applicato al successivo aggiornamento dell&#39;algoritmo, che si verifica entro 24 ore.</li><li>Quando viene visualizzato questo stato, è possibile che gli aggiornamenti non siano ancora visibili nell&#39;interfaccia utente di **[!UICONTROL Ricerca nel catalogo]**. In **[!UICONTROL Ricerca nel catalogo]** è elencato uno stato separato che indica l&#39;ultima volta che il catalogo ricercabile è stato aggiornato.</li></ul> |
-| Importazione parziale non riuscita | Non tutte le righe del file di feed sono state caricate. Vedere [Importazione parziale non riuscita](#partial-import-failed). |
-| **[!UICONTROL Impossibile indicizzare]** | L’operazione di indicizzazione non è riuscita. Riprova. |
-| **[!UICONTROL Server non trovato]** | Le posizioni FTP, SFTP o URL non sono valide o altrimenti non raggiungibili. |
-
-#### Importazione parziale non riuscita {#partial-import-failed}
-
-In precedenza, quando non tutte le righe venivano caricate, il feed veniva comunque contrassegnato come completato. Questo dava la falsa impressione che tutte le righe fossero state caricate. Il messaggio ora indica cosa è successo: il feed è contrassegnato come importazione parziale non riuscita invece di riuscita.
-
-Lo scenario seguente mostra il motivo per cui può verificarsi un’importazione di feed parziale:
-
-* Hai caricato un file di feed per l’ambiente di produzione, ad esempio 100 righe.
-* Il feed ha eseguito e caricato 80 di queste righe e ha rilasciato 20 righe a causa di formattazione errata, campo che ha superato i caratteri e così via.
-* Il feed è stato contrassegnato come riuscito nell’interfaccia utente, dando l’impressione che tutte le 100 righe siano state caricate.
-* Alcuni di questi 20 prodotti sono previsti nella consegna di un’attività, ma non si verifica.
-* Il feed caricato contiene i dettagli del prodotto per i prodotti in questione, ma non li vedi nel back-end quando esegui una query tramite l’API di entità, che mostra che non si trovano nel back-end.
-
-Per aggiornare un feed (ad esempio, per apportare modifiche alla configurazione del feed o al file di feed), aprilo, apporta le modifiche desiderate e fai clic su **[!UICONTROL Salva]**. Le entità caricate scadono dopo 61 giorni. Consulta la nota in [Panoramica sui feed](#concept_D1E9C7347C5D4583AA69B02E79607890) per informazioni sulla frequenza di caricamento.
-
-### Indicatori di stato dei feed {#section_3C8A236C5CB84C769A9E9E36B8BFABA4}
-
-I seguenti indicatori di stato dei feed vengono visualizzati nella colonna **[!UICONTROL Stato]**:
-
-| Indicatore di stato | Descrizione |
-|--- |--- |
-| Indicatore di stato verde | Quando l’indicizzazione del feed viene terminata con successo, viene visualizzato un indicatore di stato verde. |
-| Indicatore di stato giallo | Quando un feed o l’indice di un feed viene ritardato del 25% rispetto alla sua frequenza, viene visualizzato un indicatore di stato giallo. Ad esempio, viene visualizzato un punto giallo per una serie di feed da eseguire giornalmente se l’indice non è stato completato sei ore dopo l’ora pianificata. Nota: una volta che lo stato del feed è &quot;In attesa della coda indice&quot;, i valori appena aggiornati sono disponibili nell’elaborazione della consegna e dei criteri. |
-| Indicatore di stato bianco | Quando un feed non è pianificato, viene visualizzato un indicatore di stato bianco a indicare che il feed non è ancora stato eseguito. |
-| Indicatore di stato rosso | Se il feed non riesce a caricare i dati sul server, viene visualizzato un indicatore di stato rosso. |
-
-Prendi in considerazione gli esempi seguenti:
-
-**Esempio 1:**
-
-* Primo giorno: i processi di alimentazione giornalieri sono effettuati alle 9.00 PST.
-* Secondo giorno: sono le 15:30 e da ieri alle 09:00 il feed non viene più eseguito.
-
-Lo stato visualizzato sarà giallo, perché l’indice doveva essere eseguito circa 6 ore e 30 minuti fa. 6 ore e 30 minuti + 24 ore rappresentano il 127% della finestra del feed.
-
-**Esempio 2:**
-
-* 1 gennaio: processi di feed mensili alle 9:00 PST.
-* 3 febbraio: sono le 10:00 e il feed non è stato eseguito per un mese, un giorno e un’ora fa.
-
-Lo stato visualizzato sarà giallo, perché l’indice doveva essere eseguito circa un giorno e un’ora fa. Anche se questo rappresenta solo l’1,03% delle impostazioni di frequenza [(31 + (1/25))/30 = 1,03%], il ritardo massimo di un giorno è stato superato.
 
 ## Video di formazione
 
