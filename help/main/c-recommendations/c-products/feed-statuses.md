@@ -2,7 +2,7 @@
 keywords: feed consigli;stato feed;errore caricamento;verifica connessione;risoluzione dei problemi
 description: Scopri come leggere lo stato di un feed, comprendere gli errori di caricamento e correggere gli errori comuni dei feed in [!DNL Adobe Target] [!DNL Recommendations].
 title: Stati di feed ed errori di caricamento in [!DNL Target Recommendations]
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Scopri cosa è incluso in Target Premium."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=it#premium newtab=true" tooltip="Scopri cosa è incluso in Target Premium."
 feature: Recommendations
 role: User, Developer
 level: Intermediate, Experienced
