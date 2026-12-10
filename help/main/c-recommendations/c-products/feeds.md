@@ -2,7 +2,7 @@
 keywords: feed consigli;feed;SAINT;ftp;sftp;csv;classificazioni;classificazioni analytics
 description: Scopri come i feed importano le entità in [!DNL Adobe Target] [!DNL Recommendations] utilizzando file CSV, il formato di feed [!DNL Google Product Search] e le classificazioni di prodotto [!DNL Analytics].
 title: Come si utilizzano [!UICONTROL feed] in [!DNL Target Recommendations]?
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=it#premium newtab=true" tooltip="Scopri cosa è incluso in Target Premium."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Scopri cosa è incluso in Target Premium."
 feature: Recommendations
 role: User, Developer
 level: Intermediate, Experienced
@@ -24,16 +24,16 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 54b57ef19de22df37ca3c04c0c07bca25e097e98
+source-git-commit: d2246e4786da71ba6369bdc07fc90ea9d9361ea3
 workflow-type: tm+mt
-source-wordcount: '1996'
-ht-degree: 24%
+source-wordcount: '2141'
+ht-degree: 23%
 ---
 # Feed {#feeds}
 
 >[!BEGINSHADEBOX]
 
-**In questa pagina:** Scopri come i feed importano le entità in [!DNL Adobe Target Recommendations], quali tipi di origine sono disponibili e come creare e testare un feed.
+**In questa pagina:** Scopri come i feed importano le entità in [!DNL Adobe Target Recommendations], quali tipi di origine sono disponibili e come creare, testare, diagnosticare o risolvere i problemi dei feed.
 
 >[!ENDSHADEBOX]
 
@@ -69,7 +69,7 @@ L&#39;elenco dei **[!UICONTROL feed]** (**[!UICONTROL Consigli]** > **[!UICONTRO
 | Colonna | Descrizione |
 |---|---|
 | **Nome** | Nome del feed specificato durante la creazione. Per modificare il nome di un feed, dovrai modificare il feed stesso. Quando salvi il feed con il nuovo nome, il feed viene aggiornato. |
-| **Stato** | Stato corrente del feed. I feed con un problema visualizzano **[!UICONTROL Caricamento non riuscito]** o **[!UICONTROL Importazione parziale]**. Select il feed per aprire la relativa finestra di dialogo dei dettagli. <!--Links to restore when feed-statuses.md is visible: [status](/help/main/c-recommendations/c-products/feed-statuses.md) and [Find out why a feed failed](/help/main/c-recommendations/c-products/feed-statuses.md#upload-errors).--> |
+| **Stato** | Il [stato](/help/main/c-recommendations/c-products/feed-statuses.md) corrente del feed. I feed con un problema visualizzano **[!UICONTROL Caricamento non riuscito]** o **[!UICONTROL Importazione parziale]**. Select il feed per aprire la relativa finestra di dialogo dei dettagli. Vedi [Scopri perché un feed non è riuscito](/help/main/c-recommendations/c-products/feed-statuses.md#upload-errors). |
 | **Tipo** | I tipi includono [Classificazioni CSV](/help/main/c-recommendations/c-products/feeds.md#section_65CC1148C7DD448FB213FDF499D35FCA), [[!DNL Google Product Feed]](/help/main/c-recommendations/c-products/feeds.md#section_8EFA98B5BC064140B3F74534AA93AFFF) e [Analytics](/help/main/c-recommendations/c-products/feeds.md#section_79E430D2C75443BEBC9AA0916A337E0A). |
 | **Elementi** | Visualizza il numero di elementi nel feed. |
 | **Pianificazione** | Visualizza la pianificazione di aggiornamento per il feed: **[!UICONTROL Giornaliero]**, **[!UICONTROL Settimanale]**, **[!DNL Every 2 Weeks]** o **[!UICONTROL Mai]**. |
@@ -233,7 +233,7 @@ na3455    RipCurl Watch with Black Dial    Cutting edge matte black with round c
 
 ### [!DNL Analytics] classificazioni prodotto {#section_79E430D2C75443BEBC9AA0916A337E0A}
 
-La classificazione di prodotto [!DNL Adobe Analytics] è l&#39;unica classificazione disponibile per i consigli. Per ulteriori informazioni su questo file di classificazione, vedere [Informazioni sulle classificazioni](https://experienceleague.adobe.com/docs/analytics/components/classifications/c-classifications.html?lang=it). È possibile che non tutte le informazioni necessarie per i consigli siano disponibili nell’implementazione corrente. Per aggiungere elementi al file delle classificazioni, consulta quindi questa guida utente.
+La classificazione di prodotto [!DNL Adobe Analytics] è l&#39;unica classificazione disponibile per i consigli. Per ulteriori informazioni su questo file di classificazione, vedere [Informazioni sulle classificazioni](https://experienceleague.adobe.com/docs/analytics/components/classifications/c-classifications.html). È possibile che non tutte le informazioni necessarie per i consigli siano disponibili nell’implementazione corrente. Per aggiungere elementi al file delle classificazioni, consulta quindi questa guida utente.
 
 >[!IMPORTANT]
 >
@@ -256,7 +256,7 @@ L&#39;origine determina dove [!DNL Recommendations] recupera i dati dell&#39;ent
 
 1. Specifica un nome descrittivo per il feed.
 
-1. Select a **[!UICONTROL Tipo Source]**.
+1. Selezionare un tipo di **[!UICONTROL Source]**.
 
    * **[!UICONTROL CSV]**
    * **[!UICONTROL Feed prodotto Google]**
@@ -297,13 +297,11 @@ L&#39;origine determina dove [!DNL Recommendations] recupera i dati dell&#39;ent
 
 1. (Condizionale) Se hai selezionato **[!UICONTROL Classificazioni Analytics]**, scegli la suite di rapporti dal relativo elenco a discesa.
 
-<!--
-1. Before you save the feed, you can click **[!UICONTROL Test Connection]** to check that [!DNL Target] can reach your feed over URL, FTP, or SFTP. 
+1. Verifica la connessione al feed. Per impostazione predefinita, [!DNL Target] verifica la connessione al tuo feed tramite URL, FTP o SFTP prima di continuare. Se la configurazione del feed non è valida, non è possibile passare al passaggio successivo, che impedisce la creazione di un feed errato. Puoi anche fare clic su **[!UICONTROL Verifica connessione]** per eseguire il test autonomamente.
 
-    Note that the test does not save the feed, so you can find and fix problems with the URL or the credentials before the feed starts to fail.
+   Il test non salva il feed, pertanto puoi trovare e risolvere i problemi con l’URL o le credenziali prima che il feed inizi a non riuscire.
 
-    ![Create Feed page](../assets/feeds_9.png)
--->
+   ![Crea pagina feed](../assets/feeds_9.png)
 
 1. Fai clic sulla freccia **[!UICONTROL Avanti]** per visualizzare le opzioni **[!UICONTROL Pianifica]** e seleziona un&#39;opzione di aggiornamento:
 
@@ -328,9 +326,7 @@ L&#39;origine determina dove [!DNL Recommendations] recupera i dati dell&#39;ent
 
 1. Fai clic su **[!UICONTROL Salva]**.
 
-<!--
-After you create or edit a feed, it runs immediately, then updates according to your settings. The feed must sync, process, and index before its data is available. Processing continues even if you close [!DNL Target], and you can follow the progress in the **[!UICONTROL Feeds]** list with the [feed status](/help/main/c-recommendations/c-products/feed-statuses.md#status).
--->
+Dopo aver creato o modificato un feed, questo viene eseguito immediatamente e quindi aggiornato in base alle impostazioni. Il feed deve essere sincronizzato, elaborato e indicizzato prima che i relativi dati siano disponibili. L&#39;elaborazione continua anche se chiudi [!DNL Target] e puoi seguire lo stato di avanzamento nell&#39;elenco **[!UICONTROL Feed]** con [stato feed](/help/main/c-recommendations/c-products/feed-statuses.md#status).
 
 Durante l’indicizzazione, i prodotti e le intestazioni dei feed vengono visualizzati prima dei singoli valori, per cui puoi già cercare i prodotti e creare raccolte, esclusioni, progettazioni e attività.
 
@@ -347,7 +343,7 @@ Questo video contiene le seguenti informazioni:
 * Comprendere lo scopo dei feed
 * Comprendere il valore dei feed
 
->[!VIDEO](https://video.tv.adobe.com/v/328597?captions=ita)
+>[!VIDEO](https://video.tv.adobe.com/v/27695)
 
 +++
 
@@ -358,7 +354,7 @@ Questo video contiene le seguenti informazioni:
 * Impostare un feed
 * Quale tipo di feed usare
 
->[!VIDEO](https://video.tv.adobe.com/v/328596?captions=ita)
+>[!VIDEO](https://video.tv.adobe.com/v/27696)
 
 +++
 
