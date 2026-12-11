@@ -29,10 +29,10 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 7e6fdc08939caf6dfa19d5d414bfa555ac56749c
+source-git-commit: 5c3a0070479fafcf7a8f7591c1afba29adbf6449
 workflow-type: tm+mt
-source-wordcount: '1165'
-ht-degree: 14%
+source-wordcount: '1231'
+ht-degree: 13%
 ---
 # Note sulla versione (corrente) di [!DNL Target]
 
@@ -61,34 +61,31 @@ I numeri del problema, ad esempio TGT-12345, sono per uso interno di [!DNL Adobe
 <p>Per accedere a questa pagina, seleziona <strong>Attività</strong> &gt; <strong>Priorità fruibili</strong>.</p>
 <p>Per ulteriori informazioni, fare riferimento alla <a href="../c-activities/actionable-priorities.md">pagina Priorità utilizzabili</a>.</p>
 <p>Riferimento problema: TGT-56868</p>
+<img src="../r-release-notes/assets/actionable.gif">
 </td>
 </tr>
 </tbody>
 </table>
 
-<!--
+
 <table>
 <thead>
 <tr>
-<th><strong>Recommendations added to the Experiment Status Banner</strong><br/></th>
+<th><strong>Consigli aggiunti al banner di Informazioni su AI</strong><br/></th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>
-<p>The Experiment Status Banner on the <strong>AI Insights</strong> tab of eligible manual A/B activities now shows the status of the activity, recommendations, and warnings to help you decide what to do next. It replaces the previous conclusiveness and estimated time banner.</p>
-<ul>
-<li>The status shows the statistical significance, the leading experience, and the estimated time to significance.</li>
-<li>Recommendations suggest, for example, deploying the winning experience or stopping an activity that is unlikely to reach significance.</li>
-<li>Warnings flag issues such as missing views or outcomes, slowed traffic, or high negative lift.</li>
-</ul>
-<p>The advice is informational only. [!DNL Target] does not stop an activity or deploy an experience automatically.</p>
-<p>Issue reference: TOP-6063</p>
+<p>Il banner <strong>Stato attività</strong> nella scheda <strong>Informazioni IA</strong> delle attività A/B manuali idonee mostra ora lo stato dell'attività, i consigli e gli avvisi per aiutarti a decidere cosa fare dopo. </p>
+<p>Il consiglio è puramente informativo. [!DNL Target] non interrompe un'attività o distribuisce automaticamente un'esperienza.</p>
+<p>Per ulteriori informazioni, vedere <a href="../c-activities/ai-insights.md">Pagina Approfondimenti IA</a>.</p>
+<img src="../r-release-notes/assets/activity-status-banner.png">
+<p>Riferimento problema: TOP-6063</p>
 </td>
 </tr>
 </tbody>
 </table>
--->
 
 <table>
 <thead>

@@ -6,10 +6,10 @@ feature: Activities
 role: User
 level: Intermediate
 badge: label="Beta" type="Informative"
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: 5c3a0070479fafcf7a8f7591c1afba29adbf6449
 workflow-type: tm+mt
-source-wordcount: '788'
-ht-degree: 35%
+source-wordcount: '881'
+ht-degree: 31%
 ---
 # Informazioni sull’intelligenza artificiale {#ai-insights}
 
@@ -26,6 +26,16 @@ ht-degree: 35%
 >La sezione **[!UICONTROL Informazioni IA]** è disponibile solo per le attività **[!UICONTROL Test A/B]** con allocazione del traffico **[!UICONTROL Manuale]**.
 
 Il menu **[!UICONTROL Informazioni IA]** nella **[!UICONTROL Panoramica attività]** fornisce accesso alle informazioni e alle opportunità di ottimizzazione. Utilizza questa scheda per rivedere gli insegnamenti dell’esperimento, confrontare i trattamenti e identificare le modifiche che potrebbero migliorare i tassi di conversione.
+
+Il banner **[!UICONTROL Stato attività]** della scheda **[!UICONTROL Informazioni IA]** visualizza lo stato dell&#39;attività, i consigli e gli avvisi per aiutarti a decidere il passaggio successivo:
+
+* **Stato**: la rilevanza statistica, l&#39;esperienza principale e il tempo stimato per la significatività.
+* **[!UICONTROL Consiglio]**: il passaggio successivo consigliato, ad esempio l&#39;arresto dell&#39;attività e della distribuzione dell&#39;esperienza vincente oppure l&#39;arresto di un&#39;attività che probabilmente non avrà alcun significato.
+* **Avvisi**: problemi quali visualizzazioni o esiti mancanti, traffico rallentato o incremento negativo elevato.
+
+I consigli sono puramente informativi. [!DNL Target] non interrompe un&#39;attività o distribuisce automaticamente un&#39;esperienza.
+
+![](assets/ai-insights-activity-status.png)
 
 ## Configurazione per gli insight e le opportunità basati sull’IA
 
