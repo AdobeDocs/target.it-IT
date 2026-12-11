@@ -29,10 +29,10 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: af21c863c43314dab2c3c7f03e72b5c28d2f017d
+source-git-commit: 7e6fdc08939caf6dfa19d5d414bfa555ac56749c
 workflow-type: tm+mt
-source-wordcount: '835'
-ht-degree: 20%
+source-wordcount: '1165'
+ht-degree: 14%
 ---
 # Note sulla versione (corrente) di [!DNL Target]
 
@@ -40,7 +40,84 @@ Esplora le funzioni, i miglioramenti e le correzioni più recenti in [!DNL Adobe
 
 I numeri del problema, ad esempio TGT-12345, sono per uso interno di [!DNL Adobe].
 
-## [!DNL Target Standard/Premium] 26.12.1 (10 dicembre 2026)
+## [!DNL Target Standard/Premium] 26.12.2 (11 dicembre 2026)
+
+<table>
+<thead>
+<tr>
+<th><strong>Priorità utilizzabili aggiunte al menu Attività</strong><br/></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<p>La nuova pagina <strong>Priorità utilizzabili</strong> centralizza le situazioni nell'account [!DNL Target] che richiedono una decisione o un'azione, eliminando la necessità di rivedere ogni attività singolarmente. [!DNL Target] analizza quotidianamente i dati del tuo account e visualizza ogni situazione rilevata come una scheda che la descrive e consiglia il passaggio successivo.</p>
+<ul>
+<li>La scheda <strong>Richiede attenzione</strong> identifica i test live pronti per una decisione, che hanno tendenza a un vincitore o che difficilmente producono un risultato conclusivo.</li>
+<li>La scheda <strong>Candidati test</strong> identifica le posizioni a traffico elevato che nessuna attività utilizza e le funzionalità di personalizzazione che il tuo account non utilizza ancora.</li>
+<li>Nella scheda <strong>Pulizia</strong> sono elencati i tipi di pubblico salvati che non sono più modificati o utilizzati, in modo da poterli riutilizzare o eliminare.</li>
+<li>Dalle schede è possibile diagnosticare un test, progettare un test o esaminare i tipi di pubblico inutilizzati con [!DNL Coworker].</li>
+</ul>
+<p>Per accedere a questa pagina, seleziona <strong>Attività</strong> &gt; <strong>Priorità fruibili</strong>.</p>
+<p>Per ulteriori informazioni, fare riferimento alla <a href="../c-activities/actionable-priorities.md">pagina Priorità utilizzabili</a>.</p>
+<p>Riferimento problema: TGT-56868</p>
+</td>
+</tr>
+</tbody>
+</table>
+
+<!--
+<table>
+<thead>
+<tr>
+<th><strong>Recommendations added to the Experiment Status Banner</strong><br/></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<p>The Experiment Status Banner on the <strong>AI Insights</strong> tab of eligible manual A/B activities now shows the status of the activity, recommendations, and warnings to help you decide what to do next. It replaces the previous conclusiveness and estimated time banner.</p>
+<ul>
+<li>The status shows the statistical significance, the leading experience, and the estimated time to significance.</li>
+<li>Recommendations suggest, for example, deploying the winning experience or stopping an activity that is unlikely to reach significance.</li>
+<li>Warnings flag issues such as missing views or outcomes, slowed traffic, or high negative lift.</li>
+</ul>
+<p>The advice is informational only. [!DNL Target] does not stop an activity or deploy an experience automatically.</p>
+<p>Issue reference: TOP-6063</p>
+</td>
+</tr>
+</tbody>
+</table>
+-->
+
+<table>
+<thead>
+<tr>
+<th><strong>È stato aggiunto il messaggio di errore Test connessione e caricamento ai feed di Recommendations</strong><br/></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<!-- Image placeholder: add a screenshot of the Test Connection button and the feed details panel here -->
+<p>[!DNL Target] fornisce ora un feedback più dettagliato sugli upload di [!DNL Recommendations] feed. Quando un caricamento non riesce o viene importato solo parzialmente, l'interfaccia utente [!DNL Target] indica la causa del problema e il passaggio successivo consigliato, che consente di risolvere i problemi dei feed prima che influiscano sui consigli.</p>
+<ul>
+<li>Un pulsante <strong>Verifica connessione</strong> controlla che [!DNL Target] possa raggiungere il feed prima di salvarlo.</li>
+<li>I dettagli del feed mostrano l’ultimo tentativo di caricamento, gli elementi non riusciti di un’importazione parziale con il motivo di ogni errore e la cronologia di caricamento del feed.</li>
+<li>Se la tua organizzazione ha accesso a [!DNL Coworker], <strong>Chiedi aiuto al collega</strong> ti aiuta a correggere l'errore.</li>
+</ul>
+<p>Per ulteriori informazioni, vedere <a href="../c-recommendations/c-products/feed-statuses.md#upload-errors">Informazioni sul motivo per cui un feed non è riuscito</a>.</p>
+<p>Riferimento problema: TAPER-8762</p>
+</td>
+</tr>
+</tbody>
+</table>
+
+| Area | Modifica | Problema |
+|---|---|---|
+| [!UICONTROL Rapporti] | **Sovrapposizione dei segmenti nel pannello laterale dei rapporti di segmenti automatizzati**<br>&#x200B;È stato risolto un problema che causava la sovrapposizione dei dettagli del segmento nel pannello laterale del rapporto di segmenti automatizzati, rendendoli illeggibili. | TGT-56780 |
+
+## [!DNL Target Standard/Premium] 26.12.1 (3 dicembre 2026)
 
 <table>
 <thead>
@@ -142,5 +219,5 @@ Le risorse seguenti ti permettono di vedere cosa sta per succedere nella prossim
 
 | Risorsa | Dettagli |
 |---|---|
-| [Adobe Priority Product Update](https://www.adobe.com/it/subscription/priority-product-update.html){target=_blank} | Notifiche anticipate sui miglioramenti dei prodotti in arrivo per [!DNL Target] e altre soluzioni [!DNL Adobe Experience Cloud]. |
+| [Adobe Priority Product Update](https://www.adobe.com/subscription/priority-product-update.html){target=_blank} | Notifiche anticipate sui miglioramenti dei prodotti in arrivo per [!DNL Target] e altre soluzioni [!DNL Adobe Experience Cloud]. |
 | [Note sulla versione di Target: pre-release](/help/main/r-release-notes/target-release-notes.md){target=_blank} | Informazioni sulle versioni [!DNL Target] del mese corrente, incluse le informazioni prerelease. |
