@@ -5,9 +5,9 @@ title: Priorità utilizzabili
 feature: Activities
 role: User
 level: Beginner
-source-git-commit: 91c48fd0d121dae107bf3e278118363cfc9be304
+source-git-commit: 1380dfccf4f09fe66e5ff00072d43a6cc24cf69f
 workflow-type: tm+mt
-source-wordcount: '1801'
+source-wordcount: '1803'
 ht-degree: 0%
 ---
 # Priorità utilizzabili {#actionable-priorities}
@@ -43,7 +43,8 @@ I segnali di questa scheda si applicano solo ai seguenti test A/B:
 * Test A/B manuali attivi, attivati per la prima volta almeno 14 giorni fa e che non hanno una data di fine o una data di fine in futuro.
 * Test che utilizzano il metodo statistico standard [!DNL Target]. Sono esclusi i test che utilizzano la generazione di rapporti bayesiani.
 * Test con una metrica di obiettivo di conversione o di ricavo.
-* I test che utilizzano [[!DNL Analytics for Target] (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md) come origine per la generazione di rapporti vengono valutati sui dati [!DNL Analytics]. I test che utilizzano [!DNL Customer Journey Analytics] come origine per la generazione di rapporti sono esclusi.
+* I test che utilizzano [[!DNL Analytics for Target] (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md) come origine per la generazione di rapporti vengono valutati sui dati [!DNL Analytics].
+* I test che utilizzano [[!DNL Customer Journey Analytics]](../c-integrating-target-with-mac/cja/target-reporting-in-cja.md) come origine per la generazione di rapporti vengono valutati in base ai dati di [!DNL Customer Journey Analytics].
 
 Un’esperienza viene confrontata con il controllo solo dopo aver ricevuto almeno 1.000 visitatori.
 
