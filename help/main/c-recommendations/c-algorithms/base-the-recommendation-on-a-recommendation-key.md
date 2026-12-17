@@ -28,10 +28,10 @@ topic_v2:
     internal-label: Behavioral data
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
+source-git-commit: 9278d86974eaa7ae441b4a2f8da62d22f93f1e39
 workflow-type: tm+mt
 source-wordcount: '3740'
-ht-degree: 11%
+ht-degree: 12%
 ---
 # Basare il consiglio su una chiave consiglio {#base-on-recommendation-key}
 
@@ -128,15 +128,21 @@ Ad esempio, visualizzando la categoria A e la categoria B in una sessione si ott
 Ad esempio, il seguente script, denominato `recsAttributeRegion`, basa i consigli sulla regione del visitatore:
 
 ```
-var region = mbox.param('userRegion');
-if (region) return region;
+var region = user.get('recsAttributeRegion');
+if (!region) {
+    region = mbox.param('userRegion');
+}
+return region;
 ```
 
 Analogamente, il seguente script, denominato `recsAttributeLoyaltyTier`, basa i consigli sul livello di fedeltà del visitatore:
 
 ```
-var tier = mbox.param('visitorLoyaltyTier');
-if (tier) return tier;
+var tier = user.get('recsAttributeLoyaltyTier');
+if (!tier) {
+    tier = mbox.param('visitorLoyaltyTier');
+}
+return tier;
 ```
 
 Dopo la creazione e l&#39;attivazione dello script, la voce corrispondente del **[!UICONTROL Area]** o del **[!UICONTROL Livello fedeltà]** diventa disponibile nel menu a discesa degli attributi del profilo della finestra Crea criteri. Il prefisso `recsAttribute` stesso non viene visualizzato nel menu a discesa.
@@ -230,7 +236,7 @@ Se l&#39;attributo di profilo personalizzato non corrisponde direttamente a un s
 
    Viene visualizzata l&#39;opzione **[!UICONTROL Raggruppa per valore univoco di]**.
 
-1. Seleziona l’attributo di entità che corrisponde alla chiave scelta. In questo caso &quot;**[!UICONTROL Marchio preferito]**&quot; corrisponde a `entity.brand`.
+1. Select l’attributo di entità che corrisponde alla chiave scelta. In questo caso &quot;**[!UICONTROL Marchio preferito]**&quot; corrisponde a `entity.brand`.
 
    [!DNL Recommendations] ora genera un elenco &quot;**[!UICONTROL Più venduti]**&quot; per ogni marchio e mostra al visitatore l&#39;elenco &quot;**[!UICONTROL Più venduti]**&quot; appropriato in base al valore memorizzato nell&#39;attributo di profilo **[!UICONTROL Marchio preferito]** del visitatore.
 
