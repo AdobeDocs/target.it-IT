@@ -28,10 +28,10 @@ topic_v2:
     internal-label: Behavioral data
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
+source-git-commit: 9278d86974eaa7ae441b4a2f8da62d22f93f1e39
 workflow-type: tm+mt
 source-wordcount: '3740'
-ht-degree: 11%
+ht-degree: 12%
 ---
 # Basare il consiglio su una chiave consiglio {#base-on-recommendation-key}
 
@@ -51,7 +51,7 @@ Algoritmi diversi si adattano a diversi tipi di pagine. Le sezioni seguenti desc
 
 ## Basato su carrello {#cart-based}
 
-Il tipo di algoritmo **[!UICONTROL Basato sul carrello]** consiglia gli elementi in base al contenuto del carrello corrente del visitatore. Le chiavi di consigli sono fornite come valori separati da virgole nel parametro [mbox `cartIds`](https://experienceleague.adobe.com/docs/target-dev/developer/recommendations.html?lang=it){target=_blank}. Vengono considerati solo i primi 10 valori.
+Il tipo di algoritmo **[!UICONTROL Basato sul carrello]** consiglia gli elementi in base al contenuto del carrello corrente del visitatore. Le chiavi di consigli sono fornite come valori separati da virgole nel parametro [mbox `cartIds`](https://experienceleague.adobe.com/docs/target-dev/developer/recommendations.html){target=_blank}. Vengono considerati solo i primi 10 valori.
 
 La logica dei consigli basati sul carrello è simile all&#39;algoritmo basato sull&#39;utente &quot;**[!UICONTROL Consigliato per te]**&quot; e agli algoritmi basati sull&#39;elemento &quot;**[!UICONTROL Persone che hanno visualizzato questo, hanno acquistato quello]**&quot; e &quot;**[!UICONTROL Persone che hanno acquistato questo hanno acquistato quello]**&quot;.
 
@@ -123,20 +123,26 @@ Ad esempio, visualizzando la categoria A e la categoria B in una sessione si ott
 >title="Attributo di profilo"
 >abstract="Puoi creare un attributo del profilo utilizzando gli script di profilo. Una volta creato e attivato uno script di profilo, è possibile utilizzare il relativo attributo di profilo corrispondente con questo algoritmo."
 
-**[!UICONTROL I più visualizzati per attributo profilo]** e **[!UICONTROL i più venduti per attributo profilo]** dipendono da uno script di profilo per compilare l&#39;attributo. Il nome dello script deve iniziare con il prefisso `recsAttribute` in modo che [!DNL Target] lo archivi come `user.recsAttribute<Name>`. È possibile scrivere uno script per qualsiasi caratteristica del visitatore pertinente al caso d’uso. Per ulteriori informazioni sull&#39;impostazione degli attributi di profilo con gli script di profilo, vedere [Parametri di profilo](https://experienceleague.adobe.com/it/docs/target/using/audiences/visitor-profiles/profile-parameters).
+**[!UICONTROL I più visualizzati per attributo profilo]** e **[!UICONTROL i più venduti per attributo profilo]** dipendono da uno script di profilo per compilare l&#39;attributo. Il nome dello script deve iniziare con il prefisso `recsAttribute` in modo che [!DNL Target] lo archivi come `user.recsAttribute<Name>`. È possibile scrivere uno script per qualsiasi caratteristica del visitatore pertinente al caso d’uso. Per ulteriori informazioni sull&#39;impostazione degli attributi di profilo con gli script di profilo, vedere [Parametri di profilo](https://experienceleague.adobe.com/en/docs/target/using/audiences/visitor-profiles/profile-parameters).
 
 Ad esempio, il seguente script, denominato `recsAttributeRegion`, basa i consigli sulla regione del visitatore:
 
 ```
-var region = mbox.param('userRegion');
-if (region) return region;
+var region = user.get('recsAttributeRegion');
+if (!region) {
+    region = mbox.param('userRegion');
+}
+return region;
 ```
 
 Analogamente, il seguente script, denominato `recsAttributeLoyaltyTier`, basa i consigli sul livello di fedeltà del visitatore:
 
 ```
-var tier = mbox.param('visitorLoyaltyTier');
-if (tier) return tier;
+var tier = user.get('recsAttributeLoyaltyTier');
+if (!tier) {
+    tier = mbox.param('visitorLoyaltyTier');
+}
+return tier;
 ```
 
 Dopo la creazione e l&#39;attivazione dello script, la voce corrispondente del **[!UICONTROL Area]** o del **[!UICONTROL Livello fedeltà]** diventa disponibile nel menu a discesa degli attributi del profilo della finestra Crea criteri. Il prefisso `recsAttribute` stesso non viene visualizzato nel menu a discesa.
@@ -230,7 +236,7 @@ Se l&#39;attributo di profilo personalizzato non corrisponde direttamente a un s
 
    Viene visualizzata l&#39;opzione **[!UICONTROL Raggruppa per valore univoco di]**.
 
-1. Seleziona l’attributo di entità che corrisponde alla chiave scelta. In questo caso &quot;**[!UICONTROL Marchio preferito]**&quot; corrisponde a `entity.brand`.
+1. Select l’attributo di entità che corrisponde alla chiave scelta. In questo caso &quot;**[!UICONTROL Marchio preferito]**&quot; corrisponde a `entity.brand`.
 
    [!DNL Recommendations] ora genera un elenco &quot;**[!UICONTROL Più venduti]**&quot; per ogni marchio e mostra al visitatore l&#39;elenco &quot;**[!UICONTROL Più venduti]**&quot; appropriato in base al valore memorizzato nell&#39;attributo di profilo **[!UICONTROL Marchio preferito]** del visitatore.
 
