@@ -31,7 +31,7 @@ Le competenze dei collaboratori consentono ai professionisti di Adobe Target di 
 Gli strumenti MCP di [!DNL Adobe Target] e il collaboratore sono documentati separatamente e forniscono diverse funzionalità:
 
 * [MCP](/help/main/c-integrating-target-with-mac/mcp/target-mcp-tools-reference.md) di destinazione documenta i singoli strumenti esposti dal server MCP diretto, inclusi i tipi di attività, i parametri, le autorizzazioni e l&#39;ambito di lettura o scrittura supportati.
-* [Collaboratore](https://experienceleague.adobe.com/en/docs/cx-enterprise-ai/experience-cloud-ai/coworker/chat/use-cases/overview#target-activities-and-audiences) fornisce un livello di orchestrazione del linguaggio naturale separato che può combinare le funzionalità e applicare flussi di lavoro aggiuntivi.
+* [Collaboratore](https://experienceleague.adobe.com/it/docs/cx-enterprise-ai/experience-cloud-ai/coworker/chat/use-cases/overview#target-activities-and-audiences) fornisce un livello di orchestrazione del linguaggio naturale separato che può combinare le funzionalità e applicare flussi di lavoro aggiuntivi.
 
 La tabella seguente presenta un confronto ad alto livello delle funzionalità correlate.
 
@@ -67,7 +67,7 @@ Coworker fornisce competenze dedicate in questi due plug-in:
 
 ::::landing-cards-container
 :::
-![icona](https://cdn.experienceleague.adobe.com/icons/chart-line.svg)
+![icona](https://cdn.experienceleague.adobe.com/icons/chart-line.svg?lang=it)
 
 Ottimizzazione delle esperienze
 
@@ -77,7 +77,7 @@ Pianifica, valuta e migliora i test in Adobe Target e Experimentation Accelerato
 :::
 
 :::
-![icona](https://cdn.experienceleague.adobe.com/icons/bullseye.svg)
+![icona](https://cdn.experienceleague.adobe.com/icons/bullseye.svg?lang=it)
 
 Adobe Target
 
